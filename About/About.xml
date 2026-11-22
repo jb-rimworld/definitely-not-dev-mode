@@ -22,6 +22,7 @@
     <li>Ludeon.RimWorld.Biotech</li>
     <li>Ludeon.RimWorld.Anomaly</li>
     <li>Ludeon.RimWorld.Odyssey</li>
+    <li>juliusberger00.hearthharbor</li>
   </loadAfter>
   <description>Call it Dev Mode and feel bad about it. Call it Definitely Not Dev Mode and feel great.
 
@@ -90,6 +91,13 @@ Two sledgehammers, off by default because they touch other mods' stuff:
 - Mood Aura: +4.5 / +15 / +100 mood within 6 / 10 / 16 tiles, walls or not.
 - Healing Station: 30 / 100 / 1000 wound HP a day within 4 / 7 / 12 tiles, scars and chronic conditions from Mk. II.
 - Instant Door: opens 3x / 10x / 100x faster than vanilla (never below 1 tick), no power.
+
+== DEVIL'S HOSPITALITY (only with Hearth &amp; Harbor) ==
+Appears in the settings and the architect menu only when Hearth &amp; Harbor is running. Free, no research, no power.
+- Concierge Mk. I / II / III: sends 3 / 10 / 30 guests to your inn every day (x3 / x10 / x100, capped by a slider because every guest is a real person). They arrive through the inn's own arrival, so door policy and guest beds still apply.
+- ATM Mk. I / II / III: books 300 / 1,000 / 10,000 silver into your Silverline account every day. No account, no money, it waits.
+- Croupier: one switch on the building. House always wins, house always loses, or honest odds. Slots, roulette and blackjack.
+- Critic: every departure report gets five stars. The guests' real mood and your real renown are untouched.
 
 == SETTINGS ==
 - One tab per category, each with its own off switch. Switched off means hidden from the architect menu; what already stands keeps working.

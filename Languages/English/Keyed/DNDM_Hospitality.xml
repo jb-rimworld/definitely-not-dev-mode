@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Hospitality>Hospitality</DNDM_Tab_Hospitality>
+  <DNDM_Hospitality_Intro>Only here because Hearth &amp; Harbor is running. Four buildings that make an inn, a casino and a bank behave: a Concierge that sends guests every day, an ATM that pays into your Silverline account, a Croupier that fixes the odds and a Critic that loves everyone. All free, all switched on and off separately. Existing buildings keep working when you switch one off.</DNDM_Hospitality_Intro>
+
+  <DNDM_Hospitality_On_Concierge>Devil's Concierge: available to build</DNDM_Hospitality_On_Concierge>
+  <DNDM_Hospitality_On_Concierge_Tip>Untick to hide the three concierges from the architect menu. Existing ones keep sending guests.</DNDM_Hospitality_On_Concierge_Tip>
+  <DNDM_Hospitality_GuestsBase>Guests a day at x1 (multiplied by the Mk. factor)</DNDM_Hospitality_GuestsBase>
+  <DNDM_Hospitality_GuestsCap>Most guests a day per Concierge (every guest is a real person, so this protects your frame rate)</DNDM_Hospitality_GuestsCap>
+  <DNDM_Hospitality_GuestsPreview>Guests a day: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. They come through the inn's own arrival, so the door policy, factions and guest beds still decide who and for how long.</DNDM_Hospitality_GuestsPreview>
+  <DNDM_Hospitality_On_Atm>Devil's ATM: available to build</DNDM_Hospitality_On_Atm>
+  <DNDM_Hospitality_On_Atm_Tip>Untick to hide the three ATMs from the architect menu. Existing ones keep paying.</DNDM_Hospitality_On_Atm_Tip>
+  <DNDM_Hospitality_AtmBase>Silver a day at x1 (multiplied by the Mk. factor)</DNDM_Hospitality_AtmBase>
+  <DNDM_Hospitality_AtmPreview>Silver a day into the account: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Needs an open Silverline account; without one it waits.</DNDM_Hospitality_AtmPreview>
+  <DNDM_Hospitality_On_Croupier>Devil's Croupier: available to build</DNDM_Hospitality_On_Croupier>
+  <DNDM_Hospitality_On_Croupier_Tip>Untick to hide the Croupier from the architect menu. An existing one keeps rigging.</DNDM_Hospitality_On_Croupier_Tip>
+  <DNDM_Hospitality_LoseFactor>"House always loses": every round pays at least this many stakes</DNDM_Hospitality_LoseFactor>
+  <DNDM_Hospitality_CroupierNote>Works for slots, roulette and blackjack on the same map. Poker is guests against guests and is left alone. Set the building to honest odds, or tear it down, and the casino is honest again.</DNDM_Hospitality_CroupierNote>
+  <DNDM_Hospitality_On_Critic>Devil's Critic: available to build</DNDM_Hospitality_On_Critic>
+  <DNDM_Hospitality_On_Critic_Tip>Untick to hide the Critic from the architect menu. An existing one keeps reviewing.</DNDM_Hospitality_On_Critic_Tip>
+
+  <DNDM_Hospitality_Label_Concierge>Devil's Concierge</DNDM_Hospitality_Label_Concierge>
+  <DNDM_Hospitality_Label_Atm>Devil's ATM</DNDM_Hospitality_Label_Atm>
+  <DNDM_Hospitality_Label_Croupier>Devil's Croupier</DNDM_Hospitality_Label_Croupier>
+  <DNDM_Hospitality_Label_Critic>Devil's Critic</DNDM_Hospitality_Label_Critic>
+  <DNDM_Hospitality_Desc_Concierge>A desk that sends up to {0} guests to your inn every day, through the inn's own arrival. Nobody asked them. They come anyway.</DNDM_Hospitality_Desc_Concierge>
+  <DNDM_Hospitality_Desc_Atm>A cash machine that books {0} silver into your Silverline account every day. It does not take cards. It does not take anything.</DNDM_Hospitality_Desc_Atm>
+  <DNDM_Hospitality_Desc_Croupier>Sits in your casino and has opinions about the odds. One switch: house always wins, house always loses (at least {0} stakes back every round), or honest vanilla odds. Slots, roulette and blackjack.</DNDM_Hospitality_Desc_Croupier>
+  <DNDM_Hospitality_Desc_Critic>A comfortable armchair with a very kind reviewer in it. Every departure report from your guests gets five stars. The guests themselves keep their own opinions, and their renown effect stays real.</DNDM_Hospitality_Desc_Critic>
+
+  <DNDM_Hospitality_ConciergeMsg>{1} sent {0} guests.</DNDM_Hospitality_ConciergeMsg>
+  <DNDM_Hospitality_ConciergeInspect>Sends {0} guests a day. Next delivery in {1}.</DNDM_Hospitality_ConciergeInspect>
+  <DNDM_Hospitality_ConciergeLast>Last delivery: {0} guests</DNDM_Hospitality_ConciergeLast>
+  <DNDM_Hospitality_AtmMsg>{1} paid {0} silver into the account.</DNDM_Hospitality_AtmMsg>
+  <DNDM_Hospitality_AtmNoAccount>Waiting for a Silverline account.</DNDM_Hospitality_AtmNoAccount>
+  <DNDM_Hospitality_AtmInspect>Pays {0} silver a day into the account.</DNDM_Hospitality_AtmInspect>
+  <DNDM_Hospitality_AtmLast>Last payment: {0} silver</DNDM_Hospitality_AtmLast>
+  <DNDM_Hospitality_Mode_Off>Casino: honest odds</DNDM_Hospitality_Mode_Off>
+  <DNDM_Hospitality_Mode_HouseWins>Casino: house always wins</DNDM_Hospitality_Mode_HouseWins>
+  <DNDM_Hospitality_Mode_HouseLoses>Casino: house always loses</DNDM_Hospitality_Mode_HouseLoses>
+  <DNDM_Hospitality_ModeDesc>Click to change: house always wins, house always loses, honest odds. Applies to every table and slot machine on this map.</DNDM_Hospitality_ModeDesc>
+  <DNDM_Hospitality_Inspect_Off>Odds: honest.</DNDM_Hospitality_Inspect_Off>
+  <DNDM_Hospitality_Inspect_HouseWins>Odds: the house always wins.</DNDM_Hospitality_Inspect_HouseWins>
+  <DNDM_Hospitality_Inspect_HouseLoses>Odds: the house always loses.</DNDM_Hospitality_Inspect_HouseLoses>
+</LanguageData>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Hospitality (only when Hearth & Harbor is active: MayRequire on every def, and the module itself checks too) =====
+       Concierge Mk. I-III: guests arrive every day (H&H's own arrival incident). ATM Mk. I-III: silver into the Silverline account every day.
+       Croupier: casino house always wins / always loses (switch on the building). Critic: every departure report gets five stars.
+       No cost, no research, no power. The work is done by DNDM.CompDevilsConcierge / CompDevilsAtm / CompDevilsCroupier and two Harmony prefixes. -->
+
+  <ThingDef Name="DNDM_HospitalityBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Concierge_MkI</defName>
+    <label>Devil's Concierge Mk. I</label>
+    <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Dresser</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1)</drawSize>
+      <color>(1,0.85,0.4)</color>
+    </graphicData>
+    <size>(2,1)</size>
+    <uiOrder>3141</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsConcierge" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Concierge_MkII</defName>
+    <label>Devil's Concierge Mk. II</label>
+    <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Dresser</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1)</drawSize>
+      <color>(1,0.7,0.2)</color>
+    </graphicData>
+    <size>(2,1)</size>
+    <uiOrder>3141</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsConcierge" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Concierge_MkIII</defName>
+    <label>Devil's Concierge Mk. III</label>
+    <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Dresser</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1)</drawSize>
+      <color>(1,0.45,0.1)</color>
+    </graphicData>
+    <size>(2,1)</size>
+    <uiOrder>3141</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsConcierge" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Atm_MkI</defName>
+    <label>Devil's ATM Mk. I</label>
+    <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
+    <graphicData>
+      <texPath>Things/Building/Misc/VitalsMonitor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <color>(0.6,1,0.7)</color>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3142</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsAtm" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Atm_MkII</defName>
+    <label>Devil's ATM Mk. II</label>
+    <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
+    <graphicData>
+      <texPath>Things/Building/Misc/VitalsMonitor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <color>(0.4,1,0.5)</color>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3142</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsAtm" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Atm_MkIII</defName>
+    <label>Devil's ATM Mk. III</label>
+    <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
+    <graphicData>
+      <texPath>Things/Building/Misc/VitalsMonitor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <color>(0.9,1,0.3)</color>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3142</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsAtm" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Croupier</defName>
+    <label>Devil's Croupier</label>
+    <description>Sits in your casino and has opinions about the odds. One switch: house always wins, house always loses, or honest vanilla odds.</description>
+    <graphicData>
+      <texPath>Things/Building/Special/PsychicEmanator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 2)</drawSize>
+      <color>(1,0.3,0.3)</color>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0.0, 0.0, -0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <uiOrder>3143</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsCroupier" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
+    <defName>DNDM_Hospitality_Critic</defName>
+    <label>Devil's Critic</label>
+    <description>A comfortable armchair with a very kind reviewer in it. Every departure report from your guests gets five stars.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Armchair</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,3)</drawSize>
+      <color>(1,0.85,0.2)</color>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3144</uiOrder>
+    <tickerType>Never</tickerType>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Hospitality</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

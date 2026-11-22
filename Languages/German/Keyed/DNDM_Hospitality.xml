@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Hospitality>Gastlichkeit</DNDM_Tab_Hospitality>
+  <DNDM_Hospitality_Intro>Gibt es nur, weil Hearth &amp; Harbor läuft. Vier Gebäude, die Gasthaus, Casino und Bank gefügig machen: ein Concierge, der jeden Tag Gäste schickt, ein Geldautomat, der auf dein Silverline-Konto einzahlt, ein Croupier, der die Quoten zurechtbiegt, und ein Kritiker, der alle liebt. Alles kostenlos, alles einzeln abschaltbar. Bestehende Gebäude funktionieren weiter, wenn du eines abschaltest.</DNDM_Hospitality_Intro>
+
+  <DNDM_Hospitality_On_Concierge>Teufels-Concierge: baubar</DNDM_Hospitality_On_Concierge>
+  <DNDM_Hospitality_On_Concierge_Tip>Abwählen blendet die drei Concierges im Architektenmenü aus. Bestehende schicken weiter Gäste.</DNDM_Hospitality_On_Concierge_Tip>
+  <DNDM_Hospitality_GuestsBase>Gäste pro Tag bei x1 (mal Mk.-Faktor)</DNDM_Hospitality_GuestsBase>
+  <DNDM_Hospitality_GuestsCap>Höchstens so viele Gäste pro Tag und Concierge (jeder Gast ist ein echter Mensch, das schützt deine Bildrate)</DNDM_Hospitality_GuestsCap>
+  <DNDM_Hospitality_GuestsPreview>Gäste pro Tag: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Sie kommen über die normale Ankunft des Gasthauses, also entscheiden Türpolitik, Fraktionen und Gästebetten weiter mit.</DNDM_Hospitality_GuestsPreview>
+  <DNDM_Hospitality_On_Atm>Teufels-Geldautomat: baubar</DNDM_Hospitality_On_Atm>
+  <DNDM_Hospitality_On_Atm_Tip>Abwählen blendet die drei Geldautomaten im Architektenmenü aus. Bestehende zahlen weiter.</DNDM_Hospitality_On_Atm_Tip>
+  <DNDM_Hospitality_AtmBase>Silber pro Tag bei x1 (mal Mk.-Faktor)</DNDM_Hospitality_AtmBase>
+  <DNDM_Hospitality_AtmPreview>Silber pro Tag aufs Konto: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Braucht ein offenes Silverline-Konto, sonst wartet er.</DNDM_Hospitality_AtmPreview>
+  <DNDM_Hospitality_On_Croupier>Teufels-Croupier: baubar</DNDM_Hospitality_On_Croupier>
+  <DNDM_Hospitality_On_Croupier_Tip>Abwählen blendet den Croupier im Architektenmenü aus. Ein bestehender manipuliert weiter.</DNDM_Hospitality_On_Croupier_Tip>
+  <DNDM_Hospitality_LoseFactor>„Haus verliert immer“: jede Runde zahlt mindestens so viele Einsätze zurück</DNDM_Hospitality_LoseFactor>
+  <DNDM_Hospitality_CroupierNote>Wirkt bei Spielautomaten, Roulette und Blackjack auf derselben Karte. Poker ist Gast gegen Gast und bleibt unberührt. Stell das Gebäude auf „ehrlich“ oder reiß es ab, dann ist das Casino wieder anständig.</DNDM_Hospitality_CroupierNote>
+  <DNDM_Hospitality_On_Critic>Teufels-Kritiker: baubar</DNDM_Hospitality_On_Critic>
+  <DNDM_Hospitality_On_Critic_Tip>Abwählen blendet den Kritiker im Architektenmenü aus. Ein bestehender bewertet weiter.</DNDM_Hospitality_On_Critic_Tip>
+
+  <DNDM_Hospitality_Label_Concierge>Teufels-Concierge</DNDM_Hospitality_Label_Concierge>
+  <DNDM_Hospitality_Label_Atm>Teufels-Geldautomat</DNDM_Hospitality_Label_Atm>
+  <DNDM_Hospitality_Label_Croupier>Teufels-Croupier</DNDM_Hospitality_Label_Croupier>
+  <DNDM_Hospitality_Label_Critic>Teufels-Kritiker</DNDM_Hospitality_Label_Critic>
+  <DNDM_Hospitality_Desc_Concierge>Ein Tresen, der jeden Tag bis zu {0} Gäste in dein Gasthaus schickt, über dessen normale Ankunft. Niemand hat sie gefragt. Sie kommen trotzdem.</DNDM_Hospitality_Desc_Concierge>
+  <DNDM_Hospitality_Desc_Atm>Ein Geldautomat, der jeden Tag {0} Silber auf dein Silverline-Konto bucht. Er nimmt keine Karten. Er nimmt überhaupt nichts.</DNDM_Hospitality_Desc_Atm>
+  <DNDM_Hospitality_Desc_Croupier>Sitzt in deinem Casino und hat Meinungen zu den Quoten. Ein Schalter: Haus gewinnt immer, Haus verliert immer (mindestens {0} Einsätze zurück pro Runde) oder ehrliche Normalquoten. Spielautomaten, Roulette und Blackjack.</DNDM_Hospitality_Desc_Croupier>
+  <DNDM_Hospitality_Desc_Critic>Ein bequemer Sessel mit einem sehr wohlwollenden Kritiker darin. Jeder Abreisebericht deiner Gäste bekommt fünf Sterne. Die Gäste behalten ihre eigene Meinung, und der Ruf ändert sich weiter echt.</DNDM_Hospitality_Desc_Critic>
+
+  <DNDM_Hospitality_ConciergeMsg>{1} hat {0} Gäste geschickt.</DNDM_Hospitality_ConciergeMsg>
+  <DNDM_Hospitality_ConciergeInspect>Schickt {0} Gäste pro Tag. Nächste Lieferung in {1}.</DNDM_Hospitality_ConciergeInspect>
+  <DNDM_Hospitality_ConciergeLast>Letzte Lieferung: {0} Gäste</DNDM_Hospitality_ConciergeLast>
+  <DNDM_Hospitality_AtmMsg>{1} hat {0} Silber aufs Konto gezahlt.</DNDM_Hospitality_AtmMsg>
+  <DNDM_Hospitality_AtmNoAccount>Wartet auf ein Silverline-Konto.</DNDM_Hospitality_AtmNoAccount>
+  <DNDM_Hospitality_AtmInspect>Zahlt {0} Silber pro Tag aufs Konto.</DNDM_Hospitality_AtmInspect>
+  <DNDM_Hospitality_AtmLast>Letzte Zahlung: {0} Silber</DNDM_Hospitality_AtmLast>
+  <DNDM_Hospitality_Mode_Off>Casino: ehrliche Quoten</DNDM_Hospitality_Mode_Off>
+  <DNDM_Hospitality_Mode_HouseWins>Casino: Haus gewinnt immer</DNDM_Hospitality_Mode_HouseWins>
+  <DNDM_Hospitality_Mode_HouseLoses>Casino: Haus verliert immer</DNDM_Hospitality_Mode_HouseLoses>
+  <DNDM_Hospitality_ModeDesc>Klicken zum Wechseln: Haus gewinnt immer, Haus verliert immer, ehrliche Quoten. Gilt für jeden Tisch und Automaten auf dieser Karte.</DNDM_Hospitality_ModeDesc>
+  <DNDM_Hospitality_Inspect_Off>Quoten: ehrlich.</DNDM_Hospitality_Inspect_Off>
+  <DNDM_Hospitality_Inspect_HouseWins>Quoten: das Haus gewinnt immer.</DNDM_Hospitality_Inspect_HouseWins>
+  <DNDM_Hospitality_Inspect_HouseLoses>Quoten: das Haus verliert immer.</DNDM_Hospitality_Inspect_HouseLoses>
+</LanguageData>

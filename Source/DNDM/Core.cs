@@ -58,6 +58,8 @@ namespace DNDM
         public virtual int Order => 100;
         /// <summary>Master switch. When false the module's buildable defs disappear from the architect menu.</summary>
         public bool enabled = true;
+        /// <summary>False when the module needs something that is not there (another mod): it is then not registered at all (no tab, no settings, no Apply).</summary>
+        public virtual bool Available => true;
 
         public virtual void ExposeData() { }
         public virtual void DrawSettings(Listing_Standard list) { }
@@ -99,7 +101,7 @@ namespace DNDM
             built = true;
             foreach (var t in typeof(DNDMRegistry).Assembly.GetTypes().Where(t => !t.IsAbstract && typeof(DNDMModule).IsAssignableFrom(t)))
             {
-                try { Modules.Add((DNDMModule)Activator.CreateInstance(t)); }
+                try { var m = (DNDMModule)Activator.CreateInstance(t); if (m.Available) Modules.Add(m); }
                 catch (Exception e) { DNDMLog.Err("Module " + t.Name + " failed to construct: " + e); }
             }
             Modules.Sort((a, b) => a.Order.CompareTo(b.Order));
