@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===================== Raid Defense ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_RaidLineup</defName>
+    <label>raid lineup</label>
+    <description>One assault rifle, flak armour and a steel flak helmet for every colonist; nobody leaves the room underdressed.</description>
+    <tab>Kits</tab>
+    <group>Raid Defense</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_AssaultRifle</thing><quality>Good</quality></li>
+      <li><thing>Apparel_FlakJacket</thing><quality>Good</quality></li>
+      <li><thing>Apparel_FlakPants</thing></li>
+      <li><thing>Apparel_AdvancedHelmet</thing><stuff>Steel</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_RaidMedkit</defName>
+    <label>raid medkit</label>
+    <description>Industrial and ultratech medicine plus penoxycyline for the people who are about to get shot.</description>
+    <tab>Kits</tab>
+    <group>Raid Defense</group>
+    <order>20</order>
+    <items>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>MedicineUltratech</thing><stacks>1</stacks></li>
+      <li><thing>Penoxycyline</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_RaidGoJuice</defName>
+    <label>raid go-juice</label>
+    <description>Go-juice for the charge, wake-up for the night shift and yayo for the hangover, which is the medic's problem.</description>
+    <tab>Kits</tab>
+    <group>Raid Defense</group>
+    <order>30</order>
+    <items>
+      <li><thing>GoJuice</thing><stacks>1</stacks></li>
+      <li><thing>WakeUp</thing><stacks>1</stacks></li>
+      <li><thing>Yayo</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Siege Breaker ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SiegeShells</defName>
+    <label>mortar barrage</label>
+    <description>Three stacks of high explosive, one incendiary and one smoke shell for the walk-in; the mortar itself is your problem.</description>
+    <tab>Kits</tab>
+    <group>Siege Breaker</group>
+    <order>10</order>
+    <items>
+      <li><thing>Shell_HighExplosive</thing><stacks>3</stacks></li>
+      <li><thing>Shell_Incendiary</thing><stacks>1</stacks></li>
+      <li><thing>Shell_Smoke</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SiegeGrenades</defName>
+    <label>grenade crate</label>
+    <description>Frag, molotov and EMP grenades in bulk, pins not included but implied.</description>
+    <tab>Kits</tab>
+    <group>Siege Breaker</group>
+    <order>20</order>
+    <items>
+      <li><thing>Weapon_GrenadeFrag</thing><count>4</count></li>
+      <li><thing>Weapon_GrenadeMolotov</thing><count>3</count></li>
+      <li><thing>Weapon_GrenadeEMP</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SiegeToxic</defName>
+    <label>toxic siege</label>
+    <description>A toxbomb launcher, tox grenades, tox shells and two gas masks to make the walls the enemy's problem; the masks are for you, obviously.</description>
+    <tab>Kits</tab>
+    <group>Siege Breaker</group>
+    <order>30</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_ToxbombLauncher</thing></li>
+      <li><thing>Weapon_GrenadeTox</thing><count>3</count></li>
+      <li><thing>Shell_Toxic</thing><stacks>1</stacks></li>
+      <li><thing>Apparel_GasMask</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Mech Cluster Answer ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_MechEMPLauncher</defName>
+    <label>emp launcher load</label>
+    <description>An EMP launcher and six EMP grenades to make mechanoids reconsider their life choices.</description>
+    <tab>Kits</tab>
+    <group>Mech Cluster Answer</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_EmpLauncher</thing></li>
+      <li><thing>Weapon_GrenadeEMP</thing><count>6</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_MechChargeLine</defName>
+    <label>charge line</label>
+    <description>A charge rifle, a shield belt and a flak jacket for every colonist; mechanoid-proof in theory, bright in practice.</description>
+    <tab>Kits</tab>
+    <group>Mech Cluster Answer</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_ChargeRifle</thing><quality>Excellent</quality></li>
+      <li><thing>Apparel_ShieldBelt</thing></li>
+      <li><thing>Apparel_FlakJacket</thing><quality>Good</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_MechSerumBag</defName>
+    <label>mech serum bag</label>
+    <description>Mech serum healer for the mechanitor who got too close, plus ultratech medicine and penoxycyline for everyone else.</description>
+    <tab>Kits</tab>
+    <group>Mech Cluster Answer</group>
+    <order>30</order>
+    <items>
+      <li><thing>MechSerumHealer</thing><stacks>1</stacks></li>
+      <li><thing>MedicineUltratech</thing><stacks>1</stacks></li>
+      <li><thing>Penoxycyline</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Insect Infestation ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_InsectFireLoad</defName>
+    <label>insect fire load</label>
+    <description>An incendiary launcher with incendiary shells and molotovs: everything that burns, launched at things that burn.</description>
+    <tab>Kits</tab>
+    <group>Insect Infestation</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_IncendiaryLauncher</thing></li>
+      <li><thing>Shell_Incendiary</thing><stacks>2</stacks></li>
+      <li><thing>Weapon_GrenadeMolotov</thing><count>4</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_InsectArmor</defName>
+    <label>insect armor</label>
+    <description>Flak jacket, flak pants and a firefoam pop pack for every colonist; the chitin gets the message.</description>
+    <tab>Kits</tab>
+    <group>Insect Infestation</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_FlakJacket</thing><quality>Good</quality></li>
+      <li><thing>Apparel_FlakPants</thing><quality>Good</quality></li>
+      <li><thing>Apparel_FirefoampopPack</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_InsectFirefoam</defName>
+    <label>firefoam barrage</label>
+    <description>Two stacks of firefoam shells and one of smoke for the moment the nest is already on fire; the mortar is not included.</description>
+    <tab>Kits</tab>
+    <group>Insect Infestation</group>
+    <order>30</order>
+    <items>
+      <li><thing>Shell_Firefoam</thing><stacks>2</stacks></li>
+      <li><thing>Shell_Smoke</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Anomaly Entity Defense ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_EntityWardens</defName>
+    <label>entity wardens</label>
+    <description>Disruptor flare pack, recon armour and recon helmet for every colonist; entities are asked politely to leave.</description>
+    <tab>Kits</tab>
+    <group>Anomaly Entity Defense</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_DisruptorFlarePack</thing></li>
+      <li><thing>Apparel_ArmorRecon</thing></li>
+      <li><thing>Apparel_ArmorHelmetRecon</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_EntitySerums</defName>
+    <label>entity serums</label>
+    <description>Voidsight, mind-numb, metalblood and juggernaut serums, because your sanity is now someone else's department.</description>
+    <tab>Kits</tab>
+    <group>Anomaly Entity Defense</group>
+    <order>20</order>
+    <items>
+      <li><thing>VoidsightSerum</thing><stacks>1</stacks></li>
+      <li><thing>MindNumbSerum</thing><stacks>1</stacks></li>
+      <li><thing>MetalbloodSerum</thing><stacks>1</stacks></li>
+      <li><thing>JuggernautSerum</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_EntityIncineratorLoad</defName>
+    <label>entity incinerator</label>
+    <description>An incinerator with a stack of chemfuel and two molotovs, for the entities that refuse to leave by the door.</description>
+    <tab>Kits</tab>
+    <group>Anomaly Entity Defense</group>
+    <order>30</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_Incinerator</thing></li>
+      <li><thing>Chemfuel</thing><stacks>1</stacks></li>
+      <li><thing>Weapon_GrenadeMolotov</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Field Hospital ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_FieldHospitalStock</defName>
+    <label>field hospital stock</label>
+    <description>Herbal, industrial and ultratech medicine, penoxycyline and four steel hospital beds; every bed is sad, every bed is needed.</description>
+    <tab>Kits</tab>
+    <group>Field Hospital</group>
+    <order>10</order>
+    <items>
+      <li><thing>MedicineHerbal</thing><stacks>2</stacks></li>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>MedicineUltratech</thing><stacks>1</stacks></li>
+      <li><thing>Penoxycyline</thing><stacks>1</stacks></li>
+      <li><thing>HospitalBed</thing><count>4</count><stuff>Steel</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_FieldMedics</defName>
+    <label>field medics</label>
+    <description>Two lab coats, two cloth masks and a stack of industrial medicine for the people who wash their hands.</description>
+    <tab>Kits</tab>
+    <group>Field Hospital</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_LabCoat</thing><count>2</count></li>
+      <li><thing>Apparel_ClothMask</thing><count>2</count></li>
+      <li><thing>MedicineIndustrial</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Sniper Nest ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SniperNestRifles</defName>
+    <label>sniper nest</label>
+    <description>Two excellent sniper rifles, a unique one for flair, and recon armour and helmet to watch from behind a wall.</description>
+    <tab>Kits</tab>
+    <group>Sniper Nest</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_SniperRifle</thing><count>2</count><quality>Excellent</quality></li>
+      <li><thing>Gun_SniperRifle_Unique</thing></li>
+      <li><thing>Apparel_ArmorRecon</thing><quality>Good</quality></li>
+      <li><thing>Apparel_ArmorHelmetRecon</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SniperNestPerColonist</defName>
+    <label>sniper per colonist</label>
+    <description>A sniper rifle and a recon helmet per colonist; everyone is a marksman, nobody is patient.</description>
+    <tab>Kits</tab>
+    <group>Sniper Nest</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_SniperRifle</thing><quality>Good</quality></li>
+      <li><thing>Apparel_ArmorHelmetRecon</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Tribal War Party ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_TribalWarBows</defName>
+    <label>tribal bows</label>
+    <description>Recurve bow, spear and tribal wear for every colonist; ancient, honourable and somehow spiky.</description>
+    <tab>Kits</tab>
+    <group>Tribal War Party</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Bow_Recurve</thing><quality>Good</quality></li>
+      <li><thing>MeleeWeapon_Spear</thing></li>
+      <li><thing>Apparel_TribalA</thing></li>
+      <li><thing>Apparel_TribalHeaddress</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_TribalWarCamp</defName>
+    <label>war camp</label>
+    <description>Smokeleaf, psychite tea and beer for the pre-battle chant, herbal medicine for the after.</description>
+    <tab>Kits</tab>
+    <group>Tribal War Party</group>
+    <order>20</order>
+    <items>
+      <li><thing>SmokeleafJoint</thing><stacks>1</stacks></li>
+      <li><thing>PsychiteTea</thing><stacks>1</stacks></li>
+      <li><thing>Beer</thing><stacks>1</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Glitterworld Spec-Ops ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SpecOpsArmor</defName>
+    <label>spec ops armor</label>
+    <description>Prestige recon armour, helmet and jump pack for every colonist; flying is considered optional.</description>
+    <tab>Kits</tab>
+    <group>Glitterworld Spec-Ops</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_ArmorReconPrestige</thing><quality>Masterwork</quality></li>
+      <li><thing>Apparel_ArmorHelmetReconPrestige</thing><quality>Masterwork</quality></li>
+      <li><thing>Apparel_PackJump</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SpecOpsRifles</defName>
+    <label>glitter rifles</label>
+    <description>Unique charge rifle, beam repeater and graser; pew pew, with taste.</description>
+    <tab>Kits</tab>
+    <group>Glitterworld Spec-Ops</group>
+    <order>20</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_ChargeRifle_Unique</thing></li>
+      <li><thing>Gun_BeamRepeater</thing></li>
+      <li><thing>Gun_BeamGraser</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_SpecOpsPack</defName>
+    <label>spec ops pack</label>
+    <description>A broadshield pack and a stack of ultratech medicine for when the glitter wears off.</description>
+    <tab>Kits</tab>
+    <group>Glitterworld Spec-Ops</group>
+    <order>30</order>
+    <items>
+      <li><thing>Apparel_PackBroadshield</thing></li>
+      <li><thing>MedicineUltratech</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Ohne Gruppe (direkt auf Ebene 2) ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_PanicButton</defName>
+    <label>panic button (spacer)</label>
+    <description>Everything legendary, because the situation has become a situation; totally not cheating.</description>
+    <tab>Kits</tab>
+    <order>50</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_ChargeRifle</thing><quality>Legendary</quality></li>
+      <li><thing>Gun_AssaultRifle</thing><quality>Legendary</quality></li>
+      <li><thing>Gun_SniperRifle</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_PowerArmor</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_PowerArmorHelmet</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ShieldBelt</thing><quality>Legendary</quality></li>
+      <li><thing>MedicineUltratech</thing><stacks>2</stacks></li>
+      <li><thing>MechSerumHealer</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitB_GaveUp</defName>
+    <label>i gave up</label>
+    <description>Two orbital targeters, two rocket launchers, antigrain warheads, a tornado generator, two marine armours and glitterworld medicine; if it's over, let it be loud.</description>
+    <tab>Kits</tab>
+    <order>60</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>OrbitalTargeterBombardment</thing></li>
+      <li><thing>OrbitalTargeterPowerBeam</thing></li>
+      <li><thing>Gun_DoomsdayRocket</thing></li>
+      <li><thing>Gun_TripleRocket</thing></li>
+      <li><thing>Shell_AntigrainWarhead</thing><stacks>1</stacks></li>
+      <li><thing>TornadoGenerator</thing></li>
+      <li><thing>MedicineUltratech</thing><stacks>2</stacks></li>
+      <li><thing>Apparel_PowerArmor</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Direkt auf Ebene 2 (ohne Gruppe) -->
+  <DNDM_CP_Med_AllMedicine.label>alle Medizin</DNDM_CP_Med_AllMedicine.label>
+  <DNDM_CP_Med_AllMedicine.description>Jede Medizinsorte, die das Spiel kennt, je zwei Stapel, und niemand schaut auf die Preisschilder.</DNDM_CP_Med_AllMedicine.description>
+
+  <!-- Gruppe: Krankenhaus -->
+  <DNDM_CP_Med_HospitalStarter.label>Krankenhaus-Starter</DNDM_CP_Med_HospitalStarter.label>
+  <DNDM_CP_Med_HospitalStarter.description>Pflanzen- und Industriemedizin, genug, damit die Station nicht wie ein Wartezimmer für die Leichenhalle aussieht.</DNDM_CP_Med_HospitalStarter.description>
+  <DNDM_CP_Med_HospitalStarter.group>Krankenhaus</DNDM_CP_Med_HospitalStarter.group>
+
+  <DNDM_CP_Med_HospitalFull.label>kompletter Krankenhaus-Nachschub</DNDM_CP_Med_HospitalFull.label>
+  <DNDM_CP_Med_HospitalFull.description>Industrie- und Glitzerwelt-Medizin plus Hemogenpackungen, und die Patienten wurden zur Planungssitzung nicht eingeladen.</DNDM_CP_Med_HospitalFull.description>
+  <DNDM_CP_Med_HospitalFull.group>Krankenhaus</DNDM_CP_Med_HospitalFull.group>
+
+  <DNDM_CP_Med_MedicinePerColonist.label>Medizin pro Kolonist:in</DNDM_CP_Med_MedicinePerColonist.label>
+  <DNDM_CP_Med_MedicinePerColonist.description>Je drei Pflanzen- und drei Industriemedizin pro Kolonist:in, skaliert auf die Größe deiner Probleme.</DNDM_CP_Med_MedicinePerColonist.description>
+  <DNDM_CP_Med_MedicinePerColonist.group>Krankenhaus</DNDM_CP_Med_MedicinePerColonist.group>
+
+  <DNDM_CP_Med_LongTermWards.label>Langzeitstationen</DNDM_CP_Med_LongTermWards.label>
+  <DNDM_CP_Med_LongTermWards.description>Jede Medizinstufe, Hemogen und Todesrast-Serum für die Patienten, die beschlossen haben, eine Weile zu bleiben.</DNDM_CP_Med_LongTermWards.description>
+  <DNDM_CP_Med_LongTermWards.group>Krankenhaus</DNDM_CP_Med_LongTermWards.group>
+
+  <!-- Gruppe: Biotech -->
+  <DNDM_CP_Med_DeathrestSerum.label>Todesrast-Serum</DNDM_CP_Med_DeathrestSerum.label>
+  <DNDM_CP_Med_DeathrestSerum.description>Ein Todesrast-Kapazitätsserum und ein Stapel Hemogen, teuer, schläfrig und nützlich.</DNDM_CP_Med_DeathrestSerum.description>
+  <DNDM_CP_Med_DeathrestSerum.group>Biotech</DNDM_CP_Med_DeathrestSerum.group>
+
+  <DNDM_CP_Med_MechanitorKit.label>Mechanitor-Set</DNDM_CP_Med_MechanitorKit.label>
+  <DNDM_CP_Med_MechanitorKit.description>Heiler- und Wiederbelebungs-Mechserum plus Hemogen, für den Mechanitor, der will, dass die Roboter weiteratmen.</DNDM_CP_Med_MechanitorKit.description>
+  <DNDM_CP_Med_MechanitorKit.group>Biotech</DNDM_CP_Med_MechanitorKit.group>
+
+  <!-- Gruppe: Anomalie-Seren -->
+  <DNDM_CP_Med_CombatSerums.label>Kampfseren</DNDM_CP_Med_CombatSerums.label>
+  <DNDM_CP_Med_CombatSerums.description>Juggernaut-, Metallblut- und Mind-Numb-Serum, drei Wege, einen Menschen in eine nützliche Richtung weniger menschlich zu machen.</DNDM_CP_Med_CombatSerums.description>
+  <DNDM_CP_Med_CombatSerums.group>Anomalie-Seren</DNDM_CP_Med_CombatSerums.group>
+
+  <DNDM_CP_Med_GhoulSerums.label>Ghoul-Seren</DNDM_CP_Med_GhoulSerums.label>
+  <DNDM_CP_Med_GhoulSerums.description>Ghoul-Wiederbelebungsserum und Voidsight-Serum, damit die Toten zurückkommen und die Lebenden anfangen, Dinge zu sehen.</DNDM_CP_Med_GhoulSerums.description>
+  <DNDM_CP_Med_GhoulSerums.group>Anomalie-Seren</DNDM_CP_Med_GhoulSerums.group>
+
+  <DNDM_CP_Med_AllAnomalySerums.label>alle Anomalie-Seren</DNDM_CP_Med_AllAnomalySerums.label>
+  <DNDM_CP_Med_AllAnomalySerums.description>Jedes Anomalie-Serum, eins von jeder Sorte, und bitte macht die Experimente nicht im Schlafzimmer.</DNDM_CP_Med_AllAnomalySerums.description>
+  <DNDM_CP_Med_AllAnomalySerums.group>Anomalie-Seren</DNDM_CP_Med_AllAnomalySerums.group>
+
+  <!-- Gruppe: Kampfdrogen -->
+  <DNDM_CP_Med_GoJuiceWakeUp.label>Go-Juice und Wachmacher</DNDM_CP_Med_GoJuiceWakeUp.label>
+  <DNDM_CP_Med_GoJuiceWakeUp.description>Zwanzig Go-Juice und zwanzig Wachmacher, denn Schlaf ist für Leute, auf die noch nicht geschossen wurde.</DNDM_CP_Med_GoJuiceWakeUp.description>
+  <DNDM_CP_Med_GoJuiceWakeUp.group>Kampfdrogen</DNDM_CP_Med_GoJuiceWakeUp.group>
+
+  <DNDM_CP_Med_RaidPrep.label>Überfall-Vorbereitung</DNDM_CP_Med_RaidPrep.label>
+  <DNDM_CP_Med_RaidPrep.description>Stimulanzien und die Medizin, um die Nachwirkungen zu flicken, der Lieblingsabend des Überfallplaners.</DNDM_CP_Med_RaidPrep.description>
+  <DNDM_CP_Med_RaidPrep.group>Kampfdrogen</DNDM_CP_Med_RaidPrep.group>
+
+  <DNDM_CP_Med_CombatKitPerColonist.label>Kampfset pro Kolonist:in</DNDM_CP_Med_CombatKitPerColonist.label>
+  <DNDM_CP_Med_CombatKitPerColonist.description>Ein Go-Juice und eine Industriemedizin pro Kolonist:in, für alle, auf die gleich geschossen wird.</DNDM_CP_Med_CombatKitPerColonist.description>
+  <DNDM_CP_Med_CombatKitPerColonist.group>Kampfdrogen</DNDM_CP_Med_CombatKitPerColonist.group>
+
+  <!-- Gruppe: Harte Drogen -->
+  <DNDM_CP_Med_YayoFlake.label>Yayo und Flake</DNDM_CP_Med_YayoFlake.label>
+  <DNDM_CP_Med_YayoFlake.description>Zwanzig Yayo und zwanzig Flake, die Sorte Bestand, die man auf dem Kolonierat erklären muss.</DNDM_CP_Med_YayoFlake.description>
+  <DNDM_CP_Med_YayoFlake.group>Harte Drogen</DNDM_CP_Med_YayoFlake.group>
+
+  <DNDM_CP_Med_LuciferiumSupply.label>Luciferium-Vorrat</DNDM_CP_Med_LuciferiumSupply.label>
+  <DNDM_CP_Med_LuciferiumSupply.description>Ein Luciferium und ein Yayo pro Kolonist:in, und niemand fragt, woher es kommt, am wenigsten die Kolonist:innen.</DNDM_CP_Med_LuciferiumSupply.description>
+  <DNDM_CP_Med_LuciferiumSupply.group>Harte Drogen</DNDM_CP_Med_LuciferiumSupply.group>
+
+  <!-- Gruppe: Soziale Drogen -->
+  <DNDM_CP_Med_PartyNight.label>Partynacht</DNDM_CP_Med_PartyNight.label>
+  <DNDM_CP_Med_PartyNight.description>Bier, Rauchblatt-Joints, Psychit-Tee und Ambrosia für eine Kolonie-Party, ohne das Aufräumen, völlig kein Schummeln.</DNDM_CP_Med_PartyNight.description>
+  <DNDM_CP_Med_PartyNight.group>Soziale Drogen</DNDM_CP_Med_PartyNight.group>
+
+  <DNDM_CP_Med_TripSet.label>Trip-Set</DNDM_CP_Med_TripSet.label>
+  <DNDM_CP_Med_TripSet.description>Psilocap, Psychit-Tee und Ambrosia für Kolonist:innen, die die Sterne sehen wollen, ohne die Basis zu verlassen.</DNDM_CP_Med_TripSet.description>
+  <DNDM_CP_Med_TripSet.group>Soziale Drogen</DNDM_CP_Med_TripSet.group>
+
+  <!-- Direkt auf Ebene 2 (ohne Gruppe) -->
+  <DNDM_CP_Med_EmergencyDose.label>Notfalldosis</DNDM_CP_Med_EmergencyDose.label>
+  <DNDM_CP_Med_EmergencyDose.description>Industrie- und Glitzerwelt-Medizin plus ein bisschen Go-Juice, für den Fall, dass die Kolonie schreit und dir die Zeit davonläuft.</DNDM_CP_Med_EmergencyDose.description>
+
+  <DNDM_CP_Med_DesperateMeasures.label>verzweifelte Maßnahmen</DNDM_CP_Med_DesperateMeasures.label>
+  <DNDM_CP_Med_DesperateMeasures.description>Wiederbelebungs-Mechserum, Ghoul-Wiederbelebungsserum und eine Dosis Luciferium, für den Fall, dass der Obduktionsbericht noch geschrieben wird.</DNDM_CP_Med_DesperateMeasures.description>
+
+  <DNDM_CP_Med_AllDrugs.label>alle Drogen</DNDM_CP_Med_AllDrugs.label>
+  <DNDM_CP_Med_AllDrugs.description>Jede Droge, die das Spiel kennt, je ein Stapel, und unsere Anwälte haben uns gebeten, das hier nicht mehr zu schreiben.</DNDM_CP_Med_AllDrugs.description>
+</LanguageData>

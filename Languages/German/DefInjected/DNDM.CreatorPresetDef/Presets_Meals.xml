@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Group: Cooked Meals -->
+  <DNDM_CP_Meal_BudgetKitchen.label>Budget-Küche</DNDM_CP_Meal_BudgetKitchen.label>
+  <DNDM_CP_Meal_BudgetKitchen.description>Einfache Mahlzeiten und Nährstoffpaste für die ganze Kolonie, schnell und billig, gleich nach dem Überfall.</DNDM_CP_Meal_BudgetKitchen.description>
+  <DNDM_CP_Meal_BudgetKitchen.group>Gekochte Mahlzeiten</DNDM_CP_Meal_BudgetKitchen.group>
+
+  <DNDM_CP_Meal_CarnivoreKitchen.label>Fleischfresser-Küche</DNDM_CP_Meal_CarnivoreKitchen.label>
+  <DNDM_CP_Meal_CarnivoreKitchen.description>Feine und üppige Fleischgerichte für Kolonisten, die Salat für eine persönliche Beleidigung halten.</DNDM_CP_Meal_CarnivoreKitchen.description>
+  <DNDM_CP_Meal_CarnivoreKitchen.group>Gekochte Mahlzeiten</DNDM_CP_Meal_CarnivoreKitchen.group>
+
+  <DNDM_CP_Meal_VegetarianKitchen.label>vegetarische Küche</DNDM_CP_Meal_VegetarianKitchen.label>
+  <DNDM_CP_Meal_VegetarianKitchen.description>Feine und üppige fleischlose Gerichte für Kolonisten, die Salat für eine Persönlichkeit halten.</DNDM_CP_Meal_VegetarianKitchen.description>
+  <DNDM_CP_Meal_VegetarianKitchen.group>Gekochte Mahlzeiten</DNDM_CP_Meal_VegetarianKitchen.group>
+
+  <!-- Group: Feasts -->
+  <DNDM_CP_Meal_FeastForEveryone.label>Festmahl für alle</DNDM_CP_Meal_FeastForEveryone.label>
+  <DNDM_CP_Meal_FeastForEveryone.description>Je ein feines und ein üppiges Gericht aus jeder Küche für jeden Kolonisten. Tischmanieren nicht inbegriffen.</DNDM_CP_Meal_FeastForEveryone.description>
+  <DNDM_CP_Meal_FeastForEveryone.group>Festmahle</DNDM_CP_Meal_FeastForEveryone.group>
+
+  <DNDM_CP_Meal_CarnivoreFeast.label>Fleischfresser-Festmahl</DNDM_CP_Meal_CarnivoreFeast.label>
+  <DNDM_CP_Meal_CarnivoreFeast.description>Ein üppiges und ein feines Fleischgericht für jeden Kolonisten, Bratensoße geht aufs Haus.</DNDM_CP_Meal_CarnivoreFeast.description>
+  <DNDM_CP_Meal_CarnivoreFeast.group>Festmahle</DNDM_CP_Meal_CarnivoreFeast.group>
+
+  <DNDM_CP_Meal_VegetarianFeast.label>vegetarisches Festmahl</DNDM_CP_Meal_VegetarianFeast.label>
+  <DNDM_CP_Meal_VegetarianFeast.description>Ein üppiges und ein feines fleischloses Gericht für jeden Kolonisten, irgendwie trotzdem ein Festmahl.</DNDM_CP_Meal_VegetarianFeast.description>
+  <DNDM_CP_Meal_VegetarianFeast.group>Festmahle</DNDM_CP_Meal_VegetarianFeast.group>
+
+  <DNDM_CP_Meal_DinnerParty.label>Dinnerparty</DNDM_CP_Meal_DinnerParty.label>
+  <DNDM_CP_Meal_DinnerParty.description>Üppige und feine Mahlzeiten plus eine einfache für den Gast, der vorgibt, alles zu mögen.</DNDM_CP_Meal_DinnerParty.description>
+  <DNDM_CP_Meal_DinnerParty.group>Festmahle</DNDM_CP_Meal_DinnerParty.group>
+
+  <!-- Group: Survival and Caravans -->
+  <DNDM_CP_Meal_CaravanRations.label>Karawanenrationen</DNDM_CP_Meal_CaravanRations.label>
+  <DNDM_CP_Meal_CaravanRations.description>Überlebensmahlzeiten und Pemmikan für den Weg, schmecken wie ein Warnhinweis und halten wie ein Fossil.</DNDM_CP_Meal_CaravanRations.description>
+  <DNDM_CP_Meal_CaravanRations.group>Überleben und Karawanen</DNDM_CP_Meal_CaravanRations.group>
+
+  <DNDM_CP_Meal_SurvivalPackStock.label>Überlebensmahlzeiten-Vorrat</DNDM_CP_Meal_SurvivalPackStock.label>
+  <DNDM_CP_Meal_SurvivalPackStock.description>Überlebensmahlzeiten mit einer Nährstoffpaste als Reserve, halten länger als deine Pläne.</DNDM_CP_Meal_SurvivalPackStock.description>
+  <DNDM_CP_Meal_SurvivalPackStock.group>Überleben und Karawanen</DNDM_CP_Meal_SurvivalPackStock.group>
+
+  <DNDM_CP_Meal_PemmicanBundles.label>Pemmikan-Bündel</DNDM_CP_Meal_PemmicanBundles.label>
+  <DNDM_CP_Meal_PemmicanBundles.description>Pemmikan mit etwas Schokolade für die Moral, Schiffszwieback mit einer Belohnung.</DNDM_CP_Meal_PemmicanBundles.description>
+  <DNDM_CP_Meal_PemmicanBundles.group>Überleben und Karawanen</DNDM_CP_Meal_PemmicanBundles.group>
+
+  <DNDM_CP_Meal_SiegeLarder.label>Belagerungsvorratskammer</DNDM_CP_Meal_SiegeLarder.label>
+  <DNDM_CP_Meal_SiegeLarder.description>Paste, Überlebensmahlzeiten, Pemmikan und Schokolade für den Fall, dass die Mauern das Einzige sind, was noch steht.</DNDM_CP_Meal_SiegeLarder.description>
+  <DNDM_CP_Meal_SiegeLarder.group>Überleben und Karawanen</DNDM_CP_Meal_SiegeLarder.group>
+
+  <!-- Group: Sweets and Snacks -->
+  <DNDM_CP_Meal_SweetTooth.label>Naschkatze</DNDM_CP_Meal_SweetTooth.label>
+  <DNDM_CP_Meal_SweetTooth.description>Schokolade und Insektengelee, Nachspeisen für Leute mit fragwürdigen Entscheidungen.</DNDM_CP_Meal_SweetTooth.description>
+  <DNDM_CP_Meal_SweetTooth.group>Süßes und Snacks</DNDM_CP_Meal_SweetTooth.group>
+
+  <DNDM_CP_Meal_InsectPantry.label>Insektenvorratskammer</DNDM_CP_Meal_InsectPantry.label>
+  <DNDM_CP_Meal_InsectPantry.description>Insektengelee und eine einfache Mahlzeit dazu, überraschend gut, wenn man bedenkt, woraus es gemacht ist.</DNDM_CP_Meal_InsectPantry.description>
+  <DNDM_CP_Meal_InsectPantry.group>Süßes und Snacks</DNDM_CP_Meal_InsectPantry.group>
+
+  <!-- Group: Biotech and Baby -->
+  <DNDM_CP_Meal_NurseryPantry.label>Kinderzimmer-Vorratskammer</DNDM_CP_Meal_NurseryPantry.label>
+  <DNDM_CP_Meal_NurseryPantry.description>Babynahrung für die Kleinen und eine einfache Mahlzeit für alle, die die Windeln wechseln.</DNDM_CP_Meal_NurseryPantry.description>
+  <DNDM_CP_Meal_NurseryPantry.group>Biotech und Baby</DNDM_CP_Meal_NurseryPantry.group>
+
+  <DNDM_CP_Meal_HemogenSupply.label>Hemogen-Vorrat</DNDM_CP_Meal_HemogenSupply.label>
+  <DNDM_CP_Meal_HemogenSupply.description>Hemogenpackungen und Nährstoffpaste für die Pawns, die ihren Genstoff nach Plan brauchen.</DNDM_CP_Meal_HemogenSupply.description>
+  <DNDM_CP_Meal_HemogenSupply.group>Biotech und Baby</DNDM_CP_Meal_HemogenSupply.group>
+
+  <!-- No group: direct presets on level 2 -->
+  <DNDM_CP_Meal_AllMeals.label>alle Mahlzeiten</DNDM_CP_Meal_AllMeals.label>
+  <DNDM_CP_Meal_AllMeals.description>Jede gekochte Mahlzeit, die das Spiel kennt, Mods inklusive, und dein Magen hat dabei nichts zu melden.</DNDM_CP_Meal_AllMeals.description>
+
+  <DNDM_CP_Meal_AllProcessedFood.label>alle übrigen verarbeiteten Lebensmittel</DNDM_CP_Meal_AllProcessedFood.label>
+  <DNDM_CP_Meal_AllProcessedFood.description>Pemmikan, Schokolade, Babynahrung, Hemogen und anderes verarbeitetes Essen ohne Mahlzeiten, rohe Zutaten nicht inbegriffen.</DNDM_CP_Meal_AllProcessedFood.description>
+</LanguageData>

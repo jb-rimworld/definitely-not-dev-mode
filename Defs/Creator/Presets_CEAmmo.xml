@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Combat Extended only. Without CE these presets resolve to nothing and stay hidden. -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_CE_ColonyAmmo</defName>
+    <label>ammo for every gun we own</label>
+    <description>Looks at every ranged weapon your colonists carry or have lying around and orders about 300 rounds of its default ammo per gun. The quartermaster you never hired.</description>
+    <tab>Weapons</tab>
+    <group>Combat Extended ammo</group>
+    <order>1</order>
+    <special>ColonyAmmo</special>
+    <stacks>1</stacks>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_CE_ColonyAmmoSiege</defName>
+    <label>ammo for every gun we own, siege edition</label>
+    <description>The same, times three: about 900 rounds per gun. For when "they're coming" is a forecast, not a feeling.</description>
+    <tab>Weapons</tab>
+    <group>Combat Extended ammo</group>
+    <order>2</order>
+    <special>ColonyAmmo</special>
+    <stacks>3</stacks>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_CE_PrimitiveAmmo</defName>
+    <label>arrows, bolts and sling stones</label>
+    <description>Every neolithic and medieval projectile Combat Extended knows. Tribal logistics, solved.</description>
+    <tab>Weapons</tab>
+    <group>Combat Extended ammo</group>
+    <order>10</order>
+    <categories><li>AmmoNeolithic</li><li>AmmoMedieval</li></categories>
+    <maxItems>40</maxItems>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_CE_Grenades</defName>
+    <label>grenade launcher rounds</label>
+    <description>All CE grenade ammo, one stack each. Somebody will find a launcher for them.</description>
+    <tab>Weapons</tab>
+    <group>Combat Extended ammo</group>
+    <order>20</order>
+    <categories><li>AmmoGrenades</li></categories>
+    <maxItems>40</maxItems>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_CE_Shells</defName>
+    <label>artillery shells</label>
+    <description>Every CE shell type, one stack each. The mortar crew says thanks, from a safe distance.</description>
+    <tab>Weapons</tab>
+    <group>Combat Extended ammo</group>
+    <order>30</order>
+    <categories><li>AmmoShells</li></categories>
+    <maxItems>40</maxItems>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_CE_Rockets</defName>
+    <label>rockets</label>
+    <description>All CE rockets, one stack each. Back-blast area: everywhere.</description>
+    <tab>Weapons</tab>
+    <group>Combat Extended ammo</group>
+    <order>40</order>
+    <categories><li>AmmoRockets</li></categories>
+    <maxItems>40</maxItems>
+  </DNDM.CreatorPresetDef>
+</Defs>

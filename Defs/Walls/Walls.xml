@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Module "Walls": Devil's walls in three families. Labels, descriptions, hit points and beauty are written live by
+       WallsModule.Apply (labels from the Keyed strings, so the German texts need no DefInjected file).
+       - Devil's Wall Mk. I-III: any wall material, 1 unit. Looks like the material (planks, bricks, smooth, metal).
+       - Devil's Free Wall Mk. I-III: no material at all, tinted smooth wall, free.
+       - Devil's Everlasting Wall: free and indestructible (useHitPoints false).
+       All inherit vanilla "Wall" (linking, roof support, replace-over-wall, paintable). -->
+
+  <ThingDef Name="DNDM_WallBase" ParentName="Wall" Abstract="True">
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef Name="DNDM_WallStuffBase" ParentName="DNDM_WallBase" Abstract="True">
+    <costStuffCount>1</costStuffCount>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
+  </ThingDef>
+
+  <ThingDef Name="DNDM_WallFreeBase" ParentName="DNDM_WallBase" Abstract="True">
+    <costStuffCount>0</costStuffCount>
+    <stuffCategories Inherit="False" />
+    <designatorDropdown>DNDM_WallGroup_Free</designatorDropdown>
+    <building>
+      <isAirtight>true</isAirtight>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_WallStuffBase">
+    <defName>DNDM_Wall_Stuff_MkI</defName>
+    <label>Devil's Wall Mk. I</label>
+    <description>A wall made from one single unit of anything. Physics was not consulted.</description>
+    <uiOrder>2010</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMWallExt"><kind>Stuff</kind></li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_WallStuffBase">
+    <defName>DNDM_Wall_Stuff_MkII</defName>
+    <label>Devil's Wall Mk. II</label>
+    <description>A wall made from one single unit of anything. Physics was not consulted.</description>
+    <uiOrder>2011</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMWallExt"><kind>Stuff</kind></li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_WallStuffBase">
+    <defName>DNDM_Wall_Stuff_MkIII</defName>
+    <label>Devil's Wall Mk. III</label>
+    <description>A wall made from one single unit of anything. Physics was not consulted.</description>
+    <uiOrder>2012</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMWallExt"><kind>Stuff</kind></li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_WallFreeBase">
+    <defName>DNDM_Wall_Free_MkI</defName>
+    <label>Devil's Free Wall Mk. I</label>
+    <description>A wall made from nothing. Accounting is thrilled.</description>
+    <graphicData>
+      <color>(0.92,0.92,0.96)</color>
+    </graphicData>
+    <uiOrder>2020</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMWallExt"><kind>Free</kind></li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_WallFreeBase">
+    <defName>DNDM_Wall_Free_MkII</defName>
+    <label>Devil's Free Wall Mk. II</label>
+    <description>A wall made from nothing. Accounting is thrilled.</description>
+    <graphicData>
+      <color>(0.62,0.82,1)</color>
+    </graphicData>
+    <uiOrder>2021</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMWallExt"><kind>Free</kind></li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_WallFreeBase">
+    <defName>DNDM_Wall_Free_MkIII</defName>
+    <label>Devil's Free Wall Mk. III</label>
+    <description>A wall made from nothing. Accounting is thrilled.</description>
+    <graphicData>
+      <color>(1,0.82,0.42)</color>
+    </graphicData>
+    <uiOrder>2022</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMWallExt"><kind>Free</kind></li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_WallBase">
+    <defName>DNDM_Wall_Everlasting</defName>
+    <label>Devil's Everlasting Wall</label>
+    <description>A wall that does not take damage. Not "a lot of hit points". None needed. Raiders may file their complaints at the door.</description>
+    <costStuffCount>0</costStuffCount>
+    <stuffCategories Inherit="False" />
+    <useHitPoints>false</useHitPoints>
+    <building>
+      <isAirtight>true</isAirtight>
+    </building>
+    <graphicData>
+      <color>(0.55,0.3,0.75)</color>
+    </graphicData>
+    <uiOrder>2030</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>0</tier></li>
+      <li Class="DNDM.DNDMWallExt"><kind>Everlasting</kind></li>
+    </modExtensions>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_WallGroup_Stuff</defName>
+    <label>Devil's Wall</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_WallGroup_Free</defName>
+    <label>Devil's Free Wall</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+</Defs>

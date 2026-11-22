@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Kolonie-Start -->
+  <DNDM_CP_KitA_StarterPack.label>Starterpaket</DNDM_CP_KitA_StarterPack.label>
+  <DNDM_CP_KitA_StarterPack.description>Essen, Holz, Stahl, Komponenten, Stoff und Kleidung für drei Kolonisten. Absolut kein Schummeln, nur sehr gut organisiert.</DNDM_CP_KitA_StarterPack.description>
+  <DNDM_CP_KitA_StarterPack.group>Kolonie-Start</DNDM_CP_KitA_StarterPack.group>
+
+  <DNDM_CP_KitA_FirstWeek.label>erste Woche</DNDM_CP_KitA_FirstWeek.label>
+  <DNDM_CP_KitA_FirstWeek.description>Reis, Kartoffeln, Mahlzeiten, Pemmikan, Schlafrollen, Hocker, ein Tisch, Stahl und Holz. Genug, um zu überleben, bis der erste Händler auftaucht.</DNDM_CP_KitA_FirstWeek.description>
+  <DNDM_CP_KitA_FirstWeek.group>Kolonie-Start</DNDM_CP_KitA_FirstWeek.group>
+
+  <DNDM_CP_KitA_ColonistWardrobe.label>Kolonistengarderobe</DNDM_CP_KitA_ColonistWardrobe.label>
+  <DNDM_CP_KitA_ColonistWardrobe.description>Hemd, Kragenhemd, Hose, Staubmantel und Jacke pro Kolonist. Niemand muss mehr in Unterwäsche herumlaufen.</DNDM_CP_KitA_ColonistWardrobe.description>
+  <DNDM_CP_KitA_ColonistWardrobe.group>Kolonie-Start</DNDM_CP_KitA_ColonistWardrobe.group>
+
+  <!-- Notfälle -->
+  <DNDM_CP_KitA_CrashlandedRescue.label>Rettung nach Bruchlandung</DNDM_CP_KitA_CrashlandedRescue.label>
+  <DNDM_CP_KitA_CrashlandedRescue.description>Überlebenspakete, Pemmikan, Medizin, Parkas, Hemden, Stahl und Chemikalienkraftstoff. Genug Stahl für einen Unterschlupf. Überlebende nicht inbegriffen.</DNDM_CP_KitA_CrashlandedRescue.description>
+  <DNDM_CP_KitA_CrashlandedRescue.group>Notfälle</DNDM_CP_KitA_CrashlandedRescue.group>
+
+  <DNDM_CP_KitA_MedicalBay.label>Krankenstation</DNDM_CP_KitA_MedicalBay.label>
+  <DNDM_CP_KitA_MedicalBay.description>Krankenhausbetten, Kräuter-, Industrie- und Ultratech-Medizin, Penoxycyclin, Nährpaste, ein Vitalmonitor und zwei einfache Prothesen, ein Arm und ein Bein. Arzt nicht inbegriffen.</DNDM_CP_KitA_MedicalBay.description>
+  <DNDM_CP_KitA_MedicalBay.group>Notfälle</DNDM_CP_KitA_MedicalBay.group>
+
+  <!-- Handel -->
+  <DNDM_CP_KitA_CaravanKit.label>Karawanenpaket</DNDM_CP_KitA_CaravanKit.label>
+  <DNDM_CP_KitA_CaravanKit.description>Verpackte Mahlzeiten, Pemmikan, Medizin, Parkas, Schlafrollen und ein Repetiergewehr für die Straße. Silber für die Händler nicht inbegriffen.</DNDM_CP_KitA_CaravanKit.description>
+  <DNDM_CP_KitA_CaravanKit.group>Handel</DNDM_CP_KitA_CaravanKit.group>
+
+  <DNDM_CP_KitA_SilverStash.label>Silbervorrat</DNDM_CP_KitA_SilverStash.label>
+  <DNDM_CP_KitA_SilverStash.description>Silber stapelweise, dazu etwas Jade und Synthfaden. Währung der Könige und aller, die sich einen Bionikarm leisten wollen.</DNDM_CP_KitA_SilverStash.description>
+  <DNDM_CP_KitA_SilverStash.group>Handel</DNDM_CP_KitA_SilverStash.group>
+
+  <DNDM_CP_KitA_GoldStash.label>Goldvorrat</DNDM_CP_KitA_GoldStash.label>
+  <DNDM_CP_KitA_GoldStash.description>Gold, Silber, Plastahl und Uran. Eine Bilanz mit Glanz.</DNDM_CP_KitA_GoldStash.description>
+  <DNDM_CP_KitA_GoldStash.group>Handel</DNDM_CP_KitA_GoldStash.group>
+
+  <DNDM_CP_KitA_ArtCollector.label>Kunstsammler</DNDM_CP_KitA_ArtCollector.label>
+  <DNDM_CP_KitA_ArtCollector.description>Skulpturen und eine Statue in Gut- bis Meisterwerk-Qualität, dazu eine Urne. Kultur oder zumindest sehr teurer Kies.</DNDM_CP_KitA_ArtCollector.description>
+  <DNDM_CP_KitA_ArtCollector.group>Handel</DNDM_CP_KitA_ArtCollector.group>
+
+  <!-- Klima -->
+  <DNDM_CP_KitA_WinterSurvival.label>Winterüberleben</DNDM_CP_KitA_WinterSurvival.label>
+  <DNDM_CP_KitA_WinterSurvival.description>Gute Parkas, Heizgeräte, ein befeuerter Ofen, Chemikalienkraftstoff und warmes Essen. Erfrierungen sind was für andere.</DNDM_CP_KitA_WinterSurvival.description>
+  <DNDM_CP_KitA_WinterSurvival.group>Klima</DNDM_CP_KitA_WinterSurvival.group>
+
+  <DNDM_CP_KitA_DesertHeat.label>Wüstenhitze</DNDM_CP_KitA_DesertHeat.label>
+  <DNDM_CP_KitA_DesertHeat.description>Schlapphüte, Schattenhüte, Stammeskleidung, Burkas, Agaven, Pemmikan und Kräutermedizin. Alles außer der Sonne ist unter Kontrolle.</DNDM_CP_KitA_DesertHeat.description>
+  <DNDM_CP_KitA_DesertHeat.group>Klima</DNDM_CP_KitA_DesertHeat.group>
+
+  <DNDM_CP_KitA_ToxicFallout.label>toxischer Fallout</DNDM_CP_KitA_ToxicFallout.label>
+  <DNDM_CP_KitA_ToxicFallout.description>Gasmasken, Gesichtsmasken, ein Toxinschutzpaket, Staubmäntel, Industriemedizin, Überlebensmahlzeiten und Penoxycyclin. Atmen ist optional, aber empfohlen.</DNDM_CP_KitA_ToxicFallout.description>
+  <DNDM_CP_KitA_ToxicFallout.group>Klima</DNDM_CP_KitA_ToxicFallout.group>
+
+  <!-- Essen -->
+  <DNDM_CP_KitA_FamineRelief.label>Hungerhilfe</DNDM_CP_KitA_FamineRelief.label>
+  <DNDM_CP_KitA_FamineRelief.description>Kartoffeln, Reis, Mais, Beeren, Nährpaste, einfache Mahlzeiten und Pemmikan in Massen. Die Brotschlange ist jetzt eine Reisschlange.</DNDM_CP_KitA_FamineRelief.description>
+  <DNDM_CP_KitA_FamineRelief.group>Essen</DNDM_CP_KitA_FamineRelief.group>
+
+  <DNDM_CP_KitA_FeastTable.label>festliche Tafel</DNDM_CP_KitA_FeastTable.label>
+  <DNDM_CP_KitA_FeastTable.description>Üppige Mahlzeiten, Schokolade und Bier. Die Gäste haben die Tischmanieren spätestens beim zweiten Gang vergessen.</DNDM_CP_KitA_FeastTable.description>
+  <DNDM_CP_KitA_FeastTable.group>Essen</DNDM_CP_KitA_FeastTable.group>
+
+  <!-- Bau -->
+  <DNDM_CP_KitA_ConstructionBoom.label>Bauboom</DNDM_CP_KitA_ConstructionBoom.label>
+  <DNDM_CP_KitA_ConstructionBoom.description>Stahl, Plastahl, Holz, Komponenten, Stahlschlackenbrocken und ein Werkzeugschrank. Deine Kolonie besteht jetzt zu achtzig Prozent aus Gerüst.</DNDM_CP_KitA_ConstructionBoom.description>
+  <DNDM_CP_KitA_ConstructionBoom.group>Bau</DNDM_CP_KitA_ConstructionBoom.group>
+
+  <DNDM_CP_KitA_StoneWorks.label>Steinmetzwerk</DNDM_CP_KitA_StoneWorks.label>
+  <DNDM_CP_KitA_StoneWorks.description>Granit-, Marmor-, Schiefer- und Kalksteinblöcke sowie Granit-, Marmor- und Sandsteinbrocken, um mehr davon herzustellen. Steinmetze, freut euch.</DNDM_CP_KitA_StoneWorks.description>
+  <DNDM_CP_KitA_StoneWorks.group>Bau</DNDM_CP_KitA_StoneWorks.group>
+
+  <!-- Forschung -->
+  <DNDM_CP_KitA_ResearchBoost.label>Forschungsschub</DNDM_CP_KitA_ResearchBoost.label>
+  <DNDM_CP_KitA_ResearchBoost.description>Komponenten, Raumkomponenten, Lehrbücher, Baupläne und ein Foliant. Wissenschaft wird billiger, wenn jemand anders für die Zahnräder zahlt.</DNDM_CP_KitA_ResearchBoost.description>
+  <DNDM_CP_KitA_ResearchBoost.group>Forschung</DNDM_CP_KitA_ResearchBoost.group>
+
+  <DNDM_CP_KitA_ResearchLab.label>Forschungslabor</DNDM_CP_KitA_ResearchLab.label>
+  <DNDM_CP_KitA_ResearchLab.description>Forschungsbank, Multianalysator, ein paar Mikrochips und eine Mahlzeit für den Wissenschaftler. Durchbruch nicht garantiert.</DNDM_CP_KitA_ResearchLab.description>
+  <DNDM_CP_KitA_ResearchLab.group>Forschung</DNDM_CP_KitA_ResearchLab.group>
+
+  <!-- Feiern -->
+  <DNDM_CP_KitA_PartyPack.label>Partypaket</DNDM_CP_KitA_PartyPack.label>
+  <DNDM_CP_KitA_PartyPack.description>Bier, Schokolade, feine Mahlzeiten, eine Trommel, eine Harfe, ein Lautsprecher und ein Fernseher. Nichts sagt Feier wie ein sehr lauter Lautsprecher.</DNDM_CP_KitA_PartyPack.description>
+  <DNDM_CP_KitA_PartyPack.group>Feiern</DNDM_CP_KitA_PartyPack.group>
+
+  <DNDM_CP_KitA_WeddingKit.label>Hochzeitsset</DNDM_CP_KitA_WeddingKit.label>
+  <DNDM_CP_KitA_WeddingKit.description>Ein Lesepult, Kirchenbänke, Kniekissen, etwas Hübsches zum Anziehen und ein richtiges Dinner. Schwüre optional, Dinner Pflicht.</DNDM_CP_KitA_WeddingKit.description>
+  <DNDM_CP_KitA_WeddingKit.group>Feiern</DNDM_CP_KitA_WeddingKit.group>
+
+  <!-- Verteidigung -->
+  <DNDM_CP_KitA_RaidPrep.label>Überfallvorbereitung</DNDM_CP_KitA_RaidPrep.label>
+  <DNDM_CP_KitA_RaidPrep.description>Sturmgewehre, Schrotflinte, Flakpanzerung, Helme, Minitürme, Industriemedizin und Stahl für Reparaturen. Angreifer werden die Planungsbesprechung bereuen.</DNDM_CP_KitA_RaidPrep.description>
+  <DNDM_CP_KitA_RaidPrep.group>Verteidigung</DNDM_CP_KitA_RaidPrep.group>
+
+  <DNDM_CP_KitA_WardenKit.label>Aufseherausrüstung</DNDM_CP_KitA_WardenKit.label>
+  <DNDM_CP_KitA_WardenKit.description>Schrotflinte, Revolver, Flakjacken, Uniformen und Essen für die Zellen. Gefangene sind im Personalraum nicht eingeladen.</DNDM_CP_KitA_WardenKit.description>
+  <DNDM_CP_KitA_WardenKit.group>Verteidigung</DNDM_CP_KitA_WardenKit.group>
+
+  <!-- Tiere -->
+  <DNDM_CP_KitA_PenKit.label>Gehegeausstattung</DNDM_CP_KitA_PenKit.label>
+  <DNDM_CP_KitA_PenKit.description>Trockenfutter, Heu, Tierbetten und Schlafkisten für jedes Gehege. Tiere interessiert die Deko nicht, nur das Bett.</DNDM_CP_KitA_PenKit.description>
+  <DNDM_CP_KitA_PenKit.group>Tiere</DNDM_CP_KitA_PenKit.group>
+
+  <DNDM_CP_KitA_ChickenCoop.label>Hühnerstall</DNDM_CP_KitA_ChickenCoop.label>
+  <DNDM_CP_KitA_ChickenCoop.description>Befruchtete und unbefruchtete Hühnereier, Heu, Trockenfutter und Schlafkisten. Eier sind leider eine langfristige Investition.</DNDM_CP_KitA_ChickenCoop.description>
+  <DNDM_CP_KitA_ChickenCoop.group>Tiere</DNDM_CP_KitA_ChickenCoop.group>
+
+  <!-- Ohne Gruppe -->
+  <DNDM_CP_KitA_PanicButton.label>Panikknopf (Sparversion)</DNDM_CP_KitA_PanicButton.label>
+  <DNDM_CP_KitA_PanicButton.description>Industriemedizin, Überlebensmahlzeiten, Stahl, eine Komponente, zwei Revolver und eine Flakweste. Für den Moment, in dem die Kolonie brennt, minus Feuerlöscher.</DNDM_CP_KitA_PanicButton.description>
+
+  <DNDM_CP_KitA_MixedBag.label>gemischte Tüte</DNDM_CP_KitA_MixedBag.label>
+  <DNDM_CP_KitA_MixedBag.description>Stahl, Plastahl, Stoff, Pemmikan, Kräutermedizin, eine feine Mahlzeit, Komponenten, Silber, ein Repetiergewehr und ein Parka. Die Einkaufsliste, die du vergessen hast zu schreiben.</DNDM_CP_KitA_MixedBag.description>
+
+</LanguageData>

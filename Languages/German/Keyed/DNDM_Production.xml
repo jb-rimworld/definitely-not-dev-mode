@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Production>Produktion</DNDM_Tab_Production>
+  <DNDM_Prod_Intro>Schreibt die Herstellungsrezepte aller Werkbänke um, auch die gemoddeten. Standardmäßig aus, weil es in die Rezepte anderer Mods pfuscht und wir mit denen gern befreundet bleiben möchten. Angefasst werden nur normale Herstellungsrezepte: Operationen, Schlachten, Einschmelzen, Mechs und alles mit eigenem Worker bleiben unberührt. Nicht stapelbare Produkte (Waffen, Kleidung, Kunst) werden trotzdem billiger und schneller, nur eben nie vervielfacht.</DNDM_Prod_Intro>
+  <DNDM_Prod_Ingredients>Zutaten</DNDM_Prod_Ingredients>
+  <DNDM_Prod_Ing_Off>Nicht anfassen (langweilig, aber ehrlich)</DNDM_Prod_Ing_Off>
+  <DNDM_Prod_Ing_Off_Tip>Rezepte behalten ihre Vanilla-Zutaten.</DNDM_Prod_Ing_Off_Tip>
+  <DNDM_Prod_Ing_One>Eine Einheit einer Zutat</DNDM_Prod_Ing_One>
+  <DNDM_Prod_Ing_One_Tip>Jedes Rezept behält nur einen Zutaten-Platz (den ersten, bei Dingen aus Material den Material-Platz), und davon nur eine Einheit. Der Klassiker "beweise, dass du es versucht hast".</DNDM_Prod_Ing_One_Tip>
+  <DNDM_Prod_Ing_None>Gar keine Zutaten</DNDM_Prod_Ing_None>
+  <DNDM_Prod_Ing_None_Tip>Rezepte brauchen nichts. Rezepte, die ohne Material abstürzen würden (alles aus Material gefertigte, alles mit Zwischenstufe), behalten eine Einheit Material, weil wir dann doch nicht so gemein sind.</DNDM_Prod_Ing_None_Tip>
+  <DNDM_Prod_ZeroSkills>Fertigkeitsanforderungen: 0</DNDM_Prod_ZeroSkills>
+  <DNDM_Prod_ZeroSkills_Tip>Jedes Herstellungsrezept kann von jedem Kolonisten gemacht werden. Die Qualität hängt weiter vom echten Skill ab, nein, dein Bildhauer ist nicht heimlich ein Meister.</DNDM_Prod_ZeroSkills_Tip>
+  <DNDM_Prod_WorkFactor>Arbeitsaufwand-Faktor</DNDM_Prod_WorkFactor>
+  <DNDM_Prod_WorkFactor_Tip>1,00 ist Vanilla, 0 heißt "so schnell wie das Spiel erlaubt" (mindestens 1 Arbeitseinheit). Gilt auch für Dinge, deren Aufwand vom gewählten Material abhängt (Waffen, Kleidung, Möbel).</DNDM_Prod_WorkFactor_Tip>
+  <DNDM_Prod_OutputFactor>Output-Faktor</DNDM_Prod_OutputFactor>
+  <DNDM_Prod_OutputFactor_Tip>Produktmengen werden multipliziert und gerundet (nie unter 1). Große Faktoren werfen große Haufen ab: 75 Stahl bei x100 sind hundert Stapel.</DNDM_Prod_OutputFactor_Tip>
+  <DNDM_Prod_Excluded>Ausgeschlossene Mods (Package-IDs, mit Komma getrennt)</DNDM_Prod_Excluded>
+  <DNDM_Prod_Excluded_Tip>Rezepte dieser Mods werden gar nicht angefasst. Wenn sich eine gemoddete Werkbank seltsam benimmt, schließ ihre Mod hier aus und gib uns die Schuld.</DNDM_Prod_Excluded_Tip>
+  <DNDM_Prod_PickMods>Mods zum Ausschließen wählen...</DNDM_Prod_PickMods>
+  <DNDM_Prod_Stats>Aktuell umgeschrieben: {0} von {1} infrage kommenden Rezepten.</DNDM_Prod_Stats>
+</LanguageData>

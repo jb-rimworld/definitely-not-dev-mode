@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Devil's Creator (defNames keep 'Replicator' for save compatibility): one workbench, three tiers (work speed x Mk. factor; with the default "instant" setting all are instant). -->
+  <ThingDef Name="DNDM_ReplicatorBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/TableDrugLab</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(3.5,1.5)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Mass>10</Mass>
+    </statBases>
+    <size>(3,1)</size>
+    <designationCategory>Production</designationCategory>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <interactionCellIcon>DiningChair</interactionCellIcon>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <inspectorTabs>
+      <li>DNDM.ITab_DNDMReplicatorBills</li>
+    </inspectorTabs>
+    <building>
+      <!-- 1 = works without power; the settings switch this to 0 when a power draw is configured -->
+      <unpoweredWorkTableWorkSpeedFactor>1</unpoweredWorkTableWorkSpeedFactor>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ReplicatorBase">
+    <defName>DNDM_Replicator_MkI</defName>
+    <label>Devil's Creator Mk. I</label>
+    <description>Creates up to 10,000 of anything a pawn could carry out of absolutely nothing, one by one or as whole presets. Totally a workbench, not a cheat. Mk. I works x3 faster - which only matters if you were honest enough to give replication a work cost in the settings.</description>
+    <graphicData>
+      <color>(0.55,0.80,1.00)</color>
+      <colorTwo>(0.25,0.50,0.90)</colorTwo>
+    </graphicData>
+    <uiOrder>2700</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Replicator</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ReplicatorBase">
+    <defName>DNDM_Replicator_MkII</defName>
+    <label>Devil's Creator Mk. II</label>
+    <description>Same free lunch, served x10 faster (by default). For players who set a work cost and immediately regretted it.</description>
+    <graphicData>
+      <color>(0.75,0.55,1.00)</color>
+      <colorTwo>(0.45,0.25,0.85)</colorTwo>
+    </graphicData>
+    <uiOrder>2701</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Replicator</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ReplicatorBase">
+    <defName>DNDM_Replicator_MkIII</defName>
+    <label>Devil's Creator Mk. III</label>
+    <description>x100 work speed (by default) on a machine that already costs nothing and creates everything. Economists hate it. Raiders never hear about it: it is worth exactly zero.</description>
+    <graphicData>
+      <color>(1.00,0.80,0.30)</color>
+      <colorTwo>(0.85,0.55,0.15)</colorTwo>
+    </graphicData>
+    <uiOrder>2702</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Replicator</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

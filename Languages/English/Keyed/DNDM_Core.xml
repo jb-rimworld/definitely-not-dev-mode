@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_General>General</DNDM_Tab_General>
+  <DNDM_ModuleEnabled>Enable this category</DNDM_ModuleEnabled>
+  <DNDM_ModuleEnabled_Tip>When off, the buildings of this category disappear from the architect menu (existing ones stay).</DNDM_ModuleEnabled_Tip>
+  <DNDM_General_Intro>Call it Dev Mode and feel bad about it. Or call it "Definitely Not Dev Mode" and feel great. Every category below can be switched off on its own.</DNDM_General_Intro>
+  <DNDM_General_Tiers>Tier multipliers (Mk. I / II / III). One tier factor is applied wherever a building comes in three strengths.</DNDM_General_Tiers>
+  <DNDM_ReapplyNow>Re-apply settings now</DNDM_ReapplyNow>
+  <DNDM_ZeroWealth>Definitely Not Dev Mode: counts for nothing in colony wealth.</DNDM_ZeroWealth>
+</LanguageData>

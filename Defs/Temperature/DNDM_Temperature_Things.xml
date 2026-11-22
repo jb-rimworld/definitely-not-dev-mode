@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========================================================================
+       Module "Temperature". Rooms are set to a fixed temperature by
+       DNDM.CompDNDMThermostat (see Source/DNDM/Temperature). No heating-power
+       maths, so room size does not matter. Targets live in the mod settings.
+       Parent for the powered "box" devices (scalar fields only; comps are
+       spelled out per def so list inheritance can never surprise us).
+       ======================================================================== -->
+
+  <ThingDef Name="DNDM_TempDeviceBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <blockWind>true</blockWind>
+    <fillPercent>0.4</fillPercent>
+    <tickerType>Never</tickerType>
+    <selectable>true</selectable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsTemperature</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Mass>6</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Temperature</designationCategory>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+  </ThingDef>
+
+  <!-- ===================== Campfire (cooks, warms, never burns out) ===================== -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_Campfire</defName>
+    <label>Devil's Campfire</label>
+    <description>A campfire with the fuel logistics deleted. Cooks meals, glows, and holds the room at a fixed 23 °C by default (see settings), whether that means heating or cooling. Indoors only, because physics still gets a vote.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <category>Building</category>
+    <graphicData>
+      <texPath>Things/Building/Misc/Campfire</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+      <color>(255,235,200)</color>
+      <damageData>
+        <rect>(0.2,0,0.6,0.1)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Misc/Campfire_MenuIcon</uiIconPath>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <constructEffect>ConstructDirt</constructEffect>
+    <tickerType>Never</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <fillPercent>0.20</fillPercent>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+      <Flammability>0</Flammability>
+      <WorkTableWorkSpeedFactor>1</WorkTableWorkSpeedFactor>
+      <MeditationFocusStrength>0.0</MeditationFocusStrength>
+    </statBases>
+    <selectable>true</selectable>
+    <soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+      <li>PlaceWorker_Heater</li>
+      <li>PlaceWorker_GlowRadius</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(252,187,113,0)</glowColor>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <fireSize>1</fireSize>
+      </li>
+      <li>
+        <compClass>CompGatherSpot</compClass>
+      </li>
+      <li Class="DNDM.CompProperties_DNDMThermostat">
+        <settingKey>Campfire</settingKey>
+        <mode>HeatOnly</mode>
+      </li>
+    </comps>
+    <designationCategory>Temperature</designationCategory>
+    <hasInteractionCell>True</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <isMealSource>true</isMealSource>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+      <destroySound>BuildingDestroyed_Wood_Small</destroySound>
+    </building>
+    <!-- recipes + work givers are copied from the vanilla Campfire in code (TemperatureModule.OnDefsLoaded) -->
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Temperature</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===================== Coolers Mk. I - III ===================== -->
+
+  <ThingDef ParentName="DNDM_TempDeviceBase">
+    <defName>DNDM_CoolerMkI</defName>
+    <label>Devil's Cooler Mk. I</label>
+    <description>Pretends to be an air conditioner. Sets the room to 18 °C by default (see settings), however large the room and however rude the weather. Indoors only.</description>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(235,245,255)</color>
+      <shadowData>
+        <volume>(0.5,0.3,0.7)</volume>
+        <offset>(0,0,-0.15)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.234375,0,0.515625,0.984375)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMThermostat">
+        <settingKey>Cooler1</settingKey>
+        <mode>CoolOnly</mode>
+        <powerFactor>1</powerFactor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Temperature</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_TempDeviceBase">
+    <defName>DNDM_CoolerMkII</defName>
+    <label>Devil's Cooler Mk. II</label>
+    <description>Fridge-grade pretending. Sets the room to 6 °C by default (see settings). Food stays happy; colonists in T-shirts, less so. Indoors only.</description>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(205,225,255)</color>
+      <shadowData>
+        <volume>(0.5,0.3,0.7)</volume>
+        <offset>(0,0,-0.15)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.234375,0,0.515625,0.984375)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMThermostat">
+        <settingKey>Cooler2</settingKey>
+        <mode>CoolOnly</mode>
+        <powerFactor>2</powerFactor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Temperature</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_TempDeviceBase">
+    <defName>DNDM_CoolerMkIII</defName>
+    <label>Devil's Cooler Mk. III</label>
+    <description>Freezer-grade pretending. Sets the room to -18 °C by default (see settings). Dress warmly or reconsider your life choices. Indoors only.</description>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(175,200,255)</color>
+      <shadowData>
+        <volume>(0.5,0.3,0.7)</volume>
+        <offset>(0,0,-0.15)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.234375,0,0.515625,0.984375)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMThermostat">
+        <settingKey>Cooler3</settingKey>
+        <mode>CoolOnly</mode>
+        <powerFactor>4</powerFactor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Temperature</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===================== Hellfire (1000 °C) ===================== -->
+
+  <ThingDef ParentName="DNDM_TempDeviceBase">
+    <defName>DNDM_Hellfire</defName>
+    <label>Devil's Hellfire</label>
+    <description>Sets the room to 1000 °C by default (see settings), and one is enough for a cathedral. Colonists inside will have strong opinions about this, briefly. WARNING: lethal to anything alive, and above 240 °C anything flammable in the room catches fire by itself. Indoors only.</description>
+    <drawerType>RealtimeOnly</drawerType>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Misc/TempControl/Heater</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255,90,45)</color>
+      <shadowData>
+        <volume>(0.5,0.3,0.7)</volume>
+        <offset>(0,0,-0.15)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.234375,0,0.515625,0.984375)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <placeWorkers>
+      <li>PlaceWorker_Heater</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_FireOverlay">
+        <compClass>DNDM.CompDNDMTempFireOverlay</compClass>
+        <fireSize>1.4</fireSize>
+        <offset>(0,0,0.1)</offset>
+      </li>
+      <li Class="DNDM.CompProperties_DNDMThermostat">
+        <settingKey>Hellfire</settingKey>
+        <mode>HeatOnly</mode>
+        <powerFactor>8</powerFactor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Temperature</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===================== Space Freezer (-273 °C) ===================== -->
+
+  <ThingDef ParentName="DNDM_TempDeviceBase">
+    <defName>DNDM_SpaceFreezer</defName>
+    <label>Devil's Space Freezer</label>
+    <description>Sets the room to -273 °C by default (see settings), which is as close to absolute zero as the game lets us sneak. Excellent for a Freeze-Box. WARNING: anything alive inside becomes very still. Indoors only.</description>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(225,250,255)</color>
+      <shadowData>
+        <volume>(0.5,0.3,0.7)</volume>
+        <offset>(0,0,-0.15)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.234375,0,0.515625,0.984375)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMThermostat">
+        <settingKey>Freezer</settingKey>
+        <mode>CoolOnly</mode>
+        <powerFactor>8</powerFactor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Temperature</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===================== Ultimate Temperature Unit (-273 .. 1000 °C) ===================== -->
+
+  <ThingDef ParentName="DNDM_TempDeviceBase">
+    <defName>DNDM_UltimateTemperatureUnit</defName>
+    <label>Devil's Ultimate Temperature Unit</label>
+    <description>Heater, cooler and questionable decision in one box. Pick any temperature from -273 to +1000 °C and it makes the room exactly that, however huge. The safe range is entirely up to you (hint: above 240 °C the furniture starts burning on its own). Indoors only.</description>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Misc/TempControl/Heater</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(190,120,255)</color>
+      <shadowData>
+        <volume>(0.5,0.3,0.7)</volume>
+        <offset>(0,0,-0.15)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.234375,0,0.515625,0.984375)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <placeWorkers>
+      <li>PlaceWorker_Heater</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_TempControl">
+        <compClass>DNDM.CompDNDMTempControl</compClass>
+        <defaultTargetTemperature>21</defaultTargetTemperature>
+      </li>
+      <li Class="DNDM.CompProperties_DNDMThermostat">
+        <settingKey>Ultimate</settingKey>
+        <mode>Both</mode>
+        <powerFactor>12</powerFactor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Temperature</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

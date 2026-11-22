@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Wealth>Wealth</DNDM_Tab_Wealth>
+  <DNDM_Wealth_Intro>Colony wealth decides how hard raiders hit. By default every Definitely Not Dev Mode thing is worth exactly nothing, so your monument to cleverness does not summon extra raiders. Switch it off here if you miss the pressure. Disabling this category returns to the default.</DNDM_Wealth_Intro>
+  <DNDM_Wealth_Count>Our things count for wealth and raid points</DNDM_Wealth_Count>
+  <DNDM_Wealth_Count_Tip>Off (default): Definitely Not Dev Mode things have a market value of 0. On: they are priced like anything else and raids scale with them.</DNDM_Wealth_Count_Tip>
+  <DNDM_Wealth_Count_Tip2>Covers buildings, items and floors. Existing maps are recounted immediately.</DNDM_Wealth_Count_Tip2>
+  <DNDM_Wealth_Now>This map: items {0}, buildings {1} (floors alone {2}), wealth the storyteller uses {3}.</DNDM_Wealth_Now>
+</LanguageData>

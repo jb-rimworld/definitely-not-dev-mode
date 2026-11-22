@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- DNDM module "Furniture": buildable psychic emanators Mk. I-III. Radius = 15 cells x tier factor (General tab),
+       mood/psyfocus/neural heat per tier from the module settings. No power, no quest, no shame. -->
+
+  <ThingDef Name="DNDM_FurnEmanatorBase" ParentName="BuildingBase" Abstract="True">
+    <graphicData>
+      <texPath>Things/Building/Special/PsychicEmanator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 2)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0.0, 0.0, -0.1)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0,0.75,1.0,0.5)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconScale>0.85</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <pathCost>30</pathCost>
+    <tickerType>Normal</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <designationCategory>Misc</designationCategory>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_MoteEmitter">
+        <mote>Mote_PsychicEmanatorEffect</mote>
+        <emissionInterval>350</emissionInterval>
+      </li>
+      <li Class="DNDM.CompProperties_FurnEmanator" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FurnEmanatorBase">
+    <defName>DNDM_PsychicEmanator_I</defName>
+    <label>Devil's Psychic Emanator Mk. I</label>
+    <description>A psychic emanator you didn't have to beg a quest for. Radius 45 cells, +15 mood, +50% psyfocus a day. Works through walls, and through your conscience.</description>
+    <graphicData>
+      <color>(200,170,255)</color>
+    </graphicData>
+    <uiOrder>2910</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Furniture</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FurnEmanatorBase">
+    <defName>DNDM_PsychicEmanator_II</defName>
+    <label>Devil's Psychic Emanator Mk. II</label>
+    <description>Louder vibes. Radius 150 cells, +30 mood, +200% psyfocus a day, and neural heat quietly evaporates.</description>
+    <graphicData>
+      <color>(160,110,255)</color>
+    </graphicData>
+    <uiOrder>2911</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Furniture</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FurnEmanatorBase">
+    <defName>DNDM_PsychicEmanator_III</defName>
+    <label>Devil's Psychic Emanator Mk. III</label>
+    <description>Covers the whole map in suspiciously good feelings: +60 mood, +1000% psyfocus a day, neural heat basically optional.</description>
+    <graphicData>
+      <color>(255,214,96)</color>
+    </graphicData>
+    <uiOrder>2912</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Furniture</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThoughtDef>
+    <defName>DNDM_DevishEmanatorSoothe</defName>
+    <workerClass>DNDM.ThoughtWorker_FurnEmanator</workerClass>
+    <effectMultiplyingStat>PsychicSensitivity</effectMultiplyingStat>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>devil's psychic soothe (Mk. I)</label>
+        <description>Something hums at the back of my mind. It is probably fine. I feel great.</description>
+        <baseMoodEffect>15</baseMoodEffect>
+      </li>
+      <li>
+        <label>devil's psychic soothe (Mk. II)</label>
+        <description>The hum got louder and so did my good mood. Asking questions feels optional.</description>
+        <baseMoodEffect>30</baseMoodEffect>
+      </li>
+      <li>
+        <label>devil's psychic soothe (Mk. III)</label>
+        <description>Everything is wonderful. Everything has always been wonderful. Definitely not dev mode.</description>
+        <baseMoodEffect>60</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

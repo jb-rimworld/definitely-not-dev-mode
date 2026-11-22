@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Extras>Extras</DNDM_Tab_Extras>
+  <DNDM_Extras_Intro>Six more gadgets for people who like storage, research, mood, farming and medicine a little too much. Each comes in Mk. I / II / III and each can be switched off on its own: a switched-off gadget disappears from the architect menu (what already stands keeps working).</DNDM_Extras_Intro>
+  <DNDM_Extras_Never>never</DNDM_Extras_Never>
+
+  <!-- shelf -->
+  <DNDM_Extras_On_Shelf>Devil's Infinite Shelf: available to build</DNDM_Extras_On_Shelf>
+  <DNDM_Extras_On_Shelf_Tip>Untick to hide the three shelves from the architect menu. Existing shelves keep their capacity.</DNDM_Extras_On_Shelf_Tip>
+  <DNDM_Extras_ShelfBase>Stacks per cell at x1 (vanilla shelf: 3)</DNDM_Extras_ShelfBase>
+  <DNDM_Extras_ShelfMax>Hard cap per cell (performance valve)</DNDM_Extras_ShelfMax>
+  <DNDM_Extras_ShelfPreview>Stacks per cell: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Each stack is a real item on the map, so huge numbers cost frame time. Lower the cap if the game starts to wheeze.</DNDM_Extras_ShelfPreview>
+
+  <!-- research bank -->
+  <DNDM_Extras_On_Bank>Devil's Research Bank: available to build</DNDM_Extras_On_Bank>
+  <DNDM_Extras_On_Bank_Tip>Untick to hide the three research banks from the architect menu. Existing banks keep their speed.</DNDM_Extras_On_Bank_Tip>
+  <DNDM_Extras_BankBase>Research speed factor at x1 (hi-tech bench: 1.0)</DNDM_Extras_BankBase>
+  <DNDM_Extras_BankAny>Counts as any bench and analyzer</DNDM_Extras_BankAny>
+  <DNDM_Extras_BankAny_Tip>On: the bank satisfies the "hi-tech research bench" and "multi-analyzer" requirement of every project, so it replaces both. Off: it is just a very fast bench and projects keep asking for the real thing. Needs two small Harmony patches.</DNDM_Extras_BankAny_Tip>
+  <DNDM_Extras_BankPreview>Research speed factor: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}.</DNDM_Extras_BankPreview>
+  <DNDM_Extras_BankInspect>Counts as any research bench and multi-analyzer.</DNDM_Extras_BankInspect>
+
+  <!-- growth lamp -->
+  <DNDM_Extras_On_Lamp>Devil's Growth Lamp: available to build</DNDM_Extras_On_Lamp>
+  <DNDM_Extras_On_Lamp_Tip>Untick to hide the three growth lamps from the architect menu. Existing lamps keep working.</DNDM_Extras_On_Lamp_Tip>
+  <DNDM_Extras_LampRadius>Growth radius</DNDM_Extras_LampRadius>
+  <DNDM_Extras_LampNight>Grow around the clock (ignore the night rest)</DNDM_Extras_LampNight>
+  <DNDM_Extras_LampNight_Tip>Plants normally rest from 80% of the day until 25% of the next. With this on, lamps make them grow through the night as well. The lamp's own glow supplies the light.</DNDM_Extras_LampNight_Tip>
+  <DNDM_Extras_LampCrops>Crops only (leave wild plants and trees alone)</DNDM_Extras_LampCrops>
+  <DNDM_Extras_LampPreview>Growth speed: Mk. I = x{0}, Mk. II = x{1}, Mk. III = x{2} (tier multipliers from the General tab). Overlapping lamps never stack: each plant is boosted by the strongest one. Plants beyond the lamp's glow still need their own light at night.</DNDM_Extras_LampPreview>
+
+  <!-- mood aura -->
+  <DNDM_Extras_On_Aura>Devil's Mood Aura: available to build</DNDM_Extras_On_Aura>
+  <DNDM_Extras_On_Aura_Tip>Untick to hide the three mood auras from the architect menu. Existing auras keep working.</DNDM_Extras_On_Aura_Tip>
+  <DNDM_Extras_AuraRadius>Aura radius</DNDM_Extras_AuraRadius>
+  <DNDM_Extras_AuraBase>Mood points at x1 (capped at 100)</DNDM_Extras_AuraBase>
+  <DNDM_Extras_AuraGuests>Also guests, prisoners and slaves</DNDM_Extras_AuraGuests>
+  <DNDM_Extras_AuraPreview>Mood bonus: Mk. I = +{0}, Mk. II = +{1}, Mk. III = +{2}. One memory per person; the strongest aura in range decides and nothing stacks.</DNDM_Extras_AuraPreview>
+
+  <!-- healing station -->
+  <DNDM_Extras_On_Station>Devil's Healing Station: available to build</DNDM_Extras_On_Station>
+  <DNDM_Extras_On_Station_Tip>Untick to hide the three healing stations from the architect menu. Existing stations keep working.</DNDM_Extras_On_Station_Tip>
+  <DNDM_Extras_HealRadius>Healing radius</DNDM_Extras_HealRadius>
+  <DNDM_Extras_HealBase>Wound HP healed per day at x1</DNDM_Extras_HealBase>
+  <DNDM_Extras_HealDisease>Illness severity removed per day at x1</DNDM_Extras_HealDisease>
+  <DNDM_Extras_HealScars>Also fixes scars and chronic conditions from</DNDM_Extras_HealScars>
+  <DNDM_Extras_HealGuests>Also guests, prisoners and slaves</DNDM_Extras_HealGuests>
+  <DNDM_Extras_HealAnimals>Also pets and livestock</DNDM_Extras_HealAnimals>
+  <DNDM_Extras_HealPreview>Wound HP per day: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Several stations never stack: the strongest in range heals. Lost limbs and organs are not regrown.</DNDM_Extras_HealPreview>
+
+  <!-- door -->
+  <DNDM_Extras_On_Door>Devil's Instant Door: available to build</DNDM_Extras_On_Door>
+  <DNDM_Extras_On_Door_Tip>Untick to hide the three instant doors from the architect menu. Existing doors keep working.</DNDM_Extras_On_Door_Tip>
+  <DNDM_Extras_DoorTicks>Opening time at x1 in ticks (vanilla door: 45)</DNDM_Extras_DoorTicks>
+  <DNDM_Extras_DoorClose>Stay-open time factor (1 = vanilla 110 ticks)</DNDM_Extras_DoorClose>
+  <DNDM_Extras_DoorPreview>Opening time: Mk. I = {0} ticks, Mk. II = {1}, Mk. III = {2} (never below 1). Closes {3} ticks after the last person walked through.</DNDM_Extras_DoorPreview>
+  <DNDM_Extras_DoorHp>Max hit points at x1, before the material (vanilla door: 160)</DNDM_Extras_DoorHp>
+  <DNDM_Extras_DoorHpPreview>Hit points: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}, then times the material (steel x1, plasteel x2.8, wood less).</DNDM_Extras_DoorHpPreview>
+
+  <!-- labels (Mk. numeral is appended in code) -->
+  <DNDM_Extras_Label_InfiniteShelf>Devil's Infinite Shelf</DNDM_Extras_Label_InfiniteShelf>
+  <DNDM_Extras_Label_ResearchBank>Devil's Research Bank</DNDM_Extras_Label_ResearchBank>
+  <DNDM_Extras_Label_GrowthLamp>Devil's Growth Lamp</DNDM_Extras_Label_GrowthLamp>
+  <DNDM_Extras_Label_MoodAura>Devil's Mood Aura</DNDM_Extras_Label_MoodAura>
+  <DNDM_Extras_Label_HealingStation>Devil's Healing Station</DNDM_Extras_Label_HealingStation>
+  <DNDM_Extras_Label_InstantDoor>Devil's Instant Door</DNDM_Extras_Label_InstantDoor>
+
+  <!-- descriptions -->
+  <DNDM_Extras_Desc_InfiniteShelf>Holds {0} stacks per cell instead of 3, because nobody gave this shelf the manual. Takes anything, chunks and boxed-up buildings included. Stored items never deteriorate and don't affect beauty.</DNDM_Extras_Desc_InfiniteShelf>
+  <DNDM_Extras_Desc_ResearchBank>Researches at x{0} speed and quietly passes for a hi-tech bench and multi-analyzer in every project. No power, no questions.</DNDM_Extras_Desc_ResearchBank>
+  <DNDM_Extras_Desc_ResearchBankPlain>Researches at x{0} speed and pretends to be nothing else, which is almost disappointing. No power needed.</DNDM_Extras_Desc_ResearchBankPlain>
+  <DNDM_Extras_Desc_GrowthLamp>Plants within {0} tiles grow x{1} as fast, and the glow counts as sunlight.</DNDM_Extras_Desc_GrowthLamp>
+  <DNDM_Extras_Desc_GrowthLampDay>Photosynthesis was only ever a suggestion.</DNDM_Extras_Desc_GrowthLampDay>
+  <DNDM_Extras_Desc_GrowthLampNight>Works around the clock, because "resting" is a myth.</DNDM_Extras_Desc_GrowthLampNight>
+  <DNDM_Extras_Desc_MoodAura>Everyone within {0} tiles gets +{1} mood, walls or not, and auras never stack. Mood is a social construct anyway.</DNDM_Extras_Desc_MoodAura>
+  <DNDM_Extras_Desc_HealingStation>Heals {1} HP of wounds and {2} points of illness per day within {0} tiles. Medical school sold separately.</DNDM_Extras_Desc_HealingStation>
+  <DNDM_Extras_Desc_HealingStationScars>Heals {1} HP of wounds and {2} points of illness per day within {0} tiles, scars and chronic conditions included. Do not ask where they go.</DNDM_Extras_Desc_HealingStationScars>
+  <DNDM_Extras_Desc_InstantDoor>Opens in {0} ticks instead of 45 and closes {1} ticks after the last person, no power needed. {2} hit points before the material has its say. Built from 1 unit of anything; pathing is deeply unimpressed.</DNDM_Extras_Desc_InstantDoor>
+</LanguageData>

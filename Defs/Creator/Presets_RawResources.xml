@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Dynamische Presets (ohne Gruppe) ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_AllRawResources</defName>
+    <label>all raw resources</label>
+    <description>Every raw resource the game can make, one stack each: totally not cheating, just restocking.</description>
+    <tab>RawResources</tab>
+    <order>10</order>
+    <categories>
+      <li>ResourcesRaw</li>
+    </categories>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_AllLeathers</defName>
+    <label>all leathers</label>
+    <description>Every leather the game knows, one stack each, and your tannery will need a bigger shed.</description>
+    <tab>RawResources</tab>
+    <order>20</order>
+    <categories>
+      <li>Leathers</li>
+    </categories>
+    <excludeThings>
+      <li>Leather_Human</li>
+    </excludeThings>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_AllTextiles</defName>
+    <label>all textiles</label>
+    <description>Cloth, synthread, devilstrand and hyperweave, one stack each, because leather and wool have their own presets.</description>
+    <tab>RawResources</tab>
+    <order>30</order>
+    <categories>
+      <li>Textiles</li>
+    </categories>
+    <excludeCategories>
+      <li>Leathers</li>
+      <li>Wools</li>
+    </excludeCategories>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_AllStoneBlocks</defName>
+    <label>all stone blocks</label>
+    <description>Every stone block type, one stack each, a fortress in every colour the quarry has.</description>
+    <tab>RawResources</tab>
+    <order>40</order>
+    <categories>
+      <li>StoneBlocks</li>
+    </categories>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_BasicMetals</defName>
+    <label>basic metals</label>
+    <description>Steel and plasteel, the holy duo of "I'll build it later".</description>
+    <tab>RawResources</tab>
+    <order>50</order>
+    <items>
+      <li><thing>Steel</thing><stacks>3</stacks></li>
+      <li><thing>Plasteel</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Stone ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_BuildingStone</defName>
+    <label>building stone</label>
+    <description>Sandstone, granite and limestone blocks, plain, sturdy and honest about it.</description>
+    <tab>RawResources</tab>
+    <group>Stone</group>
+    <order>10</order>
+    <items>
+      <li><thing>BlocksSandstone</thing><stacks>3</stacks></li>
+      <li><thing>BlocksGranite</thing><stacks>3</stacks></li>
+      <li><thing>BlocksLimestone</thing><stacks>3</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_FineStone</defName>
+    <label>fine stone</label>
+    <description>Marble and slate blocks for walls that look like they cost money.</description>
+    <tab>RawResources</tab>
+    <group>Stone</group>
+    <order>20</order>
+    <items>
+      <li><thing>BlocksMarble</thing><stacks>3</stacks></li>
+      <li><thing>BlocksSlate</thing><stacks>3</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Chunks ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_AllStoneChunks</defName>
+    <label>all stone chunks</label>
+    <description>Every stone chunk, ten each, because rock bottom has never looked so organised.</description>
+    <tab>RawResources</tab>
+    <group>Chunks</group>
+    <order>10</order>
+    <count>10</count>
+    <categories>
+      <li>StoneChunks</li>
+    </categories>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_SlagChunks</defName>
+    <label>slag chunks</label>
+    <description>Steel slag and mechanoid slag, for the smelter and for the mechanoid enthusiast.</description>
+    <tab>RawResources</tab>
+    <group>Chunks</group>
+    <order>20</order>
+    <items>
+      <li><thing>ChunkSlagSteel</thing><count>10</count></li>
+      <li><thing>ChunkMechanoidSlag</thing><count>10</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Wood and Plants ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_Lumberyard</defName>
+    <label>lumberyard</label>
+    <description>Wood by the stack and dye for the vanity, so the base will smell of pine and ambition.</description>
+    <tab>RawResources</tab>
+    <group>Wood and Plants</group>
+    <order>10</order>
+    <items>
+      <li><thing>WoodLog</thing><stacks>5</stacks></li>
+      <li><thing>Dye</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_BrewAndSmoke</defName>
+    <label>brew and smoke</label>
+    <description>Hops for the brewery, leaves for the other kind of relaxation.</description>
+    <tab>RawResources</tab>
+    <group>Wood and Plants</group>
+    <order>20</order>
+    <items>
+      <li><thing>RawHops</thing><stacks>2</stacks></li>
+      <li><thing>PsychoidLeaves</thing><stacks>1</stacks></li>
+      <li><thing>SmokeleafLeaves</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Textiles ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_BasicCloth</defName>
+    <label>basic cloth</label>
+    <description>Cloth and synthread, bedding for the whole colony and then some.</description>
+    <tab>RawResources</tab>
+    <group>Textiles</group>
+    <order>10</order>
+    <items>
+      <li><thing>Cloth</thing><stacks>4</stacks></li>
+      <li><thing>Synthread</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_HyperweaveSet</defName>
+    <label>hyperweave set</label>
+    <description>Hyperweave and synthread for people who read the stat sheet.</description>
+    <tab>RawResources</tab>
+    <group>Textiles</group>
+    <order>20</order>
+    <items>
+      <li><thing>Hyperweave</thing><stacks>3</stacks></li>
+      <li><thing>Synthread</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_DevilstrandSet</defName>
+    <label>devilstrand set</label>
+    <description>Devilstrand for the dramatic cloak phase, cloth for the rest of the wardrobe.</description>
+    <tab>RawResources</tab>
+    <group>Textiles</group>
+    <order>30</order>
+    <items>
+      <li><thing>DevilstrandCloth</thing><stacks>3</stacks></li>
+      <li><thing>Cloth</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Wool ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_BasicWool</defName>
+    <label>basic wool</label>
+    <description>Sheep, alpaca and muffalo wool, warm, soft and never once questioned.</description>
+    <tab>RawResources</tab>
+    <group>Wool</group>
+    <order>10</order>
+    <items>
+      <li><thing>WoolSheep</thing><stacks>3</stacks></li>
+      <li><thing>WoolAlpaca</thing><stacks>2</stacks></li>
+      <li><thing>WoolMuffalo</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_ExoticWool</defName>
+    <label>exotic wool</label>
+    <description>Megasloth, bison, mastodon and muskox wool, collected after asking the animals hypothetically.</description>
+    <tab>RawResources</tab>
+    <group>Wool</group>
+    <order>20</order>
+    <items>
+      <li><thing>WoolMegasloth</thing><stacks>2</stacks></li>
+      <li><thing>WoolBison</thing><stacks>2</stacks></li>
+      <li><thing>WoolMastodon</thing><stacks>2</stacks></li>
+      <li><thing>WoolMuskox</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_AllWools</defName>
+    <label>all wools</label>
+    <description>Every wool type the game knows, one stack each, enough sweaters for the entire map.</description>
+    <tab>RawResources</tab>
+    <group>Wool</group>
+    <order>30</order>
+    <categories>
+      <li>Wools</li>
+    </categories>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Leather by Animal ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_LeatherLivestock</defName>
+    <label>livestock leather</label>
+    <description>Plain, pig, camel and light leather, from animals who never saw it coming.</description>
+    <tab>RawResources</tab>
+    <group>Leather by Animal</group>
+    <order>10</order>
+    <items>
+      <li><thing>Leather_Plain</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Pig</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Camel</thing><stacks>1</stacks></li>
+      <li><thing>Leather_Light</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_LeatherPredator</defName>
+    <label>predator leather</label>
+    <description>Wolf, panther, bear and fox leather, nature's coats, now your coats.</description>
+    <tab>RawResources</tab>
+    <group>Leather by Animal</group>
+    <order>20</order>
+    <items>
+      <li><thing>Leather_Wolf</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Panthera</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Bear</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Fox</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_LeatherMegafauna</defName>
+    <label>megafauna leather</label>
+    <description>Elephant, rhino, hippo, thrumbo and mastodon leather, heavy armour and heavy paperwork.</description>
+    <tab>RawResources</tab>
+    <group>Leather by Animal</group>
+    <order>30</order>
+    <items>
+      <li><thing>Leather_Elephant</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Rhinoceros</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Hippo</thing><stacks>1</stacks></li>
+      <li><thing>Leather_Thrumbo</thing><stacks>1</stacks></li>
+      <li><thing>Leather_AlphaThrumbo</thing><stacks>1</stacks></li>
+      <li><thing>Leather_Mastodon</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_LeatherExotic</defName>
+    <label>exotic leather</label>
+    <description>Chinchilla, guinea pig, bluefur, mink, lizard and sealskin, soft, pricey and slightly suspicious.</description>
+    <tab>RawResources</tab>
+    <group>Leather by Animal</group>
+    <order>40</order>
+    <items>
+      <li><thing>Leather_Chinchilla</thing><stacks>1</stacks></li>
+      <li><thing>Leather_GuineaPig</thing><stacks>1</stacks></li>
+      <li><thing>Leather_Bluefur</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Mink</thing><stacks>1</stacks></li>
+      <li><thing>Leather_Lizard</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Sealskin</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Precious ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_PreciousMix</defName>
+    <label>precious mix</label>
+    <description>Gold, silver, jade and uranium, a little of everything that glitters or glows.</description>
+    <tab>RawResources</tab>
+    <group>Precious</group>
+    <order>10</order>
+    <items>
+      <li><thing>Gold</thing><stacks>1</stacks></li>
+      <li><thing>Silver</thing><stacks>1</stacks></li>
+      <li><thing>Jade</thing><stacks>2</stacks></li>
+      <li><thing>Uranium</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_UraniumCache</defName>
+    <label>uranium cache</label>
+    <description>Uranium and plasteel for the weapons and reactor fantasies, keep the nearest airlock closed.</description>
+    <tab>RawResources</tab>
+    <group>Precious</group>
+    <order>20</order>
+    <items>
+      <li><thing>Uranium</thing><stacks>3</stacks></li>
+      <li><thing>Plasteel</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Industrial ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_WorkshopParts</defName>
+    <label>workshop parts</label>
+    <description>Industrial components and chemfuel for the workshop and the generator.</description>
+    <tab>RawResources</tab>
+    <group>Industrial</group>
+    <order>10</order>
+    <items>
+      <li><thing>ComponentIndustrial</thing><stacks>4</stacks></li>
+      <li><thing>Chemfuel</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_SpacerParts</defName>
+    <label>spacer parts</label>
+    <description>Advanced components and plasteel for the orbital wish list, for whoever is planning to leave.</description>
+    <tab>RawResources</tab>
+    <group>Industrial</group>
+    <order>20</order>
+    <items>
+      <li><thing>ComponentSpacer</thing><stacks>3</stacks></li>
+      <li><thing>Plasteel</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Construction ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_BasicBuildKit</defName>
+    <label>basic build kit</label>
+    <description>Steel, wood, a component and sandstone for the first three rooms, perfect for pretending you planned it.</description>
+    <tab>RawResources</tab>
+    <group>Construction</group>
+    <order>10</order>
+    <items>
+      <li><thing>Steel</thing><stacks>3</stacks></li>
+      <li><thing>WoodLog</thing><stacks>3</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>BlocksSandstone</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_LuxuryBuildKit</defName>
+    <label>luxury build kit</label>
+    <description>Marble, gold, silver, jade, hyperweave, devilstrand and plasteel for a base that makes visitors nervous.</description>
+    <tab>RawResources</tab>
+    <group>Construction</group>
+    <order>20</order>
+    <items>
+      <li><thing>Plasteel</thing><stacks>2</stacks></li>
+      <li><thing>Gold</thing><stacks>1</stacks></li>
+      <li><thing>Silver</thing><stacks>1</stacks></li>
+      <li><thing>BlocksMarble</thing><stacks>2</stacks></li>
+      <li><thing>Hyperweave</thing><stacks>2</stacks></li>
+      <li><thing>DevilstrandCloth</thing><stacks>1</stacks></li>
+      <li><thing>Jade</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_FortressBuildKit</defName>
+    <label>fortress build kit</label>
+    <description>Steel, plasteel, granite and components for walls and doors that make raiders reconsider.</description>
+    <tab>RawResources</tab>
+    <group>Construction</group>
+    <order>30</order>
+    <items>
+      <li><thing>Steel</thing><stacks>5</stacks></li>
+      <li><thing>Plasteel</thing><stacks>2</stacks></li>
+      <li><thing>BlocksGranite</thing><stacks>3</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_CozyBuildKit</defName>
+    <label>cozy build kit</label>
+    <description>Wood, cloth, wool and dye for a base that feels like a home and not a bunker.</description>
+    <tab>RawResources</tab>
+    <group>Construction</group>
+    <order>40</order>
+    <items>
+      <li><thing>WoodLog</thing><stacks>4</stacks></li>
+      <li><thing>Cloth</thing><stacks>2</stacks></li>
+      <li><thing>WoolSheep</thing><stacks>2</stacks></li>
+      <li><thing>Dye</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Odyssey and Anomaly ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_BioferriteKit</defName>
+    <label>bioferrite kit</label>
+    <description>Bioferrite and dread leather for the anomaly-curious, do not ask where the leather came from.</description>
+    <tab>RawResources</tab>
+    <group>Odyssey and Anomaly</group>
+    <order>10</order>
+    <items>
+      <li><thing>Bioferrite</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Dread</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_GravliteAndObsidian</defName>
+    <label>gravlite and obsidian</label>
+    <description>Gravlite panels and volcanic obsidian for ship parts and sharp decisions.</description>
+    <tab>RawResources</tab>
+    <group>Odyssey and Anomaly</group>
+    <order>20</order>
+    <items>
+      <li><thing>GravlitePanel</thing><stacks>2</stacks></li>
+      <li><thing>Obsidian</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Raw_VacstoneSet</defName>
+    <label>vacstone set</label>
+    <description>Vacstone blocks and chunks, the Odyssey way to build walls that are a little bit haunted.</description>
+    <tab>RawResources</tab>
+    <group>Odyssey and Anomaly</group>
+    <order>30</order>
+    <items>
+      <li><thing>BlocksVacstone</thing><stacks>3</stacks></li>
+      <li><thing>ChunkVacstone</thing><count>10</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

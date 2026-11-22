@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Group: Schlafzimmer -->
+  <DNDM_CP_BldA_Bedroom_Wood.label>holzschlafzimmer</DNDM_CP_BldA_Bedroom_Wood.label>
+  <DNDM_CP_BldA_Bedroom_Wood.description>Bett, Kommode, Nachttisch und Blumentopf aus Holz, dazu eine Stehlampe; die Bäume werden es nicht vermissen.</DNDM_CP_BldA_Bedroom_Wood.description>
+  <DNDM_CP_BldA_Bedroom_Wood.group>Schlafzimmer</DNDM_CP_BldA_Bedroom_Wood.group>
+
+  <DNDM_CP_BldA_Bedroom_Steel.label>stahlschlafzimmer</DNDM_CP_BldA_Bedroom_Steel.label>
+  <DNDM_CP_BldA_Bedroom_Steel.description>Bett, Kommode, Nachttisch und Blumentopf aus Stahl, dazu eine Wandlampe; gemütlich wie eine Laderampe, und der Schlaf ist hervorragend.</DNDM_CP_BldA_Bedroom_Steel.description>
+  <DNDM_CP_BldA_Bedroom_Steel.group>Schlafzimmer</DNDM_CP_BldA_Bedroom_Steel.group>
+
+  <DNDM_CP_BldA_Bedroom_Granite.label>granitschlafzimmer</DNDM_CP_BldA_Bedroom_Granite.label>
+  <DNDM_CP_BldA_Bedroom_Granite.description>Bett, Kommode, Nachttisch und Blumentopf aus Granitblöcken gemeißelt, dazu eine Wandlampe; schwer, dauerhaft und ein wenig mürrisch.</DNDM_CP_BldA_Bedroom_Granite.description>
+  <DNDM_CP_BldA_Bedroom_Granite.group>Schlafzimmer</DNDM_CP_BldA_Bedroom_Granite.group>
+
+  <DNDM_CP_BldA_Bunkhouse.label>kolonistenschlafsaal</DNDM_CP_BldA_Bunkhouse.label>
+  <DNDM_CP_BldA_Bunkhouse.description>Ein Holzbett und ein Nachttisch für jede Kolonistin und jeden Kolonisten; solange du das Kommando hast, schläft niemand auf dem Boden.</DNDM_CP_BldA_Bunkhouse.description>
+  <DNDM_CP_BldA_Bunkhouse.group>Schlafzimmer</DNDM_CP_BldA_Bunkhouse.group>
+
+  <!-- Group: Königlicher Hof -->
+  <DNDM_CP_BldA_Royal_Bedchamber.label>königliches schlafgemach</DNDM_CP_BldA_Royal_Bedchamber.label>
+  <DNDM_CP_BldA_Royal_Bedchamber.description>Goldenes königliches Bett, zwei Vorhänge, goldene Kommode, Kohlebecken und Stehlampe; das Bett ist etwas zu groß für den Raum, und genau darum geht es.</DNDM_CP_BldA_Royal_Bedchamber.description>
+  <DNDM_CP_BldA_Royal_Bedchamber.group>Königlicher Hof</DNDM_CP_BldA_Royal_Bedchamber.group>
+
+  <DNDM_CP_BldA_Throne_Room.label>thronsaal</DNDM_CP_BldA_Throne_Room.label>
+  <DNDM_CP_BldA_Throne_Room.description>Großer Thron, Meditationsthron, zwei Vorhänge, zwei Kohlebecken, ein Dunkellicht-Kohlebecken und eine Harfe; setz dich, der Hof tagt.</DNDM_CP_BldA_Throne_Room.description>
+  <DNDM_CP_BldA_Throne_Room.group>Königlicher Hof</DNDM_CP_BldA_Throne_Room.group>
+
+  <!-- Group: Essen -->
+  <DNDM_CP_BldA_Dining_Wood.label>holz-essgarnitur</DNDM_CP_BldA_Dining_Wood.label>
+  <DNDM_CP_BldA_Dining_Wood.description>Ein 2x4-Tisch mit vier Stühlen, alles aus Holz; Abendessen für vier, ohne Streit um die Stühle.</DNDM_CP_BldA_Dining_Wood.description>
+  <DNDM_CP_BldA_Dining_Wood.group>Essen</DNDM_CP_BldA_Dining_Wood.group>
+
+  <DNDM_CP_BldA_Dining_Steel.label>stahl-essgarnitur</DNDM_CP_BldA_Dining_Steel.label>
+  <DNDM_CP_BldA_Dining_Steel.description>Ein Stahltisch, vier Stühle und zwei Hocker; essen wie eine Maschine, aber mit guter Haltung.</DNDM_CP_BldA_Dining_Steel.description>
+  <DNDM_CP_BldA_Dining_Steel.group>Essen</DNDM_CP_BldA_Dining_Steel.group>
+
+  <DNDM_CP_BldA_Dining_Gold.label>gold-essgarnitur</DNDM_CP_BldA_Dining_Gold.label>
+  <DNDM_CP_BldA_Dining_Gold.description>Hervorragender goldener 3x3-Tisch und vier hervorragende goldene Stühle; du wirst nie wieder von etwas weniger Glänzendem essen.</DNDM_CP_BldA_Dining_Gold.description>
+  <DNDM_CP_BldA_Dining_Gold.group>Essen</DNDM_CP_BldA_Dining_Gold.group>
+
+  <DNDM_CP_BldA_Banquet_Hall.label>bankettsaal</DNDM_CP_BldA_Banquet_Hall.label>
+  <DNDM_CP_BldA_Banquet_Hall.description>Zwei Holztische 2x4 und acht Holzstühle; jeder bekommt einen Platz, niemand bekommt einen Nachschlag.</DNDM_CP_BldA_Banquet_Hall.description>
+  <DNDM_CP_BldA_Banquet_Hall.group>Essen</DNDM_CP_BldA_Banquet_Hall.group>
+
+  <!-- Group: Erholung -->
+  <DNDM_CP_BldA_Game_Night.label>spieleabend</DNDM_CP_BldA_Game_Night.label>
+  <DNDM_CP_BldA_Game_Night.description>Schachtisch, Pokertisch, Ur-Spielbrett und Hoopstone-Ring; niemand darf sich schon ins Bett verabschieden.</DNDM_CP_BldA_Game_Night.description>
+  <DNDM_CP_BldA_Game_Night.group>Erholung</DNDM_CP_BldA_Game_Night.group>
+
+  <DNDM_CP_BldA_Billiards_Hall.label>billardsaal</DNDM_CP_BldA_Billiards_Hall.label>
+  <DNDM_CP_BldA_Billiards_Hall.description>Billard- und Pokertisch aus Stahl, zwei Stoffcouches und zwei Stoffsessel; das Klacken der Kugeln ist der Klang des Fortschritts.</DNDM_CP_BldA_Billiards_Hall.description>
+  <DNDM_CP_BldA_Billiards_Hall.group>Erholung</DNDM_CP_BldA_Billiards_Hall.group>
+
+  <DNDM_CP_BldA_Stargazing_Post.label>sternwartenposten</DNDM_CP_BldA_Stargazing_Post.label>
+  <DNDM_CP_BldA_Stargazing_Post.description>Teleskop, Ledersessel, Bücherregal und Stehlampe; man schaut zu den Sternen, weil die Aussicht von der Basis schlechter ist.</DNDM_CP_BldA_Stargazing_Post.description>
+  <DNDM_CP_BldA_Stargazing_Post.group>Erholung</DNDM_CP_BldA_Stargazing_Post.group>
+
+  <DNDM_CP_BldA_Media_Room.label>medienraum</DNDM_CP_BldA_Media_Room.label>
+  <DNDM_CP_BldA_Media_Room.description>Flachbild- und Megascreen-Fernseher mit zwei Ledercouches; niemand muss wissen, dass er größtenteils für den Megascreen da ist.</DNDM_CP_BldA_Media_Room.description>
+  <DNDM_CP_BldA_Media_Room.group>Erholung</DNDM_CP_BldA_Media_Room.group>
+
+  <!-- Group: Krankenhaus -->
+  <DNDM_CP_BldA_Ward_Basic.label>krankenstation</DNDM_CP_BldA_Ward_Basic.label>
+  <DNDM_CP_BldA_Ward_Basic.description>Vier Stahl-Krankenbetten, zwei Vitalmonitore, ein Werkzeugschrank und ein Multianalysator; ob die Patient:innen gesund bleiben, ist nicht garantiert.</DNDM_CP_BldA_Ward_Basic.description>
+  <DNDM_CP_BldA_Ward_Basic.group>Krankenhaus</DNDM_CP_BldA_Ward_Basic.group>
+
+  <!-- Group: Kinderzimmer und Schule -->
+  <DNDM_CP_BldA_Nursery.label>kinderzimmer</DNDM_CP_BldA_Nursery.label>
+  <DNDM_CP_BldA_Nursery.description>Zwei Kinderbetten, eine Spielzeugkiste und zwei Babydeko-Stücke, alles aus Holz; den Kindern wird nicht gesagt, was es gekostet hat.</DNDM_CP_BldA_Nursery.description>
+  <DNDM_CP_BldA_Nursery.group>Kinderzimmer und Schule</DNDM_CP_BldA_Nursery.group>
+
+  <DNDM_CP_BldA_Schoolroom.label>klassenzimmer</DNDM_CP_BldA_Schoolroom.label>
+  <DNDM_CP_BldA_Schoolroom.description>Vier Schulpulte, eine Tafel und ein Bücherregal, alles aus Holz; Hausaufgaben sind optional, die Pulte nicht.</DNDM_CP_BldA_Schoolroom.description>
+  <DNDM_CP_BldA_Schoolroom.group>Kinderzimmer und Schule</DNDM_CP_BldA_Schoolroom.group>
+
+  <!-- Group: Kunst -->
+  <DNDM_CP_BldA_Sculpture_Garden.label>skulpturengarten</DNDM_CP_BldA_Sculpture_Garden.label>
+  <DNDM_CP_BldA_Sculpture_Garden.description>Kleiner Granit, große Stahl- und prächtige Goldskulptur sowie eine Plastahl-Statue, alle in guter Qualität; Kunst, zumindest aber viel Metall.</DNDM_CP_BldA_Sculpture_Garden.description>
+  <DNDM_CP_BldA_Sculpture_Garden.group>Kunst</DNDM_CP_BldA_Sculpture_Garden.group>
+
+  <DNDM_CP_BldA_Cube_Sculptures.label>würfelskulpturen</DNDM_CP_BldA_Cube_Sculptures.label>
+  <DNDM_CP_BldA_Cube_Sculptures.description>Je eine der vier Anomalie-Würfelskulpturen (Stein, Sand, Erde, Schrott); moderne Kunst, so wie sie immer gemeint war.</DNDM_CP_BldA_Cube_Sculptures.description>
+  <DNDM_CP_BldA_Cube_Sculptures.group>Kunst</DNDM_CP_BldA_Cube_Sculptures.group>
+
+  <!-- Group: Wärme und Licht -->
+  <DNDM_CP_BldA_Heating_Kit.label>heizset</DNDM_CP_BldA_Heating_Kit.label>
+  <DNDM_CP_BldA_Heating_Kit.description>Zwei Heizungen und zwei Stahl-Kohlebecken; für den Moment, in dem der Bergwind allen die Laune verdirbt.</DNDM_CP_BldA_Heating_Kit.description>
+  <DNDM_CP_BldA_Heating_Kit.group>Wärme und Licht</DNDM_CP_BldA_Heating_Kit.group>
+
+  <DNDM_CP_BldA_Lamp_Bundle.label>lampenbündel</DNDM_CP_BldA_Lamp_Bundle.label>
+  <DNDM_CP_BldA_Lamp_Bundle.description>Zwei Stehlampen, zwei Wandlampen, eine Sonnenlampe und ein Flutlicht; Licht ist Leben, und außerdem Einrichtung.</DNDM_CP_BldA_Lamp_Bundle.description>
+  <DNDM_CP_BldA_Lamp_Bundle.group>Wärme und Licht</DNDM_CP_BldA_Lamp_Bundle.group>
+
+  <!-- Group: Werkstätten -->
+  <DNDM_CP_BldA_Basic_Workshop.label>einfache werkstatt</DNDM_CP_BldA_Basic_Workshop.label>
+  <DNDM_CP_BldA_Basic_Workshop.description>Handschneiderbank, Bearbeitungstisch, Steinmetztisch, Brennstoffschmiede und Brennstoffherd; der alte Weg, dafür mit weniger Stromrechnung.</DNDM_CP_BldA_Basic_Workshop.description>
+  <DNDM_CP_BldA_Basic_Workshop.group>Werkstätten</DNDM_CP_BldA_Basic_Workshop.group>
+
+  <DNDM_CP_BldA_Electric_Workshop.label>elektrische werkstatt</DNDM_CP_BldA_Electric_Workshop.label>
+  <DNDM_CP_BldA_Electric_Workshop.description>Elektroschmiede, elektrische Schneiderbank, Elektroherd und Elektroschmelzer; Stromkosten nicht inbegriffen.</DNDM_CP_BldA_Electric_Workshop.description>
+  <DNDM_CP_BldA_Electric_Workshop.group>Werkstätten</DNDM_CP_BldA_Electric_Workshop.group>
+
+  <!-- Without group -->
+  <DNDM_CP_BldA_Starter_Room.label>starterzimmer</DNDM_CP_BldA_Starter_Room.label>
+  <DNDM_CP_BldA_Starter_Room.description>Holzbett, Tisch, zwei Stühle und Blumentopf, dazu eine Stehlampe und eine Heizung; das Minimum für eine Kolonistin oder einen Kolonisten, der am Leben und ausgeruht bleiben will.</DNDM_CP_BldA_Starter_Room.description>
+
+  <DNDM_CP_BldA_Turret_Battery.label>geschützbatterie</DNDM_CP_BldA_Turret_Battery.label>
+  <DNDM_CP_BldA_Turret_Battery.description>Vier Minigeschütze und zwei Schaumgeschütze aus Stahl; kein Schießstand, auch wenn man es so nennen könnte.</DNDM_CP_BldA_Turret_Battery.description>
+</LanguageData>

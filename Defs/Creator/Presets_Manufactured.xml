@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Group: Components -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_BasicRestock</defName>
+    <label>basic restock</label>
+    <description>Four stacks of industrial components with one spacer stack on top, the bread and butter of every workshop.</description>
+    <tab>Manufactured</tab>
+    <group>Components</group>
+    <order>10</order>
+    <items>
+      <li><thing>ComponentIndustrial</thing><stacks>4</stacks></li>
+      <li><thing>ComponentSpacer</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_AdvancedRestock</defName>
+    <label>advanced restock</label>
+    <description>Three stacks of advanced components for the fancy stuff, plus enough industrial ones to keep the lights on.</description>
+    <tab>Manufactured</tab>
+    <group>Components</group>
+    <order>20</order>
+    <items>
+      <li><thing>ComponentIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>ComponentSpacer</thing><stacks>3</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Fuel -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_FuelDepot</defName>
+    <label>fuel depot</label>
+    <description>Six stacks of chemfuel and two of neutroamine, for when the whole base runs on fumes; totally not a fire hazard.</description>
+    <tab>Manufactured</tab>
+    <group>Fuel</group>
+    <order>20</order>
+    <items>
+      <li><thing>Chemfuel</thing><stacks>6</stacks></li>
+      <li><thing>Neutroamine</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_NeutroReserve</defName>
+    <label>neutroamine reserve</label>
+    <description>Four stacks of neutroamine and one stack of chemfuel for good measure.</description>
+    <tab>Manufactured</tab>
+    <group>Fuel</group>
+    <order>30</order>
+    <items>
+      <li><thing>Neutroamine</thing><stacks>4</stacks></li>
+      <li><thing>Chemfuel</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Mechanoid -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_SubcoreBasics</defName>
+    <label>subcore basics</label>
+    <description>Two stacks of basic subcores and one of standard, the starter set for mechanoid tinkering.</description>
+    <tab>Manufactured</tab>
+    <group>Mechanoid</group>
+    <order>10</order>
+    <items>
+      <li><thing>SubcoreBasic</thing><stacks>2</stacks></li>
+      <li><thing>SubcoreRegular</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_SubcoreHigh</defName>
+    <label>subcore high</label>
+    <description>Two stacks each of standard and high subcores, for when the mechs need a proper upgrade.</description>
+    <tab>Manufactured</tab>
+    <group>Mechanoid</group>
+    <order>20</order>
+    <items>
+      <li><thing>SubcoreRegular</thing><stacks>2</stacks></li>
+      <li><thing>SubcoreHigh</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_ChipSet</defName>
+    <label>chip set</label>
+    <description>Two stacks of signal chips and one each of powerfocus and nano structuring chips, the mechanoid chip trio.</description>
+    <tab>Manufactured</tab>
+    <group>Mechanoid</group>
+    <order>30</order>
+    <items>
+      <li><thing>SignalChip</thing><stacks>2</stacks></li>
+      <li><thing>PowerfocusChip</thing><stacks>1</stacks></li>
+      <li><thing>NanostructuringChip</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_MechanoidKit</defName>
+    <label>mechanoid kit</label>
+    <description>One stack each of all three subcores and all three chips, so the shopping list is solved.</description>
+    <tab>Manufactured</tab>
+    <group>Mechanoid</group>
+    <order>40</order>
+    <items>
+      <li><thing>SubcoreBasic</thing><stacks>1</stacks></li>
+      <li><thing>SubcoreRegular</thing><stacks>1</stacks></li>
+      <li><thing>SubcoreHigh</thing><stacks>1</stacks></li>
+      <li><thing>SignalChip</thing><stacks>1</stacks></li>
+      <li><thing>PowerfocusChip</thing><stacks>1</stacks></li>
+      <li><thing>NanostructuringChip</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Anomaly -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_BioferriteStock</defName>
+    <label>bioferrite stock</label>
+    <description>Four stacks of bioferrite and one of shards, because bioferrite is the thing you always run out of.</description>
+    <tab>Manufactured</tab>
+    <group>Anomaly</group>
+    <order>20</order>
+    <items>
+      <li><thing>Bioferrite</thing><stacks>4</stacks></li>
+      <li><thing>Shard</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_ShardReserve</defName>
+    <label>shard reserve</label>
+    <description>Four stacks of shards and one of bioferrite, because shards are never a problem until they are.</description>
+    <tab>Manufactured</tab>
+    <group>Anomaly</group>
+    <order>30</order>
+    <items>
+      <li><thing>Shard</thing><stacks>4</stacks></li>
+      <li><thing>Bioferrite</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Odyssey -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_GravshipParts</defName>
+    <label>gravship parts</label>
+    <description>A gravcore, a shuttle engine and two gravlite panels, enough to make a gravship look like it knows what it is doing.</description>
+    <tab>Manufactured</tab>
+    <group>Odyssey</group>
+    <order>10</order>
+    <items>
+      <li><thing>Gravcore</thing><stacks>1</stacks></li>
+      <li><thing>ShuttleEngine</thing><stacks>1</stacks></li>
+      <li><thing>GravlitePanel</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_GravshipSpares</defName>
+    <label>gravship spares</label>
+    <description>Two gravcores, two shuttle engines, four gravlite panels and two stacks of spacer components, for a gravship that has been shot at a lot.</description>
+    <tab>Manufactured</tab>
+    <group>Odyssey</group>
+    <order>20</order>
+    <items>
+      <li><thing>Gravcore</thing><stacks>2</stacks></li>
+      <li><thing>ShuttleEngine</thing><stacks>2</stacks></li>
+      <li><thing>GravlitePanel</thing><stacks>4</stacks></li>
+      <li><thing>ComponentSpacer</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- No group: directly on level 2 -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_AllManufactured</defName>
+    <label>all manufactured</label>
+    <description>Everything on the factory floor except textiles, medicine, drugs and shells, which is totally not cheating.</description>
+    <tab>Manufactured</tab>
+    <order>10</order>
+    <categories>
+      <li>Manufactured</li>
+    </categories>
+    <excludeCategories>
+      <li>Textiles</li>
+      <li>Medicine</li>
+      <li>Drugs</li>
+      <li>MortarShells</li>
+    </excludeCategories>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_EmergencyReserve</defName>
+    <label>emergency reserve</label>
+    <description>Two stacks each of chemfuel and industrial components plus a neutroamine stack, for when everything is on fire.</description>
+    <tab>Manufactured</tab>
+    <order>20</order>
+    <items>
+      <li><thing>Chemfuel</thing><stacks>2</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>Neutroamine</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_ResearchParts</defName>
+    <label>research parts</label>
+    <description>Two stacks of industrial components, a standard subcore and a powerfocus chip, the usual research bench shopping list.</description>
+    <tab>Manufactured</tab>
+    <order>30</order>
+    <items>
+      <li><thing>ComponentIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>SubcoreRegular</thing><stacks>1</stacks></li>
+      <li><thing>PowerfocusChip</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Mfg_DrugBase</defName>
+    <label>drug base</label>
+    <description>Three stacks of wort for the drug and medicine crowd, plus one stack of components for the bench.</description>
+    <tab>Manufactured</tab>
+    <order>40</order>
+    <items>
+      <li><thing>Wort</thing><stacks>3</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

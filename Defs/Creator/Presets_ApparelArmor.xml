@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Flak Armor ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_FlakSquad_Normal</defName>
+    <label>flak squad (normal)</label>
+    <description>Flak vest, flak pants and a simple helmet for every colonist in normal quality, because nobody needs more.</description>
+    <tab>Apparel</tab>
+    <group>Flak Armor</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_FlakVest</thing><quality>Normal</quality></li>
+      <li><thing>Apparel_FlakPants</thing><quality>Normal</quality></li>
+      <li><thing>Apparel_SimpleHelmet</thing><quality>Normal</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_FlakSquad_Masterwork</defName>
+    <label>flak squad (masterwork)</label>
+    <description>The same squad in masterwork craftsmanship, totally not cheating.</description>
+    <tab>Apparel</tab>
+    <group>Flak Armor</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_FlakVest</thing><quality>Masterwork</quality></li>
+      <li><thing>Apparel_FlakPants</thing><quality>Masterwork</quality></li>
+      <li><thing>Apparel_SimpleHelmet</thing><quality>Masterwork</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_FlakSquad_Legendary</defName>
+    <label>flak squad (legendary)</label>
+    <description>The same squad in legendary quality, for the colonists who insist on looking like a recruitment poster.</description>
+    <tab>Apparel</tab>
+    <group>Flak Armor</group>
+    <order>30</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_FlakVest</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_FlakPants</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_SimpleHelmet</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_FlakJacket_Set</defName>
+    <label>flak jacket set</label>
+    <description>Flak jacket, flak pants and a flak helmet, one of each in good quality, the upgrade nobody asked for and everybody needs.</description>
+    <tab>Apparel</tab>
+    <group>Flak Armor</group>
+    <order>40</order>
+    <items>
+      <li><thing>Apparel_FlakJacket</thing><quality>Good</quality></li>
+      <li><thing>Apparel_FlakPants</thing><quality>Good</quality></li>
+      <li><thing>Apparel_AdvancedHelmet</thing><quality>Good</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_FlakVestHelmet_Kit</defName>
+    <label>flak vest and helmet</label>
+    <description>A flak vest and a flak helmet, two pieces and one bad day averted.</description>
+    <tab>Apparel</tab>
+    <group>Flak Armor</group>
+    <order>50</order>
+    <items>
+      <li><thing>Apparel_FlakVest</thing><quality>Normal</quality></li>
+      <li><thing>Apparel_AdvancedHelmet</thing><quality>Normal</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Recon Armor ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_ReconSquad_Normal</defName>
+    <label>recon squad (normal)</label>
+    <description>Recon armor and recon helmet for every colonist, spacer tech, so do not ask where it came from.</description>
+    <tab>Apparel</tab>
+    <group>Recon Armor</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_ArmorRecon</thing><quality>Normal</quality></li>
+      <li><thing>Apparel_ArmorHelmetRecon</thing><quality>Normal</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_ReconSquad_Legendary</defName>
+    <label>recon squad (legendary)</label>
+    <description>Recon armor and helmet in legendary quality for every colonist, the raid will be so sorry.</description>
+    <tab>Apparel</tab>
+    <group>Recon Armor</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_ArmorRecon</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorHelmetRecon</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Power Armor ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PowerArmor_Set</defName>
+    <label>power armor set</label>
+    <description>One power armor suit and its helmet in excellent quality, walks like a tank, looks like a tank, is not a tank.</description>
+    <tab>Apparel</tab>
+    <group>Power Armor</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_PowerArmor</thing><quality>Excellent</quality></li>
+      <li><thing>Apparel_PowerArmorHelmet</thing><quality>Excellent</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PowerArmorSquad</defName>
+    <label>power armor squad</label>
+    <description>Power armor and helmet per colonist in masterwork quality, your base now has a cavalry that does not need horses.</description>
+    <tab>Apparel</tab>
+    <group>Power Armor</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_PowerArmor</thing><quality>Masterwork</quality></li>
+      <li><thing>Apparel_PowerArmorHelmet</thing><quality>Masterwork</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Prestige Armor ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_ReconPrestige_Set</defName>
+    <label>recon prestige set</label>
+    <description>Prestige recon armor and helmet in legendary quality, royalty approved and it shows.</description>
+    <tab>Apparel</tab>
+    <group>Prestige Armor</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_ArmorReconPrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorHelmetReconPrestige</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_MarinePrestige_Set</defName>
+    <label>marine prestige set</label>
+    <description>Prestige marine armor and helmet in legendary quality, for the colonist who wants to look like the poster and also be the poster.</description>
+    <tab>Apparel</tab>
+    <group>Prestige Armor</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_ArmorMarinePrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorMarineHelmetPrestige</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_CataphractPrestige_Set</defName>
+    <label>cataphract prestige set</label>
+    <description>Prestige cataphract armor and helmet in legendary quality, heavy, expensive and completely unnecessary, which is the point.</description>
+    <tab>Apparel</tab>
+    <group>Prestige Armor</group>
+    <order>30</order>
+    <items>
+      <li><thing>Apparel_ArmorCataphractPrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorHelmetCataphractPrestige</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PrestigeBundle</defName>
+    <label>all prestige armor</label>
+    <description>Every prestige suit and helmet in one go, all legendary, your colony is now a museum with a shooting range.</description>
+    <tab>Apparel</tab>
+    <group>Prestige Armor</group>
+    <order>40</order>
+    <items>
+      <li><thing>Apparel_ArmorReconPrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorHelmetReconPrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorMarinePrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorMarineHelmetPrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorCataphractPrestige</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorHelmetCataphractPrestige</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Cataphract Armor ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_Cataphract_Set</defName>
+    <label>cataphract set</label>
+    <description>Cataphract armor and helmet in excellent quality, slow, sturdy and very hard to ignore.</description>
+    <tab>Apparel</tab>
+    <group>Cataphract Armor</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_ArmorCataphract</thing><quality>Excellent</quality></li>
+      <li><thing>Apparel_ArmorHelmetCataphract</thing><quality>Excellent</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_CataphractSquad_Legendary</defName>
+    <label>cataphract squad (legendary)</label>
+    <description>Cataphract armor and helmet per colonist in legendary quality, nobody is getting past the front door now.</description>
+    <tab>Apparel</tab>
+    <group>Cataphract Armor</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_ArmorCataphract</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorHelmetCataphract</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Plate Armor ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PlateArmor_Plasteel</defName>
+    <label>plasteel plate set</label>
+    <description>Plasteel plate with hyperweave pants and shirt underneath, expensive shine and very little regret.</description>
+    <tab>Apparel</tab>
+    <group>Plate Armor</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_PlateArmor</thing><stuff>Plasteel</stuff><quality>Excellent</quality></li>
+      <li><thing>Apparel_Pants</thing><stuff>Hyperweave</stuff><quality>Good</quality></li>
+      <li><thing>Apparel_BasicShirt</thing><stuff>Hyperweave</stuff><quality>Good</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PlateArmor_Wood</defName>
+    <label>wooden plate set</label>
+    <description>Plate armor made of wood with cloth pants and T-shirt, for the historical reenactment crowd, looks medieval and burns like it too.</description>
+    <tab>Apparel</tab>
+    <group>Plate Armor</group>
+    <order>30</order>
+    <items>
+      <li><thing>Apparel_PlateArmor</thing><stuff>WoodLog</stuff><quality>Normal</quality></li>
+      <li><thing>Apparel_Pants</thing><stuff>Cloth</stuff><quality>Normal</quality></li>
+      <li><thing>Apparel_BasicShirt</thing><stuff>Cloth</stuff><quality>Normal</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PlateSquad_Steel</defName>
+    <label>plate squad (steel)</label>
+    <description>Steel plate with cloth pants and T-shirt for every colonist, because clanking around in your underwear is not a look, and medieval morale comes with modern stock levels.</description>
+    <tab>Apparel</tab>
+    <group>Plate Armor</group>
+    <order>40</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_PlateArmor</thing><stuff>Steel</stuff><quality>Good</quality></li>
+      <li><thing>Apparel_Pants</thing><stuff>Cloth</stuff><quality>Normal</quality></li>
+      <li><thing>Apparel_BasicShirt</thing><stuff>Cloth</stuff><quality>Normal</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Mech Armor ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_Mechlord_Set</defName>
+    <label>mechlord set</label>
+    <description>Mechlord suit and helmet in legendary quality, only for people who are absolutely sure their colony is the main character.</description>
+    <tab>Apparel</tab>
+    <group>Mech Armor</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_MechlordSuit</thing><quality>Legendary</quality></li>
+      <li><thing>Apparel_ArmorHelmetMechlordHelmet</thing><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_Mechanitor_Kit</defName>
+    <label>mechanitor kit</label>
+    <description>Mechcommander helmet, integrator headset, control pack and bandwidth pack, everything a mechanitor needs to boss around robots.</description>
+    <tab>Apparel</tab>
+    <group>Mech Armor</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_ArmorHelmetMechCommander</thing><quality>Excellent</quality></li>
+      <li><thing>Apparel_IntegratorHeadset</thing></li>
+      <li><thing>Apparel_PackControl</thing></li>
+      <li><thing>Apparel_PackBandwidth</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Utility Packs ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_DefenseBelts</defName>
+    <label>defense belts</label>
+    <description>Shield belt, smokepop pack, firefoam pop pack, low-shield pack and tox pack, every gadget that goes pop, boom or whoosh.</description>
+    <tab>Apparel</tab>
+    <group>Utility Packs</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_ShieldBelt</thing></li>
+      <li><thing>Apparel_SmokepopBelt</thing></li>
+      <li><thing>Apparel_FirefoampopPack</thing></li>
+      <li><thing>Apparel_PackBroadshield</thing></li>
+      <li><thing>Apparel_PackTox</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_ShieldSquad</defName>
+    <label>shield squad</label>
+    <description>Shield belt, smokepop pack and firefoam pop pack for every colonist, each pawn wears one and the other two wait in the stockpile.</description>
+    <tab>Apparel</tab>
+    <group>Utility Packs</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_ShieldBelt</thing></li>
+      <li><thing>Apparel_SmokepopBelt</thing></li>
+      <li><thing>Apparel_FirefoampopPack</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_JumpKit</defName>
+    <label>jump kit</label>
+    <description>Jump pack and low-shield pack, for getting places fast and leaving the bullets behind.</description>
+    <tab>Apparel</tab>
+    <group>Utility Packs</group>
+    <order>30</order>
+    <items>
+      <li><thing>Apparel_PackJump</thing></li>
+      <li><thing>Apparel_PackBroadshield</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_AnomalyPacks</defName>
+    <label>anomaly packs</label>
+    <description>Disruptor flare pack, turret pack and deadlife pack, anomaly gear for the colonist who keeps poking the things that poke back.</description>
+    <tab>Apparel</tab>
+    <group>Utility Packs</group>
+    <order>40</order>
+    <items>
+      <li><thing>Apparel_DisruptorFlarePack</thing></li>
+      <li><thing>Apparel_PackTurret</thing></li>
+      <li><thing>Apparel_DeadlifePack</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Psychic Lances ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PsychicLances</defName>
+    <label>psychic lances</label>
+    <description>Psychic shock lance, psychic insanity lance and biomutation lance, archotech, so there is no quality to fight over.</description>
+    <tab>Apparel</tab>
+    <group>Psychic Lances</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_PsychicShockLance</thing></li>
+      <li><thing>Apparel_PsychicInsanityLance</thing></li>
+      <li><thing>Apparel_BiomutationLance</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_ShardLances</defName>
+    <label>shard lances</label>
+    <description>Shard psychic shock lance and shard psychic insanity lance, shard-powered, so the lore says you should be careful.</description>
+    <tab>Apparel</tab>
+    <group>Psychic Lances</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_ShardPsychicShockLance</thing></li>
+      <li><thing>Apparel_ShardPsychicInsanityLance</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Headgear ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_HelmetSquad</defName>
+    <label>helmet squad</label>
+    <description>Simple helmet and flak helmet for every colonist in good quality, two heads are better than one and two helmets are better than two heads.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_SimpleHelmet</thing><quality>Good</quality></li>
+      <li><thing>Apparel_AdvancedHelmet</thing><quality>Good</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_PsychicHelms</defName>
+    <label>psychic helms</label>
+    <description>Psychic foil helmet, eltex helmet and eltex skullcap, for the head that thinks it is too important to be hit.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_PsychicFoilHelmet</thing></li>
+      <li><thing>Apparel_PsyfocusHelmet</thing></li>
+      <li><thing>Apparel_EltexSkullcap</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_BreathingKit</defName>
+    <label>breathing kit</label>
+    <description>Gas mask and face mask, for the toxic fallout, the smoke and the colonists who keep saying it is fine.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>30</order>
+    <items>
+      <li><thing>Apparel_GasMask</thing></li>
+      <li><thing>Apparel_ClothMask</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_HatCollection</defName>
+    <label>hat collection</label>
+    <description>Cowboy hat, bowler hat, top hat, ladies hat, beret, flophat and shadecone, pure vanity with zero armor and maximum style.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>40</order>
+    <items>
+      <li><thing>Apparel_CowboyHat</thing></li>
+      <li><thing>Apparel_BowlerHat</thing></li>
+      <li><thing>Apparel_HatTop</thing></li>
+      <li><thing>Apparel_HatLadies</thing></li>
+      <li><thing>Apparel_Beret</thing></li>
+      <li><thing>Apparel_Flophat</thing></li>
+      <li><thing>Apparel_Shadecone</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_RoyalCrowns</defName>
+    <label>royal crowns</label>
+    <description>Coronet and crown in gold and stellic crown in plasteel, all excellent quality, heavy on the metal and light on the actual protection.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>50</order>
+    <items>
+      <li><thing>Apparel_Coronet</thing><stuff>Gold</stuff><quality>Excellent</quality></li>
+      <li><thing>Apparel_Crown</thing><stuff>Gold</stuff><quality>Excellent</quality></li>
+      <li><thing>Apparel_CrownStellic</thing><stuff>Plasteel</stuff><quality>Excellent</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Odyssey and Anomaly ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_VacsuitSet</defName>
+    <label>vacsuit set</label>
+    <description>Vacsuit and vacsuit helmet in good quality, for the space walk nobody wanted to do without a suit.</description>
+    <tab>Apparel</tab>
+    <group>Odyssey and Anomaly</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_Vacsuit</thing><quality>Good</quality></li>
+      <li><thing>Apparel_VacsuitHelmet</thing><quality>Good</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_VacsuitSquad</defName>
+    <label>vacsuit squad</label>
+    <description>Vacsuit and helmet for every colonist in normal quality, vacuum is no longer an excuse for missing work.</description>
+    <tab>Apparel</tab>
+    <group>Odyssey and Anomaly</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Vacsuit</thing><quality>Normal</quality></li>
+      <li><thing>Apparel_VacsuitHelmet</thing><quality>Normal</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_HoraxianMasks</defName>
+    <label>horaxian masks</label>
+    <description>Ritual mask and ceremonial hood, for the colony that is definitely not forming a cult.</description>
+    <tab>Apparel</tab>
+    <group>Odyssey and Anomaly</group>
+    <order>30</order>
+    <items>
+      <li><thing>Apparel_CultistMask</thing></li>
+      <li><thing>Apparel_CeremonialCultistMask</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Without group ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_BasicWardrobe</defName>
+    <label>basic wardrobe</label>
+    <description>Basic T-shirt, pants, parka and tuque for every colonist, so nobody has to walk around naked again.</description>
+    <tab>Apparel</tab>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_BasicShirt</thing></li>
+      <li><thing>Apparel_Pants</thing></li>
+      <li><thing>Apparel_Parka</thing></li>
+      <li><thing>Apparel_Tuque</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppB_EmergencySquad</defName>
+    <label>emergency squad</label>
+    <description>Flak vest, simple helmet and smokepop pack for every colonist in normal quality, raid in ten minutes and no time for a plan.</description>
+    <tab>Apparel</tab>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_FlakVest</thing><quality>Normal</quality></li>
+      <li><thing>Apparel_SimpleHelmet</thing><quality>Normal</quality></li>
+      <li><thing>Apparel_SmokepopBelt</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

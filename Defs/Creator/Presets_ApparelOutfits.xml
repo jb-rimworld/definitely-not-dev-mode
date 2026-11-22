@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===================== Everyday ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_DailyFabric</defName>
+    <label>daily fabric outfit</label>
+    <description>Button-down, pants and a duster for every colonist: the dress code, finally written down.</description>
+    <tab>Apparel</tab>
+    <group>Everyday</group>
+    <order>10</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_CollarShirt</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_Duster</thing><stuff>Hyperweave</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_DailyLeather</defName>
+    <label>rugged leather outfit</label>
+    <description>Shirt, leather pants and a leather jacket for colonists who plan to get dirty; the jacket is a rite of passage.</description>
+    <tab>Apparel</tab>
+    <group>Everyday</group>
+    <order>20</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_CollarShirt</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>Leather_Plain</stuff></li>
+      <li><thing>Apparel_Jacket</thing><stuff>Leather_Plain</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_CheapStarter</defName>
+    <label>cheap starter clothes</label>
+    <description>T-shirt, pants and jacket: the start of every colony, minus the crying.</description>
+    <tab>Apparel</tab>
+    <group>Everyday</group>
+    <order>30</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_BasicShirt</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_Jacket</thing><stuff>Cloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Cold Weather ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_ArcticDevil</defName>
+    <label>arctic devilstrand set</label>
+    <description>Parka, tuque and devilstrand underlayers for hard winters: warm, expensive, not for the faint of wallet.</description>
+    <tab>Apparel</tab>
+    <group>Cold Weather</group>
+    <order>10</order>
+    <quality>Excellent</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Parka</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_Tuque</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_CollarShirt</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>DevilstrandCloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_FrontierCold</defName>
+    <label>frontier winter set</label>
+    <description>Leather parka, cloth tuque, pants and shirt: good enough, and nobody complains until February.</description>
+    <tab>Apparel</tab>
+    <group>Cold Weather</group>
+    <order>20</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Parka</thing><stuff>Leather_Plain</stuff></li>
+      <li><thing>Apparel_Tuque</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_CollarShirt</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>Cloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_HeavyFurCold</defName>
+    <label>heavy fur winter set</label>
+    <description>Heavy fur parka and pants, synthread shirt and tuque: smells like a bear, keeps you warm like a bear.</description>
+    <tab>Apparel</tab>
+    <group>Cold Weather</group>
+    <order>30</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Parka</thing><stuff>Leather_Heavy</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>Leather_Heavy</stuff></li>
+      <li><thing>Apparel_CollarShirt</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_Tuque</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Hot Weather ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_DesertCloth</defName>
+    <label>desert cloth set</label>
+    <description>Basic shirt, pants and a cowboy hat: light, cheap, sunburn optional.</description>
+    <tab>Apparel</tab>
+    <group>Hot Weather</group>
+    <order>10</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_BasicShirt</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_CowboyHat</thing><stuff>Leather_Plain</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_HeatWaveTribal</defName>
+    <label>heatwave tribalwear</label>
+    <description>Cloth tribalwear and a cowboy hat for the heatwave: exposed skin is the point.</description>
+    <tab>Apparel</tab>
+    <group>Hot Weather</group>
+    <order>20</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_TribalA</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_CowboyHat</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_ShadeHats</defName>
+    <label>shade hats</label>
+    <description>Shadecone, flophat and cowboy hat: three ways to hide from the sun, and you can only wear one.</description>
+    <tab>Apparel</tab>
+    <group>Hot Weather</group>
+    <order>30</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Shadecone</thing><stuff>Hyperweave</stuff></li>
+      <li><thing>Apparel_Flophat</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_CowboyHat</thing><stuff>Leather_Plain</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Tribal ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_TribalWarband</defName>
+    <label>warband</label>
+    <description>Thrumbo-leather tribalwear and a wooden war mask: intimidation, hand-carved.</description>
+    <tab>Apparel</tab>
+    <group>Tribal</group>
+    <order>10</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_TribalA</thing><stuff>Leather_Thrumbo</stuff></li>
+      <li><thing>Apparel_WarMask</thing><stuff>WoodLog</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_VeiledTribe</defName>
+    <label>veiled tribe</label>
+    <description>Tribalwear, tribal headdress and a heavy bandolier: dressed for a feast or a raid, whichever comes first.</description>
+    <tab>Apparel</tab>
+    <group>Tribal</group>
+    <order>20</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_TribalA</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_TribalHeaddress</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_Bandolier</thing><stuff>Leather_Plain</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_NeolithicParka</defName>
+    <label>neolithic parka</label>
+    <description>Leather-patch parka with matching pants and a sash: Stone Age, but insulated.</description>
+    <tab>Apparel</tab>
+    <group>Tribal</group>
+    <order>30</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Parka</thing><stuff>Leather_Patch</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>Leather_Patch</stuff></li>
+      <li><thing>Apparel_Sash</thing><stuff>Leather_Plain</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Royal Court ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_RoyalTierTwo</defName>
+    <label>tier two court</label>
+    <description>Beret, cape, formal shirt and formal vest: the first title that makes people bow a little.</description>
+    <tab>Apparel</tab>
+    <group>Royal Court</group>
+    <order>10</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Beret</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_Cape</thing><stuff>Hyperweave</stuff></li>
+      <li><thing>Apparel_ShirtRuffle</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_VestRoyal</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_RoyalTierFive</defName>
+    <label>tier five court</label>
+    <description>Gold coronet, cape, corset and formal shirt; posture not included.</description>
+    <tab>Apparel</tab>
+    <group>Royal Court</group>
+    <order>20</order>
+    <quality>Excellent</quality>
+    <items>
+      <li><thing>Apparel_Coronet</thing><stuff>Gold</stuff></li>
+      <li><thing>Apparel_Cape</thing><stuff>Hyperweave</stuff></li>
+      <li><thing>Apparel_Corset</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_ShirtRuffle</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_RoyalTierSix</defName>
+    <label>tier six court</label>
+    <description>Gold crown, prestige robe, formal vest and formal shirt: peak robe energy.</description>
+    <tab>Apparel</tab>
+    <group>Royal Court</group>
+    <order>30</order>
+    <quality>Legendary</quality>
+    <items>
+      <li><thing>Apparel_Crown</thing><stuff>Gold</stuff></li>
+      <li><thing>Apparel_RobeRoyal</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_VestRoyal</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_ShirtRuffle</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_RoyalTierSeven</defName>
+    <label>stellic court</label>
+    <description>Stellic crown and prestige robe: ruling is optional, dressing up is not.</description>
+    <tab>Apparel</tab>
+    <group>Royal Court</group>
+    <order>40</order>
+    <quality>Legendary</quality>
+    <items>
+      <li><thing>Apparel_CrownStellic</thing><stuff>Silver</stuff></li>
+      <li><thing>Apparel_RobeRoyal</thing><stuff>Hyperweave</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_CourtGentlemen</defName>
+    <label>court gentlemen</label>
+    <description>Top hat, formal vest, formal shirt and pants: looks like a bank manager, behaves like a king.</description>
+    <tab>Apparel</tab>
+    <group>Royal Court</group>
+    <order>60</order>
+    <quality>Good</quality>
+    <items>
+      <li><thing>Apparel_HatTop</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_VestRoyal</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_ShirtRuffle</thing><stuff>Hyperweave</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>DevilstrandCloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Psychic Gear ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_EltexPsyfocusSet</defName>
+    <label>eltex psyfocus set</label>
+    <description>Eltex shirt, vest, robe and skullcap for psycasters: ultra-tech, ultra-expensive, ultra-smug.</description>
+    <tab>Apparel</tab>
+    <group>Psychic Gear</group>
+    <order>10</order>
+    <quality>Excellent</quality>
+    <items>
+      <li><thing>Apparel_PsyfocusShirt</thing></li>
+      <li><thing>Apparel_PsyfocusVest</thing></li>
+      <li><thing>Apparel_PsyfocusRobe</thing></li>
+      <li><thing>Apparel_EltexSkullcap</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_PsychicHelmets</defName>
+    <label>psychic helmets</label>
+    <description>Anti-psychic foil helmet and eltex helmet: one for the psycaster, one for the guy who hears voices.</description>
+    <tab>Apparel</tab>
+    <group>Psychic Gear</group>
+    <order>20</order>
+    <quality>Good</quality>
+    <items>
+      <li><thing>Apparel_PsychicFoilHelmet</thing></li>
+      <li><thing>Apparel_PsyfocusHelmet</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Headgear ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_CasualHats</defName>
+    <label>casual hats</label>
+    <description>Cowboy hat, bowler hat and hood: the hat rack, in one click.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>10</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_CowboyHat</thing><stuff>Leather_Plain</stuff></li>
+      <li><thing>Apparel_BowlerHat</thing><stuff>Leather_Plain</stuff></li>
+      <li><thing>Apparel_HatHood</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_CommHeadsets</defName>
+    <label>comm headsets</label>
+    <description>Airwire, array and integrator headsets for colonists who must answer the radio at 3 a.m.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>20</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_AirwireHeadset</thing></li>
+      <li><thing>Apparel_ArrayHeadset</thing></li>
+      <li><thing>Apparel_IntegratorHeadset</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_HazardMasks</defName>
+    <label>hazard masks</label>
+    <description>Gas mask and cloth face mask for smoky days and grim ones.</description>
+    <tab>Apparel</tab>
+    <group>Headgear</group>
+    <order>30</order>
+    <quality>Normal</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_GasMask</thing></li>
+      <li><thing>Apparel_ClothMask</thing><stuff>DevilstrandCloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Ideology ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_IdeoHeadwear</defName>
+    <label>ideology headwear</label>
+    <description>Headwrap, broadwrap, shadecone, flophat, authority cap and tailcap: ideology in a box, one hat at a time.</description>
+    <tab>Apparel</tab>
+    <group>Ideology</group>
+    <order>10</order>
+    <quality>Normal</quality>
+    <items>
+      <li><thing>Apparel_Headwrap</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_Broadwrap</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_Shadecone</thing><stuff>Hyperweave</stuff></li>
+      <li><thing>Apparel_Flophat</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_AuthorityCap</thing><stuff>Leather_Plain</stuff></li>
+      <li><thing>Apparel_Tailcap</thing><stuff>Leather_Plain</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_IdeoBurkaSet</defName>
+    <label>burka set</label>
+    <description>Burka, synthread shirt and synthread pants: modest, rules-compliant, very Ideology.</description>
+    <tab>Apparel</tab>
+    <group>Ideology</group>
+    <order>20</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_Burka</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_CollarShirt</thing><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Anomaly ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_CultistHoraxSet</defName>
+    <label>horax cultist</label>
+    <description>Horax ritual mask and cultist robe: bioferrite included, questions not.</description>
+    <tab>Apparel</tab>
+    <group>Anomaly</group>
+    <order>10</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_CultistMask</thing><stuff>Bioferrite</stuff></li>
+      <li><thing>Apparel_Robe</thing><stuff>DevilstrandCloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_LabResearcher</defName>
+    <label>lab researcher</label>
+    <description>Lab coat, pants and button-down shirt: the researcher's uniform, for the one who owns no second outfit.</description>
+    <tab>Apparel</tab>
+    <group>Anomaly</group>
+    <order>30</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_LabCoat</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_Pants</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_CollarShirt</thing><stuff>Synthread</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Children's Wear (Biotech) ===================== -->
+  <!-- Kid apparel fits children only, so these are not per colonist. Two of each for growth spurts. -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_KidStarter</defName>
+    <label>kid starter</label>
+    <description>Kid shirt, kid pants and kid parka, two of each: children grow fast, clothes cannot keep up.</description>
+    <tab>Apparel</tab>
+    <group>Children's Wear</group>
+    <order>10</order>
+    <quality>Normal</quality>
+    <count>2</count>
+    <items>
+      <li><thing>Apparel_KidShirt</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_KidPants</thing><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_KidParka</thing><stuff>Cloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_KidWinter</defName>
+    <label>kid winter set</label>
+    <description>Kid parka, kid shirt and kid pants in devilstrand, two of each: warm kids, quiet parents.</description>
+    <tab>Apparel</tab>
+    <group>Children's Wear</group>
+    <order>20</order>
+    <quality>Good</quality>
+    <count>2</count>
+    <items>
+      <li><thing>Apparel_KidParka</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_KidShirt</thing><stuff>DevilstrandCloth</stuff></li>
+      <li><thing>Apparel_KidPants</thing><stuff>DevilstrandCloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== No group ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_AllNobleWear</defName>
+    <label>all noble apparel</label>
+    <description>Every noble item the game can make, up to a sane limit: royal shopping spree, no receipts.</description>
+    <tab>Apparel</tab>
+    <order>100</order>
+    <categories>
+      <li>ApparelNoble</li>
+      <li>HeadgearNoble</li>
+    </categories>
+    <maxItems>40</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_AppA_AllHeadgear</defName>
+    <label>all headgear</label>
+    <description>Every plain headgear the game can make, minus the prison ones: hats for every occasion.</description>
+    <tab>Apparel</tab>
+    <order>110</order>
+    <categories>
+      <li>Headgear</li>
+    </categories>
+    <excludeThings>
+      <li>Apparel_Collar</li>
+      <li>Apparel_TortureCrown</li>
+      <li>Apparel_Blindfold</li>
+    </excludeThings>
+    <maxItems>40</maxItems>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

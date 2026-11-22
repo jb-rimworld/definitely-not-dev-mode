@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Ohne Gruppe ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_LootPile</defName>
+    <label>loot pile</label>
+    <description>Skulls, barrels, horns, tusks, two textbooks, a map and a golden cube, the spoils of a raid that went very well.</description>
+    <tab>Items</tab>
+    <order>10</order>
+    <items>
+      <li><thing>ReinforcedBarrel</thing><stacks>1</stacks></li>
+      <li><thing>Skull</thing><stacks>1</stacks></li>
+      <li><thing>ThrumboHorn</thing><stacks>1</stacks></li>
+      <li><thing>ElephantTusk</thing><stacks>1</stacks></li>
+      <li><thing>TextBook</thing><count>2</count></li>
+      <li><thing>GoldenCube</thing><count>1</count></li>
+      <li><thing>Map</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_SeedBank</defName>
+    <label>seed bank</label>
+    <description>Gauranlen, polux, archean and harbinger seeds, one stack each, to plant or hoard, nobody will judge.</description>
+    <tab>Items</tab>
+    <order>20</order>
+    <items>
+      <li><thing>GauranlenSeed</thing><stacks>1</stacks></li>
+      <li><thing>PoluxSeed</thing><stacks>1</stacks></li>
+      <li><thing>ArcheanSeed</thing><stacks>1</stacks></li>
+      <li><thing>HarbingerSeed</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_CoresAndGadgets</defName>
+    <label>cores and gadgets</label>
+    <description>Persona core, techprof subpersona core and broadshield core, brains in a box, sold separately.</description>
+    <tab>Items</tab>
+    <order>30</order>
+    <items>
+      <li><thing>AIPersonaCore</thing><count>1</count></li>
+      <li><thing>TechprofSubpersonaCore</thing><count>1</count></li>
+      <li><thing>BroadshieldCore</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_AllItems</defName>
+    <label>all items</label>
+    <description>Everything on this tab except body parts, which belong to the Implants tab, one click and one enormous backlog.</description>
+    <tab>Items</tab>
+    <order>50</order>
+    <categories>
+      <li>Items</li>
+    </categories>
+    <excludeCategories>
+      <li>BodyParts</li>
+    </excludeCategories>
+    <maxItems>60</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_AnimalTrophies</defName>
+    <label>animal trophies</label>
+    <description>Thrumbo horns, alpha thrumbo horn and two kinds of tusk, one stack each, to decorate the walls with the biggest animals in the zone.</description>
+    <tab>Items</tab>
+    <order>60</order>
+    <items>
+      <li><thing>ThrumboHorn</thing><stacks>1</stacks></li>
+      <li><thing>ElephantTusk</thing><stacks>1</stacks></li>
+      <li><thing>MastodonTusk</thing><stacks>1</stacks></li>
+      <li><thing>AlphaThrumboHorn</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_SkullsAndBarrels</defName>
+    <label>skulls and barrels</label>
+    <description>A stack of skulls and a stack of reinforced barrels, rustic, grim and very on-brand.</description>
+    <tab>Items</tab>
+    <order>70</order>
+    <items>
+      <li><thing>Skull</thing><stacks>1</stacks></li>
+      <li><thing>ReinforcedBarrel</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Psychic Artifacts ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_PsychicPulsers</defName>
+    <label>psychic pulsers</label>
+    <description>Animal pulser and soothe pulser, psychic leashes for the animal-inclined.</description>
+    <tab>Items</tab>
+    <group>Psychic Artifacts</group>
+    <order>10</order>
+    <items>
+      <li><thing>PsychicAnimalPulser</thing><count>1</count></li>
+      <li><thing>PsychicSoothePulser</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_AllArtifacts</defName>
+    <label>all artifacts</label>
+    <description>Every artifact the game has, which is four pulsers, since the lances live on the Apparel tab.</description>
+    <tab>Items</tab>
+    <group>Psychic Artifacts</group>
+    <order>30</order>
+    <categories>
+      <li>Artifacts</li>
+    </categories>
+    <maxItems>10</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Anomaly ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_ShardKit</defName>
+    <label>shard kit</label>
+    <description>Two stacks of shards with the shard animal and biomutation pulsers, half of it glows and the other half is ominous.</description>
+    <tab>Items</tab>
+    <group>Anomaly</group>
+    <order>10</order>
+    <items>
+      <li><thing>Shard</thing><stacks>2</stacks></li>
+      <li><thing>ShardAnimalPulser</thing><count>1</count></li>
+      <li><thing>BiomutationPulser</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_StudySamples</defName>
+    <label>anomaly study samples</label>
+    <description>Gray flesh, fleshmass lumps, revenant flesh and spine, and monolith fragments, everything your researchers ask for.</description>
+    <tab>Items</tab>
+    <group>Anomaly</group>
+    <order>20</order>
+    <items>
+      <li><thing>GrayFleshSample</thing><count>3</count></li>
+      <li><thing>FleshmassNeuralLump</thing><count>3</count></li>
+      <li><thing>RevenantFleshChunk</thing><count>3</count></li>
+      <li><thing>RevenantSpine</thing><count>2</count></li>
+      <li><thing>MonolithFragment</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_HarbingerKit</defName>
+    <label>harbinger kit</label>
+    <description>Harbinger seeds, a revenant spine and monolith fragments, the seeds are sleeping, mostly.</description>
+    <tab>Items</tab>
+    <group>Anomaly</group>
+    <order>30</order>
+    <items>
+      <li><thing>HarbingerSeed</thing><stacks>2</stacks></li>
+      <li><thing>RevenantSpine</thing><count>1</count></li>
+      <li><thing>MonolithFragment</thing><count>3</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Books ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_AllBooks</defName>
+    <label>all books</label>
+    <description>Textbooks, schematics, novels, tomes and maps, knowledge by the box.</description>
+    <tab>Items</tab>
+    <group>Books</group>
+    <order>10</order>
+    <categories>
+      <li>Books</li>
+    </categories>
+    <maxItems>15</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_StudyStock</defName>
+    <label>study stock</label>
+    <description>Five textbooks, three schematics and two novels, enough reading for the whole colony if they read.</description>
+    <tab>Items</tab>
+    <group>Books</group>
+    <order>20</order>
+    <items>
+      <li><thing>TextBook</thing><count>5</count></li>
+      <li><thing>Schematic</thing><count>3</count></li>
+      <li><thing>Novel</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_ResearchTomes</defName>
+    <label>tomes and maps</label>
+    <description>Two tomes and two maps for the ambitious, the maps probably lead somewhere.</description>
+    <tab>Items</tab>
+    <group>Books</group>
+    <order>30</order>
+    <items>
+      <li><thing>Tome</thing><count>2</count></li>
+      <li><thing>Map</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Relics ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_AllInertRelics</defName>
+    <label>all inert relics</label>
+    <description>All eight inert relics, which do nothing but look great in a room.</description>
+    <tab>Items</tab>
+    <group>Relics</group>
+    <order>10</order>
+    <categories>
+      <li>InertRelics</li>
+    </categories>
+    <maxItems>12</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_MetalRelics</defName>
+    <label>metal relics</label>
+    <description>Five inert relics cast in steel, heavy on the value and heavier on the shelf.</description>
+    <tab>Items</tab>
+    <group>Relics</group>
+    <order>20</order>
+    <items>
+      <li><thing>RelicInertArk</thing><stuff>Steel</stuff><count>1</count></li>
+      <li><thing>RelicInertPendant</thing><stuff>Steel</stuff><count>1</count></li>
+      <li><thing>RelicInertFragment</thing><stuff>Steel</stuff><count>1</count></li>
+      <li><thing>RelicInertCup</thing><stuff>Steel</stuff><count>1</count></li>
+      <li><thing>RelicInertSwordHandle</thing><stuff>Steel</stuff><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_StoneRelics</defName>
+    <label>stone relics</label>
+    <description>Four inert relics carved from marble, ancient, cold and suspiciously heavy.</description>
+    <tab>Items</tab>
+    <group>Relics</group>
+    <order>30</order>
+    <items>
+      <li><thing>RelicInertTablet</thing><stuff>BlocksMarble</stuff><count>1</count></li>
+      <li><thing>RelicInertBox</thing><stuff>BlocksMarble</stuff><count>1</count></li>
+      <li><thing>RelicInertCube</thing><stuff>BlocksMarble</stuff><count>1</count></li>
+      <li><thing>RelicInertCup</thing><stuff>BlocksMarble</stuff><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Biotech ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_GeneStarter</defName>
+    <label>gene starter kit</label>
+    <description>Three genepacks and a xenogerm to start your genetic empire, one inherited disaster at a time.</description>
+    <tab>Items</tab>
+    <group>Biotech</group>
+    <order>10</order>
+    <items>
+      <li><thing>Genepack</thing><count>3</count></li>
+      <li><thing>Xenogerm</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Item_BiotechOddments</defName>
+    <label>biotech oddments</label>
+    <description>Archite capsules, toxic wastepacks and mechanoid transponders, one stack each, useful for trades and questionable hobbies.</description>
+    <tab>Items</tab>
+    <group>Biotech</group>
+    <order>30</order>
+    <items>
+      <li><thing>ArchiteCapsule</thing><stacks>1</stacks></li>
+      <li><thing>Wastepack</thing><stacks>1</stacks></li>
+      <li><thing>MechanoidTransponder</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Mood Aura Mk. I / II / III =====
+       Emanator look. No power, no cost, no building tick except the harmless vanilla mote emitter. The mood memory is handed out by
+       DNDM.DNDMExtrasMapComponent every 250 ticks: ONE memory (this thought) per pawn, stage = strongest aura in range, so auras never stack. -->
+  <ThoughtDef>
+    <defName>DNDM_Extras_MoodAuraThought</defName>
+    <durationDays>0.05</durationDays>
+    <stackLimit>1</stackLimit>
+    <showBubble>false</showBubble>
+    <stages>
+      <li>
+        <label>devil's glow</label>
+        <description>Something nearby is making everything feel a little more okay. I have decided not to ask.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>devil's bliss</label>
+        <description>I feel remarkably fine about everything. Suspiciously fine. Still fine.</description>
+        <baseMoodEffect>15</baseMoodEffect>
+      </li>
+      <li>
+        <label>devil's nirvana</label>
+        <description>Nothing matters and it is wonderful. The raid can wait.</description>
+        <baseMoodEffect>40</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThingDef Name="DNDM_ExtrasAuraBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Normal</tickerType>
+    <uiIconScale>0.85</uiIconScale>
+    <specialDisplayRadius>6</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>10</Mass>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Building/Special/PsychicEmanator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 2)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0.0, 0.0, -0.1)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0,0.75,1.0,0.5)</rect>
+      </damageData>
+    </graphicData>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_MoteEmitter">
+        <mote>Mote_PsychicEmanatorEffect</mote>
+        <emissionInterval>350</emissionInterval>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasAuraBase">
+    <defName>DNDM_Extras_MoodAura_MkI</defName>
+    <label>Devil's Mood Aura Mk. I</label>
+    <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
+    <graphicData>
+      <color>(0.6,0.9,1)</color>
+    </graphicData>
+    <uiOrder>3131</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasAuraBase">
+    <defName>DNDM_Extras_MoodAura_MkII</defName>
+    <label>Devil's Mood Aura Mk. II</label>
+    <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
+    <graphicData>
+      <color>(0.6,1,0.7)</color>
+    </graphicData>
+    <uiOrder>3132</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasAuraBase">
+    <defName>DNDM_Extras_MoodAura_MkIII</defName>
+    <label>Devil's Mood Aura Mk. III</label>
+    <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
+    <graphicData>
+      <color>(1,0.85,0.4)</color>
+    </graphicData>
+    <uiOrder>3133</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

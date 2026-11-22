@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Floor_MudI.label>Teufels-Schlammboden Mk. I</DNDM_Floor_MudI.label>
+  <DNDM_Floor_MudII.label>Teufels-Schlammboden Mk. II</DNDM_Floor_MudII.label>
+  <DNDM_Floor_MudIII.label>Teufels-Schlammboden Mk. III</DNDM_Floor_MudIII.label>
+  <DNDM_Floor_PlasteelI.label>Teufels-Plasteel-Fliese Mk. I</DNDM_Floor_PlasteelI.label>
+  <DNDM_Floor_PlasteelII.label>Teufels-Plasteel-Fliese Mk. II</DNDM_Floor_PlasteelII.label>
+  <DNDM_Floor_PlasteelIII.label>Teufels-Plasteel-Fliese Mk. III</DNDM_Floor_PlasteelIII.label>
+  <DNDM_Floor_Reality.label>Teufels-Realitätsbruch-Boden</DNDM_Floor_Reality.label>
+  <DNDM_Floor_HealI.label>Teufels-Heilboden Mk. I</DNDM_Floor_HealI.label>
+  <DNDM_Floor_HealII.label>Teufels-Heilboden Mk. II</DNDM_Floor_HealII.label>
+  <DNDM_Floor_HealIII.label>Teufels-Heilboden Mk. III</DNDM_Floor_HealIII.label>
+  <DNDM_Floor_LightI.label>Teufels-Lichtboden Mk. I</DNDM_Floor_LightI.label>
+  <DNDM_Floor_LightII.label>Teufels-Lichtboden Mk. II</DNDM_Floor_LightII.label>
+  <DNDM_Floor_LightIII.label>Teufels-Lichtboden Mk. III</DNDM_Floor_LightIII.label>
+  <DNDM_Floor_FertileI.label>Teufels-Fruchtbarkeitsboden Mk. I</DNDM_Floor_FertileI.label>
+  <DNDM_Floor_FertileII.label>Teufels-Fruchtbarkeitsboden Mk. II</DNDM_Floor_FertileII.label>
+  <DNDM_Floor_FertileIII.label>Teufels-Fruchtbarkeitsboden Mk. III</DNDM_Floor_FertileIII.label>
+  <DNDM_Floor_PrisonI.label>Teufels-Gefängnisboden Mk. I</DNDM_Floor_PrisonI.label>
+  <DNDM_Floor_PrisonII.label>Teufels-Gefängnisboden Mk. II</DNDM_Floor_PrisonII.label>
+  <DNDM_Floor_PrisonIII.label>Teufels-Gefängnisboden Mk. III</DNDM_Floor_PrisonIII.label>
+</LanguageData>

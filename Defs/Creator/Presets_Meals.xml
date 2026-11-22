@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Group: Cooked Meals -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_BudgetKitchen</defName>
+    <label>budget kitchen</label>
+    <description>Simple meals and nutrient paste for the whole colony, fast and cheap, right after the raid.</description>
+    <tab>Meals</tab>
+    <group>Cooked Meals</group>
+    <order>10</order>
+    <items>
+      <li><thing>MealSimple</thing><stacks>4</stacks></li>
+      <li><thing>MealNutrientPaste</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_CarnivoreKitchen</defName>
+    <label>carnivore kitchen</label>
+    <description>Fine and lavish meat meals for colonists who consider salad a personal insult.</description>
+    <tab>Meals</tab>
+    <group>Cooked Meals</group>
+    <order>20</order>
+    <items>
+      <li><thing>MealFine_Meat</thing><stacks>2</stacks></li>
+      <li><thing>MealLavish_Meat</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_VegetarianKitchen</defName>
+    <label>vegetarian kitchen</label>
+    <description>Fine and lavish meatless meals for colonists who consider salad a personality.</description>
+    <tab>Meals</tab>
+    <group>Cooked Meals</group>
+    <order>30</order>
+    <items>
+      <li><thing>MealFine_Veg</thing><stacks>2</stacks></li>
+      <li><thing>MealLavish_Veg</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Feasts -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_FeastForEveryone</defName>
+    <label>feast for everyone</label>
+    <description>A fine and a lavish dish from each kitchen for every colonist. Table manners not included.</description>
+    <tab>Meals</tab>
+    <group>Feasts</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>MealLavish_Meat</thing><count>1</count></li>
+      <li><thing>MealLavish_Veg</thing><count>1</count></li>
+      <li><thing>MealFine_Meat</thing><count>1</count></li>
+      <li><thing>MealFine_Veg</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_CarnivoreFeast</defName>
+    <label>carnivore feast</label>
+    <description>A lavish and a fine meat dish for every colonist, gravy on the house.</description>
+    <tab>Meals</tab>
+    <group>Feasts</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>MealLavish_Meat</thing><count>1</count></li>
+      <li><thing>MealFine_Meat</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_VegetarianFeast</defName>
+    <label>vegetarian feast</label>
+    <description>A lavish and a fine meatless dish for every colonist, still a feast somehow.</description>
+    <tab>Meals</tab>
+    <group>Feasts</group>
+    <order>30</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>MealLavish_Veg</thing><count>1</count></li>
+      <li><thing>MealFine_Veg</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_DinnerParty</defName>
+    <label>dinner party</label>
+    <description>Lavish and fine meals plus a simple one for the guest who pretends to like everything.</description>
+    <tab>Meals</tab>
+    <group>Feasts</group>
+    <order>40</order>
+    <items>
+      <li><thing>MealLavish</thing><stacks>2</stacks></li>
+      <li><thing>MealFine</thing><stacks>2</stacks></li>
+      <li><thing>MealSimple</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Survival and Caravans -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_CaravanRations</defName>
+    <label>caravan rations</label>
+    <description>Survival packs and pemmican for the road, tasting like a warning label and keeping like a fossil.</description>
+    <tab>Meals</tab>
+    <group>Survival and Caravans</group>
+    <order>10</order>
+    <items>
+      <li><thing>MealSurvivalPack</thing><stacks>3</stacks></li>
+      <li><thing>Pemmican</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_SurvivalPackStock</defName>
+    <label>survival pack stock</label>
+    <description>Survival packs with a nutrient paste backup, keeping longer than your plans.</description>
+    <tab>Meals</tab>
+    <group>Survival and Caravans</group>
+    <order>20</order>
+    <items>
+      <li><thing>MealSurvivalPack</thing><stacks>5</stacks></li>
+      <li><thing>MealNutrientPaste</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_PemmicanBundles</defName>
+    <label>pemmican bundles</label>
+    <description>Pemmican with a little chocolate for morale, hard tack with a reward.</description>
+    <tab>Meals</tab>
+    <group>Survival and Caravans</group>
+    <order>30</order>
+    <items>
+      <li><thing>Pemmican</thing><stacks>2</stacks></li>
+      <li><thing>Chocolate</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_SiegeLarder</defName>
+    <label>siege larder</label>
+    <description>Paste, survival packs, pemmican and chocolate for when the walls are the only thing still standing.</description>
+    <tab>Meals</tab>
+    <group>Survival and Caravans</group>
+    <order>50</order>
+    <items>
+      <li><thing>MealNutrientPaste</thing><stacks>3</stacks></li>
+      <li><thing>MealSurvivalPack</thing><stacks>3</stacks></li>
+      <li><thing>Pemmican</thing><stacks>2</stacks></li>
+      <li><thing>Chocolate</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Sweets and Snacks -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_SweetTooth</defName>
+    <label>sweet tooth</label>
+    <description>Chocolate and insect jelly, desserts for people who make questionable decisions.</description>
+    <tab>Meals</tab>
+    <group>Sweets and Snacks</group>
+    <order>10</order>
+    <items>
+      <li><thing>Chocolate</thing><stacks>1</stacks></li>
+      <li><thing>InsectJelly</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_InsectPantry</defName>
+    <label>insect pantry</label>
+    <description>Insect jelly and a simple meal on the side, surprisingly fine considering what it is made of.</description>
+    <tab>Meals</tab>
+    <group>Sweets and Snacks</group>
+    <order>20</order>
+    <items>
+      <li><thing>InsectJelly</thing><stacks>1</stacks></li>
+      <li><thing>MealSimple</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Biotech and Baby -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_NurseryPantry</defName>
+    <label>nursery pantry</label>
+    <description>Baby food for the little ones and a simple meal for whoever is changing the diapers.</description>
+    <tab>Meals</tab>
+    <group>Biotech and Baby</group>
+    <order>10</order>
+    <items>
+      <li><thing>BabyFood</thing><stacks>1</stacks></li>
+      <li><thing>MealSimple</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_HemogenSupply</defName>
+    <label>hemogen supply</label>
+    <description>Hemogen packs and nutrient paste for the pawns who need their gene-fuel on schedule.</description>
+    <tab>Meals</tab>
+    <group>Biotech and Baby</group>
+    <order>20</order>
+    <items>
+      <li><thing>HemogenPack</thing><stacks>3</stacks></li>
+      <li><thing>MealNutrientPaste</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- No group: direct presets on level 2 -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_AllMeals</defName>
+    <label>all meals</label>
+    <description>Every cooked meal the game knows about, mods included, and your stomach has no say in it.</description>
+    <tab>Meals</tab>
+    <order>20</order>
+    <categories>
+      <li>FoodMeals</li>
+    </categories>
+    <maxItems>20</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Meal_AllProcessedFood</defName>
+    <label>all other processed food</label>
+    <description>Pemmican, chocolate, baby food, hemogen and other processed non-meal food, raw ingredients not included.</description>
+    <tab>Meals</tab>
+    <order>30</order>
+    <categories>
+      <li>Foods</li>
+    </categories>
+    <excludeCategories>
+      <li>FoodRaw</li>
+      <li>FoodMeals</li>
+    </excludeCategories>
+    <excludeThings>
+      <li>Kibble</li>
+      <li>Hay</li>
+    </excludeThings>
+    <maxItems>30</maxItems>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

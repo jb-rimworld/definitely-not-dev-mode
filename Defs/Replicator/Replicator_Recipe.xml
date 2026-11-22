@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- One generic recipe for everything. What it makes lives in the bill (DNDM.Bill_DNDMReplicate). -->
+  <RecipeDef>
+    <defName>DNDM_Replicate</defName>
+    <label>create anything</label>
+    <description>Pick any thing a pawn could carry (or a whole preset), pick an amount from 1 to 10,000 (settings), receive it. Ingredients: none. Skill: none. Guilt: optional.</description>
+    <jobString>Creating things out of thin air. Allegedly.</jobString>
+    <workAmount>1</workAmount>
+    <workerCounterClass>DNDM.RecipeWorkerCounter_DNDMReplicate</workerCounterClass>
+    <targetCountAdjustment>50</targetCountAdjustment>
+    <displayPriority>0</displayPriority>
+    <recipeUsers>
+      <li>DNDM_Replicator_MkI</li>
+      <li>DNDM_Replicator_MkII</li>
+      <li>DNDM_Replicator_MkIII</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Replicator</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <WorkGiverDef>
+    <defName>DNDM_DoBillsReplicator</defName>
+    <label>create things</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>BasicWorker</workType>
+    <priorityInType>5</priorityInType>
+    <fixedBillGiverDefs>
+      <li>DNDM_Replicator_MkI</li>
+      <li>DNDM_Replicator_MkII</li>
+      <li>DNDM_Replicator_MkIII</li>
+    </fixedBillGiverDefs>
+    <verb>create things at</verb>
+    <gerund>creating things at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Replicator</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </WorkGiverDef>
+
+</Defs>

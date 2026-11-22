@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Infinite Shelf Mk. I / II / III =====
+       A real Building_Storage (via DNDM.Building_DNDMShelf, which only trims the UI for huge stacks).
+       Capacity = building.maxItemsInCell, written by the Extras settings (3 x tier factor, capped). No stuff, no cost. -->
+  <ThingDef Name="DNDM_ExtrasShelfBase" ParentName="StorageShelfBase" Abstract="True">
+    <thingClass>DNDM.Building_DNDMShelf</thingClass>
+    <researchPrerequisites Inherit="False" />
+    <stuffCategories Inherit="False" />
+    <comps Inherit="False" />
+    <size>(2,1)</size>
+    <designationHotKey IsNull="True" />
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>10</Mass>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Shelf</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <building>
+      <maxItemsInCell>9</maxItemsInCell>
+      <!-- Unlike vanilla shelves: chunks, minified buildings, plants, corpses, wastepacks - all allowed. -->
+      <fixedStorageSettings Inherit="False">
+        <filter>
+          <disallowNotEverStorable>true</disallowNotEverStorable>
+          <categories>
+            <li>Root</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <!-- vanilla shelf defaults + chunks + packed buildings -->
+      <defaultStorageSettings Inherit="False">
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>Foods</li>
+            <li>Manufactured</li>
+            <li>ResourcesRaw</li>
+            <li>Items</li>
+            <li>Weapons</li>
+            <li>Apparel</li>
+            <li>BodyParts</li>
+            <li>Chunks</li>
+            <li>Buildings</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasShelfBase">
+    <defName>DNDM_Extras_InfiniteShelf_MkI</defName>
+    <label>Devil's Infinite Shelf Mk. I</label>
+    <description>A shelf that holds far more per cell than shelves are supposed to, and physics has filed a complaint. Takes anything, chunks and boxed-up buildings included. Stored items never deteriorate.</description>
+    <graphicData>
+      <color>(0.6,0.9,1)</color>
+    </graphicData>
+    <uiOrder>3101</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasShelfBase">
+    <defName>DNDM_Extras_InfiniteShelf_MkII</defName>
+    <label>Devil's Infinite Shelf Mk. II</label>
+    <description>A shelf that holds far more per cell than shelves are supposed to, and physics has filed a complaint. Takes anything, chunks and boxed-up buildings included. Stored items never deteriorate.</description>
+    <graphicData>
+      <color>(0.6,1,0.7)</color>
+    </graphicData>
+    <uiOrder>3102</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasShelfBase">
+    <defName>DNDM_Extras_InfiniteShelf_MkIII</defName>
+    <label>Devil's Infinite Shelf Mk. III</label>
+    <description>A shelf that holds far more per cell than shelves are supposed to, and physics has filed a complaint. Takes anything, chunks and boxed-up buildings included. Stored items never deteriorate.</description>
+    <graphicData>
+      <color>(1,0.85,0.4)</color>
+    </graphicData>
+    <uiOrder>3103</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

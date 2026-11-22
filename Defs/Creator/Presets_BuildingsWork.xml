@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===================== Workshops ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Workshop_Stone</defName>
+    <label>stone age workshop</label>
+    <description>Hand tailor bench, butcher table, stonecutter and a fueled smithy. Very authentic, very smoky.</description>
+    <tab>Buildings</tab>
+    <group>Workshops</group>
+    <order>10</order>
+    <items>
+      <li><thing>HandTailoringBench</thing></li>
+      <li><thing>TableButcher</thing></li>
+      <li><thing>TableStonecutter</thing></li>
+      <li><thing>FueledSmithy</thing></li>
+      <li><thing>FueledStove</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Workshop_Electric</defName>
+    <label>electric production line</label>
+    <description>Electric smithy, electric tailor bench, smelter, machining table and butcher table. Now with more humming.</description>
+    <tab>Buildings</tab>
+    <group>Workshops</group>
+    <order>20</order>
+    <items>
+      <li><thing>ElectricSmithy</thing></li>
+      <li><thing>ElectricTailoringBench</thing></li>
+      <li><thing>ElectricSmelter</thing></li>
+      <li><thing>TableMachining</thing></li>
+      <li><thing>TableButcher</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Workshop_Kitchen</defName>
+    <label>kitchen</label>
+    <description>Two stoves, a brewery and a stack of fermenting barrels. Nobody starves on your watch.</description>
+    <tab>Buildings</tab>
+    <group>Workshops</group>
+    <order>30</order>
+    <items>
+      <li><thing>ElectricStove</thing></li>
+      <li><thing>FueledStove</thing></li>
+      <li><thing>Brewery</thing></li>
+      <li><thing>FermentingBarrel</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Workshop_Mining</defName>
+    <label>mining camp</label>
+    <description>Deep drills, a stonecutter, a smelter and a machining table. Miners sold separately.</description>
+    <tab>Buildings</tab>
+    <group>Workshops</group>
+    <order>40</order>
+    <items>
+      <li><thing>DeepDrill</thing><count>2</count></li>
+      <li><thing>TableStonecutter</thing></li>
+      <li><thing>ElectricSmelter</thing></li>
+      <li><thing>TableMachining</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Research ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Research_Starter</defName>
+    <label>research starter</label>
+    <description>Two simple research benches and two multi-analyzers. Science, but make it cheap.</description>
+    <tab>Buildings</tab>
+    <group>Research</group>
+    <order>10</order>
+    <items>
+      <li><thing>SimpleResearchBench</thing><count>2</count></li>
+      <li><thing>MultiAnalyzer</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Research_Genetics</defName>
+    <label>genetics lab</label>
+    <description>Gene bank, subcore encoder, multi-analyzer and a research bench. For the Genes you definitely need.</description>
+    <tab>Buildings</tab>
+    <group>Research</group>
+    <order>20</order>
+    <items>
+      <li><thing>GeneBank</thing></li>
+      <li><thing>SubcoreEncoder</thing></li>
+      <li><thing>MultiAnalyzer</thing></li>
+      <li><thing>SimpleResearchBench</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Research_Anomaly</defName>
+    <label>anomaly lab</label>
+    <description>Serum lab, bioferrite shaper, multi-analyzer and a research bench. Do not study the anomaly alone.</description>
+    <tab>Buildings</tab>
+    <group>Research</group>
+    <order>30</order>
+    <items>
+      <li><thing>SerumCentrifuge</thing></li>
+      <li><thing>BioferriteShaper</thing></li>
+      <li><thing>MultiAnalyzer</thing></li>
+      <li><thing>SimpleResearchBench</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Security ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Security_MiniTurrets</defName>
+    <label>mini-turret nest</label>
+    <description>Four mini-turrets and two foam turrets. Enough to make the raiders regret their life choices.</description>
+    <tab>Buildings</tab>
+    <group>Security</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Turret_MiniTurret</thing><count>4</count></li>
+      <li><thing>Turret_FoamTurret</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Security_Artillery</defName>
+    <label>mortar battery</label>
+    <description>Two mortars with high-explosive and smoke shells, two mini-turrets and two firefoam poppers. Artillery is just a polite way of saying loud.</description>
+    <tab>Buildings</tab>
+    <group>Security</group>
+    <order>20</order>
+    <items>
+      <li><thing>Turret_Mortar</thing><count>2</count></li>
+      <li><thing>Shell_HighExplosive</thing><stacks>3</stacks></li>
+      <li><thing>Shell_Smoke</thing><stacks>1</stacks></li>
+      <li><thing>Turret_MiniTurret</thing><count>2</count></li>
+      <li><thing>FirefoamPopper</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Security_SpikeField</defName>
+    <label>spike field</label>
+    <description>A dozen spike traps and two smoke IEDs. Walk carefully, or walk back to your gate.</description>
+    <tab>Buildings</tab>
+    <group>Security</group>
+    <order>30</order>
+    <items>
+      <li><thing>TrapSpike</thing><count>12</count></li>
+      <li><thing>TrapIED_Smoke</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Security_IEDKit</defName>
+    <label>IED kit</label>
+    <description>High explosive, incendiary, EMP and firefoam IEDs in bulk. Totally not a minefield, just a garden.</description>
+    <tab>Buildings</tab>
+    <group>Security</group>
+    <order>40</order>
+    <items>
+      <li><thing>TrapIED_HighExplosive</thing><count>3</count></li>
+      <li><thing>TrapIED_Incendiary</thing><count>3</count></li>
+      <li><thing>TrapIED_EMP</thing><count>2</count></li>
+      <li><thing>TrapIED_Firefoam</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Security_Containment</defName>
+    <label>containment</label>
+    <description>Two holding platforms, two inhibitors, two proximity detectors, a frenzy inducer and a sleep suppressor. Please keep the anomaly in the box.</description>
+    <tab>Buildings</tab>
+    <group>Security</group>
+    <order>50</order>
+    <items>
+      <li><thing>HoldingPlatform</thing><count>2</count></li>
+      <li><thing>ElectricInhibitor</thing></li>
+      <li><thing>ShardInhibitor</thing></li>
+      <li><thing>ProximityDetector</thing><count>2</count></li>
+      <li><thing>FrenzyInducer</thing></li>
+      <li><thing>SleepSuppressor</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Power ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Power_Batteries</defName>
+    <label>battery bank</label>
+    <description>Six batteries, a bioferrite harvester and an electroharvester. The grid will not notice, probably.</description>
+    <tab>Buildings</tab>
+    <group>Power</group>
+    <order>10</order>
+    <items>
+      <li><thing>Battery</thing><count>6</count></li>
+      <li><thing>BioferriteHarvester</thing></li>
+      <li><thing>Electroharvester</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Power_Exotic</defName>
+    <label>exotic power</label>
+    <description>Vanometric power cell, infinite chemreactor and gravcore power cell. Infinite is a strong word, but the marketing is great.</description>
+    <tab>Buildings</tab>
+    <group>Power</group>
+    <order>20</order>
+    <items>
+      <li><thing>VanometricPowerCell</thing></li>
+      <li><thing>InfiniteChemreactor</thing></li>
+      <li><thing>GravcorePowerCell</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Art ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Art_GoldSculptures</defName>
+    <label>gold sculptures</label>
+    <description>Small, large and grand sculptures in gold. Your colony now has a bank account made of statues.</description>
+    <tab>Buildings</tab>
+    <group>Art</group>
+    <order>10</order>
+    <items>
+      <li><thing>SculptureSmall</thing><stuff>Gold</stuff><quality>Masterwork</quality></li>
+      <li><thing>SculptureLarge</thing><stuff>Gold</stuff><quality>Masterwork</quality></li>
+      <li><thing>SculptureGrand</thing><stuff>Gold</stuff><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Art_JadeSculptures</defName>
+    <label>jade sculptures</label>
+    <description>Large and grand sculptures plus a statue, all in jade. Sophisticated, a little smug.</description>
+    <tab>Buildings</tab>
+    <group>Art</group>
+    <order>20</order>
+    <items>
+      <li><thing>SculptureLarge</thing><stuff>Jade</stuff><quality>Masterwork</quality></li>
+      <li><thing>SculptureGrand</thing><stuff>Jade</stuff><quality>Legendary</quality></li>
+      <li><thing>Statue</thing><stuff>Jade</stuff><quality>Legendary</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Lights ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Light_Lamps</defName>
+    <label>lamp set</label>
+    <description>Standing lamps, wall lamps, flood lights and sun lamps. Finally, you can see what you are building.</description>
+    <tab>Buildings</tab>
+    <group>Lights</group>
+    <order>10</order>
+    <items>
+      <li><thing>StandingLamp</thing><count>4</count></li>
+      <li><thing>WallLamp</thing><count>4</count></li>
+      <li><thing>FloodLight</thing><count>2</count></li>
+      <li><thing>SunLamp</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Light_Ambient</defName>
+    <label>ambient glow</label>
+    <description>Lightballs, glow pods and a darklight brazier. Mood lighting for people who like their base slightly ominous.</description>
+    <tab>Buildings</tab>
+    <group>Lights</group>
+    <order>20</order>
+    <items>
+      <li><thing>LightBall</thing><count>2</count></li>
+      <li><thing>GlowPod</thing><count>2</count></li>
+      <li><thing>DarklightBrazier</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Comfort ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Comfort_Heating</defName>
+    <label>heating</label>
+    <description>Four heaters and two braziers. Warm enough that nobody has to ask.</description>
+    <tab>Buildings</tab>
+    <group>Comfort</group>
+    <order>10</order>
+    <items>
+      <li><thing>Heater</thing><count>4</count></li>
+      <li><thing>Brazier</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Comfort_GameRoom</defName>
+    <label>game room</label>
+    <description>Chess, poker, billiards, Game of Ur, hoopstone ring and horseshoes. Peak recreation, no regrets.</description>
+    <tab>Buildings</tab>
+    <group>Comfort</group>
+    <order>20</order>
+    <items>
+      <li><thing>ChessTable</thing></li>
+      <li><thing>PokerTable</thing></li>
+      <li><thing>BilliardsTable</thing></li>
+      <li><thing>GameOfUrBoard</thing></li>
+      <li><thing>HoopstoneRing</thing></li>
+      <li><thing>HorseshoesPin</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Comfort_Media</defName>
+    <label>screens and speakers</label>
+    <description>Tube, flatscreen and megascreen televisions, loudspeakers and a telescope for the stargazers.</description>
+    <tab>Buildings</tab>
+    <group>Comfort</group>
+    <order>30</order>
+    <items>
+      <li><thing>TubeTelevision</thing><count>2</count></li>
+      <li><thing>FlatscreenTelevision</thing><count>2</count></li>
+      <li><thing>MegascreenTelevision</thing></li>
+      <li><thing>Loudspeaker</thing><count>2</count></li>
+      <li><thing>Telescope</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Furniture ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Furniture_RoyalBedroom</defName>
+    <label>royal bedroom</label>
+    <description>Gold royal bed, dresser, table, couch and two drapes. Every guest will be impressed, or at least quiet.</description>
+    <tab>Buildings</tab>
+    <group>Furniture</group>
+    <order>10</order>
+    <items>
+      <li><thing>RoyalBed</thing><stuff>Gold</stuff><quality>Legendary</quality></li>
+      <li><thing>Dresser</thing><quality>Masterwork</quality></li>
+      <li><thing>Table2x2c</thing><quality>Masterwork</quality></li>
+      <li><thing>Couch</thing><quality>Masterwork</quality></li>
+      <li><thing>Drape</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Furniture_ThroneRoom</defName>
+    <label>throne room basics</label>
+    <description>Meditation throne, grand meditation throne, two drapes and two braziers. Who needs a court when you have a throne.</description>
+    <tab>Buildings</tab>
+    <group>Furniture</group>
+    <order>20</order>
+    <items>
+      <li><thing>Throne</thing></li>
+      <li><thing>GrandThrone</thing></li>
+      <li><thing>Drape</thing><count>2</count></li>
+      <li><thing>Brazier</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Biotech ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Biotech_Deathrest</defName>
+    <label>deathrest suite</label>
+    <description>Two deathrest caskets, a deathrest accelerator, a sleep accelerator and a neural supercharger. Sleep is for the weak, but the caskets are sponsored.</description>
+    <tab>Buildings</tab>
+    <group>Biotech</group>
+    <order>10</order>
+    <items>
+      <li><thing>DeathrestCasket</thing><count>2</count></li>
+      <li><thing>DeathrestAccelerator</thing></li>
+      <li><thing>SleepAccelerator</thing></li>
+      <li><thing>NeuralSupercharger</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Biotech_MechSupport</defName>
+    <label>mech support</label>
+    <description>Two mech boosters, two pollution pumps and a biosculpter pod. The mechanoids have been informed.</description>
+    <tab>Buildings</tab>
+    <group>Biotech</group>
+    <order>20</order>
+    <items>
+      <li><thing>MechBooster</thing><count>2</count></li>
+      <li><thing>PollutionPump</thing><count>2</count></li>
+      <li><thing>BiosculpterPod</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Ritual ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Ritual_Altar</defName>
+    <label>altar</label>
+    <description>Lectern, four pews, four kneel pillows, a small nature shrine and an incense shrine. Pious, cozy, very organized.</description>
+    <tab>Buildings</tab>
+    <group>Ritual</group>
+    <order>10</order>
+    <items>
+      <li><thing>Lectern</thing></li>
+      <li><thing>Pew</thing><count>4</count></li>
+      <li><thing>KneelPillow</thing><count>4</count></li>
+      <li><thing>NatureShrine_Small</thing></li>
+      <li><thing>IncenseShrine</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Ritual_Dread</defName>
+    <label>dread altar</label>
+    <description>Four skullspikes, a gibbet cage, a pyre, two effigies, a sacrificial flag and a burnbong. Ideology at its most dramatic.</description>
+    <tab>Buildings</tab>
+    <group>Ritual</group>
+    <order>20</order>
+    <items>
+      <li><thing>Skullspike</thing><count>4</count></li>
+      <li><thing>GibbetCage</thing></li>
+      <li><thing>Pyre</thing></li>
+      <li><thing>Effigy</thing><count>2</count></li>
+      <li><thing>SacrificialFlag</thing></li>
+      <li><thing>Burnbong</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===================== Without group ===================== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_Essentials</defName>
+    <label>colony essentials</label>
+    <description>Four tool cabinets, two pen markers, two egg boxes and an orbital trade beacon. The boring stuff that makes a base work.</description>
+    <tab>Buildings</tab>
+    <order>10</order>
+    <items>
+      <li><thing>ToolCabinet</thing><count>4</count></li>
+      <li><thing>PenMarker</thing><count>2</count></li>
+      <li><thing>EggBox</thing><count>2</count></li>
+      <li><thing>OrbitalTradeBeacon</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldB_All_Production</defName>
+    <label>all production buildings</label>
+    <description>Every production building the game allows, in one go. Your bills tab will need a long weekend.</description>
+    <tab>Buildings</tab>
+    <order>20</order>
+    <categories>
+      <li>BuildingsProduction</li>
+    </categories>
+    <maxItems>40</maxItems>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

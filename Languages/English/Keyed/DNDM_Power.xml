@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Power>Power</DNDM_Tab_Power>
+
+  <DNDM_Power_Intro>Reactors (constant output), wind turbine and solar panel (vanilla mechanics, multiplied), batteries in three sizes. Everything is free to build, nobody asked where the electricity comes from. Changes apply live.</DNDM_Power_Intro>
+  <DNDM_Power_ReactorOutput>Reactor Mk. {0} output</DNDM_Power_ReactorOutput>
+  <DNDM_Power_WindFactor>Wind turbine output factor (vanilla 2,300 W)</DNDM_Power_WindFactor>
+  <DNDM_Power_SolarFactor>Solar panel output factor (vanilla 1,700 W)</DNDM_Power_SolarFactor>
+  <DNDM_Power_BatteryUseTierFactors>Battery capacity from the general tier factors</DNDM_Power_BatteryUseTierFactors>
+  <DNDM_Power_BatteryUseTierFactors_Tip>On: capacity = vanilla battery (600 Wd) x the Mk. I / II / III factor from the General tab. Off: set a capacity per tier yourself. Very large values make the game's float arithmetic round away tiny charge/discharge rates (a 60,000 Wd battery ignores trickles below roughly 100 W). Harmless, but now you know.</DNDM_Power_BatteryUseTierFactors_Tip>
+  <DNDM_Power_BatteryCapDerived>Battery Mk. {0}: {1} Wd (vanilla 600 Wd x{2})</DNDM_Power_BatteryCapDerived>
+  <DNDM_Power_BatteryCap>Battery Mk. {0} capacity</DNDM_Power_BatteryCap>
+  <DNDM_Power_BatteryEfficiency>Battery charge efficiency (vanilla 0.50)</DNDM_Power_BatteryEfficiency>
+  <DNDM_Power_BatteryEfficiency_Tip>Share of incoming energy that actually ends up stored. 1.00 = no losses, because Devil's batteries do not believe in thermodynamics.</DNDM_Power_BatteryEfficiency_Tip>
+  <DNDM_Power_NoShortCircuit>Short circuits fizzle on grids with Devil's power gear</DNDM_Power_NoShortCircuit>
+  <DNDM_Power_NoShortCircuit_Tip>The vanilla short-circuit event drains every battery of the grid and explodes (radius up to 15). With 60,000 Wd batteries that is just rude. On: the event does nothing on grids that contain at least one Devil's generator or battery.</DNDM_Power_NoShortCircuit_Tip>
+  <DNDM_Power_Reset>Reset Power settings</DNDM_Power_Reset>
+  <DNDM_Power_ShortCircuitFizzled>A short circuit tried something, then noticed the Devil's insulation and gave up.</DNDM_Power_ShortCircuitFizzled>
+  <DNDM_Power_ShortCircuitFizzled_Plain>A short circuit was absorbed because the grid contains Devil's power gear. Nothing exploded.</DNDM_Power_ShortCircuitFizzled_Plain>
+
+  <DNDM_Power_Reactor1_Desc>A small reactor that definitely runs on something. Constant {0} W, no fuel, no questions (adjustable in the mod settings).</DNDM_Power_Reactor1_Desc>
+  <DNDM_Power_Reactor2_Desc>The bigger sibling. Constant {0} W and a faint smell of console commands (adjustable in the mod settings).</DNDM_Power_Reactor2_Desc>
+  <DNDM_Power_Reactor3_Desc>Constant {0} W. Enough for a colony, a bigger colony and your conscience (adjustable in the mod settings).</DNDM_Power_Reactor3_Desc>
+  <DNDM_Power_Reactor_DescPlain>Produces a constant {0} W without fuel. Can be switched off. Output is adjustable in the mod settings.</DNDM_Power_Reactor_DescPlain>
+
+  <DNDM_Power_Wind_Desc>A wind turbine that believes in itself: vanilla wind mechanics, output multiplied by {0} (adjustable in the mod settings). Up to {2} W in a good gale. It still wants a clear path, because even Devil's air has standards.</DNDM_Power_Wind_Desc>
+  <DNDM_Power_Wind_DescPlain>Works exactly like the vanilla wind turbine, output multiplied by {0}: {1} W at 100% wind, at most {2} W. Needs the same clear air path.</DNDM_Power_Wind_DescPlain>
+  <DNDM_Power_Solar_Desc>Vanilla solar mechanics with {0}x the enthusiasm (adjustable in the mod settings): up to {1} W at full sunlight. Still does not work in the dark, because physics was not on the cheat menu.</DNDM_Power_Solar_Desc>
+  <DNDM_Power_Solar_DescPlain>Works exactly like the vanilla solar generator, output multiplied by {0}: up to {1} W at full sunlight, nothing at night or under a roof.</DNDM_Power_Solar_DescPlain>
+
+  <DNDM_Power_Battery1_Desc>A battery that never leaks, never burns and never explodes in the rain. Stores {0} Wd at {1}% efficiency (adjustable in the mod settings).</DNDM_Power_Battery1_Desc>
+  <DNDM_Power_Battery2_Desc>For when the Mk. I feels like a personal insult. Stores {0} Wd at {1}% efficiency (adjustable in the mod settings).</DNDM_Power_Battery2_Desc>
+  <DNDM_Power_Battery3_Desc>Technically a battery, practically a small argument against game balance. Stores {0} Wd at {1}% efficiency (adjustable in the mod settings).</DNDM_Power_Battery3_Desc>
+  <DNDM_Power_Battery_DescPlain>Stores {0} Wd at {1}% charge efficiency. No self-discharge, does not explode. Capacity is adjustable in the mod settings.</DNDM_Power_Battery_DescPlain>
+</LanguageData>

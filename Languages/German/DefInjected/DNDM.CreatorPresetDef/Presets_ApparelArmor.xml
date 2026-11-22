@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_CP_AppB_FlakSquad_Normal.label>Flaktrupp (normal)</DNDM_CP_AppB_FlakSquad_Normal.label>
+  <DNDM_CP_AppB_FlakSquad_Normal.description>Flakweste, Flakhose und ein einfacher Helm für jeden Kolonisten in normaler Qualität, denn mehr braucht niemand.</DNDM_CP_AppB_FlakSquad_Normal.description>
+  <DNDM_CP_AppB_FlakSquad_Normal.group>Flakrüstung</DNDM_CP_AppB_FlakSquad_Normal.group>
+
+  <DNDM_CP_AppB_FlakSquad_Masterwork.label>Flaktrupp (Meisterwerk)</DNDM_CP_AppB_FlakSquad_Masterwork.label>
+  <DNDM_CP_AppB_FlakSquad_Masterwork.description>Derselbe Trupp in Meisterwerk-Qualität, völlig ungeschummelt.</DNDM_CP_AppB_FlakSquad_Masterwork.description>
+  <DNDM_CP_AppB_FlakSquad_Masterwork.group>Flakrüstung</DNDM_CP_AppB_FlakSquad_Masterwork.group>
+
+  <DNDM_CP_AppB_FlakSquad_Legendary.label>Flaktrupp (legendär)</DNDM_CP_AppB_FlakSquad_Legendary.label>
+  <DNDM_CP_AppB_FlakSquad_Legendary.description>Derselbe Trupp in legendärer Qualität, für die Kolonisten, die unbedingt wie ein Werbeplakat aussehen wollen.</DNDM_CP_AppB_FlakSquad_Legendary.description>
+  <DNDM_CP_AppB_FlakSquad_Legendary.group>Flakrüstung</DNDM_CP_AppB_FlakSquad_Legendary.group>
+
+  <DNDM_CP_AppB_FlakJacket_Set.label>Flakjacken-Set</DNDM_CP_AppB_FlakJacket_Set.label>
+  <DNDM_CP_AppB_FlakJacket_Set.description>Flakjacke, Flakhose und Flakhelm, je eins in guter Qualität, das Upgrade, das niemand bestellt hat und alle brauchen.</DNDM_CP_AppB_FlakJacket_Set.description>
+  <DNDM_CP_AppB_FlakJacket_Set.group>Flakrüstung</DNDM_CP_AppB_FlakJacket_Set.group>
+
+  <DNDM_CP_AppB_FlakVestHelmet_Kit.label>Flakweste und Helm</DNDM_CP_AppB_FlakVestHelmet_Kit.label>
+  <DNDM_CP_AppB_FlakVestHelmet_Kit.description>Eine Flakweste und ein fortgeschrittener Helm, zwei Teile und ein schlimmer Tag abgewendet.</DNDM_CP_AppB_FlakVestHelmet_Kit.description>
+  <DNDM_CP_AppB_FlakVestHelmet_Kit.group>Flakrüstung</DNDM_CP_AppB_FlakVestHelmet_Kit.group>
+
+  <DNDM_CP_AppB_ReconSquad_Normal.label>Aufklärungstrupp (normal)</DNDM_CP_AppB_ReconSquad_Normal.label>
+  <DNDM_CP_AppB_ReconSquad_Normal.description>Aufklärungsrüstung und Aufklärungshelm für jeden Kolonisten, Raumfahrttechnik, also frag lieber nicht, woher sie kommt.</DNDM_CP_AppB_ReconSquad_Normal.description>
+  <DNDM_CP_AppB_ReconSquad_Normal.group>Aufklärungsrüstung</DNDM_CP_AppB_ReconSquad_Normal.group>
+
+  <DNDM_CP_AppB_ReconSquad_Legendary.label>Aufklärungstrupp (legendär)</DNDM_CP_AppB_ReconSquad_Legendary.label>
+  <DNDM_CP_AppB_ReconSquad_Legendary.description>Aufklärungsrüstung und Helm in legendärer Qualität für jeden Kolonisten, die Angreifer werden es sehr bereuen.</DNDM_CP_AppB_ReconSquad_Legendary.description>
+  <DNDM_CP_AppB_ReconSquad_Legendary.group>Aufklärungsrüstung</DNDM_CP_AppB_ReconSquad_Legendary.group>
+
+  <DNDM_CP_AppB_PowerArmor_Set.label>Powerrüstungs-Set</DNDM_CP_AppB_PowerArmor_Set.label>
+  <DNDM_CP_AppB_PowerArmor_Set.description>Ein Powerrüstungsanzug und sein Helm in exzellenter Qualität, läuft wie ein Panzer, sieht aus wie ein Panzer, ist aber kein Panzer.</DNDM_CP_AppB_PowerArmor_Set.description>
+  <DNDM_CP_AppB_PowerArmor_Set.group>Powerrüstung</DNDM_CP_AppB_PowerArmor_Set.group>
+
+  <DNDM_CP_AppB_PowerArmorSquad.label>Powerrüstungstrupp</DNDM_CP_AppB_PowerArmorSquad.label>
+  <DNDM_CP_AppB_PowerArmorSquad.description>Powerrüstung und Helm pro Kolonist in Meisterwerk-Qualität, deine Basis hat jetzt eine Kavallerie, die keine Pferde braucht.</DNDM_CP_AppB_PowerArmorSquad.description>
+  <DNDM_CP_AppB_PowerArmorSquad.group>Powerrüstung</DNDM_CP_AppB_PowerArmorSquad.group>
+
+  <DNDM_CP_AppB_ReconPrestige_Set.label>Prestige-Aufklärungsset</DNDM_CP_AppB_ReconPrestige_Set.label>
+  <DNDM_CP_AppB_ReconPrestige_Set.description>Prestige-Aufklärungsrüstung und Helm in legendärer Qualität, vom Königshaus abgesegnet, und man sieht es.</DNDM_CP_AppB_ReconPrestige_Set.description>
+  <DNDM_CP_AppB_ReconPrestige_Set.group>Prestigerüstung</DNDM_CP_AppB_ReconPrestige_Set.group>
+
+  <DNDM_CP_AppB_MarinePrestige_Set.label>Prestige-Marineset</DNDM_CP_AppB_MarinePrestige_Set.label>
+  <DNDM_CP_AppB_MarinePrestige_Set.description>Prestige-Marinerüstung und Helm in legendärer Qualität, für den Kolonisten, der aussehen will wie das Plakat und zugleich das Plakat sein will.</DNDM_CP_AppB_MarinePrestige_Set.description>
+  <DNDM_CP_AppB_MarinePrestige_Set.group>Prestigerüstung</DNDM_CP_AppB_MarinePrestige_Set.group>
+
+  <DNDM_CP_AppB_CataphractPrestige_Set.label>Prestige-Kataphraktenset</DNDM_CP_AppB_CataphractPrestige_Set.label>
+  <DNDM_CP_AppB_CataphractPrestige_Set.description>Prestige-Kataphraktenrüstung und Helm in legendärer Qualität, schwer, teuer und völlig unnötig, und genau darum geht es.</DNDM_CP_AppB_CataphractPrestige_Set.description>
+  <DNDM_CP_AppB_CataphractPrestige_Set.group>Prestigerüstung</DNDM_CP_AppB_CataphractPrestige_Set.group>
+
+  <DNDM_CP_AppB_PrestigeBundle.label>alle Prestigerüstungen</DNDM_CP_AppB_PrestigeBundle.label>
+  <DNDM_CP_AppB_PrestigeBundle.description>Jeder Prestige-Anzug und jeder Helm auf einmal, alles legendär, deine Kolonie ist jetzt ein Museum mit Schießstand.</DNDM_CP_AppB_PrestigeBundle.description>
+  <DNDM_CP_AppB_PrestigeBundle.group>Prestigerüstung</DNDM_CP_AppB_PrestigeBundle.group>
+
+  <DNDM_CP_AppB_Cataphract_Set.label>Kataphraktenset</DNDM_CP_AppB_Cataphract_Set.label>
+  <DNDM_CP_AppB_Cataphract_Set.description>Kataphraktenrüstung und Helm in exzellenter Qualität, langsam, robust und sehr schwer zu übersehen.</DNDM_CP_AppB_Cataphract_Set.description>
+  <DNDM_CP_AppB_Cataphract_Set.group>Kataphraktenrüstung</DNDM_CP_AppB_Cataphract_Set.group>
+
+  <DNDM_CP_AppB_CataphractSquad_Legendary.label>Kataphraktentrupp (legendär)</DNDM_CP_AppB_CataphractSquad_Legendary.label>
+  <DNDM_CP_AppB_CataphractSquad_Legendary.description>Kataphraktenrüstung und Helm pro Kolonist in legendärer Qualität, jetzt kommt niemand mehr an der Vordertür vorbei.</DNDM_CP_AppB_CataphractSquad_Legendary.description>
+  <DNDM_CP_AppB_CataphractSquad_Legendary.group>Kataphraktenrüstung</DNDM_CP_AppB_CataphractSquad_Legendary.group>
+
+  <DNDM_CP_AppB_PlateArmor_Plasteel.label>Plastahl-Plattenset</DNDM_CP_AppB_PlateArmor_Plasteel.label>
+  <DNDM_CP_AppB_PlateArmor_Plasteel.description>Plastahlplatte mit Hypergewebe-Hose und Hemd darunter, teurer Glanz und sehr wenig Reue.</DNDM_CP_AppB_PlateArmor_Plasteel.description>
+  <DNDM_CP_AppB_PlateArmor_Plasteel.group>Plattenrüstung</DNDM_CP_AppB_PlateArmor_Plasteel.group>
+
+  <DNDM_CP_AppB_PlateArmor_Wood.label>Holzplattenset</DNDM_CP_AppB_PlateArmor_Wood.label>
+  <DNDM_CP_AppB_PlateArmor_Wood.description>Plattenrüstung aus Holz mit Stoffhose und T-Shirt, für die Mittelalter-Darsteller, sieht historisch aus und brennt auch so.</DNDM_CP_AppB_PlateArmor_Wood.description>
+  <DNDM_CP_AppB_PlateArmor_Wood.group>Plattenrüstung</DNDM_CP_AppB_PlateArmor_Wood.group>
+
+  <DNDM_CP_AppB_PlateSquad_Steel.label>Plattentrupp (Stahl)</DNDM_CP_AppB_PlateSquad_Steel.label>
+  <DNDM_CP_AppB_PlateSquad_Steel.description>Stahlplatte mit Stoffhose und T-Shirt für jeden Kolonisten, denn in Unterwäsche herumzuklappern ist kein Look, und mittelalterliche Moral kommt mit moderner Lagerhaltung.</DNDM_CP_AppB_PlateSquad_Steel.description>
+  <DNDM_CP_AppB_PlateSquad_Steel.group>Plattenrüstung</DNDM_CP_AppB_PlateSquad_Steel.group>
+
+  <DNDM_CP_AppB_Mechlord_Set.label>Mechlord-Set</DNDM_CP_AppB_Mechlord_Set.label>
+  <DNDM_CP_AppB_Mechlord_Set.description>Mechlord-Anzug und Helm in legendärer Qualität, nur für Leute, die ganz sicher sind, dass ihre Kolonie die Hauptfigur ist.</DNDM_CP_AppB_Mechlord_Set.description>
+  <DNDM_CP_AppB_Mechlord_Set.group>Mech-Rüstung</DNDM_CP_AppB_Mechlord_Set.group>
+
+  <DNDM_CP_AppB_Mechanitor_Kit.label>Mechanitor-Kit</DNDM_CP_AppB_Mechanitor_Kit.label>
+  <DNDM_CP_AppB_Mechanitor_Kit.description>Mech-Kommandeurhelm, Integrator-Headset, Kontrollpack und Bandbreitenpack, alles, was ein Mechanitor braucht, um Roboter herumzukommandieren.</DNDM_CP_AppB_Mechanitor_Kit.description>
+  <DNDM_CP_AppB_Mechanitor_Kit.group>Mech-Rüstung</DNDM_CP_AppB_Mechanitor_Kit.group>
+
+  <DNDM_CP_AppB_DefenseBelts.label>Verteidigungsgürtel</DNDM_CP_AppB_DefenseBelts.label>
+  <DNDM_CP_AppB_DefenseBelts.description>Schildgürtel, Rauchpop-Gürtel, Feuerschaum-Pop-Pack, Niedrigschild-Pack und Toxinpack, jedes Spielzeug, das puff, bumm oder fauch macht.</DNDM_CP_AppB_DefenseBelts.description>
+  <DNDM_CP_AppB_DefenseBelts.group>Hilfs-Packs</DNDM_CP_AppB_DefenseBelts.group>
+
+  <DNDM_CP_AppB_ShieldSquad.label>Schildtrupp</DNDM_CP_AppB_ShieldSquad.label>
+  <DNDM_CP_AppB_ShieldSquad.description>Schildgürtel, Rauchpop-Gürtel und Feuerschaum-Pop-Pack für jeden Kolonisten, jeder trägt einen, die anderen beiden warten im Lager.</DNDM_CP_AppB_ShieldSquad.description>
+  <DNDM_CP_AppB_ShieldSquad.group>Hilfs-Packs</DNDM_CP_AppB_ShieldSquad.group>
+
+  <DNDM_CP_AppB_JumpKit.label>Sprungkit</DNDM_CP_AppB_JumpKit.label>
+  <DNDM_CP_AppB_JumpKit.description>Sprungpack und Niedrigschild-Pack, um schnell an Orte zu kommen und die Kugeln zurückzulassen.</DNDM_CP_AppB_JumpKit.description>
+  <DNDM_CP_AppB_JumpKit.group>Hilfs-Packs</DNDM_CP_AppB_JumpKit.group>
+
+  <DNDM_CP_AppB_AnomalyPacks.label>Anomalie-Packs</DNDM_CP_AppB_AnomalyPacks.label>
+  <DNDM_CP_AppB_AnomalyPacks.description>Störfackel-Pack, Geschütz-Pack und Totleben-Pack, Anomalie-Ausrüstung für den Kolonisten, der ständig die Dinge anstupst, die zurückstupsen.</DNDM_CP_AppB_AnomalyPacks.description>
+  <DNDM_CP_AppB_AnomalyPacks.group>Hilfs-Packs</DNDM_CP_AppB_AnomalyPacks.group>
+
+  <DNDM_CP_AppB_PsychicLances.label>psychische Lanzen</DNDM_CP_AppB_PsychicLances.label>
+  <DNDM_CP_AppB_PsychicLances.description>Psychische Schocklanze, psychische Wahnsinnslanze und Biomutationslanze, Archotech, es gibt also keine Qualität, um die man streiten müsste.</DNDM_CP_AppB_PsychicLances.description>
+  <DNDM_CP_AppB_PsychicLances.group>Psychische Lanzen</DNDM_CP_AppB_PsychicLances.group>
+
+  <DNDM_CP_AppB_ShardLances.label>Scherbenlanzen</DNDM_CP_AppB_ShardLances.label>
+  <DNDM_CP_AppB_ShardLances.description>Scherben-Schocklanze und Scherben-Wahnsinnslanze, mit Scherbenenergie betrieben, laut Lore sollte man also vorsichtig sein.</DNDM_CP_AppB_ShardLances.description>
+  <DNDM_CP_AppB_ShardLances.group>Psychische Lanzen</DNDM_CP_AppB_ShardLances.group>
+
+  <DNDM_CP_AppB_HelmetSquad.label>Helmtrupp</DNDM_CP_AppB_HelmetSquad.label>
+  <DNDM_CP_AppB_HelmetSquad.description>Einfacher Helm und Flakhelm für jeden Kolonisten in guter Qualität, zwei Köpfe sind gut, zwei Helme sind besser als zwei Köpfe.</DNDM_CP_AppB_HelmetSquad.description>
+  <DNDM_CP_AppB_HelmetSquad.group>Kopfbedeckungen</DNDM_CP_AppB_HelmetSquad.group>
+
+  <DNDM_CP_AppB_PsychicHelms.label>psychische Helme</DNDM_CP_AppB_PsychicHelms.label>
+  <DNDM_CP_AppB_PsychicHelms.description>Psychischer Folienhelm, Eltex-Helm und Eltex-Schädelkappe, für den Kopf, der sich für zu wichtig hält, um getroffen zu werden.</DNDM_CP_AppB_PsychicHelms.description>
+  <DNDM_CP_AppB_PsychicHelms.group>Kopfbedeckungen</DNDM_CP_AppB_PsychicHelms.group>
+
+  <DNDM_CP_AppB_BreathingKit.label>Atemschutz-Kit</DNDM_CP_AppB_BreathingKit.label>
+  <DNDM_CP_AppB_BreathingKit.description>Gasmaske und Gesichtsmaske, für Giftstaub, Rauch und Kolonisten, die immer wieder sagen, es sei alles in Ordnung.</DNDM_CP_AppB_BreathingKit.description>
+  <DNDM_CP_AppB_BreathingKit.group>Kopfbedeckungen</DNDM_CP_AppB_BreathingKit.group>
+
+  <DNDM_CP_AppB_HatCollection.label>Hutsammlung</DNDM_CP_AppB_HatCollection.label>
+  <DNDM_CP_AppB_HatCollection.description>Cowboyhut, Melone, Zylinder, Damenhut, Baskenmütze, Schlapphut und Schattenkegel, reine Eitelkeit mit null Rüstung und maximalem Stil.</DNDM_CP_AppB_HatCollection.description>
+  <DNDM_CP_AppB_HatCollection.group>Kopfbedeckungen</DNDM_CP_AppB_HatCollection.group>
+
+  <DNDM_CP_AppB_RoyalCrowns.label>königliche Kronen</DNDM_CP_AppB_RoyalCrowns.label>
+  <DNDM_CP_AppB_RoyalCrowns.description>Krönchen und Krone in Gold sowie die stellische Krone in Plastahl, alle in exzellenter Qualität, viel Metall und wenig echter Schutz.</DNDM_CP_AppB_RoyalCrowns.description>
+  <DNDM_CP_AppB_RoyalCrowns.group>Kopfbedeckungen</DNDM_CP_AppB_RoyalCrowns.group>
+
+  <DNDM_CP_AppB_VacsuitSet.label>Vakuumanzug-Set</DNDM_CP_AppB_VacsuitSet.label>
+  <DNDM_CP_AppB_VacsuitSet.description>Vakuumanzug und Vakuumanzughelm in guter Qualität, für den Weltraumspaziergang, zu dem niemand ohne Anzug wollte.</DNDM_CP_AppB_VacsuitSet.description>
+  <DNDM_CP_AppB_VacsuitSet.group>Odyssee und Anomalie</DNDM_CP_AppB_VacsuitSet.group>
+
+  <DNDM_CP_AppB_VacsuitSquad.label>Vakuumanzugtrupp</DNDM_CP_AppB_VacsuitSquad.label>
+  <DNDM_CP_AppB_VacsuitSquad.description>Vakuumanzug und Helm für jeden Kolonisten in normaler Qualität, Vakuum ist keine Ausrede mehr, die Arbeit zu verpassen.</DNDM_CP_AppB_VacsuitSquad.description>
+  <DNDM_CP_AppB_VacsuitSquad.group>Odyssee und Anomalie</DNDM_CP_AppB_VacsuitSquad.group>
+
+  <DNDM_CP_AppB_HoraxianMasks.label>horaxianische Masken</DNDM_CP_AppB_HoraxianMasks.label>
+  <DNDM_CP_AppB_HoraxianMasks.description>Ritualmaske und Zeremonienkapuze, für die Kolonie, die ganz sicher keinen Kult gründet.</DNDM_CP_AppB_HoraxianMasks.description>
+  <DNDM_CP_AppB_HoraxianMasks.group>Odyssee und Anomalie</DNDM_CP_AppB_HoraxianMasks.group>
+
+  <DNDM_CP_AppB_BasicWardrobe.label>Grundgarderobe</DNDM_CP_AppB_BasicWardrobe.label>
+  <DNDM_CP_AppB_BasicWardrobe.description>Basis-T-Shirt, Hose, Parka und Tuque für jeden Kolonisten, damit niemand mehr nackt herumlaufen muss.</DNDM_CP_AppB_BasicWardrobe.description>
+
+  <DNDM_CP_AppB_EmergencySquad.label>Notfalltrupp</DNDM_CP_AppB_EmergencySquad.label>
+  <DNDM_CP_AppB_EmergencySquad.description>Flakweste, einfacher Helm und Rauchpop-Gürtel für jeden Kolonisten in normaler Qualität, Angriff in zehn Minuten und keine Zeit für einen Plan.</DNDM_CP_AppB_EmergencySquad.description>
+</LanguageData>

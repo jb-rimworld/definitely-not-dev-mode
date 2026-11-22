@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Torch: vanilla TorchBase without fuel, wood cost and meditation parts ===== -->
+  <ThingDef ParentName="TorchBase">
+    <defName>DNDM_Light_Torch</defName>
+    <label>Devil's Torch</label>
+    <description>A torch that burns nothing and costs nothing. The flame is cosmetic, the light is very real.</description>
+    <graphicData>
+      <texPath>Things/Building/Misc/TorchLamp</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <color>(0.78,0.68,1)</color>
+      <damageData>
+        <rect>(0.35,0.35,0.3,0.3)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Misc/TorchLamp_MenuIcon</uiIconPath>
+    <uiIconScale>0.85</uiIconScale>
+    <tickerType>Rare</tickerType>
+    <costList Inherit="False" />
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <uiOrder>3000</uiOrder>
+    <placeWorkers Inherit="False">
+      <li>DNDM.PlaceWorker_DNDMGlowRadius</li>
+    </placeWorkers>
+    <comps Inherit="False">
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <compClass>DNDM.CompDNDMGlower</compClass>
+        <glowRadius>10</glowRadius>
+        <glowColor>(184,136,83,0)</glowColor>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <compClass>DNDM.CompDNDMFireOverlay</compClass>
+        <fireSize>0.4</fireSize>
+        <offset>(0,0,0.2)</offset>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>DNDM.CompDNDMHeatPusher</compClass>
+        <heatPerSecond>3.5</heatPerSecond>
+        <heatPushMaxTemperature>23</heatPushMaxTemperature>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Light</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Wall torch ===== -->
+  <ThingDef ParentName="TorchBase">
+    <defName>DNDM_Light_WallTorch</defName>
+    <label>Devil's Wall Torch</label>
+    <description>A torch bolted to a wall, because floors were getting crowded. Burns nothing, costs nothing.</description>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Misc/WallTorch/WallTorch</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <color>(0.78,0.68,1)</color>
+      <drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
+      <drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0.9,0,0)</drawOffsetEast>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Misc/WallTorch/WallTorch_MenuIcon</uiIconPath>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>Standable</passability>
+    <terrainAffordanceNeeded IsNull="True" />
+    <pathCost>0</pathCost>
+    <tickerType>Rare</tickerType>
+    <costList Inherit="False" />
+    <building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+    </building>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <uiOrder>3001</uiOrder>
+    <placeWorkers Inherit="False">
+      <li>Placeworker_AttachedToWall</li>
+      <li>DNDM.PlaceWorker_DNDMGlowRadius</li>
+    </placeWorkers>
+    <comps Inherit="False">
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <compClass>DNDM.CompDNDMGlower</compClass>
+        <glowRadius>9</glowRadius>
+        <glowColor>(184,136,83,0)</glowColor>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <compClass>DNDM.CompDNDMFireOverlay</compClass>
+        <fireSize>0.4</fireSize>
+        <offsetNorth>(0,0,0)</offsetNorth>
+        <offsetSouth>(0,0,0.55)</offsetSouth>
+        <offsetWest>(0.45,0,0.35)</offsetWest>
+        <offsetEast>(-0.45,0,0.35)</offsetEast>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>DNDM.CompDNDMHeatPusher</compClass>
+        <heatPerSecond>3.5</heatPerSecond>
+        <heatPushMaxTemperature>23</heatPushMaxTemperature>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Light</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- One architect button per floor family; the Mk. tiers sit in its dropdown. -->
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_FloorGroup_Mud</defName>
+    <label>Devil's Mud Floor</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_FloorGroup_Plasteel</defName>
+    <label>Devil's Plasteel Tile</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_FloorGroup_Heal</defName>
+    <label>Devil's Healing Floor</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_FloorGroup_Light</defName>
+    <label>Devil's Light Floor</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_FloorGroup_Fertile</defName>
+    <label>Devil's Fertile Floor</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_FloorGroup_Prison</defName>
+    <label>Devil's Prison Floor</label>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+</Defs>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Group: Components -->
+  <DNDM_CP_Mfg_BasicRestock.label>grundlegender Nachschub</DNDM_CP_Mfg_BasicRestock.label>
+  <DNDM_CP_Mfg_BasicRestock.description>Vier Stapel Industriekomponenten mit einem Stapel Raumfahrtkomponenten obendrauf, das tägliche Brot jeder Werkstatt.</DNDM_CP_Mfg_BasicRestock.description>
+  <DNDM_CP_Mfg_BasicRestock.group>Komponenten</DNDM_CP_Mfg_BasicRestock.group>
+
+  <DNDM_CP_Mfg_AdvancedRestock.label>fortgeschrittener Nachschub</DNDM_CP_Mfg_AdvancedRestock.label>
+  <DNDM_CP_Mfg_AdvancedRestock.description>Drei Stapel Raumfahrtkomponenten für das feine Zeug, dazu genug Industriekomponenten, damit das Licht nicht ausgeht.</DNDM_CP_Mfg_AdvancedRestock.description>
+  <DNDM_CP_Mfg_AdvancedRestock.group>Komponenten</DNDM_CP_Mfg_AdvancedRestock.group>
+
+  <!-- Group: Fuel -->
+  <DNDM_CP_Mfg_FuelDepot.label>Treibstofflager</DNDM_CP_Mfg_FuelDepot.label>
+  <DNDM_CP_Mfg_FuelDepot.description>Sechs Stapel Chemikalienkraftstoff und zwei Stapel Neutroamin, für den Fall, dass die ganze Basis nur noch mit Dämpfen läuft; völlig keine Brandgefahr.</DNDM_CP_Mfg_FuelDepot.description>
+  <DNDM_CP_Mfg_FuelDepot.group>Treibstoff</DNDM_CP_Mfg_FuelDepot.group>
+
+  <DNDM_CP_Mfg_NeutroReserve.label>Neutroamin-Reserve</DNDM_CP_Mfg_NeutroReserve.label>
+  <DNDM_CP_Mfg_NeutroReserve.description>Vier Stapel Neutroamin und ein Stapel Chemikalienkraftstoff, nur der Vollständigkeit halber.</DNDM_CP_Mfg_NeutroReserve.description>
+  <DNDM_CP_Mfg_NeutroReserve.group>Treibstoff</DNDM_CP_Mfg_NeutroReserve.group>
+
+  <!-- Group: Mechanoid -->
+  <DNDM_CP_Mfg_SubcoreBasics.label>Subkern-Grundausstattung</DNDM_CP_Mfg_SubcoreBasics.label>
+  <DNDM_CP_Mfg_SubcoreBasics.description>Zwei Stapel einfache Subkerne und einer des Standardtyps, das Startset für das Herumbasteln an Mechanoiden.</DNDM_CP_Mfg_SubcoreBasics.description>
+  <DNDM_CP_Mfg_SubcoreBasics.group>Mechanoide</DNDM_CP_Mfg_SubcoreBasics.group>
+
+  <DNDM_CP_Mfg_SubcoreHigh.label>hochwertige Subkerne</DNDM_CP_Mfg_SubcoreHigh.label>
+  <DNDM_CP_Mfg_SubcoreHigh.description>Je zwei Stapel Standard- und hochwertige Subkerne, für den Fall, dass die Mechs ein ordentliches Upgrade brauchen.</DNDM_CP_Mfg_SubcoreHigh.description>
+  <DNDM_CP_Mfg_SubcoreHigh.group>Mechanoide</DNDM_CP_Mfg_SubcoreHigh.group>
+
+  <DNDM_CP_Mfg_ChipSet.label>Chipsatz</DNDM_CP_Mfg_ChipSet.label>
+  <DNDM_CP_Mfg_ChipSet.description>Zwei Stapel Signalchips und je einen Powerfocus-Chip sowie Nanostrukturierungs-Chip, das Chip-Trio der Mechanoiden.</DNDM_CP_Mfg_ChipSet.description>
+  <DNDM_CP_Mfg_ChipSet.group>Mechanoide</DNDM_CP_Mfg_ChipSet.group>
+
+  <DNDM_CP_Mfg_MechanoidKit.label>Mechanoiden-Bausatz</DNDM_CP_Mfg_MechanoidKit.label>
+  <DNDM_CP_Mfg_MechanoidKit.description>Je ein Stapel aller drei Subkerne und aller drei Chips, damit die Einkaufsliste erledigt ist.</DNDM_CP_Mfg_MechanoidKit.description>
+  <DNDM_CP_Mfg_MechanoidKit.group>Mechanoide</DNDM_CP_Mfg_MechanoidKit.group>
+
+  <!-- Group: Anomaly -->
+  <DNDM_CP_Mfg_BioferriteStock.label>Bioferrit-Vorrat</DNDM_CP_Mfg_BioferriteStock.label>
+  <DNDM_CP_Mfg_BioferriteStock.description>Vier Stapel Bioferrit und ein Stapel Splitter, denn Bioferrit ist das, was einem immer zuerst ausgeht.</DNDM_CP_Mfg_BioferriteStock.description>
+  <DNDM_CP_Mfg_BioferriteStock.group>Anomalie</DNDM_CP_Mfg_BioferriteStock.group>
+
+  <DNDM_CP_Mfg_ShardReserve.label>Splitter-Reserve</DNDM_CP_Mfg_ShardReserve.label>
+  <DNDM_CP_Mfg_ShardReserve.description>Vier Stapel Splitter und ein Stapel Bioferrit, denn Splitter sind nie ein Problem, bis sie eins werden.</DNDM_CP_Mfg_ShardReserve.description>
+  <DNDM_CP_Mfg_ShardReserve.group>Anomalie</DNDM_CP_Mfg_ShardReserve.group>
+
+  <!-- Group: Odyssey -->
+  <DNDM_CP_Mfg_GravshipParts.label>Gravschiff-Teile</DNDM_CP_Mfg_GravshipParts.label>
+  <DNDM_CP_Mfg_GravshipParts.description>Ein Gravkern, ein Shuttle-Triebwerk und zwei Gravlit-Paneele, genug, damit ein Gravschiff so aussieht, als wüsste es, was es tut.</DNDM_CP_Mfg_GravshipParts.description>
+  <DNDM_CP_Mfg_GravshipParts.group>Odyssee</DNDM_CP_Mfg_GravshipParts.group>
+
+  <DNDM_CP_Mfg_GravshipSpares.label>Gravschiff-Ersatzteile</DNDM_CP_Mfg_GravshipSpares.label>
+  <DNDM_CP_Mfg_GravshipSpares.description>Zwei Gravkerne, zwei Shuttle-Triebwerke, vier Gravlit-Paneele und zwei Stapel Raumfahrtkomponenten, für ein Gravschiff, auf das schon oft geschossen wurde.</DNDM_CP_Mfg_GravshipSpares.description>
+  <DNDM_CP_Mfg_GravshipSpares.group>Odyssee</DNDM_CP_Mfg_GravshipSpares.group>
+
+  <!-- No group -->
+  <DNDM_CP_Mfg_AllManufactured.label>alle Fertigwaren</DNDM_CP_Mfg_AllManufactured.label>
+  <DNDM_CP_Mfg_AllManufactured.description>Alles aus der Werkstatt außer Textilien, Medizin, Drogen und Mörsergranaten, was natürlich kein Schummeln ist.</DNDM_CP_Mfg_AllManufactured.description>
+
+  <DNDM_CP_Mfg_EmergencyReserve.label>Notfallreserve</DNDM_CP_Mfg_EmergencyReserve.label>
+  <DNDM_CP_Mfg_EmergencyReserve.description>Je zwei Stapel Chemikalienkraftstoff und Industriekomponenten plus ein Stapel Neutroamin, für den Fall, dass alles brennt.</DNDM_CP_Mfg_EmergencyReserve.description>
+
+  <DNDM_CP_Mfg_ResearchParts.label>Forschungsteile</DNDM_CP_Mfg_ResearchParts.label>
+  <DNDM_CP_Mfg_ResearchParts.description>Zwei Stapel Industriekomponenten, ein Standard-Subkern und ein Powerfocus-Chip, die übliche Einkaufsliste für die Forschungsbank.</DNDM_CP_Mfg_ResearchParts.description>
+
+  <DNDM_CP_Mfg_DrugBase.label>Drogenbasis</DNDM_CP_Mfg_DrugBase.label>
+  <DNDM_CP_Mfg_DrugBase.description>Drei Stapel Wort für die Drogen- und Medizin-Fraktion, dazu ein Stapel Komponenten für die Werkbank.</DNDM_CP_Mfg_DrugBase.description>
+</LanguageData>

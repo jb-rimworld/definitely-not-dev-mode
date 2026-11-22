@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Direct on level 2 (no group) ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_AllMedicine</defName>
+    <label>all medicine</label>
+    <description>Every medicine type the game knows, two stacks each, and nobody checks the price tags.</description>
+    <tab>Medical</tab>
+    <order>10</order>
+    <stacks>2</stacks>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+    <maxItems>10</maxItems>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Hospital ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_HospitalStarter</defName>
+    <label>hospital starter</label>
+    <description>Herbal and industrial medicine, enough to keep the ward from looking like a waiting room for the morgue.</description>
+    <tab>Medical</tab>
+    <group>Hospital</group>
+    <order>10</order>
+    <items>
+      <li><thing>MedicineHerbal</thing><stacks>2</stacks></li>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_HospitalFull</defName>
+    <label>full hospital restock</label>
+    <description>Industrial and glitterworld medicine plus hemogen packs, and the patients were not invited to the planning meeting.</description>
+    <tab>Medical</tab>
+    <group>Hospital</group>
+    <order>20</order>
+    <items>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>MedicineUltratech</thing><stacks>2</stacks></li>
+      <li><thing>HemogenPack</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_MedicinePerColonist</defName>
+    <label>medicine per colonist</label>
+    <description>Three herbal and three industrial medicine per colonist, scaled to the size of your problems.</description>
+    <tab>Medical</tab>
+    <group>Hospital</group>
+    <order>30</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>MedicineHerbal</thing><count>3</count></li>
+      <li><thing>MedicineIndustrial</thing><count>3</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_LongTermWards</defName>
+    <label>long-term wards</label>
+    <description>Every medicine tier, hemogen and deathrest serum for the patients who have decided to stay a while.</description>
+    <tab>Medical</tab>
+    <group>Hospital</group>
+    <order>40</order>
+    <items>
+      <li><thing>MedicineHerbal</thing><stacks>1</stacks></li>
+      <li><thing>MedicineIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>MedicineUltratech</thing><stacks>1</stacks></li>
+      <li><thing>HemogenPack</thing><stacks>2</stacks></li>
+      <li><thing>DeathrestCapacitySerum</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Biotech ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_DeathrestSerum</defName>
+    <label>deathrest serum</label>
+    <description>One deathrest capacity serum and a stack of hemogen, pricey, sleepy and useful.</description>
+    <tab>Medical</tab>
+    <group>Biotech</group>
+    <order>20</order>
+    <items>
+      <li><thing>DeathrestCapacitySerum</thing><count>1</count></li>
+      <li><thing>HemogenPack</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_MechanitorKit</defName>
+    <label>mechanitor kit</label>
+    <description>Healer and resurrector mech serum plus hemogen, for the mechanitor who wants the robots to keep breathing.</description>
+    <tab>Medical</tab>
+    <group>Biotech</group>
+    <order>30</order>
+    <items>
+      <li><thing>MechSerumHealer</thing><count>1</count></li>
+      <li><thing>MechSerumResurrector</thing><count>1</count></li>
+      <li><thing>HemogenPack</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Anomaly Serums ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_CombatSerums</defName>
+    <label>combat serums</label>
+    <description>Juggernaut, metalblood and mind-numb serum, three ways to make a person less of a person in a useful direction.</description>
+    <tab>Medical</tab>
+    <group>Anomaly Serums</group>
+    <order>10</order>
+    <items>
+      <li><thing>JuggernautSerum</thing><count>1</count></li>
+      <li><thing>MetalbloodSerum</thing><count>1</count></li>
+      <li><thing>MindNumbSerum</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_GhoulSerums</defName>
+    <label>ghoul serums</label>
+    <description>Ghoul resurrection and voidsight serum, so the dead come back and the living start seeing things.</description>
+    <tab>Medical</tab>
+    <group>Anomaly Serums</group>
+    <order>20</order>
+    <items>
+      <li><thing>GhoulResurrectionSerum</thing><count>1</count></li>
+      <li><thing>VoidsightSerum</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_AllAnomalySerums</defName>
+    <label>all anomaly serums</label>
+    <description>Every Anomaly serum, one of each, and please do not run the experiments in the bedroom.</description>
+    <tab>Medical</tab>
+    <group>Anomaly Serums</group>
+    <order>30</order>
+    <items>
+      <li><thing>VoidsightSerum</thing><count>1</count></li>
+      <li><thing>MetalbloodSerum</thing><count>1</count></li>
+      <li><thing>JuggernautSerum</thing><count>1</count></li>
+      <li><thing>MindNumbSerum</thing><count>1</count></li>
+      <li><thing>GhoulResurrectionSerum</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Combat Drugs ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_GoJuiceWakeUp</defName>
+    <label>go-juice and wake-up</label>
+    <description>Twenty go-juice and twenty wake-up, because sleep is for people who have not been shot at yet.</description>
+    <tab>Medical</tab>
+    <group>Combat Drugs</group>
+    <order>10</order>
+    <items>
+      <li><thing>GoJuice</thing><count>20</count></li>
+      <li><thing>WakeUp</thing><count>20</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_RaidPrep</defName>
+    <label>raid prep</label>
+    <description>Stimulants and the medicine to patch up the aftermath, the raid planner's favourite evening.</description>
+    <tab>Medical</tab>
+    <group>Combat Drugs</group>
+    <order>20</order>
+    <items>
+      <li><thing>GoJuice</thing><count>20</count></li>
+      <li><thing>WakeUp</thing><count>20</count></li>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>MedicineUltratech</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_CombatKitPerColonist</defName>
+    <label>combat kit per colonist</label>
+    <description>One go-juice and one industrial medicine per colonist, for everyone who is about to be shot at.</description>
+    <tab>Medical</tab>
+    <group>Combat Drugs</group>
+    <order>30</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>GoJuice</thing><count>1</count></li>
+      <li><thing>MedicineIndustrial</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Hard Drugs ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_YayoFlake</defName>
+    <label>yayo and flake</label>
+    <description>Twenty yayo and twenty flake, the kind of inventory you have to explain at the colony council.</description>
+    <tab>Medical</tab>
+    <group>Hard Drugs</group>
+    <order>10</order>
+    <items>
+      <li><thing>Yayo</thing><count>20</count></li>
+      <li><thing>Flake</thing><count>20</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_LuciferiumSupply</defName>
+    <label>luciferium supply</label>
+    <description>One luciferium and one yayo per colonist, and nobody asks where it came from, least of all the colonists.</description>
+    <tab>Medical</tab>
+    <group>Hard Drugs</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Luciferium</thing><count>1</count></li>
+      <li><thing>Yayo</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Social Drugs ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_PartyNight</defName>
+    <label>party night</label>
+    <description>Beer, smokeleaf joints, psychite tea and ambrosia for a colony party, minus the cleaning up, totally not cheating.</description>
+    <tab>Medical</tab>
+    <group>Social Drugs</group>
+    <order>10</order>
+    <items>
+      <li><thing>Beer</thing><count>25</count></li>
+      <li><thing>Ambrosia</thing><count>20</count></li>
+      <li><thing>SmokeleafJoint</thing><count>20</count></li>
+      <li><thing>PsychiteTea</thing><count>20</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_TripSet</defName>
+    <label>trip set</label>
+    <description>Psilocap, psychite tea and ambrosia for colonists who want to see the stars without leaving the base.</description>
+    <tab>Medical</tab>
+    <group>Social Drugs</group>
+    <order>20</order>
+    <items>
+      <li><thing>Drug_Psilocap</thing><count>10</count></li>
+      <li><thing>PsychiteTea</thing><count>10</count></li>
+      <li><thing>Ambrosia</thing><count>10</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Direct on level 2 (no group) ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_EmergencyDose</defName>
+    <label>emergency dose</label>
+    <description>Industrial and glitterworld medicine plus a little go-juice, for when the colony is screaming and you are out of time.</description>
+    <tab>Medical</tab>
+    <order>20</order>
+    <items>
+      <li><thing>MedicineIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>MedicineUltratech</thing><count>10</count></li>
+      <li><thing>GoJuice</thing><count>5</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_DesperateMeasures</defName>
+    <label>desperate measures</label>
+    <description>Resurrector mech serum, ghoul resurrection serum and a dose of luciferium, for when the autopsy report is still being written.</description>
+    <tab>Medical</tab>
+    <order>30</order>
+    <items>
+      <li><thing>MechSerumResurrector</thing><count>1</count></li>
+      <li><thing>GhoulResurrectionSerum</thing><count>1</count></li>
+      <li><thing>Luciferium</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Med_AllDrugs</defName>
+    <label>all drugs</label>
+    <description>Every drug the game knows, one stack each, and our lawyers have asked us to stop writing this.</description>
+    <tab>Medical</tab>
+    <order>40</order>
+    <stacks>1</stacks>
+    <categories>
+      <li>Drugs</li>
+    </categories>
+    <maxItems>30</maxItems>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

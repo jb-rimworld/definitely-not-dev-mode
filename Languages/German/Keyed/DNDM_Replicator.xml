@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Replicator>Schöpfer</DNDM_Tab_Replicator>
+
+  <!-- Einstellungen -->
+  <DNDM_Replicator_SettingsIntro>Eine Werkbank, ein Suchfeld, ein paar hundert Presets, alles, was ein Pawn tragen könnte. Mit Fortschrittsbalken ist es kein Dev Mode. Meistens.</DNDM_Replicator_SettingsIntro>
+  <DNDM_Replicator_MaxAmount>Höchstmenge pro Durchlauf</DNDM_Replicator_MaxAmount>
+  <DNDM_Replicator_MaxAmount_Tip>Obergrenze des Mengenfelds im Schöpfer-Fenster (1 bis 10.000).</DNDM_Replicator_MaxAmount_Tip>
+  <DNDM_Replicator_MaxSeparate>Höchstzahl nicht stapelbarer Dinge pro Durchlauf</DNDM_Replicator_MaxSeparate>
+  <DNDM_Replicator_MaxSeparate_Tip>Was nicht stapelt (Waffen, Rüstung, Möbel), erscheint Stück für Stück. 10.000 einzelne Gewehre gehen technisch, praktisch wird es eine Diashow. Standard: 500.</DNDM_Replicator_MaxSeparate_Tip>
+  <DNDM_Replicator_MaxBills>Höchstzahl Aufträge pro Schöpfer</DNDM_Replicator_MaxBills>
+  <DNDM_Replicator_MaxBills_Tip>Normale Werkbänke enden bei 15. Presets legen pro Ding einen Auftrag an, deshalb erlaubt der Schöpfer mehr (Standard 100, bis 250). Jeder Auftrag wird geprüft, wenn ein Pawn Arbeit sucht, also auf einer Kartoffel nicht übertreiben.</DNDM_Replicator_MaxBills_Tip>
+  <DNDM_Replicator_WorkPerSilver>Arbeit pro Silber Wert</DNDM_Replicator_WorkPerSilver>
+  <DNDM_Replicator_WorkPerSilver_Tip>Arbeit = dieser Wert x Marktwert des ganzen Auftrags, geteilt durch den Mk.-Faktor. 0 = sofort (Standard), für Leute mit Terminen.</DNDM_Replicator_WorkPerSilver_Tip>
+  <DNDM_Replicator_Instant>sofort</DNDM_Replicator_Instant>
+  <DNDM_Replicator_PowerDraw>Strombedarf</DNDM_Replicator_PowerDraw>
+  <DNDM_Replicator_PowerDraw_Tip>0 = kein Strom und keine Leitung nötig (Standard). Über 0 arbeitet der Schöpfer nur mit Strom.</DNDM_Replicator_PowerDraw_Tip>
+  <DNDM_Replicator_NoPower>keiner, läuft mit Verdrängung</DNDM_Replicator_NoPower>
+  <DNDM_Replicator_DefaultQuality>Standardqualität</DNDM_Replicator_DefaultQuality>
+  <DNDM_Replicator_AllowQualityChoice>Qualität pro Auftrag wählbar</DNDM_Replicator_AllowQualityChoice>
+  <DNDM_Replicator_AllowQualityChoice_Tip>Aus: Alles kommt in der Standardqualität oben heraus. Legendär ist so oder so nur einen Klick entfernt. Wir urteilen nicht.</DNDM_Replicator_AllowQualityChoice_Tip>
+  <DNDM_Replicator_IncludeMinified>Verpackbare Gebäude aufnehmen (Möbel, Skulpturen, ...)</DNDM_Replicator_IncludeMinified>
+  <DNDM_Replicator_IncludeMinified_Tip>Sie kommen verpackt und aufstellbereit.</DNDM_Replicator_IncludeMinified_Tip>
+  <DNDM_Replicator_AllowModItems>Dinge aus inoffiziellen Mods aufnehmen</DNDM_Replicator_AllowModItems>
+  <DNDM_Replicator_AllowModItems_Tip>Aus: Nur Dinge aus dem Grundspiel und den DLCs stehen in der Liste (auch in Presets).</DNDM_Replicator_AllowModItems_Tip>
+  <DNDM_Replicator_Tiers>Mk. I / II / III teilen die Arbeit durch x{0} / x{1} / x{2} (Tab „General“). Bei „sofort“ sind alle gleich sofort, nur in anderen Farben.</DNDM_Replicator_Tiers>
+  <DNDM_Replicator_ShowModList>Dinge aus bestimmten Mods ausschließen ... ({0} ausgeschlossen)</DNDM_Replicator_ShowModList>
+  <DNDM_Replicator_HideModList>Mod-Liste ausblenden ({0} ausgeschlossen)</DNDM_Replicator_HideModList>
+  <DNDM_Replicator_ModListHint>Angehakte Mods fehlen in der Schöpfer-Liste und in Presets. Bestehende Aufträge laufen weiter.</DNDM_Replicator_ModListHint>
+  <DNDM_Replicator_ExcludeMod>{0} ausschließen ({1} Dinge)</DNDM_Replicator_ExcludeMod>
+  <DNDM_Replicator_ClearExcluded>Ausschlussliste leeren</DNDM_Replicator_ClearExcluded>
+
+  <!-- Auftrags-Tab -->
+  <DNDM_Replicator_AddBill>Etwas erschaffen ...</DNDM_Replicator_AddBill>
+  <DNDM_Replicator_AddBill_Tip>Irgendetwas wählen, das ein Pawn tragen könnte, oder gleich ein ganzes Preset (Kleidung, Rüstungssets, Notfallpakete, ...). Suchen, auswählen, fertig.</DNDM_Replicator_AddBill_Tip>
+  <DNDM_Replicator_TooManyBills>{0} Aufträge sind die Grenze. Auch Schummler brauchen eine Warteschlange.</DNDM_Replicator_TooManyBills>
+  <DNDM_Replicator_ClearBills>Alle löschen</DNDM_Replicator_ClearBills>
+  <DNDM_Replicator_ClearBillsConfirm>Alle {0} Aufträge dieses Schöpfers löschen? Was er schon gemacht hat, bleibt. Natürlich.</DNDM_Replicator_ClearBillsConfirm>
+  <DNDM_Replicator_NoBillsYet>Noch keine Aufträge. Die Maschine bewertet gerade deine Zurückhaltung.</DNDM_Replicator_NoBillsYet>
+  <DNDM_Replicator_NoRecipe>Das Schöpfer-Rezept fehlt (DNDM_Replicate). Bitte ins Log schauen.</DNDM_Replicator_NoRecipe>
+  <DNDM_Replicator_BillLabel>{0}x {1} erschaffen</DNDM_Replicator_BillLabel>
+  <DNDM_Replicator_BillLabelEmpty>... noch nichts erschaffen (zum Auswählen klicken)</DNDM_Replicator_BillLabelEmpty>
+  <DNDM_Replicator_ChangeTip>Klicken, um zu ändern, was dieser Auftrag erschafft.</DNDM_Replicator_ChangeTip>
+
+  <!-- Dialog -->
+  <DNDM_Replicator_DialogTitle>Was spawnen wir heute ganz bestimmt nicht?</DNDM_Replicator_DialogTitle>
+  <DNDM_Replicator_DialogTitleEdit>Doch was anderes? Kommt vor.</DNDM_Replicator_DialogTitleEdit>
+  <DNDM_Replicator_AllCategories>Alle Kategorien</DNDM_Replicator_AllCategories>
+  <DNDM_Replicator_Matches>{0} von {1} Dingen (Suche: Name, defName, Mod, Kategorie)</DNDM_Replicator_Matches>
+  <DNDM_Replicator_NoMatches>Nichts gefunden. Auch der Schöpfer hat Grenzen. Wenige, aber immerhin.</DNDM_Replicator_NoMatches>
+  <DNDM_Replicator_TagMinified>verpackt</DNDM_Replicator_TagMinified>
+  <DNDM_Replicator_PickSomething>Links etwas auswählen. Irgendwas. Darum geht es ja.</DNDM_Replicator_PickSomething>
+  <DNDM_Replicator_Stuff>Material</DNDM_Replicator_Stuff>
+  <DNDM_Replicator_Quality>Qualität</DNDM_Replicator_Quality>
+  <DNDM_Replicator_QualityFixed>(in den Einstellungen festgelegt)</DNDM_Replicator_QualityFixed>
+  <DNDM_Replicator_Amount>Menge pro Durchlauf (1 - {0})</DNDM_Replicator_Amount>
+  <DNDM_Replicator_OneStack>1 Stapel</DNDM_Replicator_OneStack>
+  <DNDM_Replicator_MaxBtn>Max</DNDM_Replicator_MaxBtn>
+  <DNDM_Replicator_InfoStacks>Pro Durchlauf: {0} Stapel zu je bis zu {1}.</DNDM_Replicator_InfoStacks>
+  <DNDM_Replicator_InfoSeparate>Pro Durchlauf: {0} einzelne(s) Ding(e).</DNDM_Replicator_InfoSeparate>
+  <DNDM_Replicator_InfoMinified>Verpackt und aufstellbereit.</DNDM_Replicator_InfoMinified>
+  <DNDM_Replicator_InfoValue>Ein Durchlauf wäre {0} wert, falls jemand fragt. Fragt aber keiner.</DNDM_Replicator_InfoValue>
+  <DNDM_Replicator_InfoInstant>Arbeit: sofort. Wie von der Natur vorgesehen.</DNDM_Replicator_InfoInstant>
+  <DNDM_Replicator_InfoWork>Arbeit an dieser Werkbank: {0}</DNDM_Replicator_InfoWork>
+  <DNDM_Replicator_InfoBroken>Achtung: Dieses Ding ist bei einem Test-Spawn schon gescheitert. Ihm fehlt hier vermutlich Kontext.</DNDM_Replicator_InfoBroken>
+  <DNDM_Replicator_AddBtn>Auftrag hinzufügen</DNDM_Replicator_AddBtn>
+  <DNDM_Replicator_ApplyBtn>Übernehmen</DNDM_Replicator_ApplyBtn>
+  <DNDM_Replicator_CannotMake>{0} lässt sich nicht erschaffen ({1}). Vermutlich besser so.</DNDM_Replicator_CannotMake>
+
+  <!-- Schöpfer: Modi + Wiederholung -->
+  <DNDM_Creator_ModeFree>Frei wählbar</DNDM_Creator_ModeFree>
+  <DNDM_Creator_ModePresets>Presets</DNDM_Creator_ModePresets>
+  <DNDM_Creator_ModeFreeHint>Ein Ding, deine Regeln.</DNDM_Creator_ModeFreeHint>
+  <DNDM_Creator_ModePresetsHint>Ein Klick, ein Auftrag pro Ding, ein Stapel pro Durchlauf.</DNDM_Creator_ModePresetsHint>
+  <DNDM_Creator_PresetsWhileEditing>Presets legen neue Aufträge an, du bearbeitest gerade einen. Schließen und „Etwas erschaffen ...“ nehmen.</DNDM_Creator_PresetsWhileEditing>
+  <DNDM_Creator_Repeat>Wiederholen</DNDM_Creator_Repeat>
+  <DNDM_Creator_RepeatUntil>Herstellen, bis X vorhanden</DNDM_Creator_RepeatUntil>
+  <DNDM_Creator_RepeatTimes>X-mal herstellen</DNDM_Creator_RepeatTimes>
+  <DNDM_Creator_RepeatForever>Endlos herstellen</DNDM_Creator_RepeatForever>
+  <DNDM_Creator_TargetX>Vorrat halten</DNDM_Creator_TargetX>
+  <DNDM_Creator_TimesX>Durchläufe</DNDM_Creator_TimesX>
+  <DNDM_Creator_InfoUntil>Macht weiter, bis {0} vorhanden sind.</DNDM_Creator_InfoUntil>
+  <DNDM_Creator_InfoTimes>{0} Durchlauf/Durchläufe, zusammen {1}.</DNDM_Creator_InfoTimes>
+  <DNDM_Creator_InfoForever>Endlos. Dir geht eher der Lagerplatz aus als ihm die Ideen.</DNDM_Creator_InfoForever>
+
+  <!-- Schöpfer: Presets -->
+  <DNDM_Creator_PresetCount>{0} Presets (Suche: Name, Gruppe, Inhalt)</DNDM_Creator_PresetCount>
+  <DNDM_Creator_NoPresets>Kein Preset passt. „Frei wählbar“ ist gleich daneben und schaut dich an.</DNDM_Creator_NoPresets>
+  <DNDM_Creator_PickPreset>Links ein Preset wählen: Reiter öffnen, Gruppe öffnen, klicken.</DNDM_Creator_PickPreset>
+  <DNDM_Creator_PresetQuality>Wie im Preset</DNDM_Creator_PresetQuality>
+  <DNDM_Creator_Multiplier>Menge</DNDM_Creator_Multiplier>
+  <DNDM_Creator_PerColonist>Pro Kolonist:in (x{0})</DNDM_Creator_PerColonist>
+  <DNDM_Creator_WithAmmo>Munition dazu (Combat Extended)</DNDM_Creator_WithAmmo>
+  <DNDM_Creator_SkipExisting>Dinge überspringen, für die es hier schon einen Auftrag gibt</DNDM_Creator_SkipExisting>
+  <DNDM_Creator_LinesInfo>{0} Dinge, {1} neue(r) Auftrag/Aufträge – Werkbank: {2} / {3}</DNDM_Creator_LinesInfo>
+  <DNDM_Creator_AlreadyBilled>schon beauftragt</DNDM_Creator_AlreadyBilled>
+  <DNDM_Creator_AddPresetBtn>{0} Auftrag/Aufträge anlegen</DNDM_Creator_AddPresetBtn>
+  <DNDM_Creator_NothingNew>Für alles in diesem Preset gibt es hier schon einen Auftrag.</DNDM_Creator_NothingNew>
+  <DNDM_Creator_PresetAdded>{0} Auftrag/Aufträge aus „{1}“ angelegt.</DNDM_Creator_PresetAdded>
+  <DNDM_Creator_PresetSkipped>{0} übersprungen (schon beauftragt).</DNDM_Creator_PresetSkipped>
+  <DNDM_Creator_PresetCapped>{0} passten nicht mehr (Grenze {1} Aufträge, siehe Einstellungen).</DNDM_Creator_PresetCapped>
+  <DNDM_Creator_PresetFailed>{0} wollten nicht existieren.</DNDM_Creator_PresetFailed>
+
+  <!-- Preset-Reiter (Ebene 1) -->
+  <DNDM_Creator_Tab_RawResources>Rohstoffe</DNDM_Creator_Tab_RawResources>
+  <DNDM_Creator_Tab_RawFood>Rohes Essen</DNDM_Creator_Tab_RawFood>
+  <DNDM_Creator_Tab_Meals>Mahlzeiten und verarbeitetes Essen</DNDM_Creator_Tab_Meals>
+  <DNDM_Creator_Tab_Manufactured>Hergestelltes</DNDM_Creator_Tab_Manufactured>
+  <DNDM_Creator_Tab_Medical>Drogen und Medizin</DNDM_Creator_Tab_Medical>
+  <DNDM_Creator_Tab_Apparel>Kleidung und Rüstung</DNDM_Creator_Tab_Apparel>
+  <DNDM_Creator_Tab_Weapons>Waffen</DNDM_Creator_Tab_Weapons>
+  <DNDM_Creator_Tab_Implants>Implantate und Körperteile</DNDM_Creator_Tab_Implants>
+  <DNDM_Creator_Tab_Items>Gegenstände und Artefakte</DNDM_Creator_Tab_Items>
+  <DNDM_Creator_Tab_Buildings>Gebäude (verpackt)</DNDM_Creator_Tab_Buildings>
+  <DNDM_Creator_Tab_Kits>Pakete für jede Krise</DNDM_Creator_Tab_Kits>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Reactor_MkI.label>Teufels-Reaktor Mk. I</DNDM_Reactor_MkI.label>
+  <DNDM_Reactor_MkI.description>Ein kleiner Reaktor, der garantiert mit irgendetwas läuft. Konstant 5.000 W, kein Brennstoff, keine Fragen (in den Mod-Einstellungen änderbar).</DNDM_Reactor_MkI.description>
+  <DNDM_Reactor_MkII.label>Teufels-Reaktor Mk. II</DNDM_Reactor_MkII.label>
+  <DNDM_Reactor_MkII.description>Das größere Geschwisterchen. Konstant 500.000 W und ein leichter Geruch nach Konsolenbefehlen (in den Mod-Einstellungen änderbar).</DNDM_Reactor_MkII.description>
+  <DNDM_Reactor_MkIII.label>Teufels-Reaktor Mk. III</DNDM_Reactor_MkIII.label>
+  <DNDM_Reactor_MkIII.description>Konstant 5.000.000 W. Reicht für eine Kolonie, eine größere Kolonie und dein Gewissen (in den Mod-Einstellungen änderbar).</DNDM_Reactor_MkIII.description>
+  <DNDM_WindTurbine.label>Teufels-Windrad</DNDM_WindTurbine.label>
+  <DNDM_WindTurbine.description>Ein Windrad mit gesundem Selbstvertrauen: Vanilla-Windmechanik, zehnfache Leistung (in den Mod-Einstellungen änderbar). Es will trotzdem freie Bahn, denn auch Teufels-Luft hat Ansprüche.</DNDM_WindTurbine.description>
+  <DNDM_SolarPanel.label>Teufels-Solarpanel</DNDM_SolarPanel.label>
+  <DNDM_SolarPanel.description>Vanilla-Solarmechanik mit zehnfachem Eifer (in den Mod-Einstellungen änderbar). Nachts geht trotzdem nichts, Physik stand nicht im Cheat-Menü.</DNDM_SolarPanel.description>
+  <DNDM_Battery_MkI.label>Teufels-Batterie Mk. I</DNDM_Battery_MkI.label>
+  <DNDM_Battery_MkI.description>Eine Batterie, die nie ausläuft, nie brennt und im Regen nicht explodiert. Speichert etwa 1.800 Wd (in den Mod-Einstellungen änderbar).</DNDM_Battery_MkI.description>
+  <DNDM_Battery_MkII.label>Teufels-Batterie Mk. II</DNDM_Battery_MkII.label>
+  <DNDM_Battery_MkII.description>Für den Fall, dass sich die Mk. I wie eine persönliche Beleidigung anfühlt. Speichert etwa 6.000 Wd (in den Mod-Einstellungen änderbar).</DNDM_Battery_MkII.description>
+  <DNDM_Battery_MkIII.label>Teufels-Batterie Mk. III</DNDM_Battery_MkIII.label>
+  <DNDM_Battery_MkIII.description>Technisch eine Batterie, praktisch ein kleines Plädoyer gegen Spielbalance. Speichert etwa 60.000 Wd (in den Mod-Einstellungen änderbar).</DNDM_Battery_MkIII.description>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Campfire.label>Teufels-Lagerfeuer</DNDM_Campfire.label>
+  <DNDM_Campfire.description>Ein Lagerfeuer, bei dem die Brennstofflogistik gestrichen wurde. Kocht Mahlzeiten, leuchtet und hält den Raum standardmäßig auf festen 23 °C (siehe Einstellungen), egal ob dafür geheizt oder gekühlt werden muss. Nur in Innenräumen, die Physik redet nämlich noch mit.</DNDM_Campfire.description>
+
+  <DNDM_CoolerMkI.label>Teufels-Kühler Mk. I</DNDM_CoolerMkI.label>
+  <DNDM_CoolerMkI.description>Tut so, als wäre es eine Klimaanlage. Stellt den Raum standardmäßig auf 18 °C (siehe Einstellungen), egal wie groß der Raum und wie unhöflich das Wetter ist. Nur in Innenräumen.</DNDM_CoolerMkI.description>
+
+  <DNDM_CoolerMkII.label>Teufels-Kühler Mk. II</DNDM_CoolerMkII.label>
+  <DNDM_CoolerMkII.description>Kühlschrank-Niveau der Vortäuschung. Stellt den Raum standardmäßig auf 6 °C (siehe Einstellungen). Lebensmittel sind glücklich, Kolonisten im T-Shirt weniger. Nur in Innenräumen.</DNDM_CoolerMkII.description>
+
+  <DNDM_CoolerMkIII.label>Teufels-Kühler Mk. III</DNDM_CoolerMkIII.label>
+  <DNDM_CoolerMkIII.description>Tiefkühl-Niveau der Vortäuschung. Stellt den Raum standardmäßig auf -18 °C (siehe Einstellungen). Warm anziehen oder das Leben überdenken. Nur in Innenräumen.</DNDM_CoolerMkIII.description>
+
+  <DNDM_Hellfire.label>Teufels-Höllenfeuer</DNDM_Hellfire.label>
+  <DNDM_Hellfire.description>Stellt den Raum standardmäßig auf 1000 °C (siehe Einstellungen); eines reicht für eine Kathedrale. Kolonisten darin werden dazu starke Meinungen haben, allerdings nur kurz. WARNUNG: tödlich für alles Lebende, und über 240 °C fängt alles Brennbare im Raum von selbst Feuer. Nur in Innenräumen.</DNDM_Hellfire.description>
+
+  <DNDM_SpaceFreezer.label>Teufels-Weltraum-Tiefkühler</DNDM_SpaceFreezer.label>
+  <DNDM_SpaceFreezer.description>Stellt den Raum standardmäßig auf -273 °C (siehe Einstellungen), so nah am absoluten Nullpunkt, wie das Spiel uns schmuggeln lässt. Ideal für eine Tiefkühlkammer. WARNUNG: Alles Lebende darin wird sehr still. Nur in Innenräumen.</DNDM_SpaceFreezer.description>
+
+  <DNDM_UltimateTemperatureUnit.label>Teufels-Ultimative Temperatureinheit</DNDM_UltimateTemperatureUnit.label>
+  <DNDM_UltimateTemperatureUnit.description>Heizer, Kühler und fragwürdige Entscheidung in einer Kiste. Beliebige Temperatur von -273 bis +1000 °C wählen, und der Raum hat genau diese, egal wie riesig er ist. Der sichere Bereich liegt ganz bei dir (Tipp: über 240 °C fangen die Möbel von selbst an zu brennen). Nur in Innenräumen.</DNDM_UltimateTemperatureUnit.description>
+</LanguageData>

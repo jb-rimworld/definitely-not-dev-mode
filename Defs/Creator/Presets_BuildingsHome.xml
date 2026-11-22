@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Bedrooms -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Bedroom_Wood</defName>
+    <label>wooden bedroom</label>
+    <description>Bed, dresser, nightstand and plant pot in wood, plus a standing lamp; the trees will not miss it.</description>
+    <tab>Buildings</tab>
+    <group>Bedrooms</group>
+    <order>10</order>
+    <items>
+      <li><thing>Bed</thing><stuff>WoodLog</stuff><quality>Good</quality><count>1</count></li>
+      <li><thing>EndTable</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>Dresser</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>StandingLamp</thing><count>1</count></li>
+      <li><thing>PlantPot</thing><stuff>WoodLog</stuff><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Bedroom_Steel</defName>
+    <label>steel bedroom</label>
+    <description>Bed, dresser, nightstand and plant pot in steel, plus a wall lamp; cozy like a loading dock, and the sleep is excellent.</description>
+    <tab>Buildings</tab>
+    <group>Bedrooms</group>
+    <order>20</order>
+    <items>
+      <li><thing>Bed</thing><stuff>Steel</stuff><quality>Good</quality><count>1</count></li>
+      <li><thing>EndTable</thing><stuff>Steel</stuff><quality>Good</quality><count>1</count></li>
+      <li><thing>Dresser</thing><stuff>Steel</stuff><quality>Good</quality><count>1</count></li>
+      <li><thing>WallLamp</thing><count>1</count></li>
+      <li><thing>PlantPot</thing><stuff>Steel</stuff><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Bedroom_Granite</defName>
+    <label>granite bedroom</label>
+    <description>Bed, dresser, nightstand and plant pot carved from granite blocks, plus a wall lamp; heavy, permanent and slightly grumpy.</description>
+    <tab>Buildings</tab>
+    <group>Bedrooms</group>
+    <order>30</order>
+    <items>
+      <li><thing>Bed</thing><stuff>BlocksGranite</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>EndTable</thing><stuff>BlocksGranite</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>Dresser</thing><stuff>BlocksGranite</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>WallLamp</thing><count>1</count></li>
+      <li><thing>PlantPot</thing><stuff>BlocksGranite</stuff><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Bunkhouse</defName>
+    <label>colonist bunkhouse</label>
+    <description>One wooden bed and one nightstand for every colonist; nobody sleeps on the floor on your watch.</description>
+    <tab>Buildings</tab>
+    <group>Bedrooms</group>
+    <order>50</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Bed</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>EndTable</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Royal Court -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Royal_Bedchamber</defName>
+    <label>royal bedchamber</label>
+    <description>Gold royal bed, two drapes, gold dresser, brazier and standing lamp; the bed is slightly too big for the room, which is the point.</description>
+    <tab>Buildings</tab>
+    <group>Royal Court</group>
+    <order>10</order>
+    <items>
+      <li><thing>RoyalBed</thing><stuff>Gold</stuff><quality>Excellent</quality><count>1</count></li>
+      <li><thing>Drape</thing><stuff>Hyperweave</stuff><count>2</count></li>
+      <li><thing>Dresser</thing><stuff>Gold</stuff><quality>Excellent</quality><count>1</count></li>
+      <li><thing>Brazier</thing><stuff>Gold</stuff><count>1</count></li>
+      <li><thing>StandingLamp</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Throne_Room</defName>
+    <label>throne room</label>
+    <description>Grand throne, meditation throne, two drapes, two braziers, a darklight brazier and a harp; sit down, the court is in session.</description>
+    <tab>Buildings</tab>
+    <group>Royal Court</group>
+    <order>20</order>
+    <items>
+      <li><thing>GrandThrone</thing><stuff>Gold</stuff><quality>Legendary</quality><count>1</count></li>
+      <li><thing>Throne</thing><stuff>Steel</stuff><quality>Excellent</quality><count>1</count></li>
+      <li><thing>Drape</thing><stuff>Hyperweave</stuff><count>2</count></li>
+      <li><thing>Brazier</thing><stuff>BlocksGranite</stuff><count>2</count></li>
+      <li><thing>DarklightBrazier</thing><stuff>BlocksGranite</stuff><count>1</count></li>
+      <li><thing>Harp</thing><quality>Excellent</quality><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Dining -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Dining_Wood</defName>
+    <label>wooden dining set</label>
+    <description>A 2x4 table with four chairs, all wood; dinner for four, no argument about the chairs.</description>
+    <tab>Buildings</tab>
+    <group>Dining</group>
+    <order>10</order>
+    <items>
+      <li><thing>Table2x4c</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>DiningChair</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>4</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Dining_Steel</defName>
+    <label>steel dining set</label>
+    <description>A steel table, four chairs and two stools; eating like a machine, but one with good posture.</description>
+    <tab>Buildings</tab>
+    <group>Dining</group>
+    <order>20</order>
+    <items>
+      <li><thing>Table2x4c</thing><stuff>Steel</stuff><quality>Good</quality><count>1</count></li>
+      <li><thing>DiningChair</thing><stuff>Steel</stuff><quality>Good</quality><count>4</count></li>
+      <li><thing>Stool</thing><stuff>Steel</stuff><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Dining_Gold</defName>
+    <label>gold dining set</label>
+    <description>Excellent gold 3x3 table and four excellent gold chairs; you will never again eat off anything less shiny.</description>
+    <tab>Buildings</tab>
+    <group>Dining</group>
+    <order>30</order>
+    <items>
+      <li><thing>Table3x3c</thing><stuff>Gold</stuff><quality>Excellent</quality><count>1</count></li>
+      <li><thing>DiningChair</thing><stuff>Gold</stuff><quality>Excellent</quality><count>4</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Banquet_Hall</defName>
+    <label>banquet hall</label>
+    <description>Two wooden 2x4 tables and eight wooden chairs; everyone gets a seat, nobody gets a second helping.</description>
+    <tab>Buildings</tab>
+    <group>Dining</group>
+    <order>40</order>
+    <items>
+      <li><thing>DiningChair</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>8</count></li>
+      <li><thing>Table2x4c</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Recreation -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Game_Night</defName>
+    <label>game night</label>
+    <description>Chess table, poker table, Game-of-Ur board and hoopstone ring; nobody is allowed to go to bed yet.</description>
+    <tab>Buildings</tab>
+    <group>Recreation</group>
+    <order>10</order>
+    <items>
+      <li><thing>ChessTable</thing><stuff>WoodLog</stuff><count>1</count></li>
+      <li><thing>PokerTable</thing><stuff>WoodLog</stuff><count>1</count></li>
+      <li><thing>GameOfUrBoard</thing><stuff>BlocksGranite</stuff><count>1</count></li>
+      <li><thing>HoopstoneRing</thing><stuff>Jade</stuff><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Billiards_Hall</defName>
+    <label>billiards hall</label>
+    <description>Steel billiards and poker tables, two cloth couches and two cloth armchairs; the sound of colliding balls is the sound of progress.</description>
+    <tab>Buildings</tab>
+    <group>Recreation</group>
+    <order>20</order>
+    <items>
+      <li><thing>BilliardsTable</thing><stuff>Steel</stuff><quality>Good</quality><count>1</count></li>
+      <li><thing>PokerTable</thing><stuff>Steel</stuff><count>1</count></li>
+      <li><thing>Couch</thing><stuff>Cloth</stuff><quality>Good</quality><count>2</count></li>
+      <li><thing>Armchair</thing><stuff>Cloth</stuff><quality>Good</quality><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Stargazing_Post</defName>
+    <label>stargazing post</label>
+    <description>Telescope, leather armchair, bookcase and standing lamp; looking at the stars because the view from the base is worse.</description>
+    <tab>Buildings</tab>
+    <group>Recreation</group>
+    <order>30</order>
+    <items>
+      <li><thing>Telescope</thing><count>1</count></li>
+      <li><thing>Armchair</thing><stuff>Leather_Plain</stuff><quality>Good</quality><count>1</count></li>
+      <li><thing>Bookcase</thing><stuff>WoodLog</stuff><count>1</count></li>
+      <li><thing>StandingLamp</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Media_Room</defName>
+    <label>media room</label>
+    <description>Flatscreen and megascreen television with two leather couches; nobody has to know it is mostly for the megascreen.</description>
+    <tab>Buildings</tab>
+    <group>Recreation</group>
+    <order>40</order>
+    <items>
+      <li><thing>FlatscreenTelevision</thing><count>1</count></li>
+      <li><thing>MegascreenTelevision</thing><count>1</count></li>
+      <li><thing>Couch</thing><stuff>Leather_Plain</stuff><quality>Good</quality><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Hospital -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Ward_Basic</defName>
+    <label>hospital ward</label>
+    <description>Four steel hospital beds, two vitals monitors, a tool cabinet and a multi-analyzer; patients not guaranteed to stay healthy.</description>
+    <tab>Buildings</tab>
+    <group>Hospital</group>
+    <order>10</order>
+    <items>
+      <li><thing>HospitalBed</thing><stuff>Steel</stuff><count>4</count></li>
+      <li><thing>VitalsMonitor</thing><count>2</count></li>
+      <li><thing>ToolCabinet</thing><count>1</count></li>
+      <li><thing>MultiAnalyzer</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Nursery and School -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Nursery</defName>
+    <label>nursery</label>
+    <description>Two cribs, a toy box and two baby decorations, all wood; the children will not be told what it cost.</description>
+    <tab>Buildings</tab>
+    <group>Nursery and School</group>
+    <order>10</order>
+    <items>
+      <li><thing>Crib</thing><stuff>WoodLog</stuff><count>2</count></li>
+      <li><thing>ToyBox</thing><stuff>WoodLog</stuff><count>1</count></li>
+      <li><thing>BabyDecoration</thing><stuff>WoodLog</stuff><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Schoolroom</defName>
+    <label>schoolroom</label>
+    <description>Four school desks, a blackboard and a bookcase, all wood; homework is optional, the desks are not.</description>
+    <tab>Buildings</tab>
+    <group>Nursery and School</group>
+    <order>20</order>
+    <items>
+      <li><thing>SchoolDesk</thing><stuff>WoodLog</stuff><count>4</count></li>
+      <li><thing>Blackboard</thing><stuff>WoodLog</stuff><count>1</count></li>
+      <li><thing>Bookcase</thing><stuff>WoodLog</stuff><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Art -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Sculpture_Garden</defName>
+    <label>sculpture garden</label>
+    <description>Small granite, large steel, grand gold and a plasteel statue, all with quality; art, or at least a lot of metal.</description>
+    <tab>Buildings</tab>
+    <group>Art</group>
+    <order>10</order>
+    <items>
+      <li><thing>SculptureSmall</thing><stuff>BlocksGranite</stuff><quality>Good</quality><count>2</count></li>
+      <li><thing>SculptureLarge</thing><stuff>Steel</stuff><quality>Excellent</quality><count>1</count></li>
+      <li><thing>SculptureGrand</thing><stuff>Gold</stuff><quality>Excellent</quality><count>1</count></li>
+      <li><thing>Statue</thing><stuff>Plasteel</stuff><quality>Excellent</quality><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Cube_Sculptures</defName>
+    <label>cube sculptures</label>
+    <description>One each of the four Anomaly cube sculptures (stone, sand, dirt, scrap); modern art, as it was always meant to be.</description>
+    <tab>Buildings</tab>
+    <group>Art</group>
+    <order>20</order>
+    <items>
+      <li><thing>StoneCubeSculpture</thing><count>1</count></li>
+      <li><thing>SandCubeSculpture</thing><count>1</count></li>
+      <li><thing>DirtCubeSculpture</thing><count>1</count></li>
+      <li><thing>ScrapCubeSculpture</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Heat and Light -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Heating_Kit</defName>
+    <label>heating kit</label>
+    <description>Two heaters and two steel braziers; for when the mountain wind ruins everyone's mood.</description>
+    <tab>Buildings</tab>
+    <group>Heat and Light</group>
+    <order>10</order>
+    <items>
+      <li><thing>Heater</thing><count>2</count></li>
+      <li><thing>Brazier</thing><stuff>Steel</stuff><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Lamp_Bundle</defName>
+    <label>lamp bundle</label>
+    <description>Two standing lamps, two wall lamps, a sun lamp and a flood light; light is life, and it is also furniture.</description>
+    <tab>Buildings</tab>
+    <group>Heat and Light</group>
+    <order>20</order>
+    <items>
+      <li><thing>StandingLamp</thing><count>2</count></li>
+      <li><thing>WallLamp</thing><count>2</count></li>
+      <li><thing>SunLamp</thing><count>1</count></li>
+      <li><thing>FloodLight</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Workshops -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Basic_Workshop</defName>
+    <label>basic workshop</label>
+    <description>Hand tailor bench, machining table, stonecutter's table, fueled smithy and fueled stove; the old way, with fewer power bills.</description>
+    <tab>Buildings</tab>
+    <group>Workshops</group>
+    <order>10</order>
+    <items>
+      <li><thing>HandTailoringBench</thing><stuff>WoodLog</stuff><count>1</count></li>
+      <li><thing>TableMachining</thing><count>1</count></li>
+      <li><thing>TableStonecutter</thing><stuff>Steel</stuff><count>1</count></li>
+      <li><thing>FueledSmithy</thing><count>1</count></li>
+      <li><thing>FueledStove</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Electric_Workshop</defName>
+    <label>electric workshop</label>
+    <description>Electric smithy, electric tailor bench, electric stove and electric smelter; power bills not included.</description>
+    <tab>Buildings</tab>
+    <group>Workshops</group>
+    <order>20</order>
+    <items>
+      <li><thing>ElectricSmithy</thing><count>1</count></li>
+      <li><thing>ElectricTailoringBench</thing><stuff>Steel</stuff><count>1</count></li>
+      <li><thing>ElectricStove</thing><count>1</count></li>
+      <li><thing>ElectricSmelter</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Without group -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Starter_Room</defName>
+    <label>starter room</label>
+    <description>Wooden bed, table, two chairs and plant pot, plus a standing lamp and a heater; the minimum for a colonist who wants to stay alive and rested.</description>
+    <tab>Buildings</tab>
+    <order>10</order>
+    <items>
+      <li><thing>Bed</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>Table2x2c</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>1</count></li>
+      <li><thing>DiningChair</thing><stuff>WoodLog</stuff><quality>Normal</quality><count>2</count></li>
+      <li><thing>StandingLamp</thing><count>1</count></li>
+      <li><thing>PlantPot</thing><stuff>WoodLog</stuff><count>1</count></li>
+      <li><thing>Heater</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_BldA_Turret_Battery</defName>
+    <label>turret battery</label>
+    <description>Four mini-turrets and two foam turrets in steel; not a shooting range, though you could call it that.</description>
+    <tab>Buildings</tab>
+    <order>20</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Turret_MiniTurret</thing><stuff>Steel</stuff><count>4</count></li>
+      <li><thing>Turret_FoamTurret</thing><stuff>Steel</stuff><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+</Defs>

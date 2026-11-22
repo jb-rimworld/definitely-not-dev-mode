@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Growth Lamp Mk. I / II / III =====
+       Sun lamp look, real glow (so plants get light at night), flickable. No power, no cost, no building tick:
+       the growth boost is applied by DNDM.DNDMExtrasMapComponent every 250 ticks (radius/factor from the Extras settings;
+       specialDisplayRadius shows the growth radius). -->
+  <ThingDef Name="DNDM_ExtrasLampBase" ParentName="LampBase" Abstract="True">
+    <researchPrerequisites Inherit="False" />
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>4.5</Mass>
+    </statBases>
+    <blockWind>true</blockWind>
+    <graphicData>
+      <texPath>Things/Building/Production/LampSun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0,0,-0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <specialDisplayRadius>5</specialDisplayRadius>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasLampBase">
+    <defName>DNDM_Extras_GrowthLamp_MkI</defName>
+    <label>Devil's Growth Lamp Mk. I</label>
+    <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
+    <graphicData>
+      <color>(0.6,0.9,1)</color>
+    </graphicData>
+    <uiOrder>3121</uiOrder>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <overlightRadius>5</overlightRadius>
+        <glowRadius>9</glowRadius>
+        <glowColor>(370,370,370,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasLampBase">
+    <defName>DNDM_Extras_GrowthLamp_MkII</defName>
+    <label>Devil's Growth Lamp Mk. II</label>
+    <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
+    <graphicData>
+      <color>(0.6,1,0.7)</color>
+    </graphicData>
+    <uiOrder>3122</uiOrder>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <overlightRadius>8</overlightRadius>
+        <glowRadius>13</glowRadius>
+        <glowColor>(370,370,370,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasLampBase">
+    <defName>DNDM_Extras_GrowthLamp_MkIII</defName>
+    <label>Devil's Growth Lamp Mk. III</label>
+    <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
+    <graphicData>
+      <color>(1,0.85,0.4)</color>
+    </graphicData>
+    <uiOrder>3123</uiOrder>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <overlightRadius>12</overlightRadius>
+        <glowRadius>18</glowRadius>
+        <glowColor>(370,370,370,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Shared base for the electric-looking Devil's lamps: no research, no power, no cost, flickable ===== -->
+  <ThingDef Name="DNDM_LightLampBase" ParentName="LampBase" Abstract="True">
+    <researchPrerequisites Inherit="False" />
+    <placeWorkers Inherit="False">
+      <li>DNDM.PlaceWorker_DNDMGlowRadius</li>
+    </placeWorkers>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="CompProperties_Flickable" />
+    </comps>
+  </ThingDef>
+
+  <!-- ===== Standing lamp ===== -->
+  <ThingDef ParentName="DNDM_LightLampBase">
+    <defName>DNDM_Light_StandingLamp</defName>
+    <label>Devil's Standing Lamp</label>
+    <description>A standing lamp that runs on vibes instead of electricity. The cable is purely decorative.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/LampStanding</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.6,0.9,1)</color>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0,0,-0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <statBases>
+      <Mass>4</Mass>
+    </statBases>
+    <uiOrder>3002</uiOrder>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <compClass>DNDM.CompDNDMGlower</compClass>
+        <glowRadius>12</glowRadius>
+        <glowColor>(214,148,94,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Light</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Wall lamp ===== -->
+  <ThingDef ParentName="DNDM_LightLampBase">
+    <defName>DNDM_Light_WallLamp</defName>
+    <label>Devil's Wall Lamp</label>
+    <description>A wall lamp that needs a wall and nothing else. Electricity was never invited.</description>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Furniture/WallLamp/WallLamp</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <color>(0.6,0.9,1)</color>
+      <drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
+      <drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0.9,0,0)</drawOffsetEast>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Furniture/WallLamp/WallLamp_MenuIcon</uiIconPath>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>35</MaxHitPoints>
+      <Mass>2</Mass>
+    </statBases>
+    <uiOrder>3003</uiOrder>
+    <passability>Standable</passability>
+    <terrainAffordanceNeeded IsNull="True" />
+    <pathCost>0</pathCost>
+    <overrideMinifiedRot>North</overrideMinifiedRot>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+    </building>
+    <placeWorkers>
+      <li>Placeworker_AttachedToWall</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <compClass>DNDM.CompDNDMGlower</compClass>
+        <glowRadius>11</glowRadius>
+        <glowColor>(214,148,94,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Light</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Flood light ===== -->
+  <ThingDef ParentName="DNDM_LightLampBase">
+    <defName>DNDM_Light_FloodLight</defName>
+    <label>Devil's Floodlight</label>
+    <description>A floodlight for people who consider "outdoors" a lighting problem. Visible from space, probably.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/FloodLight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.55,1,0.85)</color>
+      <drawSize>2.5</drawSize>
+      <addTopAltitudeBias>true</addTopAltitudeBias>
+      <shadowData>
+        <volume>(0.2, 0.7, 0.2)</volume>
+        <offset>(0, 0, -0.2)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconScale>0.75</uiIconScale>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Mass>10</Mass>
+      <Beauty>0</Beauty>
+    </statBases>
+    <uiOrder>3004</uiOrder>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <compClass>DNDM.CompDNDMGlower</compClass>
+        <glowRadius>24</glowRadius>
+        <glowColor>(214,148,94,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Light</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Sun lamp Mk. I (vanilla-sized plant light, no power, no day/night shutdown unless enabled in the settings) ===== -->
+  <ThingDef ParentName="DNDM_LightLampBase">
+    <defName>DNDM_Light_SunLampMkI</defName>
+    <label>Devil's Sun Lamp Mk. I</label>
+    <description>Grows crops like a vanilla sun lamp, minus the power bill. Sleeps through nothing.</description>
+    <thingClass>Building_SunLamp</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/LampSun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(1,0.92,0.55)</color>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0,0,-0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <blockWind>true</blockWind>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <Mass>4.5</Mass>
+    </statBases>
+    <uiOrder>3005</uiOrder>
+    <comps>
+      <li Class="CompProperties_Schedule">
+        <compClass>DNDM.CompDNDMSchedule</compClass>
+        <startTime>0.25</startTime>
+        <endTime>0.8</endTime>
+        <offMessage>Off for plant resting period</offMessage>
+      </li>
+      <li Class="CompProperties_Glower">
+        <compClass>DNDM.CompDNDMGlower</compClass>
+        <overlightRadius>7.0</overlightRadius>
+        <glowRadius>14</glowRadius>
+        <glowColor>(370,370,370,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>DNDM.CompDNDMHeatPusher</compClass>
+        <heatPerSecond>3</heatPerSecond>
+        <heatPushMaxTemperature>23</heatPushMaxTemperature>
+      </li>
+    </comps>
+    <specialDisplayRadius>5.8</specialDisplayRadius>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Light</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Sun lamp Mk. II (very large radius; see settings, engine limit 40 cells) ===== -->
+  <ThingDef ParentName="DNDM_LightLampBase">
+    <defName>DNDM_Light_SunLampMkII</defName>
+    <label>Devil's Sun Lamp Mk. II</label>
+    <description>The Mk. I, but it took a few confidence courses. Grows crops across a ridiculous area.</description>
+    <thingClass>Building_SunLamp</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/LampSun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(1,0.7,0.45)</color>
+      <drawSize>1.35</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0,0,-0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <blockWind>true</blockWind>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <Mass>4.5</Mass>
+    </statBases>
+    <uiOrder>3006</uiOrder>
+    <comps>
+      <li Class="CompProperties_Schedule">
+        <compClass>DNDM.CompDNDMSchedule</compClass>
+        <startTime>0.25</startTime>
+        <endTime>0.8</endTime>
+        <offMessage>Off for plant resting period</offMessage>
+      </li>
+      <li Class="CompProperties_Glower">
+        <compClass>DNDM.CompDNDMGlower</compClass>
+        <overlightRadius>24</overlightRadius>
+        <glowRadius>38</glowRadius>
+        <glowColor>(370,370,370,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>DNDM.CompDNDMHeatPusher</compClass>
+        <heatPerSecond>3</heatPerSecond>
+        <heatPushMaxTemperature>23</heatPushMaxTemperature>
+      </li>
+    </comps>
+    <specialDisplayRadius>22</specialDisplayRadius>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Light</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

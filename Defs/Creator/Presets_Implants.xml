@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Ohne Gruppe ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_FullBionicBody</defName>
+    <label>full bionic body</label>
+    <description>Two arms, two legs, two eyes, two ears, and a bionic heart, spine, stomach, jaw and tongue, totally not cheating.</description>
+    <tab>Implants</tab>
+    <order>10</order>
+    <items>
+      <li><thing>BionicArm</thing><count>2</count></li>
+      <li><thing>BionicLeg</thing><count>2</count></li>
+      <li><thing>BionicEye</thing><count>2</count></li>
+      <li><thing>BionicEar</thing><count>2</count></li>
+      <li><thing>BionicHeart</thing><count>1</count></li>
+      <li><thing>BionicSpine</thing><count>1</count></li>
+      <li><thing>BionicStomach</thing><count>1</count></li>
+      <li><thing>BionicJaw</thing><count>1</count></li>
+      <li><thing>BionicTongue</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_OrganBank</defName>
+    <label>organ bank</label>
+    <description>One heart, lung, kidney and liver for every colonist, so nobody dies on my watch, probably.</description>
+    <tab>Implants</tab>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Heart</thing><count>1</count></li>
+      <li><thing>Lung</thing><count>1</count></li>
+      <li><thing>Kidney</thing><count>1</count></li>
+      <li><thing>Liver</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_ArchotechBody</defName>
+    <label>archotech body</label>
+    <description>Two archotech eyes, arms and legs plus a psylink neuroformer, all ancient, expensive and slightly judgmental.</description>
+    <tab>Implants</tab>
+    <order>30</order>
+    <items>
+      <li><thing>ArchotechEye</thing><count>2</count></li>
+      <li><thing>ArchotechArm</thing><count>2</count></li>
+      <li><thing>ArchotechLeg</thing><count>2</count></li>
+      <li><thing>PsychicAmplifier</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_LimbBank</defName>
+    <label>limb bank</label>
+    <description>One prosthetic arm and leg plus one bionic arm and leg for every colonist, because losing a leg is a lifestyle.</description>
+    <tab>Implants</tab>
+    <order>40</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>SimpleProstheticArm</thing><count>1</count></li>
+      <li><thing>SimpleProstheticLeg</thing><count>1</count></li>
+      <li><thing>BionicArm</thing><count>1</count></li>
+      <li><thing>BionicLeg</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Bionic Parts ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_BionicArms</defName>
+    <label>bionic arms</label>
+    <description>Two bionic arms, stronger than the ones you were born with, and they never complain.</description>
+    <tab>Implants</tab>
+    <group>Bionic Parts</group>
+    <order>50</order>
+    <items>
+      <li><thing>BionicArm</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_BionicLegs</defName>
+    <label>bionic legs</label>
+    <description>Two bionic legs, faster than yours, probably.</description>
+    <tab>Implants</tab>
+    <group>Bionic Parts</group>
+    <order>60</order>
+    <items>
+      <li><thing>BionicLeg</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_BionicSenses</defName>
+    <label>bionic senses</label>
+    <description>Two bionic eyes and two bionic ears, so the colony sees and hears everything, including the things you would rather not.</description>
+    <tab>Implants</tab>
+    <group>Bionic Parts</group>
+    <order>70</order>
+    <items>
+      <li><thing>BionicEye</thing><count>2</count></li>
+      <li><thing>BionicEar</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_BionicCore</defName>
+    <label>bionic core</label>
+    <description>Bionic heart, spine and stomach, your insides with a warranty.</description>
+    <tab>Implants</tab>
+    <group>Bionic Parts</group>
+    <order>80</order>
+    <items>
+      <li><thing>BionicHeart</thing><count>1</count></li>
+      <li><thing>BionicSpine</thing><count>1</count></li>
+      <li><thing>BionicStomach</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Prosthetics ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_ProstheticLimbs</defName>
+    <label>prosthetic limbs</label>
+    <description>Two prosthetic arms and two prosthetic legs, industrial grade, so bring a wrench.</description>
+    <tab>Implants</tab>
+    <group>Prosthetics</group>
+    <order>90</order>
+    <items>
+      <li><thing>SimpleProstheticArm</thing><count>2</count></li>
+      <li><thing>SimpleProstheticLeg</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_ProstheticHearing</defName>
+    <label>hearing and heart</label>
+    <description>Two cochlear implants and a prosthetic heart, so you hear well and keep ticking.</description>
+    <tab>Implants</tab>
+    <group>Prosthetics</group>
+    <order>100</order>
+    <items>
+      <li><thing>CochlearImplant</thing><count>2</count></li>
+      <li><thing>SimpleProstheticHeart</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Archotech ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_ArchotechLimbs</defName>
+    <label>archotech limbs</label>
+    <description>Two archotech arms and two archotech legs, unreasonably good, and nobody knows how they work.</description>
+    <tab>Implants</tab>
+    <group>Archotech</group>
+    <order>110</order>
+    <items>
+      <li><thing>ArchotechArm</thing><count>2</count></li>
+      <li><thing>ArchotechLeg</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_PsycasterSet</defName>
+    <label>psycaster set</label>
+    <description>Psychic sensitizer, harmonizer and reader, the three archotech brain gadgets, and your psycaster will thank you, eventually.</description>
+    <tab>Implants</tab>
+    <group>Archotech</group>
+    <order>130</order>
+    <items>
+      <li><thing>PsychicSensitizer</thing><count>1</count></li>
+      <li><thing>PsychicHarmonizer</thing><count>1</count></li>
+      <li><thing>PsychicReader</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Neural Implants ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_JoywirePainstopper</defName>
+    <label>joywire and painstopper</label>
+    <description>Joywire and painstopper, feel good, feel nothing, strictly for the ethically flexible.</description>
+    <tab>Implants</tab>
+    <group>Neural Implants</group>
+    <order>140</order>
+    <items>
+      <li><thing>Joywire</thing><count>1</count></li>
+      <li><thing>Painstopper</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_LearningThinking</defName>
+    <label>learning and thinking</label>
+    <description>Neurocalculator and learning assistant, so math gets easier, skills come faster, and studying is now cheating.</description>
+    <tab>Implants</tab>
+    <group>Neural Implants</group>
+    <order>150</order>
+    <items>
+      <li><thing>Neurocalculator</thing><count>1</count></li>
+      <li><thing>LearningAssistant</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_CircadianSleepers</defName>
+    <label>circadian sleepers</label>
+    <description>Circadian assistant and half-cycler, because who needs rest when the sleep schedule is a suggestion.</description>
+    <tab>Implants</tab>
+    <group>Neural Implants</group>
+    <order>160</order>
+    <items>
+      <li><thing>CircadianAssistant</thing><count>1</count></li>
+      <li><thing>CircadianHalfCycler</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Royalty Upgrades ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_HealingUpgrades</defName>
+    <label>healing upgrades</label>
+    <description>Coagulator, healing enhancer and immunoenhancer, so bleeding stops, wounds close and nothing catches.</description>
+    <tab>Implants</tab>
+    <group>Royalty Upgrades</group>
+    <order>170</order>
+    <items>
+      <li><thing>Coagulator</thing><count>1</count></li>
+      <li><thing>HealingEnhancer</thing><count>1</count></li>
+      <li><thing>Immunoenhancer</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_SkinGlands</defName>
+    <label>skin glands</label>
+    <description>Toughskin, armorskin and stoneskin gland, armor you were born without and never have to take off.</description>
+    <tab>Implants</tab>
+    <group>Royalty Upgrades</group>
+    <order>180</order>
+    <items>
+      <li><thing>ToughskinGland</thing><count>1</count></li>
+      <li><thing>ArmorskinGland</thing><count>1</count></li>
+      <li><thing>StoneskinGland</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_StomachUpgrades</defName>
+    <label>stomach upgrades</label>
+    <description>Gastro-analyzer, sterilizing, reprocessor and nuclear stomach; only one fits, so the other three are spares, and do not ask what happens next.</description>
+    <tab>Implants</tab>
+    <group>Royalty Upgrades</group>
+    <order>190</order>
+    <items>
+      <li><thing>GastroAnalyzer</thing><count>1</count></li>
+      <li><thing>DetoxifierStomach</thing><count>1</count></li>
+      <li><thing>ReprocessorStomach</thing><count>1</count></li>
+      <li><thing>NuclearStomach</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Combat Implants ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_MeleeBlades</defName>
+    <label>melee blades</label>
+    <description>Elbow blades and knee spikes, and hugs are now a tactical risk.</description>
+    <tab>Implants</tab>
+    <group>Combat Implants</group>
+    <order>200</order>
+    <items>
+      <li><thing>ElbowBlade</thing><count>2</count></li>
+      <li><thing>KneeSpike</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_VenomSet</defName>
+    <label>venom set</label>
+    <description>Venom fangs and two venom talons, poison for the mouth and for the fists.</description>
+    <tab>Implants</tab>
+    <group>Combat Implants</group>
+    <order>220</order>
+    <items>
+      <li><thing>VenomFangs</thing><count>1</count></li>
+      <li><thing>VenomTalon</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Ghoul Parts ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_GhoulPlating</defName>
+    <label>ghoul plating</label>
+    <description>Two ghoul plates and two ghoul barbs, armor from a source you do not want to ask about.</description>
+    <tab>Implants</tab>
+    <group>Ghoul Parts</group>
+    <order>230</order>
+    <items>
+      <li><thing>GhoulPlating</thing><count>2</count></li>
+      <li><thing>GhoulBarbs</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_GhoulHearts</defName>
+    <label>ghoul hearts</label>
+    <description>Adrenal, corrosive and metalblood heart; a chest only fits one, so the other two are spares for the ethically flexible.</description>
+    <tab>Implants</tab>
+    <group>Ghoul Parts</group>
+    <order>240</order>
+    <items>
+      <li><thing>AdrenalHeart</thing><count>1</count></li>
+      <li><thing>CorrosiveHeart</thing><count>1</count></li>
+      <li><thing>MetalbloodHeart</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_RevenantSpine</defName>
+    <label>revenant spine</label>
+    <description>Revenant vertebrae and a blood warmer, keeping the cold out and the dead in.</description>
+    <tab>Implants</tab>
+    <group>Ghoul Parts</group>
+    <order>250</order>
+    <items>
+      <li><thing>RevenantVertebrae</thing><count>1</count></li>
+      <li><thing>BloodWarmer</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Mechtech ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_MechControl</defName>
+    <label>mech control</label>
+    <description>Mechlink and both control sublinks, so you can give the mechanoids orders, politely.</description>
+    <tab>Implants</tab>
+    <group>Mechtech</group>
+    <order>260</order>
+    <items>
+      <li><thing>Mechlink</thing><count>1</count></li>
+      <li><thing>ControlSublink</thing><count>1</count></li>
+      <li><thing>ControlSublinkHigh</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_MechSupport</defName>
+    <label>mech support</label>
+    <description>Remote repairer, remote shielder, repair probe and mech gestation processor, so the mechs fix things while the colony sits back.</description>
+    <tab>Implants</tab>
+    <group>Mechtech</group>
+    <order>270</order>
+    <items>
+      <li><thing>RemoteRepairer</thing><count>1</count></li>
+      <li><thing>RemoteShielder</thing><count>1</count></li>
+      <li><thing>RepairProbe</thing><count>1</count></li>
+      <li><thing>MechFormfeeder</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Gruppe: Medical Spares ===== -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_SpareOrgans</defName>
+    <label>spare organs</label>
+    <description>Two hearts, two lungs, two kidneys and two livers, because spares are just organs waiting for a bad day.</description>
+    <tab>Implants</tab>
+    <group>Medical Spares</group>
+    <order>280</order>
+    <items>
+      <li><thing>Heart</thing><count>2</count></li>
+      <li><thing>Lung</thing><count>2</count></li>
+      <li><thing>Kidney</thing><count>2</count></li>
+      <li><thing>Liver</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Imp_SpareBionicParts</defName>
+    <label>spare bionic parts</label>
+    <description>One bionic heart, eye, arm and leg, so you can plug in and get back to work.</description>
+    <tab>Implants</tab>
+    <group>Medical Spares</group>
+    <order>290</order>
+    <items>
+      <li><thing>BionicHeart</thing><count>1</count></li>
+      <li><thing>BionicEye</thing><count>1</count></li>
+      <li><thing>BionicArm</thing><count>1</count></li>
+      <li><thing>BionicLeg</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

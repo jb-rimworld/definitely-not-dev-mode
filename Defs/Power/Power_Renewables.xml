@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_WindTurbine</defName>
+    <label>Devil's Wind Turbine</label>
+    <description>A wind turbine that believes in itself: vanilla wind mechanics, ten times the output (adjustable in the mod settings). It still wants a clear path, because even Devil's air has standards.</description>
+    <thingClass>Building</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>Things/Building/Power/WindTurbine/WindTurbineBody</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(5,2)</drawSize>
+      <color>(170,255,215)</color>
+      <shadowData>
+        <volume>(0.6, 1.0, 1.6)</volume>
+        <offset>(-0.1,0,-0.08)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(2,0.15,1,1.4)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Power/WindTurbine/WindTurbine_MenuIcon</uiIconPath>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <blockWind>true</blockWind>
+    <fillPercent>0.5</fillPercent>
+    <tickerType>Normal</tickerType>
+    <size>(7,2)</size>
+    <rotatable>true</rotatable>
+    <selectable>true</selectable>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <building>
+      <allowAutoroof>false</allowAutoroof>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_WindTurbine</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlantWind</compClass>
+        <basePowerConsumption>-2300</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li>
+        <compClass>CompAutoCutWindTurbine</compClass>
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>ITab_WindTurbineAutoCut</li>
+    </inspectorTabs>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Power</designationCategory>
+    <uiOrder>2230</uiOrder>
+    <constructEffect>ConstructMetal</constructEffect>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Power</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_SolarPanel</defName>
+    <label>Devil's Solar Panel</label>
+    <description>Vanilla solar mechanics with ten times the enthusiasm (adjustable in the mod settings). Still does not work in the dark, because physics were not part of the cheat menu.</description>
+    <thingClass>Building</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>Things/Building/Power/SolarCollector</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4,4)</drawSize>
+      <color>(255,235,150)</color>
+      <shadowData>
+        <volume>(3.5,0.75,3.4)</volume>
+        <offset>(0,0,0)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0,0.6,4,2.8)</rect>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <tickerType>Normal</tickerType>
+    <size>(4,4)</size>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlantSolar</compClass>
+        <basePowerConsumption>-1700</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+    </comps>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Power</designationCategory>
+    <uiOrder>2231</uiOrder>
+    <constructEffect>ConstructMetal</constructEffect>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Power</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

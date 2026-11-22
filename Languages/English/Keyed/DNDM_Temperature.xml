@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Temperature>Temperature</DNDM_Tab_Temperature>
+
+  <!-- Settings -->
+  <DNDM_Temp_Intro>These devices do not heat or cool, they simply declare the room's temperature, so room size is irrelevant. They only work in enclosed rooms (anything that counts as outdoors gets overwritten by the weather). WARNING: colonists do not survive the extreme values. That is on you.</DNDM_Temp_Intro>
+  <DNDM_Temp_Campfire>Devil's Campfire holds</DNDM_Temp_Campfire>
+  <DNDM_Temp_Cooler1>Devil's Cooler Mk. I holds</DNDM_Temp_Cooler1>
+  <DNDM_Temp_Cooler2>Devil's Cooler Mk. II holds</DNDM_Temp_Cooler2>
+  <DNDM_Temp_Cooler3>Devil's Cooler Mk. III holds</DNDM_Temp_Cooler3>
+  <DNDM_Temp_Hellfire>Devil's Hellfire holds</DNDM_Temp_Hellfire>
+  <DNDM_Temp_Freezer>Devil's Space Freezer holds</DNDM_Temp_Freezer>
+  <DNDM_Temp_UltimateDefault>Ultimate Temperature Unit, starting target (new units; adjust built ones in the game)</DNDM_Temp_UltimateDefault>
+  <DNDM_Temp_Strict>Strict thermostats (exact temperature)</DNDM_Temp_Strict>
+  <DNDM_Temp_Strict_Tip>On: every device forces its exact temperature, so the campfire also cools a hot room and the coolers also warm a cold one. Off: heaters only heat and coolers only cool, like in the base game.</DNDM_Temp_Strict_Tip>
+  <DNDM_Temp_Reach>Also set the rooms behind the doors</DNDM_Temp_Reach>
+  <DNDM_Temp_Reach_Tip>Off: only the room the device stands in. On: also every room directly behind its doors (up to 32 rooms). Rooms connected by vents are evened out by the vents anyway.</DNDM_Temp_Reach_Tip>
+  <DNDM_Temp_RequirePower>Devices need power</DNDM_Temp_RequirePower>
+  <DNDM_Temp_RequirePower_Tip>Off (default): no power needed, no cable, no excuses. On: the Cooler, Hellfire, Space Freezer and Ultimate units only work while connected to a powered grid (the campfire is a fire and never needs power).</DNDM_Temp_RequirePower_Tip>
+  <DNDM_Temp_Watts>Power per device (Cooler Mk. I = 1x; Mk. II = 2x; Mk. III = 4x; Hellfire and Space Freezer = 8x; Ultimate = 12x)</DNDM_Temp_Watts>
+  <DNDM_Temp_Interval>Thermostat interval</DNDM_Temp_Interval>
+  <DNDM_Temp_Interval_Tip>How often the devices set the temperature. 120 ticks matches the base game's room equalisation; higher values save a little CPU, lower values keep the room more exact against open roofs and walls.</DNDM_Temp_Interval_Tip>
+  <DNDM_Temp_Ticks>ticks</DNDM_Temp_Ticks>
+  <DNDM_Temp_Reset>Reset temperature settings</DNDM_Temp_Reset>
+
+  <!-- Inspect pane -->
+  <DNDM_Temp_Insp_Target>Holds the room at: {0}</DNDM_Temp_Insp_Target>
+  <DNDM_Temp_Insp_HeatOnly>(only heats)</DNDM_Temp_Insp_HeatOnly>
+  <DNDM_Temp_Insp_CoolOnly>(only cools)</DNDM_Temp_Insp_CoolOnly>
+  <DNDM_Temp_Insp_Off>Switched off.</DNDM_Temp_Insp_Off>
+  <DNDM_Temp_Insp_NoPower>No power. The settings say it needs some.</DNDM_Temp_Insp_NoPower>
+  <DNDM_Temp_Insp_NoRoom>Not standing in a room.</DNDM_Temp_Insp_NoRoom>
+  <DNDM_Temp_Insp_Outdoors>Too much sky: this room counts as outdoors, so there is nothing to condition. Close the roof.</DNDM_Temp_Insp_Outdoors>
+  <DNDM_Temp_Insp_Warn>WARNING: colonists in this room will not survive this for long. Neither will most things that were once alive.</DNDM_Temp_Insp_Warn>
+  <DNDM_Temp_Insp_Fire>Above 240 °C anything flammable in this room catches fire by itself. Wooden walls included.</DNDM_Temp_Insp_Fire>
+
+  <!-- Gizmo -->
+  <DNDM_Temp_Gizmo_Set>Set temperature</DNDM_Temp_Gizmo_Set>
+  <DNDM_Temp_Gizmo_SetDesc>Pick the exact room temperature, from -273 to +1000 °C, on a slider. Convenience is a feature.</DNDM_Temp_Gizmo_SetDesc>
+  <DNDM_Temp_SliderText>Target temperature: {0}</DNDM_Temp_SliderText>
+  <DNDM_Temp_SliderLethal>(lethal)</DNDM_Temp_SliderLethal>
+</LanguageData>

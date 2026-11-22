@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Defense>Verteidigung</DNDM_Tab_Defense>
+  <DNDM_Defense_Intro>Geschütze ohne Munition, Fallen ohne Manieren, Sandsäcke mit Plot-Rüstung. Nichts davon verletzt je die eigenen Leute. Nenn es Dev Mode und fühl dich schlecht dabei.</DNDM_Defense_Intro>
+
+  <DNDM_Defense_Turrets>Teufels-Geschütze</DNDM_Defense_Turrets>
+  <DNDM_Defense_Turrets_Tip>Geschütz Mk. I/II/III im Baumenü. Aus blendet sie aus (gebaute schießen weiter).</DNDM_Defense_Turrets_Tip>
+  <DNDM_Defense_Range>Reichweite Mk. {0} (Felder)</DNDM_Defense_Range>
+  <DNDM_Defense_RangeNote>Reichweiten zwischen {0} und {1} Feldern werden übersprungen: so große Kreise kann das Spiel nicht zeichnen. Ab {1} Feldern markiert statt der echten Reichweite ein oranger Kreis bei {0} Feldern das zeichenbare Maximum. Die Zielsuche geht die Liste feindlicher Ziele durch, nicht die Karte; große Reichweite kostet daher kaum Leistung. Über {2} Feldern planen Angreifer ihren Weg nicht mehr um das Geschütz herum (die Ausweichkarte des Spiels würde zu teuer); sie laufen einfach hinein.</DNDM_Defense_RangeNote>
+  <DNDM_Defense_Precision>Fehlschuss-Korrektur Mk. {0}</DNDM_Defense_Precision>
+  <DNDM_Defense_DamageScale>Geschütz-Schadensfaktor</DNDM_Defense_DamageScale>
+  <DNDM_Defense_DamageScale_Tip>Schaden pro Kugel = 12 (Vanilla-Mini-Geschütz) x Stufenfaktor x dieser Wert. Die Panzerungsdurchdringung wächst mit.</DNDM_Defense_DamageScale_Tip>
+  <DNDM_Defense_FireRateScale>Geschütz-Feuerratenfaktor</DNDM_Defense_FireRateScale>
+  <DNDM_Defense_FireRateScale_Tip>Salvenpause = 4,8 s / (Stufenfaktor x dieser Wert), aber nie unter der Mindestpause.</DNDM_Defense_FireRateScale_Tip>
+  <DNDM_Defense_MinCooldown>Mindestpause zwischen Salven (s)</DNDM_Defense_MinCooldown>
+  <DNDM_Defense_MinCooldown_Tip>Leistungsbremse: weniger Kugeln gleichzeitig in der Luft. 0,25 s reichen völlig.</DNDM_Defense_MinCooldown_Tip>
+  <DNDM_Defense_SummaryLine>Mk. {0}: {1} Schaden, {2} s, {3} Felder</DNDM_Defense_SummaryLine>
+  <DNDM_Defense_TurretSummary>Aktuelle Werte:\n{0}\n{1}\n{2}</DNDM_Defense_TurretSummary>
+  <DNDM_Defense_CENote>Combat Extended: Diese Geschütze nutzen eigene Waffen- und Kugel-Defs, die CE weder patcht noch automatisch anpasst; sie brauchen also nie Munition. Die Deckungsmagie unten wirkt nur auf Schüsse nach Vanilla-Art, nicht auf CE-Ballistik.</DNDM_Defense_CENote>
+
+  <DNDM_Defense_Traps>Teufels-Stachelfallen</DNDM_Defense_Traps>
+  <DNDM_Defense_Traps_Tip>Stachelfalle Mk. I/II/III. Aus blendet sie aus (gebaute bleiben scharf).</DNDM_Defense_Traps_Tip>
+  <DNDM_Defense_TrapDamageScale>Fallen-Schadensfaktor</DNDM_Defense_TrapDamageScale>
+  <DNDM_Defense_TrapDamageScale_Tip>Schaden pro Auslösung = 100 (Vanilla-Stachelfalle) x Stufenfaktor x dieser Wert, verteilt auf fünf Stiche (die Infokarte zeigt einen einzelnen Stich).</DNDM_Defense_TrapDamageScale_Tip>
+  <DNDM_Defense_TrapSingleUse>Einmalgebrauch (wie Vanilla)</DNDM_Defense_TrapSingleUse>
+  <DNDM_Defense_TrapSingleUse_Tip>Aus: Die Falle ist sofort wieder scharf. An: Sie geht wie in Vanilla kaputt; ist Auto-Wiederaufbau an (Standard im Heimbereich), wird eine kostenlose Blaupause neu gesetzt und von einem Kolonisten gebaut.</DNDM_Defense_TrapSingleUse_Tip>
+  <DNDM_Defense_TrapSummary>Schaden pro Auslösung: Mk. I {0}, Mk. II {1}, Mk. III {2}</DNDM_Defense_TrapSummary>
+  <DNDM_Defense_TrapModeSingle>Geht nach Gebrauch kaputt; Auto-Wiederaufbau baut sie kostenlos neu.</DNDM_Defense_TrapModeSingle>
+  <DNDM_Defense_TrapModeRearm>Macht sich selbst wieder scharf.</DNDM_Defense_TrapModeRearm>
+
+  <DNDM_Defense_Cover>Teufels-Barrikade und Sandsäcke</DNDM_Defense_Cover>
+  <DNDM_Defense_Cover_Tip>Aus blendet sie aus und schaltet die Magie ab (gebaute werden zu normaler Deckung).</DNDM_Defense_Cover_Tip>
+  <DNDM_Defense_CoverBlock>Blockchance für Verbündete hinter Teufels-Deckung</DNDM_Defense_CoverBlock>
+  <DNDM_Defense_CoverNote>Gilt, wenn die Deckung grob zwischen Schütze und Ziel liegt (Vanilla-Winkelregel) und das Ziel dem Besitzer der Deckung nicht feindlich ist. Gegner hinter deiner Teufels-Deckung bekommen nur Vanilla-Deckung. Explosionen ist Deckung egal.</DNDM_Defense_CoverNote>
+
+  <DNDM_Defense_Desc_TurretMk1>Ein Mini-Geschütz nach der Therapie: keine Munition, kein Strom, kein Eigenbeschuss. {0} Felder, {1} Schaden pro Kugel, eine Salve alle {2} s, {3} der Fehlschüsse höflich korrigiert.</DNDM_Defense_Desc_TurretMk1>
+  <DNDM_Defense_Desc_TurretMk2>Eine Maschinenkanone, deren Lauf-Papierkram absichtlich verloren ging. {0} Felder, {1} Schaden pro Granate, eine Salve alle {2} s, {3} der Fehlschüsse höflich korrigiert.</DNDM_Defense_Desc_TurretMk2>
+  <DNDM_Defense_Desc_TurretMk3>Ganz sicher kein Admin-Werkzeug. {0} Felder, {1} Schaden pro Projektil, eine Salve alle {2} s, {3} der Fehlschüsse höflich korrigiert.</DNDM_Defense_Desc_TurretMk3>
+  <DNDM_Defense_Desc_SpikeTrapMk1>Fünf Stacheln mit klarer Meinung über Eindringlinge und keiner über dich. {0} Schaden pro Auslösung, nur Feinde. {1}</DNDM_Defense_Desc_SpikeTrapMk1>
+  <DNDM_Defense_Desc_SpikeTrapMk2>Wie Mk. I, hat aber die Anleitung gelesen. {0} Schaden pro Auslösung, nur Feinde. {1}</DNDM_Defense_Desc_SpikeTrapMk2>
+  <DNDM_Defense_Desc_SpikeTrapMk3>Eine Bodenplatte mit Löschrichtlinie. {0} Schaden pro Auslösung, nur Feinde. {1}</DNDM_Defense_Desc_SpikeTrapMk3>
+  <DNDM_Defense_Desc_Sandbags>Sandsäcke mit Beschützerinstinkt. Verbündete dahinter werden in {0} der Fälle verfehlt, und über sie hinwegschießen ist ein Problem anderer Leute.</DNDM_Defense_Desc_Sandbags>
+  <DNDM_Defense_Desc_Barricade>Eine hüfthohe Wand aus Plot-Rüstung. Verbündete dahinter werden in {0} der Fälle verfehlt; Tiere hält sie trotzdem auf wie ein Zaun.</DNDM_Defense_Desc_Barricade>
+</LanguageData>

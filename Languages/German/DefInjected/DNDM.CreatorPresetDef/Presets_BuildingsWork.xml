@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_CP_BldB_Workshop_Stone.label>Steinzeit-Werkstatt</DNDM_CP_BldB_Workshop_Stone.label>
+  <DNDM_CP_BldB_Workshop_Stone.description>Handschneiderbank, Schlachtertisch, Steinmetztisch und eine befeuerte Schmiede. Sehr authentisch, sehr verqualmt.</DNDM_CP_BldB_Workshop_Stone.description>
+  <DNDM_CP_BldB_Workshop_Stone.group>Werkstätten</DNDM_CP_BldB_Workshop_Stone.group>
+
+  <DNDM_CP_BldB_Workshop_Electric.label>elektrische Fertigungsstraße</DNDM_CP_BldB_Workshop_Electric.label>
+  <DNDM_CP_BldB_Workshop_Electric.description>Elektroschmiede, elektrische Schneiderbank, Elektroschmelzer, Bearbeitungstisch und Schlachtertisch. Jetzt mit noch mehr Gebrumm.</DNDM_CP_BldB_Workshop_Electric.description>
+  <DNDM_CP_BldB_Workshop_Electric.group>Werkstätten</DNDM_CP_BldB_Workshop_Electric.group>
+
+  <DNDM_CP_BldB_Workshop_Kitchen.label>Küche</DNDM_CP_BldB_Workshop_Kitchen.label>
+  <DNDM_CP_BldB_Workshop_Kitchen.description>Zwei Herde, eine Brauerei und ein Stapel Gärfässer. Unter deiner Aufsicht verhungert niemand.</DNDM_CP_BldB_Workshop_Kitchen.description>
+  <DNDM_CP_BldB_Workshop_Kitchen.group>Werkstätten</DNDM_CP_BldB_Workshop_Kitchen.group>
+
+  <DNDM_CP_BldB_Workshop_Mining.label>Bergbaulager</DNDM_CP_BldB_Workshop_Mining.label>
+  <DNDM_CP_BldB_Workshop_Mining.description>Tiefbohrer, ein Steinmetztisch, ein Elektroschmelzer und ein Bearbeitungstisch. Bergleute werden separat verkauft.</DNDM_CP_BldB_Workshop_Mining.description>
+  <DNDM_CP_BldB_Workshop_Mining.group>Werkstätten</DNDM_CP_BldB_Workshop_Mining.group>
+
+  <DNDM_CP_BldB_Research_Starter.label>Forschungsstarter</DNDM_CP_BldB_Research_Starter.label>
+  <DNDM_CP_BldB_Research_Starter.description>Zwei einfache Forschungsbänke und zwei Multianalysatoren. Wissenschaft, aber bitte billig.</DNDM_CP_BldB_Research_Starter.description>
+  <DNDM_CP_BldB_Research_Starter.group>Forschung</DNDM_CP_BldB_Research_Starter.group>
+
+  <DNDM_CP_BldB_Research_Genetics.label>Genetik-Labor</DNDM_CP_BldB_Research_Genetics.label>
+  <DNDM_CP_BldB_Research_Genetics.description>Genbank, Subkern-Kodierer, Multianalysator und eine Forschungsbank. Für die Gene, die du ganz sicher brauchst.</DNDM_CP_BldB_Research_Genetics.description>
+  <DNDM_CP_BldB_Research_Genetics.group>Forschung</DNDM_CP_BldB_Research_Genetics.group>
+
+  <DNDM_CP_BldB_Research_Anomaly.label>Anomalie-Labor</DNDM_CP_BldB_Research_Anomaly.label>
+  <DNDM_CP_BldB_Research_Anomaly.description>Serumzentrifuge, Bioferrit-Former, Multianalysator und eine Forschungsbank. Die Anomalie studiert man nicht allein.</DNDM_CP_BldB_Research_Anomaly.description>
+  <DNDM_CP_BldB_Research_Anomaly.group>Forschung</DNDM_CP_BldB_Research_Anomaly.group>
+
+  <DNDM_CP_BldB_Security_MiniTurrets.label>Mini-Geschütznest</DNDM_CP_BldB_Security_MiniTurrets.label>
+  <DNDM_CP_BldB_Security_MiniTurrets.description>Vier Mini-Geschütze und zwei Schaumgeschütze. Genug, damit die Plünderer ihre Lebensentscheidungen bereuen.</DNDM_CP_BldB_Security_MiniTurrets.description>
+  <DNDM_CP_BldB_Security_MiniTurrets.group>Sicherheit</DNDM_CP_BldB_Security_MiniTurrets.group>
+
+  <DNDM_CP_BldB_Security_Artillery.label>Mörserbatterie</DNDM_CP_BldB_Security_Artillery.label>
+  <DNDM_CP_BldB_Security_Artillery.description>Zwei Mörser mit Sprenggranaten und Rauchgranaten, zwei Mini-Geschütze und zwei Feuerschaum-Werfer. Artillerie ist nur eine höfliche Umschreibung für laut.</DNDM_CP_BldB_Security_Artillery.description>
+  <DNDM_CP_BldB_Security_Artillery.group>Sicherheit</DNDM_CP_BldB_Security_Artillery.group>
+
+  <DNDM_CP_BldB_Security_SpikeField.label>Stachelfeld</DNDM_CP_BldB_Security_SpikeField.label>
+  <DNDM_CP_BldB_Security_SpikeField.description>Ein Dutzend Stachelfallen und zwei Rauch-Sprengfallen. Geh vorsichtig, oder geh gleich zurück zu deinem Tor.</DNDM_CP_BldB_Security_SpikeField.description>
+  <DNDM_CP_BldB_Security_SpikeField.group>Sicherheit</DNDM_CP_BldB_Security_SpikeField.group>
+
+  <DNDM_CP_BldB_Security_IEDKit.label>Sprengfallen-Set</DNDM_CP_BldB_Security_IEDKit.label>
+  <DNDM_CP_BldB_Security_IEDKit.description>Hochexplosive, Brand-, EMP- und Feuerschaum-Sprengfallen in Massen. Auf keinen Fall ein Minenfeld, nur ein Garten.</DNDM_CP_BldB_Security_IEDKit.description>
+  <DNDM_CP_BldB_Security_IEDKit.group>Sicherheit</DNDM_CP_BldB_Security_IEDKit.group>
+
+  <DNDM_CP_BldB_Security_Containment.label>Eindämmung</DNDM_CP_BldB_Security_Containment.label>
+  <DNDM_CP_BldB_Security_Containment.description>Zwei Haltepodeste, zwei Inhibitoren, zwei Näherungsdetektoren, ein Raserei-Induktor und ein Schlafunterdrücker. Bitte lass die Anomalie in der Kiste.</DNDM_CP_BldB_Security_Containment.description>
+  <DNDM_CP_BldB_Security_Containment.group>Sicherheit</DNDM_CP_BldB_Security_Containment.group>
+
+  <DNDM_CP_BldB_Power_Batteries.label>Batteriebank</DNDM_CP_BldB_Power_Batteries.label>
+  <DNDM_CP_BldB_Power_Batteries.description>Sechs Batterien, ein Bioferrit-Ernter und ein Elektroernter. Das Stromnetz wird es wahrscheinlich nicht bemerken.</DNDM_CP_BldB_Power_Batteries.description>
+  <DNDM_CP_BldB_Power_Batteries.group>Energie</DNDM_CP_BldB_Power_Batteries.group>
+
+  <DNDM_CP_BldB_Power_Exotic.label>exotische Energie</DNDM_CP_BldB_Power_Exotic.label>
+  <DNDM_CP_BldB_Power_Exotic.description>Vanometrische Energiezelle, unendlicher Chemreaktor und Gravkern-Energiezelle. „Unendlich“ ist ein starkes Wort, aber das Marketing ist großartig.</DNDM_CP_BldB_Power_Exotic.description>
+  <DNDM_CP_BldB_Power_Exotic.group>Energie</DNDM_CP_BldB_Power_Exotic.group>
+
+  <DNDM_CP_BldB_Art_GoldSculptures.label>Goldskulpturen</DNDM_CP_BldB_Art_GoldSculptures.label>
+  <DNDM_CP_BldB_Art_GoldSculptures.description>Kleine, große und grandiose Skulpturen aus Gold. Deine Kolonie hat jetzt ein Bankkonto aus Statuen.</DNDM_CP_BldB_Art_GoldSculptures.description>
+  <DNDM_CP_BldB_Art_GoldSculptures.group>Kunst</DNDM_CP_BldB_Art_GoldSculptures.group>
+
+  <DNDM_CP_BldB_Art_JadeSculptures.label>Jadeskulpturen</DNDM_CP_BldB_Art_JadeSculptures.label>
+  <DNDM_CP_BldB_Art_JadeSculptures.description>Große und grandiose Skulpturen sowie eine Statue, alles aus Jade. Anspruchsvoll, ein bisschen selbstgefällig.</DNDM_CP_BldB_Art_JadeSculptures.description>
+  <DNDM_CP_BldB_Art_JadeSculptures.group>Kunst</DNDM_CP_BldB_Art_JadeSculptures.group>
+
+  <DNDM_CP_BldB_Light_Lamps.label>Lampenset</DNDM_CP_BldB_Light_Lamps.label>
+  <DNDM_CP_BldB_Light_Lamps.description>Stehlampen, Wandlampen, Flutlichter und Sonnenlampen. Endlich siehst du, was du baust.</DNDM_CP_BldB_Light_Lamps.description>
+  <DNDM_CP_BldB_Light_Lamps.group>Beleuchtung</DNDM_CP_BldB_Light_Lamps.group>
+
+  <DNDM_CP_BldB_Light_Ambient.label>ambientes Glühen</DNDM_CP_BldB_Light_Ambient.label>
+  <DNDM_CP_BldB_Light_Ambient.description>Leuchtkugeln, Glühpods und eine Dunkellicht-Feuerschale. Stimmungsbeleuchtung für Leute, die ihre Basis gern ein wenig unheimlich mögen.</DNDM_CP_BldB_Light_Ambient.description>
+  <DNDM_CP_BldB_Light_Ambient.group>Beleuchtung</DNDM_CP_BldB_Light_Ambient.group>
+
+  <DNDM_CP_BldB_Comfort_Heating.label>Heizung</DNDM_CP_BldB_Comfort_Heating.label>
+  <DNDM_CP_BldB_Comfort_Heating.description>Vier Heizgeräte und zwei Kohlebecken. Warm genug, dass niemand fragen muss.</DNDM_CP_BldB_Comfort_Heating.description>
+  <DNDM_CP_BldB_Comfort_Heating.group>Komfort</DNDM_CP_BldB_Comfort_Heating.group>
+
+  <DNDM_CP_BldB_Comfort_GameRoom.label>Spielzimmer</DNDM_CP_BldB_Comfort_GameRoom.label>
+  <DNDM_CP_BldB_Comfort_GameRoom.description>Schach, Poker, Billard, Ur-Spiel, Hoopstone-Ring und Hufeisenwerfen. Höchste Erholung, keine Reue.</DNDM_CP_BldB_Comfort_GameRoom.description>
+  <DNDM_CP_BldB_Comfort_GameRoom.group>Komfort</DNDM_CP_BldB_Comfort_GameRoom.group>
+
+  <DNDM_CP_BldB_Comfort_Media.label>Bildschirme und Lautsprecher</DNDM_CP_BldB_Comfort_Media.label>
+  <DNDM_CP_BldB_Comfort_Media.description>Röhren-, Flachbild- und Megabildfernseher, Lautsprecher und ein Teleskop für die Sternengucker.</DNDM_CP_BldB_Comfort_Media.description>
+  <DNDM_CP_BldB_Comfort_Media.group>Komfort</DNDM_CP_BldB_Comfort_Media.group>
+
+  <DNDM_CP_BldB_Furniture_RoyalBedroom.label>königliches Schlafzimmer</DNDM_CP_BldB_Furniture_RoyalBedroom.label>
+  <DNDM_CP_BldB_Furniture_RoyalBedroom.description>Goldenes königliches Bett, Kommode, Tisch, Couch und zwei Vorhänge. Jeder Gast wird beeindruckt sein, oder zumindest still.</DNDM_CP_BldB_Furniture_RoyalBedroom.description>
+  <DNDM_CP_BldB_Furniture_RoyalBedroom.group>Möbel</DNDM_CP_BldB_Furniture_RoyalBedroom.group>
+
+  <DNDM_CP_BldB_Furniture_ThroneRoom.label>Thronsaal-Grundausstattung</DNDM_CP_BldB_Furniture_ThroneRoom.label>
+  <DNDM_CP_BldB_Furniture_ThroneRoom.description>Meditationsthron, großer Meditationsthron, zwei Vorhänge und zwei Kohlebecken. Wer braucht schon einen Hof, wenn man einen Thron hat.</DNDM_CP_BldB_Furniture_ThroneRoom.description>
+  <DNDM_CP_BldB_Furniture_ThroneRoom.group>Möbel</DNDM_CP_BldB_Furniture_ThroneRoom.group>
+
+  <DNDM_CP_BldB_Biotech_Deathrest.label>Totenruhe-Suite</DNDM_CP_BldB_Biotech_Deathrest.label>
+  <DNDM_CP_BldB_Biotech_Deathrest.description>Zwei Totenruhe-Särge, ein Totenruhe-Beschleuniger, ein Schlafbeschleuniger und ein neuraler Superlader. Schlaf ist etwas für Schwächlinge, aber die Särge sind gesponsert.</DNDM_CP_BldB_Biotech_Deathrest.description>
+  <DNDM_CP_BldB_Biotech_Deathrest.group>Biotech</DNDM_CP_BldB_Biotech_Deathrest.group>
+
+  <DNDM_CP_BldB_Biotech_MechSupport.label>Mech-Unterstützung</DNDM_CP_BldB_Biotech_MechSupport.label>
+  <DNDM_CP_BldB_Biotech_MechSupport.description>Zwei Mech-Booster, zwei Verschmutzungspumpen und eine Biobildhauer-Kapsel. Die Mechanoiden wurden informiert.</DNDM_CP_BldB_Biotech_MechSupport.description>
+  <DNDM_CP_BldB_Biotech_MechSupport.group>Biotech</DNDM_CP_BldB_Biotech_MechSupport.group>
+
+  <DNDM_CP_BldB_Ritual_Altar.label>Altar</DNDM_CP_BldB_Ritual_Altar.label>
+  <DNDM_CP_BldB_Ritual_Altar.description>Lesepult, vier Kirchenbänke, vier Kniekissen, ein kleiner Naturschrein und ein Weihrauchschrein. Fromm, gemütlich, sehr ordentlich.</DNDM_CP_BldB_Ritual_Altar.description>
+  <DNDM_CP_BldB_Ritual_Altar.group>Rituale</DNDM_CP_BldB_Ritual_Altar.group>
+
+  <DNDM_CP_BldB_Ritual_Dread.label>Schreckensaltar</DNDM_CP_BldB_Ritual_Dread.label>
+  <DNDM_CP_BldB_Ritual_Dread.description>Vier Schädelspieße, ein Galgenkäfig, ein Scheiterhaufen, zwei Strohpuppen, eine Opferflagge und ein Brandbong. Ideologie in ihrer dramatischsten Form.</DNDM_CP_BldB_Ritual_Dread.description>
+  <DNDM_CP_BldB_Ritual_Dread.group>Rituale</DNDM_CP_BldB_Ritual_Dread.group>
+
+  <DNDM_CP_BldB_Essentials.label>Kolonie-Grundausstattung</DNDM_CP_BldB_Essentials.label>
+  <DNDM_CP_BldB_Essentials.description>Vier Werkzeugschränke, zwei Stiftmarkierer, zwei Eierkartons und eine Orbital-Handelsbake. Das langweilige Zeug, das eine Basis am Laufen hält.</DNDM_CP_BldB_Essentials.description>
+
+  <DNDM_CP_BldB_All_Production.label>alle Produktionsgebäude</DNDM_CP_BldB_All_Production.label>
+  <DNDM_CP_BldB_All_Production.description>Jedes Produktionsgebäude, das das Spiel erlaubt, auf einen Schlag. Dein Tab „Rechnungen“ wird ein langes Wochenende brauchen.</DNDM_CP_BldB_All_Production.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_General>Allgemein</DNDM_Tab_General>
+  <DNDM_ModuleEnabled>Diese Kategorie aktivieren</DNDM_ModuleEnabled>
+  <DNDM_ModuleEnabled_Tip>Wenn aus, verschwinden die Gebäude dieser Kategorie aus dem Baumenü (bestehende bleiben).</DNDM_ModuleEnabled_Tip>
+  <DNDM_General_Intro>Nenn es Dev Mode und fühl dich schlecht. Oder nenn es „Definitely Not Dev Mode“ und fühl dich großartig. Jede Kategorie lässt sich einzeln abschalten.</DNDM_General_Intro>
+  <DNDM_General_Tiers>Stufen-Faktoren (Mk. I / II / III). Überall, wo ein Gebäude in drei Stärken kommt, gilt dieser Faktor.</DNDM_General_Tiers>
+  <DNDM_ReapplyNow>Einstellungen jetzt anwenden</DNDM_ReapplyNow>
+  <DNDM_ZeroWealth>Definitely Not Dev Mode: zählt nichts für Kolonie-Wert.</DNDM_ZeroWealth>
+</LanguageData>

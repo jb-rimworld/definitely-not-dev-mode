@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Devil's spike traps: DNDM.Building_DNDMSpikeTrap (subclass of Building_TrapDamager). Springs only on enemies,
+    friendly pawns walk over them for free. TrapMeleeDamage (damage per spring; vanilla StatWorker_MeleeDamageAmountTrap splits it over 5 stabs) and trapDestroyOnSpring are rewritten
+    live by DefenseModule.Apply() (100 x tier factor x trap damage scale). No stuff, no cost, may be placed next to
+    each other (no PlaceWorker_NeverAdjacentTrap).
+  -->
+
+  <ThingDef Name="DNDM_Defense_SpikeTrapBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>DNDM.Building_DNDMSpikeTrap</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <tickerType>Normal</tickerType>
+    <stealable>false</stealable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <designationCategory>Security</designationCategory>
+    <building>
+      <isTrap>true</isTrap>
+      <trapDestroyOnSpring>false</trapDestroyOnSpring>
+      <trapDamageCategory>Sharp</trapDamageCategory>
+      <expandHomeArea>false</expandHomeArea>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_SpikeTrapBase">
+    <defName>DNDM_Defense_SpikeTrapMkI</defName>
+    <label>Devil's Spike Trap Mk. I</label>
+    <description>Five spikes with a strong opinion about trespassers and none about you. 300 damage per spring, enemies only.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TrapSpikeArmed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(140,255,170)</color>
+      <damageData>
+        <rect>(0,0,1,0.15)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconColor>(140,255,170)</uiIconColor>
+    <uiOrder>2110</uiOrder>
+    <statBases>
+      <Mass>2.5</Mass>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <TrapMeleeDamage>300</TrapMeleeDamage>
+      <TrapSpringChance>1.0</TrapSpringChance>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Defense</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_SpikeTrapBase">
+    <defName>DNDM_Defense_SpikeTrapMkII</defName>
+    <label>Devil's Spike Trap Mk. II</label>
+    <description>Like Mk. I, but it read the manual. 1000 damage per spring, enemies only.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TrapSpikeArmed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(120,190,255)</color>
+      <damageData>
+        <rect>(0,0,1,0.15)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconColor>(120,190,255)</uiIconColor>
+    <uiOrder>2111</uiOrder>
+    <statBases>
+      <Mass>2.5</Mass>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <TrapMeleeDamage>1000</TrapMeleeDamage>
+      <TrapSpringChance>1.0</TrapSpringChance>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Defense</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_SpikeTrapBase">
+    <defName>DNDM_Defense_SpikeTrapMkIII</defName>
+    <label>Devil's Spike Trap Mk. III</label>
+    <description>A floor tile with a deletion policy. 10000 damage per spring, enemies only.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TrapSpikeArmed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(230,140,255)</color>
+      <damageData>
+        <rect>(0,0,1,0.15)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconColor>(230,140,255)</uiIconColor>
+    <uiOrder>2112</uiOrder>
+    <statBases>
+      <Mass>2.5</Mass>
+      <MaxHitPoints>3000</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <TrapMeleeDamage>10000</TrapMeleeDamage>
+      <TrapSpringChance>1.0</TrapSpringChance>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Defense</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

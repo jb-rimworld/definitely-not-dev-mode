@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Seitenwaffen -->
+  <DNDM_CP_WepA_Side_Normal.label>Seitenwaffen-Set, normal</DNDM_CP_WepA_Side_Normal.label>
+  <DNDM_CP_WepA_Side_Normal.description>Ein Revolver, eine Autopistole und eine Maschinenpistole für jeden Kolonisten, denn niemand braucht drei Seitenwaffen, und trotzdem bekommt sie jeder.</DNDM_CP_WepA_Side_Normal.description>
+  <DNDM_CP_WepA_Side_Normal.group>Seitenwaffen</DNDM_CP_WepA_Side_Normal.group>
+
+  <DNDM_CP_WepA_Side_Masterwork.label>Seitenwaffen-Set, Meisterwerk</DNDM_CP_WepA_Side_Masterwork.label>
+  <DNDM_CP_WepA_Side_Masterwork.description>Dieselben drei Pistolen in Meisterwerk-Qualität, damit die Kolonisten nun auf einem höheren Qualitätsniveau enttäuscht werden können.</DNDM_CP_WepA_Side_Masterwork.description>
+  <DNDM_CP_WepA_Side_Masterwork.group>Seitenwaffen</DNDM_CP_WepA_Side_Masterwork.group>
+
+  <DNDM_CP_WepA_Side_Legendary.label>Seitenwaffen-Set, legendär</DNDM_CP_WepA_Side_Legendary.label>
+  <DNDM_CP_WepA_Side_Legendary.description>Legendäre Versionen derselben drei Pistolen für jeden Kolonisten; natürlich kein Schummeln, nur sehr viel Vertrauen in die Schießbahn.</DNDM_CP_WepA_Side_Legendary.description>
+  <DNDM_CP_WepA_Side_Legendary.group>Seitenwaffen</DNDM_CP_WepA_Side_Legendary.group>
+
+  <!-- Gewehre -->
+  <DNDM_CP_WepA_Rif_BoltSquad.label>Repetiergewehr-Trupp</DNDM_CP_WepA_Rif_BoltSquad.label>
+  <DNDM_CP_WepA_Rif_BoltSquad.description>Ein Repetiergewehr und ein Revolver pro Kolonist; langsam, ehrlich, und es fragt nie nach deinen Gefühlen.</DNDM_CP_WepA_Rif_BoltSquad.description>
+  <DNDM_CP_WepA_Rif_BoltSquad.group>Gewehre</DNDM_CP_WepA_Rif_BoltSquad.group>
+
+  <DNDM_CP_WepA_Rif_AssaultSquad.label>Sturmgewehr-Trupp</DNDM_CP_WepA_Rif_AssaultSquad.label>
+  <DNDM_CP_WepA_Rif_AssaultSquad.description>Gute Sturmgewehre und Autopistolen für die ganze Kolonie, denn der Überfallplan interessiert sich nicht für dein Budget.</DNDM_CP_WepA_Rif_AssaultSquad.description>
+  <DNDM_CP_WepA_Rif_AssaultSquad.group>Gewehre</DNDM_CP_WepA_Rif_AssaultSquad.group>
+
+  <DNDM_CP_WepA_Rif_HellcatSquad.label>Hellcat-Gewehr-Trupp</DNDM_CP_WepA_Rif_HellcatSquad.label>
+  <DNDM_CP_WepA_Rif_HellcatSquad.description>Exzellente Hellcat-Gewehre und Autopistolen für alle; sie klappern wie eine schlechte Idee und schießen wie eine gute.</DNDM_CP_WepA_Rif_HellcatSquad.description>
+  <DNDM_CP_WepA_Rif_HellcatSquad.group>Gewehre</DNDM_CP_WepA_Rif_HellcatSquad.group>
+
+  <!-- Automatikfeuer -->
+  <DNDM_CP_WepA_Auto_HeavySMGTeam.label>Schwere-MP-Trupp</DNDM_CP_WepA_Auto_HeavySMGTeam.label>
+  <DNDM_CP_WepA_Auto_HeavySMGTeam.description>Schwere Maschinenpistolen und Maschinenpistolen für die ganze Kolonie; Dauerfeuer ist eine Lebenseinstellung, und das hier ist die Lebenseinstellung.</DNDM_CP_WepA_Auto_HeavySMGTeam.description>
+  <DNDM_CP_WepA_Auto_HeavySMGTeam.group>Automatikfeuer</DNDM_CP_WepA_Auto_HeavySMGTeam.group>
+
+  <DNDM_CP_WepA_Auto_LMGNest.label>MG-Nest</DNDM_CP_WepA_Auto_LMGNest.label>
+  <DNDM_CP_WepA_Auto_LMGNest.description>Zwei leichte MGs und eine Minigun für den Engpass; niemand überquert den Engpass, das ist der ganze Sinn des Engpasses.</DNDM_CP_WepA_Auto_LMGNest.description>
+  <DNDM_CP_WepA_Auto_LMGNest.group>Automatikfeuer</DNDM_CP_WepA_Auto_LMGNest.group>
+
+  <!-- Schrotflinten -->
+  <DNDM_CP_WepA_Shot_PumpSquad.label>Pumpflinten-Trupp</DNDM_CP_WepA_Shot_PumpSquad.label>
+  <DNDM_CP_WepA_Shot_PumpSquad.description>Eine Pumpflinte und ein Revolver für jeden Kolonisten; kurze Reichweite, große Meinungen, sehr wirksam in Korridoren.</DNDM_CP_WepA_Shot_PumpSquad.description>
+  <DNDM_CP_WepA_Shot_PumpSquad.group>Schrotflinten</DNDM_CP_WepA_Shot_PumpSquad.group>
+
+  <DNDM_CP_WepA_Shot_ChainSquad.label>Kettenflinten-Trupp</DNDM_CP_WepA_Shot_ChainSquad.label>
+  <DNDM_CP_WepA_Shot_ChainSquad.description>Gute Kettenflinten und Autopistolen für die Nahbereichs-Fraktion; die Räume sind klein und die Gefühle groß.</DNDM_CP_WepA_Shot_ChainSquad.description>
+  <DNDM_CP_WepA_Shot_ChainSquad.group>Schrotflinten</DNDM_CP_WepA_Shot_ChainSquad.group>
+
+  <!-- Weltraumwaffen -->
+  <DNDM_CP_WepA_Spc_LancePair.label>Ladelanzen-Paar</DNDM_CP_WepA_Spc_LancePair.label>
+  <DNDM_CP_WepA_Spc_LancePair.description>Zwei Ladelanzen und zwei Ladegewehre in Meisterwerk-Qualität; eine Lanze ist für einen dramatischen Auftritt nie genug.</DNDM_CP_WepA_Spc_LancePair.description>
+  <DNDM_CP_WepA_Spc_LancePair.group>Weltraumwaffen</DNDM_CP_WepA_Spc_LancePair.group>
+
+  <DNDM_CP_WepA_Spc_BeamBattery.label>Strahlenbatterie</DNDM_CP_WepA_Spc_BeamBattery.label>
+  <DNDM_CP_WepA_Spc_BeamBattery.description>Ein Strahlengraser und ein Strahlenrepetierer, beide legendär; die Plünderer zuerst braten und Fragen später stellen, wenn überhaupt.</DNDM_CP_WepA_Spc_BeamBattery.description>
+  <DNDM_CP_WepA_Spc_BeamBattery.group>Weltraumwaffen</DNDM_CP_WepA_Spc_BeamBattery.group>
+
+  <!-- Werfer -->
+  <DNDM_CP_WepA_Lnch_Chemical.label>Chemie-Werfer</DNDM_CP_WepA_Lnch_Chemical.label>
+  <DNDM_CP_WepA_Lnch_Chemical.description>Brand-, Rauch-, EMP- und Giftbombenwerfer, jeweils einer; jeder löst ein anderes Problem, die meisten davon schlecht.</DNDM_CP_WepA_Lnch_Chemical.description>
+  <DNDM_CP_WepA_Lnch_Chemical.group>Werfer</DNDM_CP_WepA_Lnch_Chemical.group>
+
+  <DNDM_CP_WepA_Lnch_Rockets.label>Raketenwerfer</DNDM_CP_WepA_Lnch_Rockets.label>
+  <DNDM_CP_WepA_Lnch_Rockets.description>Ein Dreifach-Raketenwerfer und ein Weltuntergangs-Raketenwerfer, beide nur einmal verwendbar; bitte nicht auf die Felder zielen.</DNDM_CP_WepA_Lnch_Rockets.description>
+  <DNDM_CP_WepA_Lnch_Rockets.group>Werfer</DNDM_CP_WepA_Lnch_Rockets.group>
+
+  <DNDM_CP_WepA_Lnch_Incinerator.label>Feuerwehr</DNDM_CP_WepA_Lnch_Incinerator.label>
+  <DNDM_CP_WepA_Lnch_Incinerator.description>Ein exzellenter Verbrenner und ein exzellenter Brandwerfer; ein Flammenwerfer mit Ambitionen und ein passender Werfer dazu.</DNDM_CP_WepA_Lnch_Incinerator.description>
+  <DNDM_CP_WepA_Lnch_Incinerator.group>Werfer</DNDM_CP_WepA_Lnch_Incinerator.group>
+
+  <!-- Granaten -->
+  <DNDM_CP_WepA_Gren_FragMolotov.label>Splitter und Molotow</DNDM_CP_WepA_Gren_FragMolotov.label>
+  <DNDM_CP_WepA_Gren_FragMolotov.description>Zehn Splittergranaten und zehn Molotowcocktails; Gefechte werden kürzer, und die Böden drumherum auch.</DNDM_CP_WepA_Gren_FragMolotov.description>
+  <DNDM_CP_WepA_Gren_FragMolotov.group>Granaten</DNDM_CP_WepA_Gren_FragMolotov.group>
+
+  <DNDM_CP_WepA_Gren_Disruption.label>EMP- und Giftgranaten</DNDM_CP_WepA_Gren_Disruption.label>
+  <DNDM_CP_WepA_Gren_Disruption.description>Fünf EMP-Granaten und fünf Giftgranaten, für Überfälle, bei denen man die Beute lieber behalten möchte.</DNDM_CP_WepA_Gren_Disruption.description>
+  <DNDM_CP_WepA_Gren_Disruption.group>Granaten</DNDM_CP_WepA_Gren_Disruption.group>
+
+  <!-- Mörsergranaten -->
+  <DNDM_CP_WepA_Mort_Barrage.label>Mörser-Sperrfeuer</DNDM_CP_WepA_Mort_Barrage.label>
+  <DNDM_CP_WepA_Mort_Barrage.description>Drei Stapel Sprenggranaten plus Brand- und Rauchgranaten als Deckung; der Mörser selbst ist leider nicht dabei.</DNDM_CP_WepA_Mort_Barrage.description>
+  <DNDM_CP_WepA_Mort_Barrage.group>Mörsergranaten</DNDM_CP_WepA_Mort_Barrage.group>
+
+  <DNDM_CP_WepA_Mort_Specials.label>Spezial-Mörsergranaten</DNDM_CP_WepA_Mort_Specials.label>
+  <DNDM_CP_WepA_Mort_Specials.description>EMP-, Löschschaum-, Gift- und Todesleben-Granaten, je ein Stapel; der Humor der Kolonie, per Artillerie zugestellt.</DNDM_CP_WepA_Mort_Specials.description>
+  <DNDM_CP_WepA_Mort_Specials.group>Mörsergranaten</DNDM_CP_WepA_Mort_Specials.group>
+
+  <!-- Bögen -->
+  <DNDM_CP_WepA_Bow_HunterSquad.label>Jäger-Bögen</DNDM_CP_WepA_Bow_HunterSquad.label>
+  <DNDM_CP_WepA_Bow_HunterSquad.description>Ein Kurzbogen und ein Rekurvbogen für jeden Kolonisten; steinzeitlich, billig, und braucht keinen Strom.</DNDM_CP_WepA_Bow_HunterSquad.description>
+  <DNDM_CP_WepA_Bow_HunterSquad.group>Bögen</DNDM_CP_WepA_Bow_HunterSquad.group>
+
+  <DNDM_CP_WepA_Bow_Greatbow.label>Großbogen und Pila</DNDM_CP_WepA_Bow_Greatbow.label>
+  <DNDM_CP_WepA_Bow_Greatbow.description>Ein Großbogen, eine Pila und ein Flammenbogen, der alte Stolz der Jagdgesellschaft, nun mit Feuer.</DNDM_CP_WepA_Bow_Greatbow.description>
+  <DNDM_CP_WepA_Bow_Greatbow.group>Bögen</DNDM_CP_WepA_Bow_Greatbow.group>
+
+  <!-- Nahkampfwaffen -->
+  <DNDM_CP_WepA_Mel_SteelBlades.label>Stahlklingen</DNDM_CP_WepA_Mel_SteelBlades.label>
+  <DNDM_CP_WepA_Mel_SteelBlades.description>Gladien, Langschwerter, Streitkolben, ein Kriegshammer und eine Axt, alle aus schlichtem Stahl; schlichtes, ehrliches Schneiden.</DNDM_CP_WepA_Mel_SteelBlades.description>
+  <DNDM_CP_WepA_Mel_SteelBlades.group>Nahkampfwaffen</DNDM_CP_WepA_Mel_SteelBlades.group>
+
+  <DNDM_CP_WepA_Mel_PlasteelBlades.label>Plastahlklingen</DNDM_CP_WepA_Mel_PlasteelBlades.label>
+  <DNDM_CP_WepA_Mel_PlasteelBlades.description>Exzellente Plastahl-Gladien, Langschwerter und Kriegshammer; schwerer als die Rüstung des Plünderers, und es sagt ihm das auch.</DNDM_CP_WepA_Mel_PlasteelBlades.description>
+  <DNDM_CP_WepA_Mel_PlasteelBlades.group>Nahkampfwaffen</DNDM_CP_WepA_Mel_PlasteelBlades.group>
+
+  <DNDM_CP_WepA_Mel_UraniumBlades.label>Uranklingen</DNDM_CP_WepA_Mel_UraniumBlades.label>
+  <DNDM_CP_WepA_Mel_UraniumBlades.description>Gute Uran-Gladien, Streitkolben und Äxte; sie leuchten im Dunkeln, und im Dunkeln sind die Plünderer.</DNDM_CP_WepA_Mel_UraniumBlades.description>
+  <DNDM_CP_WepA_Mel_UraniumBlades.group>Nahkampfwaffen</DNDM_CP_WepA_Mel_UraniumBlades.group>
+
+  <DNDM_CP_WepA_Mel_GoldSilver.label>Gold- und Silber-Schaustücke</DNDM_CP_WepA_Mel_GoldSilver.label>
+  <DNDM_CP_WepA_Mel_GoldSilver.description>Meisterwerk-Klingen aus Gold und Silber für die Kolonieleitung, die den Plünderern den Preis zeigen will.</DNDM_CP_WepA_Mel_GoldSilver.description>
+  <DNDM_CP_WepA_Mel_GoldSilver.group>Nahkampfwaffen</DNDM_CP_WepA_Mel_GoldSilver.group>
+
+  <DNDM_CP_WepA_Mel_WoodenClubs.label>Holzkeulen</DNDM_CP_WepA_Mel_WoodenClubs.label>
+  <DNDM_CP_WepA_Mel_WoodenClubs.description>Keulen, Speere und Streitkolben aus Holz; für das frühe Spiel und für die Nostalgie im späten Spiel.</DNDM_CP_WepA_Mel_WoodenClubs.description>
+  <DNDM_CP_WepA_Mel_WoodenClubs.group>Nahkampfwaffen</DNDM_CP_WepA_Mel_WoodenClubs.group>
+
+  <!-- Ultratech-Nahkampf -->
+  <DNDM_CP_WepA_Ultra_Set.label>Ultratech-Nahkampf-Set</DNDM_CP_WepA_Ultra_Set.label>
+  <DNDM_CP_WepA_Ultra_Set.description>Ein Monoschwert, ein Zeushammer, ein Plasmaschwert und ein Eltex-Stab; die Stromrechnung ist nicht Teil des Presets.</DNDM_CP_WepA_Ultra_Set.description>
+  <DNDM_CP_WepA_Ultra_Set.group>Ultratech-Nahkampf</DNDM_CP_WepA_Ultra_Set.group>
+
+  <DNDM_CP_WepA_Ultra_Persona.label>Persona-Klingen</DNDM_CP_WepA_Ultra_Persona.label>
+  <DNDM_CP_WepA_Ultra_Persona.description>Ein legendäres Persona-Monoschwert, ein Persona-Zeushammer und ein Persona-Plasmaschwert; die Bindungen selbst sind nicht enthalten.</DNDM_CP_WepA_Ultra_Persona.description>
+  <DNDM_CP_WepA_Ultra_Persona.group>Ultratech-Nahkampf</DNDM_CP_WepA_Ultra_Persona.group>
+
+  <!-- Einzigartige Waffen -->
+  <DNDM_CP_WepA_Uniq_SniperDuo.label>Einzigartiges Scharfschützen-Duo</DNDM_CP_WepA_Uniq_SniperDuo.label>
+  <DNDM_CP_WepA_Uniq_SniperDuo.description>Zwei einzigartige Scharfschützengewehre und zwei einzigartige Revolver; einzigartig, wie in: niemand sonst hat sie.</DNDM_CP_WepA_Uniq_SniperDuo.description>
+  <DNDM_CP_WepA_Uniq_SniperDuo.group>Einzigartige Waffen</DNDM_CP_WepA_Uniq_SniperDuo.group>
+
+  <DNDM_CP_WepA_Uniq_FullAuto.label>Einzigartiges Vollautomaten-Set</DNDM_CP_WepA_Uniq_FullAuto.label>
+  <DNDM_CP_WepA_Uniq_FullAuto.description>Ein einzigartiges MG, eine Minigun und eine schwere MP; eine sehr laute Odyssee, in einem Rutsch geliefert.</DNDM_CP_WepA_Uniq_FullAuto.description>
+  <DNDM_CP_WepA_Uniq_FullAuto.group>Einzigartige Waffen</DNDM_CP_WepA_Uniq_FullAuto.group>
+
+  <!-- Ohne Gruppe -->
+  <DNDM_CP_WepA_Quick_RaidKit.label>Überfall-Einsatzset</DNDM_CP_WepA_Quick_RaidKit.label>
+  <DNDM_CP_WepA_Quick_RaidKit.description>Vier gute Sturmgewehre, zwei Pumpflinten und zwei Revolver, für den Fall, dass der Überfall vor fünf Minuten begonnen hat und dir niemand Bescheid gesagt hat.</DNDM_CP_WepA_Quick_RaidKit.description>
+
+  <DNDM_CP_WepA_Quick_Emergency.label>Notfall-Nahkampf</DNDM_CP_WepA_Quick_Emergency.label>
+  <DNDM_CP_WepA_Quick_Emergency.description>Stahlmesser und Holzkeulen für den Moment, in dem die Munition ausgeht und die Plünderer es noch nicht bemerkt haben.</DNDM_CP_WepA_Quick_Emergency.description>
+
+</LanguageData>

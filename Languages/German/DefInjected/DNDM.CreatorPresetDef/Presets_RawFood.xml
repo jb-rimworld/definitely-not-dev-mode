@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Group: Vegetables -->
+  <DNDM_CP_Food_Veg_Starter.label>Startgarten</DNDM_CP_Food_Veg_Starter.label>
+  <DNDM_CP_Food_Veg_Starter.description>Kartoffeln, Mais, Reis und Beeren, je zwei Stapel, genug, damit die Kolonie nicht mehr ihre eigenen Schuhe isst.</DNDM_CP_Food_Veg_Starter.description>
+  <DNDM_CP_Food_Veg_Starter.group>Gemüse</DNDM_CP_Food_Veg_Starter.group>
+
+  <DNDM_CP_Food_Veg_BulkGrains.label>großer Getreidevorrat</DNDM_CP_Food_Veg_BulkGrains.label>
+  <DNDM_CP_Food_Veg_BulkGrains.description>Reis und Mais, je vier Stapel, für alle, die bis zur nächsten Eiszeit eingedeckt sein wollen.</DNDM_CP_Food_Veg_BulkGrains.description>
+  <DNDM_CP_Food_Veg_BulkGrains.group>Gemüse</DNDM_CP_Food_Veg_BulkGrains.group>
+
+  <DNDM_CP_Food_Veg_AllPlants.label>jedes Gemüse</DNDM_CP_Food_Veg_AllPlants.label>
+  <DNDM_CP_Food_Veg_AllPlants.description>Jede pflanzliche Rohkost außer Giftkartoffeln, Salat wird als Kiste geliefert.</DNDM_CP_Food_Veg_AllPlants.description>
+  <DNDM_CP_Food_Veg_AllPlants.group>Gemüse</DNDM_CP_Food_Veg_AllPlants.group>
+
+  <DNDM_CP_Food_Veg_FungusAgave.label>Pilze und Agave</DNDM_CP_Food_Veg_FungusAgave.label>
+  <DNDM_CP_Food_Veg_FungusAgave.description>Rohe Pilze und Agavenfrüchte, für den Moment, in dem Kartoffeln ihren Reiz verloren haben.</DNDM_CP_Food_Veg_FungusAgave.description>
+  <DNDM_CP_Food_Veg_FungusAgave.group>Gemüse</DNDM_CP_Food_Veg_FungusAgave.group>
+
+  <DNDM_CP_Food_Veg_Toxic.label>giftige Kartoffeln</DNDM_CP_Food_Veg_Toxic.label>
+  <DNDM_CP_Food_Veg_Toxic.description>Giftkartoffeln mit einer echten Kartoffel als Reserve, völlig sicher, vermutlich.</DNDM_CP_Food_Veg_Toxic.description>
+  <DNDM_CP_Food_Veg_Toxic.group>Gemüse</DNDM_CP_Food_Veg_Toxic.group>
+
+  <!-- Group: Meat and Fish -->
+  <DNDM_CP_Food_Meat_Carnivore.label>Fleischfresser-Vorrat</DNDM_CP_Food_Meat_Carnivore.label>
+  <DNDM_CP_Food_Meat_Carnivore.description>Jedes Landfleisch, das das Spiel hergibt, Fisch ausgenommen; die Kolonie muss die Herkunft nicht wissen.</DNDM_CP_Food_Meat_Carnivore.description>
+  <DNDM_CP_Food_Meat_Carnivore.group>Fleisch und Fisch</DNDM_CP_Food_Meat_Carnivore.group>
+
+  <DNDM_CP_Food_Meat_Fish.label>Angelausflug</DNDM_CP_Food_Meat_Fish.label>
+  <DNDM_CP_Food_Meat_Fish.description>Jeder Odyssee-Fisch, je zwei Stapel, trockenes Land nicht inbegriffen.</DNDM_CP_Food_Meat_Fish.description>
+  <DNDM_CP_Food_Meat_Fish.group>Fleisch und Fisch</DNDM_CP_Food_Meat_Fish.group>
+
+  <!-- Group: Dairy and Eggs -->
+  <DNDM_CP_Food_Dairy_Basics.label>Milchgrundausstattung</DNDM_CP_Food_Dairy_Basics.label>
+  <DNDM_CP_Food_Dairy_Basics.description>Milch und Insektengelee, drei und zwei Stapel, Käse nicht inbegriffen, tut uns leid.</DNDM_CP_Food_Dairy_Basics.description>
+  <DNDM_CP_Food_Dairy_Basics.group>Milch und Eier</DNDM_CP_Food_Dairy_Basics.group>
+
+  <DNDM_CP_Food_Eggs_Poultry.label>Geflügelvorrat</DNDM_CP_Food_Eggs_Poultry.label>
+  <DNDM_CP_Food_Eggs_Poultry.description>Hühner-, Enten-, Gänse- und Truthahneier, alle unbefruchtet, damit im Gefrierschrank nichts schlüpft.</DNDM_CP_Food_Eggs_Poultry.description>
+  <DNDM_CP_Food_Eggs_Poultry.group>Milch und Eier</DNDM_CP_Food_Eggs_Poultry.group>
+
+  <DNDM_CP_Food_Eggs_Exotic.label>exotische Eier</DNDM_CP_Food_Eggs_Exotic.label>
+  <DNDM_CP_Food_Eggs_Exotic.description>Strauß-, Emu- und Kasuar-Eier, unbefruchtet, ein Gesprächsthema beim Frühstück.</DNDM_CP_Food_Eggs_Exotic.description>
+  <DNDM_CP_Food_Eggs_Exotic.group>Milch und Eier</DNDM_CP_Food_Eggs_Exotic.group>
+
+  <!-- Group: Animal Feed -->
+  <DNDM_CP_Food_Feed_Grazing.label>Weidefest</DNDM_CP_Food_Feed_Grazing.label>
+  <DNDM_CP_Food_Feed_Grazing.description>Heu und ein paar Gemüse für Pflanzenfresser, die eine Meinung zu ihrem Abendessen haben.</DNDM_CP_Food_Feed_Grazing.description>
+  <DNDM_CP_Food_Feed_Grazing.group>Tierfutter</DNDM_CP_Food_Feed_Grazing.group>
+
+  <DNDM_CP_Food_Feed_Kibble.label>Trockenfutter-Runde</DNDM_CP_Food_Feed_Kibble.label>
+  <DNDM_CP_Food_Feed_Kibble.description>Drei Stapel Trockenfutter und etwas Heu, für die Fleischfresser und den Rest des Zoos.</DNDM_CP_Food_Feed_Kibble.description>
+  <DNDM_CP_Food_Feed_Kibble.group>Tierfutter</DNDM_CP_Food_Feed_Kibble.group>
+
+  <DNDM_CP_Food_Feed_Calf.label>Kälberstarter</DNDM_CP_Food_Feed_Calf.label>
+  <DNDM_CP_Food_Feed_Calf.description>Milch und Heu für junge Tiere, die noch nicht wählerisch sind.</DNDM_CP_Food_Feed_Calf.description>
+  <DNDM_CP_Food_Feed_Calf.group>Tierfutter</DNDM_CP_Food_Feed_Calf.group>
+
+  <!-- Group: Cooking Stock -->
+  <DNDM_CP_Food_Cook_Simple.label>einfacher Mahlzeitenvorrat</DNDM_CP_Food_Cook_Simple.label>
+  <DNDM_CP_Food_Cook_Simple.description>Kartoffeln, Mais und Reis, je drei Stapel, genug für eine kleine Armee einfacher Mahlzeiten.</DNDM_CP_Food_Cook_Simple.description>
+  <DNDM_CP_Food_Cook_Simple.group>Kochvorrat</DNDM_CP_Food_Cook_Simple.group>
+
+  <DNDM_CP_Food_Cook_FineVeg.label>feiner vegetarischer Vorrat</DNDM_CP_Food_Cook_FineVeg.label>
+  <DNDM_CP_Food_Cook_FineVeg.description>Kartoffeln, Mais, Reis, Beeren, Milch und ein Ei für feine vegetarische Gerichte, je zwei Stapel.</DNDM_CP_Food_Cook_FineVeg.description>
+  <DNDM_CP_Food_Cook_FineVeg.group>Kochvorrat</DNDM_CP_Food_Cook_FineVeg.group>
+
+  <!-- No group -->
+  <DNDM_CP_Food_Everything_Raw.label>alle Rohnahrung</DNDM_CP_Food_Everything_Raw.label>
+  <DNDM_CP_Food_Everything_Raw.description>Jede Rohnahrung, die das Spiel bietet, bis zu sechzig Sorten, befruchtete Eier ausgenommen, eine große Bestellung, höflich aufgegeben.</DNDM_CP_Food_Everything_Raw.description>
+
+  <DNDM_CP_Food_Quick_Berries.label>schnelle Beeren</DNDM_CP_Food_Quick_Berries.label>
+  <DNDM_CP_Food_Quick_Berries.description>Drei Stapel Beeren und ein Stapel Agave, ein Snack vor der nächsten Krise.</DNDM_CP_Food_Quick_Berries.description>
+</LanguageData>

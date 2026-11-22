@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Replicator>Creator</DNDM_Tab_Replicator>
+
+  <!-- settings -->
+  <DNDM_Replicator_SettingsIntro>One bench, one search box, a few hundred presets, everything a pawn could carry. It is not dev mode if it has a progress bar. Usually.</DNDM_Replicator_SettingsIntro>
+  <DNDM_Replicator_MaxAmount>Max amount per bill run</DNDM_Replicator_MaxAmount>
+  <DNDM_Replicator_MaxAmount_Tip>Upper limit of the amount field in the creator window (1 to 10,000).</DNDM_Replicator_MaxAmount_Tip>
+  <DNDM_Replicator_MaxSeparate>Max non-stackable things per run</DNDM_Replicator_MaxSeparate>
+  <DNDM_Replicator_MaxSeparate_Tip>Things that cannot stack (guns, armor, furniture) spawn one by one. 10,000 separate rifles is technically possible and practically a slideshow. Default: 500.</DNDM_Replicator_MaxSeparate_Tip>
+  <DNDM_Replicator_MaxBills>Max bills per Creator</DNDM_Replicator_MaxBills>
+  <DNDM_Replicator_MaxBills_Tip>Vanilla benches stop at 15. Presets add one bill per thing, so the Creator allows more (default 100, up to 250). Every bill is checked when a pawn looks for work, so do not go wild on a potato.</DNDM_Replicator_MaxBills_Tip>
+  <DNDM_Replicator_WorkPerSilver>Work per silver of value</DNDM_Replicator_WorkPerSilver>
+  <DNDM_Replicator_WorkPerSilver_Tip>Work = this x market value of the whole order, divided by the Mk. factor. 0 = instant (default), for people who have places to be.</DNDM_Replicator_WorkPerSilver_Tip>
+  <DNDM_Replicator_Instant>instant</DNDM_Replicator_Instant>
+  <DNDM_Replicator_PowerDraw>Power draw</DNDM_Replicator_PowerDraw>
+  <DNDM_Replicator_PowerDraw_Tip>0 = no power and no conduit needed (default). Above 0 the Creator only works while powered.</DNDM_Replicator_PowerDraw_Tip>
+  <DNDM_Replicator_NoPower>none, runs on denial</DNDM_Replicator_NoPower>
+  <DNDM_Replicator_DefaultQuality>Default quality</DNDM_Replicator_DefaultQuality>
+  <DNDM_Replicator_AllowQualityChoice>Choose quality per bill</DNDM_Replicator_AllowQualityChoice>
+  <DNDM_Replicator_AllowQualityChoice_Tip>When off, everything comes out in the default quality above. Legendary is one click away either way. We are not judging.</DNDM_Replicator_AllowQualityChoice_Tip>
+  <DNDM_Replicator_IncludeMinified>Include minifiable buildings (furniture, sculptures, ...)</DNDM_Replicator_IncludeMinified>
+  <DNDM_Replicator_IncludeMinified_Tip>They arrive packed, ready to install.</DNDM_Replicator_IncludeMinified_Tip>
+  <DNDM_Replicator_AllowModItems>Include things from non-official mods</DNDM_Replicator_AllowModItems>
+  <DNDM_Replicator_AllowModItems_Tip>When off, only Core and DLC things are listed (presets included).</DNDM_Replicator_AllowModItems_Tip>
+  <DNDM_Replicator_Tiers>Mk. I / II / III divide the work by x{0} / x{1} / x{2} (General tab). With "instant" they are all equally instant, just in different colors.</DNDM_Replicator_Tiers>
+  <DNDM_Replicator_ShowModList>Exclude things from specific mods... ({0} excluded)</DNDM_Replicator_ShowModList>
+  <DNDM_Replicator_HideModList>Hide mod list ({0} excluded)</DNDM_Replicator_HideModList>
+  <DNDM_Replicator_ModListHint>Ticked mods are hidden from the creator list and from presets. Existing bills keep working.</DNDM_Replicator_ModListHint>
+  <DNDM_Replicator_ExcludeMod>Exclude {0} ({1} things)</DNDM_Replicator_ExcludeMod>
+  <DNDM_Replicator_ClearExcluded>Clear exclusion list</DNDM_Replicator_ClearExcluded>
+
+  <!-- bills tab -->
+  <DNDM_Replicator_AddBill>Create something...</DNDM_Replicator_AddBill>
+  <DNDM_Replicator_AddBill_Tip>Pick anything a pawn could carry, or a whole preset (outfits, armor sets, kits, ...). Search, pick, done.</DNDM_Replicator_AddBill_Tip>
+  <DNDM_Replicator_TooManyBills>{0} bills is the limit. Even cheaters need a queue.</DNDM_Replicator_TooManyBills>
+  <DNDM_Replicator_ClearBills>Delete all</DNDM_Replicator_ClearBills>
+  <DNDM_Replicator_ClearBillsConfirm>Delete all {0} bills of this Creator? The things it already made stay. Obviously.</DNDM_Replicator_ClearBillsConfirm>
+  <DNDM_Replicator_NoBillsYet>No bills yet. The machine is judging your restraint.</DNDM_Replicator_NoBillsYet>
+  <DNDM_Replicator_NoRecipe>The create recipe is missing (DNDM_Replicate). Check the log.</DNDM_Replicator_NoRecipe>
+  <DNDM_Replicator_BillLabel>create {0}x {1}</DNDM_Replicator_BillLabel>
+  <DNDM_Replicator_BillLabelEmpty>create ... nothing yet (click to choose)</DNDM_Replicator_BillLabelEmpty>
+  <DNDM_Replicator_ChangeTip>Click to change what this bill creates.</DNDM_Replicator_ChangeTip>
+
+  <!-- dialog -->
+  <DNDM_Replicator_DialogTitle>What are we definitely not spawning today?</DNDM_Replicator_DialogTitle>
+  <DNDM_Replicator_DialogTitleEdit>Changed your mind? Happens.</DNDM_Replicator_DialogTitleEdit>
+  <DNDM_Replicator_AllCategories>All categories</DNDM_Replicator_AllCategories>
+  <DNDM_Replicator_Matches>{0} of {1} things (search: name, defName, mod, category)</DNDM_Replicator_Matches>
+  <DNDM_Replicator_NoMatches>Nothing matches. Even the Creator has limits. Few, but some.</DNDM_Replicator_NoMatches>
+  <DNDM_Replicator_TagMinified>packed</DNDM_Replicator_TagMinified>
+  <DNDM_Replicator_PickSomething>Pick something on the left. Anything. That is the whole point.</DNDM_Replicator_PickSomething>
+  <DNDM_Replicator_Stuff>Material</DNDM_Replicator_Stuff>
+  <DNDM_Replicator_Quality>Quality</DNDM_Replicator_Quality>
+  <DNDM_Replicator_QualityFixed>(fixed in settings)</DNDM_Replicator_QualityFixed>
+  <DNDM_Replicator_Amount>Amount per run (1 - {0})</DNDM_Replicator_Amount>
+  <DNDM_Replicator_OneStack>1 stack</DNDM_Replicator_OneStack>
+  <DNDM_Replicator_MaxBtn>Max</DNDM_Replicator_MaxBtn>
+  <DNDM_Replicator_InfoStacks>Each run: {0} stack(s) of up to {1}.</DNDM_Replicator_InfoStacks>
+  <DNDM_Replicator_InfoSeparate>Each run: {0} separate thing(s).</DNDM_Replicator_InfoSeparate>
+  <DNDM_Replicator_InfoMinified>Packed and ready to install.</DNDM_Replicator_InfoMinified>
+  <DNDM_Replicator_InfoValue>One run would be worth {0}, if anyone asked. Nobody will.</DNDM_Replicator_InfoValue>
+  <DNDM_Replicator_InfoInstant>Work: instant. As nature intended.</DNDM_Replicator_InfoInstant>
+  <DNDM_Replicator_InfoWork>Work on this bench: {0}</DNDM_Replicator_InfoWork>
+  <DNDM_Replicator_InfoBroken>Warning: this thing failed a test spawn before. It probably needs context it does not get here.</DNDM_Replicator_InfoBroken>
+  <DNDM_Replicator_AddBtn>Add bill</DNDM_Replicator_AddBtn>
+  <DNDM_Replicator_ApplyBtn>Apply</DNDM_Replicator_ApplyBtn>
+  <DNDM_Replicator_CannotMake>{0} refuses to be created ({1}). Probably for the best.</DNDM_Replicator_CannotMake>
+
+  <!-- creator: modes + repeat -->
+  <DNDM_Creator_ModeFree>Free choice</DNDM_Creator_ModeFree>
+  <DNDM_Creator_ModePresets>Presets</DNDM_Creator_ModePresets>
+  <DNDM_Creator_ModeFreeHint>One thing, your rules.</DNDM_Creator_ModeFreeHint>
+  <DNDM_Creator_ModePresetsHint>One click, one bill per thing, one stack per run.</DNDM_Creator_ModePresetsHint>
+  <DNDM_Creator_PresetsWhileEditing>Presets add new bills; you are editing one. Close and use "Create something..." instead.</DNDM_Creator_PresetsWhileEditing>
+  <DNDM_Creator_Repeat>Repeat</DNDM_Creator_Repeat>
+  <DNDM_Creator_RepeatUntil>Do until you have X</DNDM_Creator_RepeatUntil>
+  <DNDM_Creator_RepeatTimes>Do X times</DNDM_Creator_RepeatTimes>
+  <DNDM_Creator_RepeatForever>Do forever</DNDM_Creator_RepeatForever>
+  <DNDM_Creator_TargetX>Keep in stock</DNDM_Creator_TargetX>
+  <DNDM_Creator_TimesX>Runs</DNDM_Creator_TimesX>
+  <DNDM_Creator_InfoUntil>Keeps making until you have {0}.</DNDM_Creator_InfoUntil>
+  <DNDM_Creator_InfoTimes>{0} run(s), {1} in total.</DNDM_Creator_InfoTimes>
+  <DNDM_Creator_InfoForever>Forever. You will run out of storage before it runs out of ideas.</DNDM_Creator_InfoForever>
+
+  <!-- creator: presets -->
+  <DNDM_Creator_PresetCount>{0} presets (search: name, group, contents)</DNDM_Creator_PresetCount>
+  <DNDM_Creator_NoPresets>No preset matches. Free choice is right there, judging you.</DNDM_Creator_NoPresets>
+  <DNDM_Creator_PickPreset>Pick a preset on the left. Open a tab, open a group, click.</DNDM_Creator_PickPreset>
+  <DNDM_Creator_PresetQuality>As in preset</DNDM_Creator_PresetQuality>
+  <DNDM_Creator_Multiplier>Amount</DNDM_Creator_Multiplier>
+  <DNDM_Creator_PerColonist>Per colonist (x{0})</DNDM_Creator_PerColonist>
+  <DNDM_Creator_WithAmmo>Include ammo (Combat Extended)</DNDM_Creator_WithAmmo>
+  <DNDM_Creator_SkipExisting>Skip things that already have a bill here</DNDM_Creator_SkipExisting>
+  <DNDM_Creator_LinesInfo>{0} things, {1} new bill(s) - bench: {2} / {3}</DNDM_Creator_LinesInfo>
+  <DNDM_Creator_AlreadyBilled>already billed</DNDM_Creator_AlreadyBilled>
+  <DNDM_Creator_AddPresetBtn>Add {0} bill(s)</DNDM_Creator_AddPresetBtn>
+  <DNDM_Creator_NothingNew>Everything in this preset already has a bill here.</DNDM_Creator_NothingNew>
+  <DNDM_Creator_PresetAdded>Added {0} bill(s) from "{1}".</DNDM_Creator_PresetAdded>
+  <DNDM_Creator_PresetSkipped>{0} skipped (already billed).</DNDM_Creator_PresetSkipped>
+  <DNDM_Creator_PresetCapped>{0} did not fit (limit {1} bills, see settings).</DNDM_Creator_PresetCapped>
+  <DNDM_Creator_PresetFailed>{0} refused to exist.</DNDM_Creator_PresetFailed>
+
+  <!-- preset tabs (level 1) -->
+  <DNDM_Creator_Tab_RawResources>Raw resources</DNDM_Creator_Tab_RawResources>
+  <DNDM_Creator_Tab_RawFood>Raw food</DNDM_Creator_Tab_RawFood>
+  <DNDM_Creator_Tab_Meals>Meals and processed food</DNDM_Creator_Tab_Meals>
+  <DNDM_Creator_Tab_Manufactured>Manufactured</DNDM_Creator_Tab_Manufactured>
+  <DNDM_Creator_Tab_Medical>Drugs and medicine</DNDM_Creator_Tab_Medical>
+  <DNDM_Creator_Tab_Apparel>Apparel and armor</DNDM_Creator_Tab_Apparel>
+  <DNDM_Creator_Tab_Weapons>Weapons</DNDM_Creator_Tab_Weapons>
+  <DNDM_Creator_Tab_Implants>Implants and body parts</DNDM_Creator_Tab_Implants>
+  <DNDM_Creator_Tab_Items>Items and artifacts</DNDM_Creator_Tab_Items>
+  <DNDM_Creator_Tab_Buildings>Buildings (packed)</DNDM_Creator_Tab_Buildings>
+  <DNDM_Creator_Tab_Kits>Kits for every crisis</DNDM_Creator_Tab_Kits>
+</LanguageData>

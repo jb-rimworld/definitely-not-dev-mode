@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_ZeroBuild>Zero Build</DNDM_Tab_ZeroBuild>
+  <DNDM_ZB_Intro>Everything you can build costs nothing, any colonist can build it, and construction never fails. Research is still required, because we have some standards. Off by default; applies to the buildings and floors of every mod.</DNDM_ZB_Intro>
+  <DNDM_ZB_FreeMaterials>Buildings cost no materials</DNDM_ZB_FreeMaterials>
+  <DNDM_ZB_FreeMaterials_Tip>Buildings and floors need zero materials, stuff included. Beds keep a price of one unit: with none, every colonist would complain they slept on the ground.</DNDM_ZB_FreeMaterials_Tip>
+  <DNDM_ZB_EveryoneCanBuild>Anyone can build anything</DNDM_ZB_EveryoneCanBuild>
+  <DNDM_ZB_EveryoneCanBuild_Tip>Construction and artistic skill requirements of all buildings are set to 0.</DNDM_ZB_EveryoneCanBuild_Tip>
+  <DNDM_ZB_Guaranteed>Construction always succeeds</DNDM_ZB_Guaranteed>
+  <DNDM_ZB_Guaranteed_Tip>The construct success chance is pinned to 100%. With very little work per building, failure chances grow, so keep this on if you lower the work.</DNDM_ZB_Guaranteed_Tip>
+  <DNDM_ZB_IncludeTerrain>Floors and terrain too</DNDM_ZB_IncludeTerrain>
+  <DNDM_ZB_IncludeTerrain_Tip>Floors, bridges and other buildable terrain are treated like buildings.</DNDM_ZB_IncludeTerrain_Tip>
+  <DNDM_ZB_Work>Build work in % of vanilla</DNDM_ZB_Work>
+  <DNDM_ZB_Work_Tip>0 % means the minimum of 1 work unit. Tearing buildings down is based on the same value, with a floor of 20 work.</DNDM_ZB_Work_Tip>
+  <DNDM_ZB_ResearchedOnly>Only already researched buildings</DNDM_ZB_ResearchedOnly>
+  <DNDM_ZB_ResearchedOnly_Tip>Only buildings whose research is finished are free. Research requirements are never touched, so unresearched buildings cannot be built anyway; this only decides what the info cards claim.</DNDM_ZB_ResearchedOnly_Tip>
+  <DNDM_ZB_Devalue>Also strip the price tag (lowers wealth)</DNDM_ZB_Devalue>
+  <DNDM_ZB_Devalue_Tip>Also empties the cost list stored in the def. Buildings priced from their cost then lose most of their market value: lower colony wealth, fewer raid points. Off keeps the vanilla value, so raids stay as honest as ever.</DNDM_ZB_Devalue_Tip>
+  <DNDM_ZB_Excluded>Excluded mods (package ids, separated by commas)</DNDM_ZB_Excluded>
+  <DNDM_ZB_Stats>Currently affecting {0} buildable things.</DNDM_ZB_Stats>
+</LanguageData>

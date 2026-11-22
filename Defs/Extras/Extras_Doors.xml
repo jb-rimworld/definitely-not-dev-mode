@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Instant Door Mk. I / II / III =====
+       Plain Building_Door made from any wall material (1 unit). Opening time is forced by a postfix on Building_Door.TicksToOpenNow,
+       so the material never slows it down (minimum 1 tick). MaxHitPoints = Extras setting x tier factor, then times the material's
+       hit point factor (written live in ExtrasModule.Apply). No power, no research. -->
+  <ThingDef Name="DNDM_ExtrasDoorBase" ParentName="DoorBase" Abstract="True">
+    <costStuffCount>1</costStuffCount>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <designationCategory>Structure</designationCategory>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <DoorOpenSpeed>1</DoorOpenSpeed>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Building/Door/DoorSimple_Mover</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Door/DoorSimple_MenuIcon</uiIconPath>
+    <building>
+      <isAirtight>true</isAirtight>
+      <unpoweredDoorOpenSpeedFactor>0.34</unpoweredDoorOpenSpeedFactor>
+      <unpoweredDoorCloseSpeedFactor>0.5</unpoweredDoorCloseSpeedFactor>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasDoorBase">
+    <defName>DNDM_Extras_InstantDoor_MkI</defName>
+    <label>Devil's Instant Door Mk. I</label>
+    <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
+    <graphicData>
+      <color>(0.6,0.9,1)</color>
+    </graphicData>
+    <uiOrder>3151</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasDoorBase">
+    <defName>DNDM_Extras_InstantDoor_MkII</defName>
+    <label>Devil's Instant Door Mk. II</label>
+    <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
+    <graphicData>
+      <color>(0.6,1,0.7)</color>
+    </graphicData>
+    <uiOrder>3152</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasDoorBase">
+    <defName>DNDM_Extras_InstantDoor_MkIII</defName>
+    <label>Devil's Instant Door Mk. III</label>
+    <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
+    <graphicData>
+      <color>(1,0.85,0.4)</color>
+    </graphicData>
+    <uiOrder>3153</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

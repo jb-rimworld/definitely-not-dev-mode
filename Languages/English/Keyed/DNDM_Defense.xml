@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Defense>Defense</DNDM_Tab_Defense>
+  <DNDM_Defense_Intro>Turrets without ammo, traps without manners, sandbags with plot armor. Nothing here ever hurts your own people. Call it Dev Mode and feel bad about it.</DNDM_Defense_Intro>
+
+  <DNDM_Defense_Turrets>Devil's Turrets</DNDM_Defense_Turrets>
+  <DNDM_Defense_Turrets_Tip>Turret Mk. I/II/III in the architect menu. Off hides them (built ones keep shooting).</DNDM_Defense_Turrets_Tip>
+  <DNDM_Defense_Range>Range Mk. {0} (tiles)</DNDM_Defense_Range>
+  <DNDM_Defense_RangeNote>Ranges between {0} and {1} tiles are skipped: the game cannot draw a ring that large. From {1} tiles on, an orange ring at {0} tiles marks the drawable maximum instead of the real range. Target search scans the hostile target list, not the map, so range costs little. Above {2} tiles raiders stop planning their route around the turret (the game's avoid map would get too expensive); they walk right in instead.</DNDM_Defense_RangeNote>
+  <DNDM_Defense_Precision>Miss correction Mk. {0}</DNDM_Defense_Precision>
+  <DNDM_Defense_DamageScale>Turret damage scale</DNDM_Defense_DamageScale>
+  <DNDM_Defense_DamageScale_Tip>Damage per bullet = 12 (vanilla mini-turret) x tier factor x this. Armor penetration follows damage.</DNDM_Defense_DamageScale_Tip>
+  <DNDM_Defense_FireRateScale>Turret fire rate scale</DNDM_Defense_FireRateScale>
+  <DNDM_Defense_FireRateScale_Tip>Burst cooldown = 4.8 s / (tier factor x this), but never below the minimum cooldown.</DNDM_Defense_FireRateScale_Tip>
+  <DNDM_Defense_MinCooldown>Minimum burst cooldown (s)</DNDM_Defense_MinCooldown>
+  <DNDM_Defense_MinCooldown_Tip>Performance brake: fewer bullets in the air. 0.25 s is plenty.</DNDM_Defense_MinCooldown_Tip>
+  <DNDM_Defense_SummaryLine>Mk. {0}: {1} dmg, {2} s, {3} tiles</DNDM_Defense_SummaryLine>
+  <DNDM_Defense_TurretSummary>Current values:\n{0}\n{1}\n{2}</DNDM_Defense_TurretSummary>
+  <DNDM_Defense_CENote>Combat Extended: these turrets use their own gun and bullet defs that CE neither patches nor auto-patches, so they never need ammo. The cover magic below only affects vanilla-style shots, not CE ballistics.</DNDM_Defense_CENote>
+
+  <DNDM_Defense_Traps>Devil's Spike Traps</DNDM_Defense_Traps>
+  <DNDM_Defense_Traps_Tip>Spike Trap Mk. I/II/III. Off hides them (built ones stay armed).</DNDM_Defense_Traps_Tip>
+  <DNDM_Defense_TrapDamageScale>Trap damage scale</DNDM_Defense_TrapDamageScale>
+  <DNDM_Defense_TrapDamageScale_Tip>Damage per spring = 100 (vanilla spike trap) x tier factor x this, split over five stabs (the info card shows a single stab).</DNDM_Defense_TrapDamageScale_Tip>
+  <DNDM_Defense_TrapSingleUse>Single use (vanilla style)</DNDM_Defense_TrapSingleUse>
+  <DNDM_Defense_TrapSingleUse_Tip>Off: the trap re-arms itself instantly. On: it breaks like a vanilla trap; with auto-rearm on (default inside the home area) a free blueprint is placed again and a colonist rebuilds it.</DNDM_Defense_TrapSingleUse_Tip>
+  <DNDM_Defense_TrapSummary>Damage per spring: Mk. I {0}, Mk. II {1}, Mk. III {2}</DNDM_Defense_TrapSummary>
+  <DNDM_Defense_TrapModeSingle>Breaks after use; auto-rearm rebuilds it for free.</DNDM_Defense_TrapModeSingle>
+  <DNDM_Defense_TrapModeRearm>Re-arms itself.</DNDM_Defense_TrapModeRearm>
+
+  <DNDM_Defense_Cover>Devil's Barricade and Sandbags</DNDM_Defense_Cover>
+  <DNDM_Defense_Cover_Tip>Off hides them and switches the magic off (built ones become ordinary cover).</DNDM_Defense_Cover_Tip>
+  <DNDM_Defense_CoverBlock>Block chance for allies behind Devil's cover</DNDM_Defense_CoverBlock>
+  <DNDM_Defense_CoverNote>Applies when the cover lies roughly between shooter and target (vanilla angle rule) and the target is not hostile to the cover's owner. Enemies hiding behind your Devil's cover only get vanilla cover. Explosions don't care about cover at all.</DNDM_Defense_CoverNote>
+
+  <DNDM_Defense_Desc_TurretMk1>A mini-turret that went to therapy: no ammo, no power, no friendly fire. {0} tiles, {1} damage per bullet, a burst every {2} s, {3} of misses politely corrected.</DNDM_Defense_Desc_TurretMk1>
+  <DNDM_Defense_Desc_TurretMk2>An autocannon with the barrel paperwork lost on purpose. {0} tiles, {1} damage per shell, a burst every {2} s, {3} of misses politely corrected.</DNDM_Defense_Desc_TurretMk2>
+  <DNDM_Defense_Desc_TurretMk3>Definitely not an admin tool. {0} tiles, {1} damage per slug, a burst every {2} s, {3} of misses politely corrected.</DNDM_Defense_Desc_TurretMk3>
+  <DNDM_Defense_Desc_SpikeTrapMk1>Five spikes with a strong opinion about trespassers and none about you. {0} damage per spring, enemies only. {1}</DNDM_Defense_Desc_SpikeTrapMk1>
+  <DNDM_Defense_Desc_SpikeTrapMk2>Like Mk. I, but it read the manual. {0} damage per spring, enemies only. {1}</DNDM_Defense_Desc_SpikeTrapMk2>
+  <DNDM_Defense_Desc_SpikeTrapMk3>A floor tile with a deletion policy. {0} damage per spring, enemies only. {1}</DNDM_Defense_Desc_SpikeTrapMk3>
+  <DNDM_Defense_Desc_Sandbags>Sandbags with a protective streak. Allies behind them are missed {0} of the time, and shooting over them is somebody else's problem.</DNDM_Defense_Desc_Sandbags>
+  <DNDM_Defense_Desc_Barricade>A waist-high wall of plot armor. Allies behind it are missed {0} of the time; it still stops animals like a fence.</DNDM_Defense_Desc_Barricade>
+</LanguageData>

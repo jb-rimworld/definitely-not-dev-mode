@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- DNDM module "Furniture": beds. Live values (rest, hunger, immunity, surgery, tend, healing, psyfocus)
+       come from the mod settings (FurnitureModule.Apply / CompFurnBed). Descriptions are rewritten from the
+       Keyed strings with the current numbers; the texts below are only the fallback. -->
+
+  <ThingDef Name="DNDM_FurnBedBase" ParentName="BedWithQualityBase" Abstract="True">
+    <thingClass>DNDM.Building_FurnBed</thingClass>
+    <tickerType>Rare</tickerType>
+    <uiIconColorTwo>(255,214,96)</uiIconColorTwo>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Comfort>1.0</Comfort>
+      <BedRestEffectiveness>10</BedRestEffectiveness>
+      <BedHungerRateFactor>0.25</BedHungerRateFactor>
+      <ImmunityGainSpeedFactor>50</ImmunityGainSpeedFactor>
+      <MedicalTendQualityOffset>2</MedicalTendQualityOffset>
+      <SurgerySuccessChanceFactor>10</SurgerySuccessChanceFactor>
+    </statBases>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>42</pathCost>
+    <staticSunShadowHeight>0.17</staticSunShadowHeight>
+    <castEdgeShadows>true</castEdgeShadows>
+    <uiIconScale>0.90</uiIconScale>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <building>
+      <bed_showSleeperBody>False</bed_showSleeperBody>
+      <bed_healPerDay>100</bed_healPerDay>
+      <bed_defaultMedical>false</bed_defaultMedical>
+    </building>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>DNDM_EndTable</li>
+          <li>DNDM_Dresser</li>
+          <li>EndTable</li>
+          <li>Dresser</li>
+          <li>VitalsMonitor</li>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+      <li Class="DNDM.CompProperties_FurnBed" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FurnBedBase">
+    <defName>DNDM_Bed</defName>
+    <label>Devil's Bed</label>
+    <description>A bed for people who consider sleep a bug. Instant rest, wounds close at 300 HP per hour, limbs grow back and psyfocus refills by 200% a day. Totally not Dev Mode.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Bed/Bed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+      <color>(176,132,255)</color>
+      <colorTwo>(255,214,96)</colorTwo>
+      <damageData>
+        <rect>(0,0.05,1,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <Mass>30</Mass>
+      <Beauty>30</Beauty>
+    </statBases>
+    <size>(1,2)</size>
+    <uiOrder>2011</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Furniture</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FurnBedBase">
+    <defName>DNDM_DoubleBed</defName>
+    <label>Devil's Double Bed</label>
+    <description>Same miracle, twice the mattress. Instant rest, wounds close at 300 HP per hour, limbs grow back and psyfocus refills by 200% a day. Counts as a royal bed, because who would check.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Bed/RoyalBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.05,2.05)</drawSize>
+      <color>(176,132,255)</color>
+      <colorTwo>(255,214,96)</colorTwo>
+      <damageData>
+        <rect>(0,0.05,2,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <Mass>50</Mass>
+      <Beauty>60</Beauty>
+    </statBases>
+    <size>(2,2)</size>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <uiOrder>2012</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Furniture</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

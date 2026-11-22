@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_CP_WepB_GrenadeBasket.label>Granatenkorb</DNDM_CP_WepB_GrenadeBasket.label>
+  <DNDM_CP_WepB_GrenadeBasket.description>Splittergranaten, Molotowcocktails, EMP- und Giftgranaten in einem Korb; erst werfen, nie fragen.</DNDM_CP_WepB_GrenadeBasket.description>
+  <DNDM_CP_WepB_GrenadeBasket.group>Granaten</DNDM_CP_WepB_GrenadeBasket.group>
+
+  <DNDM_CP_WepB_SmokeCurtain.label>Rauchvorhang</DNDM_CP_WepB_SmokeCurtain.label>
+  <DNDM_CP_WepB_SmokeCurtain.description>Zwei Rauchwerfer und zwei Stapel Rauchgranaten, um einen Rückzug zu verdecken; niemand hat etwas gesehen, selbstverständlich.</DNDM_CP_WepB_SmokeCurtain.description>
+  <DNDM_CP_WepB_SmokeCurtain.group>Granaten</DNDM_CP_WepB_SmokeCurtain.group>
+
+  <DNDM_CP_WepB_MortarBasicLoad.label>Mörser-Grundladung</DNDM_CP_WepB_MortarBasicLoad.label>
+  <DNDM_CP_WepB_MortarBasicLoad.description>Eine vernünftige Mischung Mörsergranaten für die erste Belagerung; genug, um ein Zeichen zu setzen, nicht genug, um es zu bereuen.</DNDM_CP_WepB_MortarBasicLoad.description>
+  <DNDM_CP_WepB_MortarBasicLoad.group>Mörsergranaten</DNDM_CP_WepB_MortarBasicLoad.group>
+
+  <DNDM_CP_WepB_MortarFullLoad.label>komplette Mörser-Ladung</DNDM_CP_WepB_MortarFullLoad.label>
+  <DNDM_CP_WepB_MortarFullLoad.description>Jede Mörsergranate in Stapeln, dazu ein einziger Antikorn-Sprengkopf statt fünfundzwanzig; Munition für einen ganzen Krieg, mit einem Klick geliefert.</DNDM_CP_WepB_MortarFullLoad.description>
+  <DNDM_CP_WepB_MortarFullLoad.group>Mörsergranaten</DNDM_CP_WepB_MortarFullLoad.group>
+
+  <DNDM_CP_WepB_MortarHeavyPunch.label>schwerer Schlag</DNDM_CP_WepB_MortarHeavyPunch.label>
+  <DNDM_CP_WepB_MortarHeavyPunch.description>Acht Stapel Sprenggranaten und ein Antikorn-Sprengkopf; Feinfühligkeit ist für Leute mit kleineren Mörsern.</DNDM_CP_WepB_MortarHeavyPunch.description>
+  <DNDM_CP_WepB_MortarHeavyPunch.group>Mörsergranaten</DNDM_CP_WepB_MortarHeavyPunch.group>
+
+  <DNDM_CP_WepB_SidearmIssue.label>Seitenwaffen-Ausgabe</DNDM_CP_WepB_SidearmIssue.label>
+  <DNDM_CP_WepB_SidearmIssue.description>Pro Kolonist ein Revolver, eine Autopistole und eine Maschinenpistole; niemand muss teilen, und genau darum geht es.</DNDM_CP_WepB_SidearmIssue.description>
+  <DNDM_CP_WepB_SidearmIssue.group>Feuerwaffen</DNDM_CP_WepB_SidearmIssue.group>
+
+  <DNDM_CP_WepB_SniperTeam.label>Scharfschützentrupp</DNDM_CP_WepB_SniperTeam.label>
+  <DNDM_CP_WepB_SniperTeam.description>Drei Scharfschützengewehre und drei Repetiergewehre; Geduld inklusive, Beobachter nicht.</DNDM_CP_WepB_SniperTeam.description>
+  <DNDM_CP_WepB_SniperTeam.group>Feuerwaffen</DNDM_CP_WepB_SniperTeam.group>
+
+  <DNDM_CP_WepB_BreachTeam.label>Durchbruchtrupp</DNDM_CP_WepB_BreachTeam.label>
+  <DNDM_CP_WepB_BreachTeam.description>Pumpflinten, Kettenflinten, schwere Maschinenpistolen und Brecheräxte für Türen, die nie zum Schließen gedacht waren.</DNDM_CP_WepB_BreachTeam.description>
+  <DNDM_CP_WepB_BreachTeam.group>Feuerwaffen</DNDM_CP_WepB_BreachTeam.group>
+
+  <DNDM_CP_WepB_AssaultSquad.label>Sturmtrupp</DNDM_CP_WepB_AssaultSquad.label>
+  <DNDM_CP_WepB_AssaultSquad.description>Sturmgewehre und leichte Maschinengewehre für die vordere Linie, Maschinenpistolen für die Leute, die zufällig dort gelandet sind.</DNDM_CP_WepB_AssaultSquad.description>
+  <DNDM_CP_WepB_AssaultSquad.group>Feuerwaffen</DNDM_CP_WepB_AssaultSquad.group>
+
+  <DNDM_CP_WepB_MachineGunNest.label>Maschinengewehrnest</DNDM_CP_WepB_MachineGunNest.label>
+  <DNDM_CP_WepB_MachineGunNest.description>Drei leichte Maschinengewehre und ein Minigun für die Sorte Korridor, die ein Schild mit der Aufschrift „Zutritt verboten“ braucht.</DNDM_CP_WepB_MachineGunNest.description>
+  <DNDM_CP_WepB_MachineGunNest.group>Feuerwaffen</DNDM_CP_WepB_MachineGunNest.group>
+
+  <DNDM_CP_WepB_ChargeTeam.label>Energietrupp</DNDM_CP_WepB_ChargeTeam.label>
+  <DNDM_CP_WepB_ChargeTeam.description>Ladegewehre und Ladelanzen; keine Munition nötig, nur eine Stromquelle und ein reines Gewissen.</DNDM_CP_WepB_ChargeTeam.description>
+  <DNDM_CP_WepB_ChargeTeam.group>Energiewaffen</DNDM_CP_WepB_ChargeTeam.group>
+
+  <DNDM_CP_WepB_BeamArmory.label>Strahlenarsenal</DNDM_CP_WepB_BeamArmory.label>
+  <DNDM_CP_WepB_BeamArmory.description>Strahlenrepetierer, Strahlengraser und Ladegewehre; alles hier ist eine Lichtquelle, und manches davon eine Sonne.</DNDM_CP_WepB_BeamArmory.description>
+  <DNDM_CP_WepB_BeamArmory.group>Energiewaffen</DNDM_CP_WepB_BeamArmory.group>
+
+  <DNDM_CP_WepB_UniqueMarksmen.label>Unikat-Schützen</DNDM_CP_WepB_UniqueMarksmen.label>
+  <DNDM_CP_WepB_UniqueMarksmen.description>Legendäres Scharfschützengewehr, Repetiergewehr und Revolver; jede Waffe hat einen Namen, eine Vorgeschichte und eine leicht selbstgefällige Haltung.</DNDM_CP_WepB_UniqueMarksmen.description>
+  <DNDM_CP_WepB_UniqueMarksmen.group>Unikate</DNDM_CP_WepB_UniqueMarksmen.group>
+
+  <DNDM_CP_WepB_UniqueAssault.label>Unikat-Sturm</DNDM_CP_WepB_UniqueAssault.label>
+  <DNDM_CP_WepB_UniqueAssault.description>Legendäres Sturmgewehr, Maschinengewehr, Minigun, schwere Maschinenpistole, Kettenflinte und Hellcat-Gewehr; laut, legendär und ganz und gar nicht für den Innenbereich gedacht.</DNDM_CP_WepB_UniqueAssault.description>
+  <DNDM_CP_WepB_UniqueAssault.group>Unikate</DNDM_CP_WepB_UniqueAssault.group>
+
+  <DNDM_CP_WepB_UniqueEnergy.label>Unikat-Energie</DNDM_CP_WepB_UniqueEnergy.label>
+  <DNDM_CP_WepB_UniqueEnergy.description>Legendäres Ladegewehr, Ladelanze und Strahlenrepetierer; Stromrechnung nicht inklusive.</DNDM_CP_WepB_UniqueEnergy.description>
+  <DNDM_CP_WepB_UniqueEnergy.group>Unikate</DNDM_CP_WepB_UniqueEnergy.group>
+
+  <DNDM_CP_WepB_MedievalArmy.label>mittelalterliches Heer</DNDM_CP_WepB_MedievalArmy.label>
+  <DNDM_CP_WepB_MedievalArmy.description>Gladius, Langschwert, Kriegshammer, Axt und Speer, pro Kolonist je eines; Hygiene der Epoche nicht inklusive.</DNDM_CP_WepB_MedievalArmy.description>
+  <DNDM_CP_WepB_MedievalArmy.group>Nahkampfwaffen</DNDM_CP_WepB_MedievalArmy.group>
+
+  <DNDM_CP_WepB_KnifeDrawer.label>Besteckschublade</DNDM_CP_WepB_KnifeDrawer.label>
+  <DNDM_CP_WepB_KnifeDrawer.description>Messer, Knüppel und Streitkolben im großen Stil; jede Küche hat eine, und diese hier ist für eine ganze Siedlung gedacht.</DNDM_CP_WepB_KnifeDrawer.description>
+  <DNDM_CP_WepB_KnifeDrawer.group>Nahkampfwaffen</DNDM_CP_WepB_KnifeDrawer.group>
+
+  <DNDM_CP_WepB_TribalHunters.label>Stammesjäger</DNDM_CP_WepB_TribalHunters.label>
+  <DNDM_CP_WepB_TribalHunters.description>Kurzbögen, Recurvebögen, Pilas, Ikwas und Speere; den Jägern geht es gut, den Hirschen nicht.</DNDM_CP_WepB_TribalHunters.description>
+  <DNDM_CP_WepB_TribalHunters.group>Stammeswaffen</DNDM_CP_WepB_TribalHunters.group>
+
+  <DNDM_CP_WepB_FlamebowRaid.label>Flammenbogen-Überfall</DNDM_CP_WepB_FlamebowRaid.label>
+  <DNDM_CP_WepB_FlamebowRaid.description>Flammenbögen und Großbögen für den Überfall, der im örtlichen Wald in Erinnerung bleiben soll.</DNDM_CP_WepB_FlamebowRaid.description>
+  <DNDM_CP_WepB_FlamebowRaid.group>Stammeswaffen</DNDM_CP_WepB_FlamebowRaid.group>
+
+  <DNDM_CP_WepB_AntiMech.label>Anti-Mech-Paket</DNDM_CP_WepB_AntiMech.label>
+  <DNDM_CP_WepB_AntiMech.description>EMP-Werfer, EMP-Granaten, EMP-Geschosse und zwei Ladelanzen; Mechanoide werden sich dabei kurz höflich verhalten.</DNDM_CP_WepB_AntiMech.description>
+  <DNDM_CP_WepB_AntiMech.group>Spezialsets</DNDM_CP_WepB_AntiMech.group>
+
+  <DNDM_CP_WepB_AntiInsect.label>Anti-Insekten-Paket</DNDM_CP_WepB_AntiInsect.label>
+  <DNDM_CP_WepB_AntiInsect.description>Verbrenner, Brandwerfer und Molotowcocktails; Insekten mögen das nicht, und der Teppich auch nicht.</DNDM_CP_WepB_AntiInsect.description>
+  <DNDM_CP_WepB_AntiInsect.group>Spezialsets</DNDM_CP_WepB_AntiInsect.group>
+
+  <DNDM_CP_WepB_AntiEntity.label>Anti-Entitäten-Paket</DNDM_CP_WepB_AntiEntity.label>
+  <DNDM_CP_WepB_AntiEntity.description>Nervenspiker, Hellcat-Gewehre, Splittergranaten und ein Verbrenner; für die Dinge, die streng genommen keine Menschen sind.</DNDM_CP_WepB_AntiEntity.description>
+  <DNDM_CP_WepB_AntiEntity.group>Spezialsets</DNDM_CP_WepB_AntiEntity.group>
+
+  <DNDM_CP_WepB_ToxPackage.label>Giftpaket</DNDM_CP_WepB_ToxPackage.label>
+  <DNDM_CP_WepB_ToxPackage.description>Zwei Giftbombenwerfer und zehn Giftgranaten; riecht wie ein Chemiewerk und arbeitet auch so.</DNDM_CP_WepB_ToxPackage.description>
+  <DNDM_CP_WepB_ToxPackage.group>Spezialsets</DNDM_CP_WepB_ToxPackage.group>
+
+  <DNDM_CP_WepB_PersonaTrio.label>Persona-Trio</DNDM_CP_WepB_PersonaTrio.label>
+  <DNDM_CP_WepB_PersonaTrio.description>Die drei Bladelink-Waffen, alle legendär; jede hat eine Meinung über deine Kolonisten und teilt sie gern mit.</DNDM_CP_WepB_PersonaTrio.description>
+
+  <DNDM_CP_WepB_RocketBattery.label>Raketenbatterie</DNDM_CP_WepB_RocketBattery.label>
+  <DNDM_CP_WepB_RocketBattery.description>Zwei Dreifach-Raketenwerfer und ein Weltuntergangs-Raketenwerfer, beide Einweg; bitte keine Nachbarn einladen.</DNDM_CP_WepB_RocketBattery.description>
+
+  <DNDM_CP_WepB_AllGrenades.label>alle Granaten</DNDM_CP_WepB_AllGrenades.label>
+  <DNDM_CP_WepB_AllGrenades.description>Jede Granate, die das Spiel kennt, auch die aus Mods; je fünf Stück, das sind schon sehr viele Sicherungsstifte.</DNDM_CP_WepB_AllGrenades.description>
+
+  <DNDM_CP_WepB_AllMortarShells.label>alle Mörsergranaten</DNDM_CP_WepB_AllMortarShells.label>
+  <DNDM_CP_WepB_AllMortarShells.description>Jede Mörsergranate in drei Stapeln, dazu ein Antikorn-Sprengkopf statt fünfundsiebzig; der Rest enthält die Granaten, die Modder erst erfunden haben, nachdem du deine Basis fertig hattest.</DNDM_CP_WepB_AllMortarShells.description>
+
+  <DNDM_CP_WepB_AllUniqueWeapons.label>alle Unikat-Waffen</DNDM_CP_WepB_AllUniqueWeapons.label>
+  <DNDM_CP_WepB_AllUniqueWeapons.description>Jede Unikatwaffe im Spiel und in seinen Mods, alle legendär; dezent sind sie nicht.</DNDM_CP_WepB_AllUniqueWeapons.description>
+
+  <DNDM_CP_WepB_AllRangedWeapons.label>alle Fernkampfwaffen</DNDM_CP_WepB_AllRangedWeapons.label>
+  <DNDM_CP_WepB_AllRangedWeapons.description>Je eine Fernkampfwaffe, Munition inklusive; ein komplettes Arsenal, wofür das Wort „komplett“ erfunden wurde.</DNDM_CP_WepB_AllRangedWeapons.description>
+</LanguageData>

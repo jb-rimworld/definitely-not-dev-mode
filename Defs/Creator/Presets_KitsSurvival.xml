@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Group: Colony Start -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_StarterPack</defName>
+    <label>starter pack</label>
+    <description>Food, wood, steel, components, cloth and clothes for three colonists. Totally not cheating, just very organised.</description>
+    <tab>Kits</tab>
+    <group>Colony Start</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>MealSimple</thing><stacks>2</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>1</stacks></li>
+      <li><thing>Steel</thing><stacks>2</stacks></li>
+      <li><thing>WoodLog</thing><stacks>2</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>Cloth</thing><stacks>1</stacks></li>
+      <li><thing>Apparel_BasicShirt</thing><count>3</count></li>
+      <li><thing>Apparel_Pants</thing><count>3</count></li>
+      <li><thing>Gun_Revolver</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_FirstWeek</defName>
+    <label>first week</label>
+    <description>Rice, potatoes, meals, pemmican, bedrolls, stools, a table, steel and wood. Enough to survive until the first trader shows up.</description>
+    <tab>Kits</tab>
+    <group>Colony Start</group>
+    <order>20</order>
+    <items>
+      <li><thing>RawRice</thing><stacks>2</stacks></li>
+      <li><thing>RawPotatoes</thing><stacks>1</stacks></li>
+      <li><thing>MealSimple</thing><stacks>1</stacks></li>
+      <li><thing>Pemmican</thing><stacks>1</stacks></li>
+      <li><thing>Steel</thing><stacks>1</stacks></li>
+      <li><thing>WoodLog</thing><stacks>1</stacks></li>
+      <li><thing>Bedroll</thing><count>2</count></li>
+      <li><thing>Stool</thing><count>2</count></li>
+      <li><thing>Table1x2c</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_ColonistWardrobe</defName>
+    <label>colonist wardrobe</label>
+    <description>Shirt, collar shirt, pants, duster and jacket per colonist. Nobody has to walk around in their underwear anymore.</description>
+    <tab>Kits</tab>
+    <group>Colony Start</group>
+    <order>30</order>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>Apparel_BasicShirt</thing><count>1</count></li>
+      <li><thing>Apparel_CollarShirt</thing><count>1</count></li>
+      <li><thing>Apparel_Pants</thing><count>1</count></li>
+      <li><thing>Apparel_Duster</thing><count>1</count><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_Jacket</thing><count>1</count><stuff>Cloth</stuff></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Emergencies -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_CrashlandedRescue</defName>
+    <label>crashlanded rescue</label>
+    <description>Survival packs, pemmican, medicine, parkas, shirts, steel and chemfuel. Enough steel for a shelter. Survivors not included.</description>
+    <tab>Kits</tab>
+    <group>Emergencies</group>
+    <order>10</order>
+    <items>
+      <li><thing>MealSurvivalPack</thing><stacks>2</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>2</stacks></li>
+      <li><thing>MedicineIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>Apparel_Parka</thing><count>2</count></li>
+      <li><thing>Apparel_CollarShirt</thing><count>2</count></li>
+      <li><thing>Pemmican</thing><stacks>1</stacks></li>
+      <li><thing>Steel</thing><stacks>1</stacks></li>
+      <li><thing>Chemfuel</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_MedicalBay</defName>
+    <label>medical bay</label>
+    <description>Hospital beds, herbal, industrial and ultratech medicine, penoxycyline, nutrient paste, a vitals monitor and two prosthetic limbs. Doctor not included.</description>
+    <tab>Kits</tab>
+    <group>Emergencies</group>
+    <order>20</order>
+    <items>
+      <li><thing>HospitalBed</thing><count>2</count><stuff>Steel</stuff></li>
+      <li><thing>VitalsMonitor</thing><count>1</count></li>
+      <li><thing>MedicineHerbal</thing><stacks>2</stacks></li>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>MedicineUltratech</thing><stacks>1</stacks></li>
+      <li><thing>Penoxycyline</thing><stacks>1</stacks></li>
+      <li><thing>MealNutrientPaste</thing><stacks>1</stacks></li>
+      <li><thing>SimpleProstheticArm</thing><count>1</count></li>
+      <li><thing>SimpleProstheticLeg</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Trade -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_CaravanKit</defName>
+    <label>caravan kit</label>
+    <description>Packaged meals, pemmican, medicine, parkas, bedrolls and a rifle for the road. Silver for the traders not included.</description>
+    <tab>Kits</tab>
+    <group>Trade</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>MealSurvivalPack</thing><stacks>2</stacks></li>
+      <li><thing>Pemmican</thing><stacks>2</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>1</stacks></li>
+      <li><thing>MedicineIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>Apparel_Parka</thing><count>3</count></li>
+      <li><thing>Bedroll</thing><count>3</count></li>
+      <li><thing>Gun_BoltActionRifle</thing><count>1</count><quality>Good</quality></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_SilverStash</defName>
+    <label>silver stash</label>
+    <description>Silver by the stack, plus some jade and synthread. Currency of kings, and of anyone who wants to buy a bionic arm.</description>
+    <tab>Kits</tab>
+    <group>Trade</group>
+    <order>20</order>
+    <items>
+      <li><thing>Silver</thing><stacks>4</stacks></li>
+      <li><thing>Jade</thing><stacks>1</stacks></li>
+      <li><thing>Synthread</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_GoldStash</defName>
+    <label>gold stash</label>
+    <description>Gold, silver, plasteel and uranium. A balance sheet with a shine on it.</description>
+    <tab>Kits</tab>
+    <group>Trade</group>
+    <order>30</order>
+    <items>
+      <li><thing>Gold</thing><stacks>3</stacks></li>
+      <li><thing>Silver</thing><stacks>2</stacks></li>
+      <li><thing>Plasteel</thing><stacks>1</stacks></li>
+      <li><thing>Uranium</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_ArtCollector</defName>
+    <label>art collector</label>
+    <description>Sculptures and a statue in Good to Masterwork quality, plus an urn. Culture, or at least very expensive gravel.</description>
+    <tab>Kits</tab>
+    <group>Trade</group>
+    <order>40</order>
+    <items>
+      <li><thing>SculptureSmall</thing><count>2</count><quality>Excellent</quality></li>
+      <li><thing>SculptureLarge</thing><count>1</count><quality>Masterwork</quality></li>
+      <li><thing>SculptureGrand</thing><count>1</count><quality>Good</quality></li>
+      <li><thing>Statue</thing><count>1</count><quality>Excellent</quality></li>
+      <li><thing>Urn</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Climate -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_WinterSurvival</defName>
+    <label>winter survival</label>
+    <description>Good parkas, heaters, a fueled stove, chemfuel and hot food. Frostbite is for other people.</description>
+    <tab>Kits</tab>
+    <group>Climate</group>
+    <order>10</order>
+    <items>
+      <li><thing>Apparel_Parka</thing><count>3</count><quality>Good</quality><stuff>Leather_Plain</stuff></li>
+      <li><thing>Heater</thing><count>2</count></li>
+      <li><thing>FueledStove</thing><count>1</count></li>
+      <li><thing>Chemfuel</thing><stacks>2</stacks></li>
+      <li><thing>MealFine</thing><stacks>2</stacks></li>
+      <li><thing>Pemmican</thing><stacks>1</stacks></li>
+      <li><thing>WoodLog</thing><stacks>2</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_DesertHeat</defName>
+    <label>desert heat</label>
+    <description>Flophats, shadecones, tribal clothes, burkas, agave, pemmican and herbal medicine. Everything except the sun is under control.</description>
+    <tab>Kits</tab>
+    <group>Climate</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_Flophat</thing><count>3</count><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_Shadecone</thing><count>2</count><stuff>Cloth</stuff></li>
+      <li><thing>Apparel_TribalA</thing><count>3</count><stuff>Leather_Plain</stuff></li>
+      <li><thing>Apparel_Burka</thing><count>2</count><stuff>Synthread</stuff></li>
+      <li><thing>RawAgave</thing><stacks>2</stacks></li>
+      <li><thing>Pemmican</thing><stacks>1</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_ToxicFallout</defName>
+    <label>toxic fallout</label>
+    <description>Gas masks, face masks, a toxic defense pack, duster coats, industrial medicine, survival meals and penoxycyline. Breathing is optional, but recommended.</description>
+    <tab>Kits</tab>
+    <group>Climate</group>
+    <order>30</order>
+    <items>
+      <li><thing>Apparel_GasMask</thing><count>3</count></li>
+      <li><thing>Apparel_PackTox</thing><count>1</count></li>
+      <li><thing>Apparel_ClothMask</thing><count>3</count></li>
+      <li><thing>Apparel_Duster</thing><count>2</count><stuff>Cloth</stuff></li>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>MealSurvivalPack</thing><stacks>2</stacks></li>
+      <li><thing>Penoxycyline</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Food -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_FamineRelief</defName>
+    <label>famine relief</label>
+    <description>Potatoes, rice, corn, berries, nutrient paste, simple meals and pemmican in bulk. The bread line is now a rice line.</description>
+    <tab>Kits</tab>
+    <group>Food</group>
+    <order>10</order>
+    <items>
+      <li><thing>RawPotatoes</thing><stacks>2</stacks></li>
+      <li><thing>RawRice</thing><stacks>2</stacks></li>
+      <li><thing>RawCorn</thing><stacks>2</stacks></li>
+      <li><thing>RawBerries</thing><stacks>1</stacks></li>
+      <li><thing>MealNutrientPaste</thing><stacks>3</stacks></li>
+      <li><thing>MealSimple</thing><stacks>2</stacks></li>
+      <li><thing>Pemmican</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_FeastTable</defName>
+    <label>feast table</label>
+    <description>Lavish meals, chocolate and beer. The guests will forget the rules of etiquette by the second course.</description>
+    <tab>Kits</tab>
+    <group>Food</group>
+    <order>20</order>
+    <items>
+      <li><thing>MealLavish</thing><stacks>2</stacks></li>
+      <li><thing>MealLavish_Meat</thing><stacks>1</stacks></li>
+      <li><thing>MealLavish_Veg</thing><stacks>1</stacks></li>
+      <li><thing>Chocolate</thing><stacks>1</stacks></li>
+      <li><thing>Beer</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Construction -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_ConstructionBoom</defName>
+    <label>construction boom</label>
+    <description>Steel, plasteel, wood, components, steel slag chunks and a tool cabinet. Your colony is now eighty percent scaffolding.</description>
+    <tab>Kits</tab>
+    <group>Construction</group>
+    <order>10</order>
+    <items>
+      <li><thing>Steel</thing><stacks>4</stacks></li>
+      <li><thing>Plasteel</thing><stacks>2</stacks></li>
+      <li><thing>WoodLog</thing><stacks>3</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>ComponentSpacer</thing><stacks>1</stacks></li>
+      <li><thing>ToolCabinet</thing><count>2</count></li>
+      <li><thing>ChunkSlagSteel</thing><count>4</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_StoneWorks</defName>
+    <label>stone works</label>
+    <description>Granite, marble, slate and limestone blocks plus granite, marble and sandstone chunks to make more. Stonemasons, rejoice.</description>
+    <tab>Kits</tab>
+    <group>Construction</group>
+    <order>30</order>
+    <items>
+      <li><thing>BlocksGranite</thing><stacks>3</stacks></li>
+      <li><thing>BlocksMarble</thing><stacks>2</stacks></li>
+      <li><thing>BlocksSlate</thing><stacks>2</stacks></li>
+      <li><thing>BlocksLimestone</thing><stacks>1</stacks></li>
+      <li><thing>ChunkGranite</thing><count>4</count></li>
+      <li><thing>ChunkMarble</thing><count>2</count></li>
+      <li><thing>ChunkSandstone</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Research -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_ResearchBoost</defName>
+    <label>research boost</label>
+    <description>Components, spacer parts, textbooks, schematics and a tome. Science is cheaper when someone else pays for the gears.</description>
+    <tab>Kits</tab>
+    <group>Research</group>
+    <order>10</order>
+    <items>
+      <li><thing>ComponentIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>ComponentSpacer</thing><stacks>1</stacks></li>
+      <li><thing>TextBook</thing><count>3</count></li>
+      <li><thing>Schematic</thing><count>2</count></li>
+      <li><thing>Tome</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_ResearchLab</defName>
+    <label>research lab</label>
+    <description>Research bench, multi-analyzer, a few microchips and a meal for the scientist. Breakthrough not guaranteed.</description>
+    <tab>Kits</tab>
+    <group>Research</group>
+    <order>20</order>
+    <items>
+      <li><thing>SimpleResearchBench</thing><count>1</count></li>
+      <li><thing>MultiAnalyzer</thing><count>1</count></li>
+      <li><thing>SignalChip</thing><stacks>1</stacks></li>
+      <li><thing>NanostructuringChip</thing><stacks>1</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>Plasteel</thing><stacks>1</stacks></li>
+      <li><thing>MealFine</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Celebrations -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_PartyPack</defName>
+    <label>party pack</label>
+    <description>Beer, chocolate, fine meals, a drum, a harp, a loudspeaker and a television. Nothing says celebration like a loud speaker.</description>
+    <tab>Kits</tab>
+    <group>Celebrations</group>
+    <order>10</order>
+    <items>
+      <li><thing>Beer</thing><stacks>2</stacks></li>
+      <li><thing>Chocolate</thing><stacks>1</stacks></li>
+      <li><thing>MealFine</thing><stacks>1</stacks></li>
+      <li><thing>Drum</thing><count>1</count></li>
+      <li><thing>Harp</thing><count>1</count></li>
+      <li><thing>Loudspeaker</thing><count>1</count></li>
+      <li><thing>TubeTelevision</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_WeddingKit</defName>
+    <label>wedding kit</label>
+    <description>A lectern, pews, kneeling pillows, something nice to wear and a proper dinner. Vows optional, dinner mandatory.</description>
+    <tab>Kits</tab>
+    <group>Celebrations</group>
+    <order>20</order>
+    <items>
+      <li><thing>Lectern</thing><count>1</count></li>
+      <li><thing>Pew</thing><count>4</count></li>
+      <li><thing>KneelPillow</thing><count>2</count></li>
+      <li><thing>Drape</thing><count>2</count><stuff>Synthread</stuff></li>
+      <li><thing>Apparel_ShirtRuffle</thing><count>1</count><quality>Excellent</quality></li>
+      <li><thing>Apparel_Corset</thing><count>1</count><quality>Excellent</quality></li>
+      <li><thing>Apparel_HatTop</thing><count>1</count><quality>Excellent</quality></li>
+      <li><thing>MealLavish</thing><stacks>1</stacks></li>
+      <li><thing>Chocolate</thing><stacks>1</stacks></li>
+      <li><thing>Beer</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Defense -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_RaidPrep</defName>
+    <label>raid prep</label>
+    <description>Assault rifles, shotgun, flak armor, helmets, mini-turrets, industrial medicine and steel for repairs. Raiders will regret the planning meeting.</description>
+    <tab>Kits</tab>
+    <group>Defense</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_AssaultRifle</thing><count>2</count><quality>Good</quality></li>
+      <li><thing>Gun_PumpShotgun</thing><count>1</count><quality>Normal</quality></li>
+      <li><thing>Apparel_FlakVest</thing><count>2</count><quality>Good</quality></li>
+      <li><thing>Apparel_FlakPants</thing><count>2</count><quality>Good</quality></li>
+      <li><thing>Apparel_SimpleHelmet</thing><count>2</count><stuff>Steel</stuff></li>
+      <li><thing>Turret_MiniTurret</thing><count>2</count><stuff>Steel</stuff></li>
+      <li><thing>MedicineIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>Steel</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_WardenKit</defName>
+    <label>warden kit</label>
+    <description>Shotgun, revolvers, flak jackets, uniforms and food for the cells. Prisoners are not invited to the staff room.</description>
+    <tab>Kits</tab>
+    <group>Defense</group>
+    <order>20</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_PumpShotgun</thing><count>1</count><quality>Good</quality></li>
+      <li><thing>Gun_Revolver</thing><count>2</count><quality>Normal</quality></li>
+      <li><thing>Apparel_FlakJacket</thing><count>2</count><quality>Normal</quality></li>
+      <li><thing>Apparel_CollarShirt</thing><count>2</count></li>
+      <li><thing>MealSimple</thing><stacks>2</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>1</stacks></li>
+      <li><thing>Steel</thing><stacks>1</stacks></li>
+      <li><thing>Plasteel</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Animals -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_PenKit</defName>
+    <label>pen kit</label>
+    <description>Kibble, hay, animal beds and sleeping boxes for every pen. Animals do not care about decor, they care about the bed.</description>
+    <tab>Kits</tab>
+    <group>Animals</group>
+    <order>10</order>
+    <items>
+      <li><thing>Kibble</thing><stacks>3</stacks></li>
+      <li><thing>Hay</thing><stacks>2</stacks></li>
+      <li><thing>AnimalBed</thing><count>3</count><stuff>Cloth</stuff></li>
+      <li><thing>AnimalSleepingBox</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_ChickenCoop</defName>
+    <label>chicken coop</label>
+    <description>Fertilized and unfertilized chicken eggs, hay, kibble and sleeping boxes. Eggs are a long-term investment, unfortunately.</description>
+    <tab>Kits</tab>
+    <group>Animals</group>
+    <order>20</order>
+    <items>
+      <li><thing>EggChickenFertilized</thing><stacks>2</stacks></li>
+      <li><thing>EggChickenUnfertilized</thing><stacks>1</stacks></li>
+      <li><thing>Hay</thing><stacks>1</stacks></li>
+      <li><thing>Kibble</thing><stacks>1</stacks></li>
+      <li><thing>AnimalSleepingBox</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- No group: direct presets on level 2 -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_PanicButton</defName>
+    <label>panic button (budget)</label>
+    <description>Industrial medicine, survival meals, steel, a component, two revolvers and a flak vest. For the moment the colony is on fire, minus the fire extinguisher.</description>
+    <tab>Kits</tab>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>MedicineIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>MealSurvivalPack</thing><stacks>2</stacks></li>
+      <li><thing>Steel</thing><stacks>2</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>Gun_Revolver</thing><count>2</count></li>
+      <li><thing>Apparel_FlakVest</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_KitA_MixedBag</defName>
+    <label>mixed bag</label>
+    <description>Steel, plasteel, cloth, pemmican, herbal medicine, a fine meal, components, silver, a rifle and a parka. The shopping list you forgot to write.</description>
+    <tab>Kits</tab>
+    <order>20</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Steel</thing><stacks>1</stacks></li>
+      <li><thing>Plasteel</thing><stacks>1</stacks></li>
+      <li><thing>Cloth</thing><stacks>1</stacks></li>
+      <li><thing>Pemmican</thing><stacks>1</stacks></li>
+      <li><thing>MedicineHerbal</thing><stacks>1</stacks></li>
+      <li><thing>MealFine</thing><stacks>1</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>1</stacks></li>
+      <li><thing>Silver</thing><stacks>1</stacks></li>
+      <li><thing>Gun_BoltActionRifle</thing><count>1</count></li>
+      <li><thing>Apparel_Parka</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

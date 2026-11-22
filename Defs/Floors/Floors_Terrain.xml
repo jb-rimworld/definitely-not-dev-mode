@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Common base of all DNDM floors: free, quick to build, buildable on any walkable ground, no research. -->
+  <TerrainDef Abstract="True" Name="DNDM_FloorBase" ParentName="FloorBase">
+    <terrainAffordanceNeeded>Walkable</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <pathCost>0</pathCost>
+    <isPaintable>false</isPaintable>
+    <designationCategory>Floors</designationCategory>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+    </statBases>
+  </TerrainDef>
+
+  <!-- ============ Mud ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_MudI</defName>
+    <label>Devil's Mud Floor Mk. I</label>
+    <description>Plain old mud. Slows anything hostile down 3x while your colonists walk on unbothered. It's not cheating, it's terrain.</description>
+    <texturePath>Terrain/Surfaces/Mud</texturePath>
+    <color>(255,255,255)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>323</renderPrecedence>
+    <constructEffect>ConstructDirt</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Mud</designatorDropdown>
+    <takeFootprints>true</takeFootprints>
+    <statBases>
+      <Beauty>-3</Beauty>
+      <Cleanliness>-2</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Mud</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_MudII</defName>
+    <label>Devil's Mud Floor Mk. II</label>
+    <description>Mud, but meaner. Hostiles move 10x slower, colonists notice nothing. Totally a feature of the base game, probably.</description>
+    <texturePath>Terrain/Surfaces/Mud</texturePath>
+    <color>(190,158,128)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>324</renderPrecedence>
+    <constructEffect>ConstructDirt</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Mud</designatorDropdown>
+    <takeFootprints>true</takeFootprints>
+    <statBases>
+      <Beauty>-3</Beauty>
+      <Cleanliness>-2</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Mud</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_MudIII</defName>
+    <label>Devil's Mud Floor Mk. III</label>
+    <description>At this point it is less 'mud' and more 'the ground has given up on your enemies'. Hostiles move 100x slower (one cell takes at most 7.5 seconds).</description>
+    <texturePath>Terrain/Surfaces/Mud</texturePath>
+    <color>(150,110,170)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>325</renderPrecedence>
+    <constructEffect>ConstructDirt</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Mud</designatorDropdown>
+    <takeFootprints>true</takeFootprints>
+    <statBases>
+      <Beauty>-3</Beauty>
+      <Cleanliness>-2</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Mud</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Plasteel ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_PlasteelI</defName>
+    <label>Devil's Plasteel Tile Mk. I</label>
+    <description>Plasteel-clad tile, pure vibes, no plasteel. Everyone walks 2x faster, it stays clean and counts as a fine floor because we said so.</description>
+    <texturePath>Terrain/Surfaces/TileStone</texturePath>
+    <color>(160,178,181)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>251</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Plasteel</designatorDropdown>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <statBases>
+      <Beauty>9</Beauty>
+      <Cleanliness>1.5</Cleanliness>
+      <CleaningTimeFactor>0.3</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Plasteel</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_PlasteelII</defName>
+    <label>Devil's Plasteel Tile Mk. II</label>
+    <description>Plasteel tile with the numbers turned up. Everyone walks 4x faster; Royalty will happily call it a fine floor.</description>
+    <texturePath>Terrain/Surfaces/TileStone</texturePath>
+    <color>(150,190,215)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>252</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Plasteel</designatorDropdown>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <statBases>
+      <Beauty>30</Beauty>
+      <Cleanliness>5</Cleanliness>
+      <CleaningTimeFactor>0.3</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Plasteel</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_PlasteelIII</defName>
+    <label>Devil's Plasteel Tile Mk. III</label>
+    <description>The tile that makes ordinary plasteel look cheap. Everyone walks 6x faster, and the beauty stat has left the building.</description>
+    <texturePath>Terrain/Surfaces/TileStone</texturePath>
+    <color>(170,225,255)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>253</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Plasteel</designatorDropdown>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <statBases>
+      <Beauty>300</Beauty>
+      <Cleanliness>50</Cleanliness>
+      <CleaningTimeFactor>0.3</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Plasteel</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Reality-Breaking ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_Reality</defName>
+    <label>Devil's Reality-Breaking Floor</label>
+    <description>Physics filed a complaint. Everyone moves 10x faster, nothing sticks to it, and it is beautiful beyond reason.</description>
+    <texturePath>Terrain/Surfaces/AncientTile</texturePath>
+    <color>(190,120,230)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>260</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <filthAcceptanceMask Inherit="False">
+      <li>None</li>
+    </filthAcceptanceMask>
+    <statBases>
+      <Beauty>1000</Beauty>
+      <Cleanliness>100</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+      <Flammability>0</Flammability>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>0</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Reality</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Healing ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_HealI</defName>
+    <label>Devil's Healing Floor Mk. I</label>
+    <description>Standing here heals injuries. It is not a hospital. Definitely not a hospital.</description>
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(190,255,200)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>261</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Heal</designatorDropdown>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.6</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Heal</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_HealII</defName>
+    <label>Devil's Healing Floor Mk. II</label>
+    <description>Standing here heals injuries faster. Still not a hospital, whatever the surgeons say.</description>
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(150,255,190)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>262</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Heal</designatorDropdown>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0.6</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Heal</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_HealIII</defName>
+    <label>Devil's Healing Floor Mk. III</label>
+    <description>Standing here closes wounds before they finish being wounds. Medicine would like a word.</description>
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(110,255,200)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>263</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Heal</designatorDropdown>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Cleanliness>0.6</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Heal</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Light ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_LightI</defName>
+    <label>Devil's Light Floor Mk. I</label>
+    <description>A floor that glows. Every tile is its own lamp, which the frame rate has noticed.</description>
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(255,250,235)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>271</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Light</designatorDropdown>
+    <glowRadius>3.0</glowRadius>
+    <glowColor>(255,248,225,0)</glowColor>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Light</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_LightII</defName>
+    <label>Devil's Light Floor Mk. II</label>
+    <description>A floor that glows harder. Every tile is its own bigger lamp.</description>
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(255,245,205)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>272</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Light</designatorDropdown>
+    <glowRadius>4.5</glowRadius>
+    <glowColor>(330,320,290,0)</glowColor>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Light</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_LightIII</defName>
+    <label>Devil's Light Floor Mk. III</label>
+    <description>A floor that glows like it has something to prove. Please do not tile a whole map with it.</description>
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(255,240,180)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>273</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Light</designatorDropdown>
+    <glowRadius>6.5</glowRadius>
+    <glowColor>(430,430,410,0)</glowColor>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Light</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Fertile ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_FertileI</defName>
+    <label>Devil's Fertile Floor Mk. I</label>
+    <description>Soil that isn't there. Fertility 300%, so your corn has opinions.</description>
+    <texturePath>Terrain/Surfaces/SoilRich</texturePath>
+    <color>(150,225,120)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>326</renderPrecedence>
+    <constructEffect>ConstructDirt</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Fertile</designatorDropdown>
+    <fertility>3</fertility>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Fertile</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_FertileII</defName>
+    <label>Devil's Fertile Floor Mk. II</label>
+    <description>Soil that is extra not there. Fertility 1000%, so your corn has become unreasonable.</description>
+    <texturePath>Terrain/Surfaces/SoilRich</texturePath>
+    <color>(110,235,95)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>327</renderPrecedence>
+    <constructEffect>ConstructDirt</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Fertile</designatorDropdown>
+    <fertility>10</fertility>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Fertile</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_FertileIII</defName>
+    <label>Devil's Fertile Floor Mk. III</label>
+    <description>Soil that left reality behind. Fertility 10000%, so please sow and stand back.</description>
+    <texturePath>Terrain/Surfaces/SoilRich</texturePath>
+    <color>(70,245,80)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>328</renderPrecedence>
+    <constructEffect>ConstructDirt</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Fertile</designatorDropdown>
+    <fertility>100</fertility>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Fertile</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Prison Mk. I ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_PrisonI</defName>
+    <label>Devil's Prison Floor Mk. I</label>
+    <description>Bright orange tiles. Prisoners shuffle, soften up and heal. Just good old-fashioned hospitality.</description>
+    <texturePath>Terrain/Surfaces/PavedTile</texturePath>
+    <color>(240,150,70)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>281</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Prison</designatorDropdown>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.5</Cleanliness>
+      <CleaningTimeFactor>0.5</CleaningTimeFactor>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>1</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Prison</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Prison Mk. II ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_PrisonII</defName>
+    <label>Devil's Prison Floor Mk. II</label>
+    <description>Brighter orange tiles. Prisoners shuffle slower and soften faster. The warden calls it 'rehabilitation'.</description>
+    <texturePath>Terrain/Surfaces/PavedTile</texturePath>
+    <color>(235,120,50)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>282</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Prison</designatorDropdown>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.5</Cleanliness>
+      <CleaningTimeFactor>0.5</CleaningTimeFactor>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>2</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Prison</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+  <!-- ============ Prison Mk. III ============ -->
+  <TerrainDef ParentName="DNDM_FloorBase">
+    <defName>DNDM_Floor_PrisonIII</defName>
+    <label>Devil's Prison Floor Mk. III</label>
+    <description>Blinding orange tiles. Prisoners barely move and their convictions melt away. Ethics committee pending.</description>
+    <texturePath>Terrain/Surfaces/PavedTile</texturePath>
+    <color>(220,90,40)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>283</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>DNDM_FloorGroup_Prison</designatorDropdown>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.5</Cleanliness>
+      <CleaningTimeFactor>0.5</CleaningTimeFactor>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Floors</category><tier>3</tier></li>
+      <li Class="DNDM.DNDMFloorExt"><kind>Prison</kind></li>
+    </modExtensions>
+  </TerrainDef>
+
+</Defs>

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Group: Vegetables -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Veg_Starter</defName>
+    <label>starter garden</label>
+    <description>Potatoes, corn, rice and berries, two stacks each, enough to stop the colony eating its own shoes.</description>
+    <tab>RawFood</tab>
+    <group>Vegetables</group>
+    <order>10</order>
+    <items>
+      <li><thing>RawPotatoes</thing><stacks>2</stacks></li>
+      <li><thing>RawCorn</thing><stacks>2</stacks></li>
+      <li><thing>RawRice</thing><stacks>2</stacks></li>
+      <li><thing>RawBerries</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Veg_BulkGrains</defName>
+    <label>bulk grains</label>
+    <description>Rice and corn, four stacks each, for the colonist who plans to be stocked until the next ice age.</description>
+    <tab>RawFood</tab>
+    <group>Vegetables</group>
+    <order>20</order>
+    <items>
+      <li><thing>RawRice</thing><stacks>4</stacks></li>
+      <li><thing>RawCorn</thing><stacks>4</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Veg_AllPlants</defName>
+    <label>every vegetable</label>
+    <description>Every plant-based raw food except toxipotatoes, salad delivered as a crate.</description>
+    <tab>RawFood</tab>
+    <group>Vegetables</group>
+    <order>30</order>
+    <stacks>1</stacks>
+    <maxItems>20</maxItems>
+    <categories>
+      <li>PlantFoodRaw</li>
+    </categories>
+    <excludeThings>
+      <li>RawToxipotato</li>
+    </excludeThings>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Veg_FungusAgave</defName>
+    <label>fungus and agave</label>
+    <description>Raw fungus and agave fruit, for when potatoes have lost their charm.</description>
+    <tab>RawFood</tab>
+    <group>Vegetables</group>
+    <order>40</order>
+    <items>
+      <li><thing>RawFungus</thing><stacks>2</stacks></li>
+      <li><thing>RawAgave</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Veg_Toxic</defName>
+    <label>toxic taters</label>
+    <description>Toxipotatoes with one real potato as backup, perfectly safe, probably.</description>
+    <tab>RawFood</tab>
+    <group>Vegetables</group>
+    <order>50</order>
+    <items>
+      <li><thing>RawToxipotato</thing><stacks>2</stacks></li>
+      <li><thing>RawPotatoes</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Meat and Fish -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Meat_Carnivore</defName>
+    <label>carnivore stock</label>
+    <description>Every land meat the game can produce, fish excluded; the tribe does not need to know the source.</description>
+    <tab>RawFood</tab>
+    <group>Meat and Fish</group>
+    <order>10</order>
+    <stacks>1</stacks>
+    <maxItems>40</maxItems>
+    <categories>
+      <li>MeatRaw</li>
+    </categories>
+    <excludeCategories>
+      <li>Fish</li>
+    </excludeCategories>
+    <excludeThings>
+      <li>Meat_Human</li>
+    </excludeThings>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Meat_Fish</defName>
+    <label>fishing trip</label>
+    <description>Every Odyssey fish, two stacks each, dry land not included.</description>
+    <tab>RawFood</tab>
+    <group>Meat and Fish</group>
+    <order>20</order>
+    <stacks>2</stacks>
+    <maxItems>20</maxItems>
+    <categories>
+      <li>Fish</li>
+    </categories>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Dairy and Eggs -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Dairy_Basics</defName>
+    <label>dairy basics</label>
+    <description>Milk and insect jelly, three and two stacks, cheese not included, sorry.</description>
+    <tab>RawFood</tab>
+    <group>Dairy and Eggs</group>
+    <order>10</order>
+    <items>
+      <li><thing>Milk</thing><stacks>3</stacks></li>
+      <li><thing>InsectJelly</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Eggs_Poultry</defName>
+    <label>poultry pantry</label>
+    <description>Chicken, duck, goose and turkey eggs, all unfertilized, so nothing hatches in the freezer.</description>
+    <tab>RawFood</tab>
+    <group>Dairy and Eggs</group>
+    <order>20</order>
+    <items>
+      <li><thing>EggChickenUnfertilized</thing><stacks>1</stacks></li>
+      <li><thing>EggDuckUnfertilized</thing><stacks>1</stacks></li>
+      <li><thing>EggGooseUnfertilized</thing><stacks>1</stacks></li>
+      <li><thing>EggTurkeyUnfertilized</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Eggs_Exotic</defName>
+    <label>exotic eggs</label>
+    <description>Ostrich, emu and cassowary eggs, unfertilized, a conversation starter at breakfast.</description>
+    <tab>RawFood</tab>
+    <group>Dairy and Eggs</group>
+    <order>30</order>
+    <items>
+      <li><thing>EggOstrichUnfertilized</thing><stacks>1</stacks></li>
+      <li><thing>EggEmuUnfertilized</thing><stacks>1</stacks></li>
+      <li><thing>EggCassowaryUnfertilized</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Animal Feed -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Feed_Grazing</defName>
+    <label>grazing party</label>
+    <description>Hay and a few vegetables for herbivores who have opinions about their dinner.</description>
+    <tab>RawFood</tab>
+    <group>Animal Feed</group>
+    <order>10</order>
+    <items>
+      <li><thing>Hay</thing><stacks>2</stacks></li>
+      <li><thing>RawPotatoes</thing><stacks>1</stacks></li>
+      <li><thing>RawCorn</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Feed_Kibble</defName>
+    <label>kibble run</label>
+    <description>Three stacks of kibble and a bit of hay, for the carnivores and the rest of the zoo.</description>
+    <tab>RawFood</tab>
+    <group>Animal Feed</group>
+    <order>20</order>
+    <items>
+      <li><thing>Kibble</thing><stacks>3</stacks></li>
+      <li><thing>Hay</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Feed_Calf</defName>
+    <label>calf starter</label>
+    <description>Milk and hay for young animals who are not yet picky.</description>
+    <tab>RawFood</tab>
+    <group>Animal Feed</group>
+    <order>40</order>
+    <items>
+      <li><thing>Milk</thing><stacks>2</stacks></li>
+      <li><thing>Hay</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Group: Cooking Stock -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Cook_Simple</defName>
+    <label>simple meal stock</label>
+    <description>Potatoes, corn and rice, three stacks each, enough for a small army of simple meals.</description>
+    <tab>RawFood</tab>
+    <group>Cooking Stock</group>
+    <order>10</order>
+    <items>
+      <li><thing>RawPotatoes</thing><stacks>3</stacks></li>
+      <li><thing>RawCorn</thing><stacks>3</stacks></li>
+      <li><thing>RawRice</thing><stacks>3</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Cook_FineVeg</defName>
+    <label>fine vegetarian stock</label>
+    <description>Potatoes, corn, rice, berries, milk and an egg for fine vegetarian meals, two stacks each.</description>
+    <tab>RawFood</tab>
+    <group>Cooking Stock</group>
+    <order>20</order>
+    <items>
+      <li><thing>RawPotatoes</thing><stacks>2</stacks></li>
+      <li><thing>RawCorn</thing><stacks>2</stacks></li>
+      <li><thing>RawRice</thing><stacks>2</stacks></li>
+      <li><thing>RawBerries</thing><stacks>2</stacks></li>
+      <li><thing>Milk</thing><stacks>2</stacks></li>
+      <li><thing>EggChickenUnfertilized</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- Presets without a group -->
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Everything_Raw</defName>
+    <label>all raw food</label>
+    <description>Every raw food the game offers, up to sixty kinds, fertilized eggs excluded, a large order placed politely.</description>
+    <tab>RawFood</tab>
+    <order>20</order>
+    <stacks>1</stacks>
+    <maxItems>60</maxItems>
+    <categories>
+      <li>FoodRaw</li>
+    </categories>
+    <excludeCategories>
+      <li>EggsFertilized</li>
+    </excludeCategories>
+    <excludeThings>
+      <li>Meat_Human</li>
+    </excludeThings>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Food_Quick_Berries</defName>
+    <label>quick berries</label>
+    <description>Three stacks of berries and a stack of agave, a snack before the next crisis.</description>
+    <tab>RawFood</tab>
+    <order>30</order>
+    <items>
+      <li><thing>RawBerries</thing><stacks>3</stacks></li>
+      <li><thing>RawAgave</thing><stacks>1</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

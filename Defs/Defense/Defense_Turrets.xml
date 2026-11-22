@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Devil's turrets. Gun and bullet defs are DNDM's own (no vanilla/CE-patched parent), the bullet uses
+    DNDM.Projectile_DNDMBullet, so Combat Extended's gun auto-patcher skips them (it only touches guns whose projectile
+    class is exactly Bullet/Projectile_Explosive) and no ammo comp is ever added.
+    Range, damage, burst cooldown and precision are rewritten live by DefenseModule.Apply(); the numbers here are only
+    the defaults until the settings are applied. ai_combatDangerous is set by Apply() too: only up to 46 tiles range
+    (vanilla AvoidGrid cost/limit), so Mk. II/III default to false.
+  -->
+
+  <!-- ================= abstract bases (own, not inheriting vanilla weapon bases) ================= -->
+
+  <ThingDef Name="DNDM_Defense_TurretGunBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Item</altitudeLayer>
+    <tickerType>Never</tickerType>
+    <equipmentType>Primary</equipmentType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>false</rotatable>
+    <destroyOnDrop>true</destroyOnDrop>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <allowedArchonexusCount>0</allowedArchonexusCount>
+    <weaponTags>
+      <li>TurretGun</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>Ranged</li>
+    </weaponClasses>
+    <comps>
+      <li>
+        <compClass>CompEquippable</compClass>
+      </li>
+    </comps>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <AccuracyTouch>1</AccuracyTouch>
+      <AccuracyShort>1</AccuracyShort>
+      <AccuracyMedium>1</AccuracyMedium>
+      <AccuracyLong>1</AccuracyLong>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef Name="DNDM_Defense_BulletBase" Abstract="True">
+    <category>Projectile</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <thingClass>DNDM.Projectile_DNDMBullet</thingClass>
+    <label>devil's bullet</label>
+    <useHitPoints>False</useHitPoints>
+    <neverMultiSelect>True</neverMultiSelect>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef Name="DNDM_Defense_TurretBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>DNDM.Building_DNDMTurret</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>false</rotatable>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasTooltip>true</hasTooltip>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>DNDM.PlaceWorker_DNDMTurretRadius</li>
+    </placeWorkers>
+  </ThingDef>
+
+  <!-- ================= Mk. I (mini-turret look) ================= -->
+
+  <ThingDef ParentName="DNDM_Defense_BulletBase">
+    <defName>DNDM_Defense_BulletMkI</defName>
+    <label>devil's bullet Mk. I</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <color>(140,255,170)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>36</damageAmountBase>
+      <speed>90</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_TurretGunBase">
+    <defName>DNDM_Defense_TurretGunMkI</defName>
+    <label>devil's turret gun Mk. I</label>
+    <description>The part of the Devil's Turret Mk. I that does the paperwork.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(140,255,170)</color>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>DNDM_Defense_BulletMkI</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>45</range>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <burstShotCount>2</burstShotCount>
+        <soundCast>GunShotA</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_TurretBase">
+    <defName>DNDM_Defense_TurretMkI</defName>
+    <label>Devil's Turret Mk. I</label>
+    <description>A mini-turret that went to therapy: no ammo, no power, no friendly fire. 45 tiles, 36 damage per bullet, a burst every 1.6 s.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+      <color>(140,255,170)</color>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+      <shadowData>
+        <volume>(0.27,0.25,0.27)</volume>
+        <offset>(0,0,0)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/TurretMini_MenuIcon</uiIconPath>
+    <uiIconScale>0.90</uiIconScale>
+    <uiIconColor>(140,255,170)</uiIconColor>
+    <uiOrder>2100</uiOrder>
+    <fillPercent>0.4</fillPercent>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <WorkToBuild>150</WorkToBuild>
+      <Mass>8</Mass>
+      <Beauty>0</Beauty>
+      <ShootingAccuracyTurret>0.99</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>DNDM_Defense_TurretGunMkI</turretGunDef>
+      <turretBurstCooldownTime>1.6</turretBurstCooldownTime>
+      <turretBurstWarmupTime>0.2~0.4</turretBurstWarmupTime>
+    </building>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Defense</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ================= Mk. II (autocannon look, 2x2) ================= -->
+
+  <ThingDef ParentName="DNDM_Defense_BulletBase">
+    <defName>DNDM_Defense_BulletMkII</defName>
+    <label>devil's bullet Mk. II</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <color>(120,190,255)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>120</damageAmountBase>
+      <speed>130</speed>
+      <stoppingPower>1.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_TurretGunBase">
+    <defName>DNDM_Defense_TurretGunMkII</defName>
+    <label>devil's turret gun Mk. II</label>
+    <description>The part of the Devil's Turret Mk. II that files the complaints.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretAutocannon_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(120,190,255)</color>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>0.48</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>DNDM_Defense_BulletMkII</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>62</range>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_Autocannon</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_TurretBase">
+    <defName>DNDM_Defense_TurretMkII</defName>
+    <label>Devil's Turret Mk. II</label>
+    <description>An autocannon with the barrel paperwork lost on purpose. 62 tiles, 120 damage per shell, a burst every 0.48 s.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretHeavy_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.5, 1.5)</drawSize>
+      <drawOffset>(0,0,-0.1)</drawOffset>
+      <color>(120,190,255)</color>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+      <shadowData>
+        <volume>(1.5,0.35,1.4)</volume>
+        <offset>(0,0,-0.05)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/TurretAutocannon_MenuIcon</uiIconPath>
+    <uiIconScale>0.95</uiIconScale>
+    <uiIconColor>(120,190,255)</uiIconColor>
+    <uiOrder>2101</uiOrder>
+    <size>(2,2)</size>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>1500</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <WorkToBuild>300</WorkToBuild>
+      <Mass>40</Mass>
+      <Beauty>0</Beauty>
+      <ShootingAccuracyTurret>0.995</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>false</ai_combatDangerous>
+      <turretGunDef>DNDM_Defense_TurretGunMkII</turretGunDef>
+      <turretBurstCooldownTime>0.48</turretBurstCooldownTime>
+      <turretBurstWarmupTime>0.1~0.25</turretBurstWarmupTime>
+      <turretTopDrawSize>2.7</turretTopDrawSize>
+      <turretTopOffset>(0, 0.05)</turretTopOffset>
+    </building>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Defense</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ================= Mk. III (uranium slug turret look, 2x2) ================= -->
+
+  <ThingDef ParentName="DNDM_Defense_BulletBase">
+    <defName>DNDM_Defense_BulletMkIII</defName>
+    <label>devil's bullet Mk. III</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <color>(230,140,255)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>1200</damageAmountBase>
+      <speed>180</speed>
+      <stoppingPower>3</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_TurretGunBase">
+    <defName>DNDM_Defense_TurretGunMkIII</defName>
+    <label>devil's turret gun Mk. III</label>
+    <description>The part of the Devil's Turret Mk. III that ends the discussion.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretSniper_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(230,140,255)</color>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>0.25</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>DNDM_Defense_BulletMkIII</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>79</range>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_TurretSniper</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>18</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_Defense_TurretBase">
+    <defName>DNDM_Defense_TurretMkIII</defName>
+    <label>Devil's Turret Mk. III</label>
+    <description>Definitely not an admin tool. 79 tiles, 1200 damage per slug, a burst every 0.25 s, misses only on paper.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretHeavy_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.5, 1.5)</drawSize>
+      <drawOffset>(0,0,-0.1)</drawOffset>
+      <color>(230,140,255)</color>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+      <shadowData>
+        <volume>(1.5,0.35,1.4)</volume>
+        <offset>(0,0,-0.05)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/TurretSniper_MenuIcon</uiIconPath>
+    <uiIconScale>0.95</uiIconScale>
+    <uiIconColor>(230,140,255)</uiIconColor>
+    <uiOrder>2102</uiOrder>
+    <size>(2,2)</size>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>5000</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <WorkToBuild>500</WorkToBuild>
+      <Mass>40</Mass>
+      <Beauty>0</Beauty>
+      <ShootingAccuracyTurret>0.999</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>false</ai_combatDangerous>
+      <turretGunDef>DNDM_Defense_TurretGunMkIII</turretGunDef>
+      <turretBurstCooldownTime>0.25</turretBurstCooldownTime>
+      <turretBurstWarmupTime>0~0.1</turretBurstWarmupTime>
+      <turretTopDrawSize>2.7</turretTopDrawSize>
+      <turretTopOffset>(0, 0.05)</turretTopOffset>
+    </building>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Defense</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Group: Grenades ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_GrenadeBasket</defName>
+    <label>grenade basket</label>
+    <description>Frags, molotovs, EMP and tox grenades in one basket; lob first, ask questions never.</description>
+    <tab>Weapons</tab>
+    <group>Grenades</group>
+    <order>10</order>
+    <items>
+      <li><thing>Weapon_GrenadeFrag</thing><count>10</count></li>
+      <li><thing>Weapon_GrenadeMolotov</thing><count>10</count></li>
+      <li><thing>Weapon_GrenadeEMP</thing><count>5</count></li>
+      <li><thing>Weapon_GrenadeTox</thing><count>5</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_SmokeCurtain</defName>
+    <label>smoke curtain</label>
+    <description>Two smoke launchers and two stacks of smoke shells for hiding a retreat; nobody saw anything, obviously.</description>
+    <tab>Weapons</tab>
+    <group>Grenades</group>
+    <order>30</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_SmokeLauncher</thing><count>2</count></li>
+      <li><thing>Shell_Smoke</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Mortar Shells ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_MortarBasicLoad</defName>
+    <label>basic mortar load</label>
+    <description>A sensible mix of mortar shells for the first siege; enough to make a point, not enough to regret.</description>
+    <tab>Weapons</tab>
+    <group>Mortar Shells</group>
+    <order>10</order>
+    <items>
+      <li><thing>Shell_HighExplosive</thing><stacks>4</stacks></li>
+      <li><thing>Shell_Incendiary</thing><stacks>2</stacks></li>
+      <li><thing>Shell_Smoke</thing><stacks>2</stacks></li>
+      <li><thing>Shell_Firefoam</thing><stacks>1</stacks></li>
+      <li><thing>Shell_EMP</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_MortarFullLoad</defName>
+    <label>full mortar load</label>
+    <description>Every mortar shell in stacks, with a single antigrain warhead instead of twenty-five; ammunition for a whole war, shipped in one click.</description>
+    <tab>Weapons</tab>
+    <group>Mortar Shells</group>
+    <order>20</order>
+    <items>
+      <li><thing>Shell_HighExplosive</thing><stacks>4</stacks></li>
+      <li><thing>Shell_Incendiary</thing><stacks>2</stacks></li>
+      <li><thing>Shell_EMP</thing><stacks>2</stacks></li>
+      <li><thing>Shell_Smoke</thing><stacks>2</stacks></li>
+      <li><thing>Shell_Firefoam</thing><stacks>2</stacks></li>
+      <li><thing>Shell_Toxic</thing><stacks>2</stacks></li>
+      <li><thing>Shell_Deadlife</thing><stacks>2</stacks></li>
+      <li><thing>Shell_AntigrainWarhead</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_MortarHeavyPunch</defName>
+    <label>heavy punch</label>
+    <description>Eight stacks of high-explosive shells and one antigrain warhead; subtlety is for people with smaller mortars.</description>
+    <tab>Weapons</tab>
+    <group>Mortar Shells</group>
+    <order>30</order>
+    <items>
+      <li><thing>Shell_HighExplosive</thing><stacks>8</stacks></li>
+      <li><thing>Shell_AntigrainWarhead</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Firearms ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_SidearmIssue</defName>
+    <label>sidearm issue</label>
+    <description>One revolver, one autopistol and one machine pistol per colonist; nobody has to share, which is the whole point.</description>
+    <tab>Weapons</tab>
+    <group>Firearms</group>
+    <order>10</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_Revolver</thing><count>1</count></li>
+      <li><thing>Gun_Autopistol</thing><count>1</count></li>
+      <li><thing>Gun_MachinePistol</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_SniperTeam</defName>
+    <label>sniper team</label>
+    <description>Three sniper rifles and three bolt-action rifles; patience included, spotters not included.</description>
+    <tab>Weapons</tab>
+    <group>Firearms</group>
+    <order>20</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_SniperRifle</thing><count>3</count></li>
+      <li><thing>Gun_BoltActionRifle</thing><count>3</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_BreachTeam</defName>
+    <label>breach team</label>
+    <description>Pump and chain shotguns, heavy SMGs and breach axes for doors that were never meant to be closed.</description>
+    <tab>Weapons</tab>
+    <group>Firearms</group>
+    <order>30</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_PumpShotgun</thing><count>4</count></li>
+      <li><thing>Gun_HeavySMG</thing><count>4</count></li>
+      <li><thing>Gun_ChainShotgun</thing><count>2</count></li>
+      <li><thing>MeleeWeapon_BreachAxe</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AssaultSquad</defName>
+    <label>assault squad</label>
+    <description>Assault rifles and LMGs for the front line, machine pistols for the people who ended up there by accident.</description>
+    <tab>Weapons</tab>
+    <group>Firearms</group>
+    <order>40</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_AssaultRifle</thing><count>6</count></li>
+      <li><thing>Gun_LMG</thing><count>2</count></li>
+      <li><thing>Gun_MachinePistol</thing><count>4</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_MachineGunNest</defName>
+    <label>machine gun nest</label>
+    <description>Three light machine guns and one minigun for the kind of hallway that needs a sign saying no entry.</description>
+    <tab>Weapons</tab>
+    <group>Firearms</group>
+    <order>50</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_LMG</thing><count>3</count></li>
+      <li><thing>Gun_Minigun</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Energy Weapons ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_ChargeTeam</defName>
+    <label>charge team</label>
+    <description>Charge rifles and charge lances; no ammo needed, just a power source and a clear conscience.</description>
+    <tab>Weapons</tab>
+    <group>Energy Weapons</group>
+    <order>10</order>
+    <items>
+      <li><thing>Gun_ChargeRifle</thing><count>4</count></li>
+      <li><thing>Gun_ChargeLance</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_BeamArmory</defName>
+    <label>beam armory</label>
+    <description>Beam repeaters, beam grasers and charge rifles; everything in here is a light source, and some of it is a sun.</description>
+    <tab>Weapons</tab>
+    <group>Energy Weapons</group>
+    <order>20</order>
+    <items>
+      <li><thing>Gun_BeamRepeater</thing><count>2</count></li>
+      <li><thing>Gun_BeamGraser</thing><count>2</count></li>
+      <li><thing>Gun_ChargeRifle</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Unique Weapons ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_UniqueMarksmen</defName>
+    <label>unique marksmen</label>
+    <description>Legendary sniper rifle, bolt-action rifle and revolver; each one has a name, a history and a slightly smug attitude.</description>
+    <tab>Weapons</tab>
+    <group>Unique Weapons</group>
+    <order>10</order>
+    <quality>Legendary</quality>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_SniperRifle_Unique</thing><count>1</count></li>
+      <li><thing>Gun_BoltActionRifle_Unique</thing><count>1</count></li>
+      <li><thing>Gun_Revolver_Unique</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_UniqueAssault</defName>
+    <label>unique assault</label>
+    <description>Legendary assault rifle, LMG, minigun, heavy SMG, chain shotgun and hellcat rifle; loud, legendary, and very much not for indoor use.</description>
+    <tab>Weapons</tab>
+    <group>Unique Weapons</group>
+    <order>20</order>
+    <quality>Legendary</quality>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_AssaultRifle_Unique</thing><count>1</count></li>
+      <li><thing>Gun_LMG_Unique</thing><count>1</count></li>
+      <li><thing>Gun_Minigun_Unique</thing><count>1</count></li>
+      <li><thing>Gun_HeavySMG_Unique</thing><count>1</count></li>
+      <li><thing>Gun_ChainShotgun_Unique</thing><count>1</count></li>
+      <li><thing>Gun_HellcatRifle_Unique</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_UniqueEnergy</defName>
+    <label>unique energy</label>
+    <description>Legendary charge rifle, charge lance and beam repeater; power bills not included.</description>
+    <tab>Weapons</tab>
+    <group>Unique Weapons</group>
+    <order>30</order>
+    <quality>Legendary</quality>
+    <items>
+      <li><thing>Gun_ChargeRifle_Unique</thing><count>1</count></li>
+      <li><thing>Gun_ChargeLance_Unique</thing><count>1</count></li>
+      <li><thing>Gun_BeamRepeater_Unique</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Melee Weapons ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_MedievalArmy</defName>
+    <label>medieval army</label>
+    <description>Gladius, longsword, warhammer, axe and spear, one of each per colonist; hygiene of the era not included.</description>
+    <tab>Weapons</tab>
+    <group>Melee Weapons</group>
+    <order>10</order>
+    <quality>Good</quality>
+    <perColonist>true</perColonist>
+    <items>
+      <li><thing>MeleeWeapon_Gladius</thing><count>1</count></li>
+      <li><thing>MeleeWeapon_LongSword</thing><count>1</count></li>
+      <li><thing>MeleeWeapon_Warhammer</thing><count>1</count></li>
+      <li><thing>MeleeWeapon_Axe</thing><count>1</count></li>
+      <li><thing>MeleeWeapon_Spear</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_KnifeDrawer</defName>
+    <label>knife drawer</label>
+    <description>Knives, clubs and maces in bulk; every kitchen has one, and this one is for a whole settlement.</description>
+    <tab>Weapons</tab>
+    <group>Melee Weapons</group>
+    <order>20</order>
+    <items>
+      <li><thing>MeleeWeapon_Knife</thing><count>6</count></li>
+      <li><thing>MeleeWeapon_Club</thing><count>4</count></li>
+      <li><thing>MeleeWeapon_Mace</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Tribal Weapons ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_TribalHunters</defName>
+    <label>tribal hunters</label>
+    <description>Short bows, recurve bows, pilas, ikwas and spears; the hunters are fine, the deer are not.</description>
+    <tab>Weapons</tab>
+    <group>Tribal Weapons</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Bow_Short</thing><count>4</count></li>
+      <li><thing>Bow_Recurve</thing><count>3</count></li>
+      <li><thing>Pila</thing><count>2</count></li>
+      <li><thing>MeleeWeapon_Ikwa</thing><count>2</count></li>
+      <li><thing>MeleeWeapon_Spear</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_FlamebowRaid</defName>
+    <label>flamebow raid</label>
+    <description>Flamebows and greatbows for the raid that wants to be remembered by the local forest.</description>
+    <tab>Weapons</tab>
+    <group>Tribal Weapons</group>
+    <order>20</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Flamebow</thing><count>2</count></li>
+      <li><thing>Bow_Great</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== Group: Specialist Kits ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AntiMech</defName>
+    <label>anti-mech package</label>
+    <description>EMP launcher, EMP grenades, EMP shells and two charge lances; mechanoids will be polite about it, briefly.</description>
+    <tab>Weapons</tab>
+    <group>Specialist Kits</group>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_EmpLauncher</thing><count>1</count></li>
+      <li><thing>Gun_ChargeLance</thing><count>2</count></li>
+      <li><thing>Weapon_GrenadeEMP</thing><count>15</count></li>
+      <li><thing>Shell_EMP</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AntiInsect</defName>
+    <label>anti-insect package</label>
+    <description>Incinerator, incendiary launcher and molotovs; bugs do not like it, and neither does the carpet.</description>
+    <tab>Weapons</tab>
+    <group>Specialist Kits</group>
+    <order>20</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_Incinerator</thing><count>1</count></li>
+      <li><thing>Gun_IncendiaryLauncher</thing><count>1</count></li>
+      <li><thing>Weapon_GrenadeMolotov</thing><count>15</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AntiEntity</defName>
+    <label>anti-entity package</label>
+    <description>Nerve spikers, hellcat rifles, frag grenades and an incinerator; for the things that are not, strictly speaking, people.</description>
+    <tab>Weapons</tab>
+    <group>Specialist Kits</group>
+    <order>30</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>NerveSpiker</thing><count>2</count></li>
+      <li><thing>Gun_HellcatRifle</thing><count>2</count></li>
+      <li><thing>Weapon_GrenadeFrag</thing><count>10</count></li>
+      <li><thing>Gun_Incinerator</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_ToxPackage</defName>
+    <label>tox package</label>
+    <description>Two toxbomb launchers and ten tox grenades; smells like a chemical plant, performs like one too.</description>
+    <tab>Weapons</tab>
+    <group>Specialist Kits</group>
+    <order>40</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_ToxbombLauncher</thing><count>2</count></li>
+      <li><thing>Weapon_GrenadeTox</thing><count>10</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <!-- ===== No group (direct on tab) ===== -->
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_PersonaTrio</defName>
+    <label>persona trio</label>
+    <description>The three bladelink weapons, all Legendary; each one has opinions about your colonists and will share them.</description>
+    <tab>Weapons</tab>
+    <order>60</order>
+    <quality>Legendary</quality>
+    <items>
+      <li><thing>MeleeWeapon_MonoSwordBladelink</thing><count>1</count></li>
+      <li><thing>MeleeWeapon_ZeusHammerBladelink</thing><count>1</count></li>
+      <li><thing>MeleeWeapon_PlasmaSwordBladelink</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_RocketBattery</defName>
+    <label>rocket battery</label>
+    <description>Two triple rocket launchers and a doomsday rocket launcher, both single-use; please do not invite the neighbours.</description>
+    <tab>Weapons</tab>
+    <order>10</order>
+    <withAmmo>true</withAmmo>
+    <items>
+      <li><thing>Gun_TripleRocket</thing><count>2</count></li>
+      <li><thing>Gun_DoomsdayRocket</thing><count>1</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AllGrenades</defName>
+    <label>all grenades</label>
+    <description>Every grenade the game knows about, including the ones from mods; five each, which is already a lot of pins.</description>
+    <tab>Weapons</tab>
+    <order>20</order>
+    <count>5</count>
+    <maxItems>20</maxItems>
+    <categories>
+      <li>Grenades</li>
+    </categories>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AllMortarShells</defName>
+    <label>all mortar shells</label>
+    <description>Every mortar shell in three stacks each, with one antigrain warhead instead of seventy-five; the rest includes the ones modders thought of after you finished your base.</description>
+    <tab>Weapons</tab>
+    <order>30</order>
+    <stacks>3</stacks>
+    <maxItems>30</maxItems>
+    <items>
+      <li><thing>Shell_AntigrainWarhead</thing><count>1</count></li>
+    </items>
+    <categories>
+      <li>MortarShells</li>
+    </categories>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AllUniqueWeapons</defName>
+    <label>all unique weapons</label>
+    <description>Every unique weapon in the game and its mods, all Legendary; subtle they are not.</description>
+    <tab>Weapons</tab>
+    <order>40</order>
+    <quality>Legendary</quality>
+    <count>1</count>
+    <withAmmo>true</withAmmo>
+    <maxItems>30</maxItems>
+    <categories>
+      <li>WeaponsUnique</li>
+    </categories>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_WepB_AllRangedWeapons</defName>
+    <label>all ranged weapons</label>
+    <description>One of every ranged weapon, ammo included; a complete armoury, which is what the word complete was invented for.</description>
+    <tab>Weapons</tab>
+    <order>50</order>
+    <count>1</count>
+    <withAmmo>true</withAmmo>
+    <maxItems>40</maxItems>
+    <categories>
+      <li>WeaponsRanged</li>
+    </categories>
+  </DNDM.CreatorPresetDef>
+
+</Defs>

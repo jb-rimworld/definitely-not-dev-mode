@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Ohne Gruppe -->
+  <DNDM_CP_Imp_FullBionicBody.label>vollbionischer Körper</DNDM_CP_Imp_FullBionicBody.label>
+  <DNDM_CP_Imp_FullBionicBody.description>Zwei Arme, zwei Beine, zwei Augen, zwei Ohren und ein bionisches Herz, Rückgrat, Magen, Kiefer und Zunge, völlig ehrlich, ganz bestimmt nicht geschummelt.</DNDM_CP_Imp_FullBionicBody.description>
+
+  <DNDM_CP_Imp_OrganBank.label>Organbank</DNDM_CP_Imp_OrganBank.label>
+  <DNDM_CP_Imp_OrganBank.description>Ein Herz, eine Lunge, eine Niere und eine Leber für jede Kolonistin und jeden Kolonisten, damit niemand auf meiner Schicht stirbt. Wahrscheinlich.</DNDM_CP_Imp_OrganBank.description>
+
+  <DNDM_CP_Imp_ArchotechBody.label>Archotech-Körper</DNDM_CP_Imp_ArchotechBody.label>
+  <DNDM_CP_Imp_ArchotechBody.description>Zwei Archotech-Augen, -Arme und -Beine plus ein Psylink-Neuroformer, alle uralt, teuer und leicht missbilligend.</DNDM_CP_Imp_ArchotechBody.description>
+
+  <DNDM_CP_Imp_LimbBank.label>Gliedmaßenbank</DNDM_CP_Imp_LimbBank.label>
+  <DNDM_CP_Imp_LimbBank.description>Ein Prothesenarm und ein Prothesenbein plus ein bionischer Arm und ein bionisches Bein für jede Kolonistin und jeden Kolonisten, denn ein verlorenes Bein ist eine Lebenseinstellung.</DNDM_CP_Imp_LimbBank.description>
+
+  <!-- Gruppe: Bionic Parts -->
+  <DNDM_CP_Imp_BionicArms.label>bionische Arme</DNDM_CP_Imp_BionicArms.label>
+  <DNDM_CP_Imp_BionicArms.description>Zwei bionische Arme, stärker als die, mit denen du geboren wurdest, und sie beschweren sich nie.</DNDM_CP_Imp_BionicArms.description>
+  <DNDM_CP_Imp_BionicArms.group>Bionische Teile</DNDM_CP_Imp_BionicArms.group>
+
+  <DNDM_CP_Imp_BionicLegs.label>bionische Beine</DNDM_CP_Imp_BionicLegs.label>
+  <DNDM_CP_Imp_BionicLegs.description>Zwei bionische Beine, wahrscheinlich schneller als deine.</DNDM_CP_Imp_BionicLegs.description>
+  <DNDM_CP_Imp_BionicLegs.group>Bionische Teile</DNDM_CP_Imp_BionicLegs.group>
+
+  <DNDM_CP_Imp_BionicSenses.label>bionische Sinne</DNDM_CP_Imp_BionicSenses.label>
+  <DNDM_CP_Imp_BionicSenses.description>Zwei bionische Augen und zwei bionische Ohren, damit die Kolonie alles sieht und hört, auch die Dinge, die du lieber nicht gehört hättest.</DNDM_CP_Imp_BionicSenses.description>
+  <DNDM_CP_Imp_BionicSenses.group>Bionische Teile</DNDM_CP_Imp_BionicSenses.group>
+
+  <DNDM_CP_Imp_BionicCore.label>bionischer Kern</DNDM_CP_Imp_BionicCore.label>
+  <DNDM_CP_Imp_BionicCore.description>Bionisches Herz, Rückgrat und Magen, deine Innereien mit Garantie.</DNDM_CP_Imp_BionicCore.description>
+  <DNDM_CP_Imp_BionicCore.group>Bionische Teile</DNDM_CP_Imp_BionicCore.group>
+
+  <!-- Gruppe: Prosthetics -->
+  <DNDM_CP_Imp_ProstheticLimbs.label>prothetische Gliedmaßen</DNDM_CP_Imp_ProstheticLimbs.label>
+  <DNDM_CP_Imp_ProstheticLimbs.description>Zwei Prothesenarme und zwei Prothesenbeine, Industriequalität, also Schraubenschlüssel mitbringen.</DNDM_CP_Imp_ProstheticLimbs.description>
+  <DNDM_CP_Imp_ProstheticLimbs.group>Prothesen</DNDM_CP_Imp_ProstheticLimbs.group>
+
+  <DNDM_CP_Imp_ProstheticHearing.label>Gehör und Herz</DNDM_CP_Imp_ProstheticHearing.label>
+  <DNDM_CP_Imp_ProstheticHearing.description>Zwei Cochlea-Implantate und ein Prothesenherz, damit du gut hörst und weiter tickst.</DNDM_CP_Imp_ProstheticHearing.description>
+  <DNDM_CP_Imp_ProstheticHearing.group>Prothesen</DNDM_CP_Imp_ProstheticHearing.group>
+
+  <!-- Gruppe: Archotech -->
+  <DNDM_CP_Imp_ArchotechLimbs.label>Archotech-Gliedmaßen</DNDM_CP_Imp_ArchotechLimbs.label>
+  <DNDM_CP_Imp_ArchotechLimbs.description>Zwei Archotech-Arme und zwei Archotech-Beine, unvernünftig gut, und niemand weiß, wie sie funktionieren.</DNDM_CP_Imp_ArchotechLimbs.description>
+  <DNDM_CP_Imp_ArchotechLimbs.group>Archotech</DNDM_CP_Imp_ArchotechLimbs.group>
+
+  <DNDM_CP_Imp_PsycasterSet.label>Psycaster-Set</DNDM_CP_Imp_PsycasterSet.label>
+  <DNDM_CP_Imp_PsycasterSet.description>Psychischer Sensibilisierer, Harmonisierer und Leser, die drei Archotech-Hirngadgets, und dein Psycaster wird sich irgendwann bedanken.</DNDM_CP_Imp_PsycasterSet.description>
+  <DNDM_CP_Imp_PsycasterSet.group>Archotech</DNDM_CP_Imp_PsycasterSet.group>
+
+  <!-- Gruppe: Neural Implants -->
+  <DNDM_CP_Imp_JoywirePainstopper.label>Joywire und Painstopper</DNDM_CP_Imp_JoywirePainstopper.label>
+  <DNDM_CP_Imp_JoywirePainstopper.description>Joywire und Painstopper, Wohlgefühl und nichts spüren, streng für die ethisch Flexiblen.</DNDM_CP_Imp_JoywirePainstopper.description>
+  <DNDM_CP_Imp_JoywirePainstopper.group>Neuralimplantate</DNDM_CP_Imp_JoywirePainstopper.group>
+
+  <DNDM_CP_Imp_LearningThinking.label>Lernen und Denken</DNDM_CP_Imp_LearningThinking.label>
+  <DNDM_CP_Imp_LearningThinking.description>Neurokalkulator und Lernassistent, damit Mathe leichter wird, Fertigkeiten schneller kommen und Lernen jetzt Schummeln ist.</DNDM_CP_Imp_LearningThinking.description>
+  <DNDM_CP_Imp_LearningThinking.group>Neuralimplantate</DNDM_CP_Imp_LearningThinking.group>
+
+  <DNDM_CP_Imp_CircadianSleepers.label>zirkadiane Schläfer</DNDM_CP_Imp_CircadianSleepers.label>
+  <DNDM_CP_Imp_CircadianSleepers.description>Zirkadianassistent und Halbzykler, denn wer braucht Schlaf, wenn der Schlafplan nur ein Vorschlag ist.</DNDM_CP_Imp_CircadianSleepers.description>
+  <DNDM_CP_Imp_CircadianSleepers.group>Neuralimplantate</DNDM_CP_Imp_CircadianSleepers.group>
+
+  <!-- Gruppe: Royalty Upgrades -->
+  <DNDM_CP_Imp_HealingUpgrades.label>Heilungs-Upgrades</DNDM_CP_Imp_HealingUpgrades.label>
+  <DNDM_CP_Imp_HealingUpgrades.description>Koagulator, Heilungsverstärker und Immunverstärker, damit Blutungen aufhören, Wunden sich schließen und sich nichts mehr einfängt.</DNDM_CP_Imp_HealingUpgrades.description>
+  <DNDM_CP_Imp_HealingUpgrades.group>Royalty-Upgrades</DNDM_CP_Imp_HealingUpgrades.group>
+
+  <DNDM_CP_Imp_SkinGlands.label>Hautdrüsen</DNDM_CP_Imp_SkinGlands.label>
+  <DNDM_CP_Imp_SkinGlands.description>Zähhaut-, Panzerhaut- und Steinhautdrüse, eine Rüstung, mit der du nicht zur Welt kamst und die du nie ablegen musst.</DNDM_CP_Imp_SkinGlands.description>
+  <DNDM_CP_Imp_SkinGlands.group>Royalty-Upgrades</DNDM_CP_Imp_SkinGlands.group>
+
+  <DNDM_CP_Imp_StomachUpgrades.label>Magen-Upgrades</DNDM_CP_Imp_StomachUpgrades.label>
+  <DNDM_CP_Imp_StomachUpgrades.description>Gastroanalysator, Entgiftungsmagen, Wiederaufbereitungsmagen und Nuklearmagen; nur einer passt, also sind die anderen drei Ersatzteile, und frag nicht, was danach passiert.</DNDM_CP_Imp_StomachUpgrades.description>
+  <DNDM_CP_Imp_StomachUpgrades.group>Royalty-Upgrades</DNDM_CP_Imp_StomachUpgrades.group>
+
+  <!-- Gruppe: Combat Implants -->
+  <DNDM_CP_Imp_MeleeBlades.label>Nahkampfklingen</DNDM_CP_Imp_MeleeBlades.label>
+  <DNDM_CP_Imp_MeleeBlades.description>Ellbogenklingen und Kniestacheln, und Umarmungen sind jetzt ein taktisches Risiko.</DNDM_CP_Imp_MeleeBlades.description>
+  <DNDM_CP_Imp_MeleeBlades.group>Kampfimplantate</DNDM_CP_Imp_MeleeBlades.group>
+
+  <DNDM_CP_Imp_VenomSet.label>Gift-Set</DNDM_CP_Imp_VenomSet.label>
+  <DNDM_CP_Imp_VenomSet.description>Giftzähne und zwei Gifttalons, Gift für den Mund und für die Fäuste.</DNDM_CP_Imp_VenomSet.description>
+  <DNDM_CP_Imp_VenomSet.group>Kampfimplantate</DNDM_CP_Imp_VenomSet.group>
+
+  <!-- Gruppe: Ghoul Parts -->
+  <DNDM_CP_Imp_GhoulPlating.label>Ghoul-Panzerung</DNDM_CP_Imp_GhoulPlating.label>
+  <DNDM_CP_Imp_GhoulPlating.description>Zwei Ghoul-Platten und zwei Ghoul-Stacheln, Panzerung aus einer Quelle, über die du lieber nicht nachfragst.</DNDM_CP_Imp_GhoulPlating.description>
+  <DNDM_CP_Imp_GhoulPlating.group>Ghoul-Teile</DNDM_CP_Imp_GhoulPlating.group>
+
+  <DNDM_CP_Imp_GhoulHearts.label>Ghoul-Herzen</DNDM_CP_Imp_GhoulHearts.label>
+  <DNDM_CP_Imp_GhoulHearts.description>Adrenal-, Korrosiv- und Metallblutherz; in einen Brustkorb passt nur eins, also sind die anderen zwei Ersatzteile für die ethisch Flexiblen.</DNDM_CP_Imp_GhoulHearts.description>
+  <DNDM_CP_Imp_GhoulHearts.group>Ghoul-Teile</DNDM_CP_Imp_GhoulHearts.group>
+
+  <DNDM_CP_Imp_RevenantSpine.label>Revenant-Wirbelsäule</DNDM_CP_Imp_RevenantSpine.label>
+  <DNDM_CP_Imp_RevenantSpine.description>Revenant-Wirbel und ein Blutwärmer, halten die Kälte draußen und die Toten drinnen.</DNDM_CP_Imp_RevenantSpine.description>
+  <DNDM_CP_Imp_RevenantSpine.group>Ghoul-Teile</DNDM_CP_Imp_RevenantSpine.group>
+
+  <!-- Gruppe: Mechtech -->
+  <DNDM_CP_Imp_MechControl.label>Mech-Steuerung</DNDM_CP_Imp_MechControl.label>
+  <DNDM_CP_Imp_MechControl.description>Mechlink und beide Steuer-Sublinks, damit du den Mechanoiden höflich Befehle geben kannst.</DNDM_CP_Imp_MechControl.description>
+  <DNDM_CP_Imp_MechControl.group>Mechtech</DNDM_CP_Imp_MechControl.group>
+
+  <DNDM_CP_Imp_MechSupport.label>Mech-Unterstützung</DNDM_CP_Imp_MechSupport.label>
+  <DNDM_CP_Imp_MechSupport.description>Fernreparateur, Fernschildgeber, Reparatursonde und Mech-Gestationsprozessor, damit die Mechs alles reparieren, während die Kolonie sich zurücklehnt.</DNDM_CP_Imp_MechSupport.description>
+  <DNDM_CP_Imp_MechSupport.group>Mechtech</DNDM_CP_Imp_MechSupport.group>
+
+  <!-- Gruppe: Medical Spares -->
+  <DNDM_CP_Imp_SpareOrgans.label>Ersatzorgane</DNDM_CP_Imp_SpareOrgans.label>
+  <DNDM_CP_Imp_SpareOrgans.description>Zwei Herzen, zwei Lungen, zwei Nieren und zwei Lebern, denn Ersatzteile sind nur Organe, die auf einen schlechten Tag warten.</DNDM_CP_Imp_SpareOrgans.description>
+  <DNDM_CP_Imp_SpareOrgans.group>Medizinische Ersatzteile</DNDM_CP_Imp_SpareOrgans.group>
+
+  <DNDM_CP_Imp_SpareBionicParts.label>bionische Ersatzteile</DNDM_CP_Imp_SpareBionicParts.label>
+  <DNDM_CP_Imp_SpareBionicParts.description>Ein bionisches Herz, ein bionisches Auge, ein bionischer Arm und ein bionisches Bein, damit du dich einstöpseln und weiterarbeiten kannst.</DNDM_CP_Imp_SpareBionicParts.description>
+  <DNDM_CP_Imp_SpareBionicParts.group>Medizinische Ersatzteile</DNDM_CP_Imp_SpareBionicParts.group>
+</LanguageData>

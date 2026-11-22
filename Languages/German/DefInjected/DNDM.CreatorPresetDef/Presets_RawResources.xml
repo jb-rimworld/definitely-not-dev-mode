@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Dynamische Presets (ohne Gruppe) -->
+  <DNDM_CP_Raw_AllRawResources.label>alle Rohressourcen</DNDM_CP_Raw_AllRawResources.label>
+  <DNDM_CP_Raw_AllRawResources.description>Jede Rohressource, die das Spiel herstellen kann, ein Stapel je Sorte: völlig kein Schummeln, nur Nachschub auffüllen.</DNDM_CP_Raw_AllRawResources.description>
+
+  <DNDM_CP_Raw_AllLeathers.label>alle Leder</DNDM_CP_Raw_AllLeathers.label>
+  <DNDM_CP_Raw_AllLeathers.description>Jedes Leder, das das Spiel kennt, ein Stapel je Sorte, und deine Gerberei wird bald einen größeren Schuppen brauchen.</DNDM_CP_Raw_AllLeathers.description>
+
+  <DNDM_CP_Raw_AllTextiles.label>alle Textilien</DNDM_CP_Raw_AllTextiles.label>
+  <DNDM_CP_Raw_AllTextiles.description>Stoff, Synthfaden, Teufelsfaden und Hypergewebe, je ein Stapel, weil Leder und Wolle ihre eigenen Presets haben.</DNDM_CP_Raw_AllTextiles.description>
+
+  <DNDM_CP_Raw_AllStoneBlocks.label>alle Steinblöcke</DNDM_CP_Raw_AllStoneBlocks.label>
+  <DNDM_CP_Raw_AllStoneBlocks.description>Jede Steinblocksorte, ein Stapel je Sorte, eine Festung in jeder Farbe, die der Steinbruch hergibt.</DNDM_CP_Raw_AllStoneBlocks.description>
+
+  <DNDM_CP_Raw_BasicMetals.label>grundmetalle</DNDM_CP_Raw_BasicMetals.label>
+  <DNDM_CP_Raw_BasicMetals.description>Stahl und Plastahl, das heilige Duo von „Bauen wir später“.</DNDM_CP_Raw_BasicMetals.description>
+
+  <!-- Stein -->
+  <DNDM_CP_Raw_BuildingStone.label>baustein</DNDM_CP_Raw_BuildingStone.label>
+  <DNDM_CP_Raw_BuildingStone.description>Sandstein-, Granit- und Kalksteinblöcke, schlicht, stabil und ehrlich darüber.</DNDM_CP_Raw_BuildingStone.description>
+  <DNDM_CP_Raw_BuildingStone.group>Stein</DNDM_CP_Raw_BuildingStone.group>
+
+  <DNDM_CP_Raw_FineStone.label>feiner Stein</DNDM_CP_Raw_FineStone.label>
+  <DNDM_CP_Raw_FineStone.description>Marmor- und Schieferblöcke für Wände, die nach Geld aussehen.</DNDM_CP_Raw_FineStone.description>
+  <DNDM_CP_Raw_FineStone.group>Stein</DNDM_CP_Raw_FineStone.group>
+
+  <!-- Brocken -->
+  <DNDM_CP_Raw_AllStoneChunks.label>alle Steinbrocken</DNDM_CP_Raw_AllStoneChunks.label>
+  <DNDM_CP_Raw_AllStoneChunks.description>Jeder Steinbrocken, je zehn Stück, denn der Felsboden sah noch nie so ordentlich aus.</DNDM_CP_Raw_AllStoneChunks.description>
+  <DNDM_CP_Raw_AllStoneChunks.group>Brocken</DNDM_CP_Raw_AllStoneChunks.group>
+
+  <DNDM_CP_Raw_SlagChunks.label>Schlackebrocken</DNDM_CP_Raw_SlagChunks.label>
+  <DNDM_CP_Raw_SlagChunks.description>Stahlschlacke und Mechanoidenschlacke, für den Schmelzofen und für den Mechanoiden-Fan.</DNDM_CP_Raw_SlagChunks.description>
+  <DNDM_CP_Raw_SlagChunks.group>Brocken</DNDM_CP_Raw_SlagChunks.group>
+
+  <!-- Holz und Pflanzen -->
+  <DNDM_CP_Raw_Lumberyard.label>holzhof</DNDM_CP_Raw_Lumberyard.label>
+  <DNDM_CP_Raw_Lumberyard.description>Holz stapelweise und Farbstoff für die Eitelkeit, damit die Basis nach Kiefer und Ehrgeiz riecht.</DNDM_CP_Raw_Lumberyard.description>
+  <DNDM_CP_Raw_Lumberyard.group>Holz und Pflanzen</DNDM_CP_Raw_Lumberyard.group>
+
+  <DNDM_CP_Raw_BrewAndSmoke.label>brauen und rauchen</DNDM_CP_Raw_BrewAndSmoke.label>
+  <DNDM_CP_Raw_BrewAndSmoke.description>Hopfen für die Brauerei, Blätter für die andere Form der Entspannung.</DNDM_CP_Raw_BrewAndSmoke.description>
+  <DNDM_CP_Raw_BrewAndSmoke.group>Holz und Pflanzen</DNDM_CP_Raw_BrewAndSmoke.group>
+
+  <!-- Textilien -->
+  <DNDM_CP_Raw_BasicCloth.label>einfacher Stoff</DNDM_CP_Raw_BasicCloth.label>
+  <DNDM_CP_Raw_BasicCloth.description>Stoff und Synthfaden, Bettzeug für die ganze Kolonie und noch etwas mehr.</DNDM_CP_Raw_BasicCloth.description>
+  <DNDM_CP_Raw_BasicCloth.group>Textilien</DNDM_CP_Raw_BasicCloth.group>
+
+  <DNDM_CP_Raw_HyperweaveSet.label>Hypergewebe-Set</DNDM_CP_Raw_HyperweaveSet.label>
+  <DNDM_CP_Raw_HyperweaveSet.description>Hypergewebe und Synthfaden für Leute, die das Datenblatt lesen.</DNDM_CP_Raw_HyperweaveSet.description>
+  <DNDM_CP_Raw_HyperweaveSet.group>Textilien</DNDM_CP_Raw_HyperweaveSet.group>
+
+  <DNDM_CP_Raw_DevilstrandSet.label>Teufelsfaden-Set</DNDM_CP_Raw_DevilstrandSet.label>
+  <DNDM_CP_Raw_DevilstrandSet.description>Teufelsfaden für die dramatische Umhangphase, Stoff für den Rest der Garderobe.</DNDM_CP_Raw_DevilstrandSet.description>
+  <DNDM_CP_Raw_DevilstrandSet.group>Textilien</DNDM_CP_Raw_DevilstrandSet.group>
+
+  <!-- Wolle -->
+  <DNDM_CP_Raw_BasicWool.label>einfache Wolle</DNDM_CP_Raw_BasicWool.label>
+  <DNDM_CP_Raw_BasicWool.description>Schaf-, Alpaka- und Muffalowolle, warm, weich und nie einmal hinterfragt.</DNDM_CP_Raw_BasicWool.description>
+  <DNDM_CP_Raw_BasicWool.group>Wolle</DNDM_CP_Raw_BasicWool.group>
+
+  <DNDM_CP_Raw_ExoticWool.label>exotische Wolle</DNDM_CP_Raw_ExoticWool.label>
+  <DNDM_CP_Raw_ExoticWool.description>Megafaultier-, Bison-, Mastodon- und Moschusochsenwolle, gesammelt, nachdem man die Tiere rein hypothetisch gefragt hat.</DNDM_CP_Raw_ExoticWool.description>
+  <DNDM_CP_Raw_ExoticWool.group>Wolle</DNDM_CP_Raw_ExoticWool.group>
+
+  <DNDM_CP_Raw_AllWools.label>alle Wollen</DNDM_CP_Raw_AllWools.label>
+  <DNDM_CP_Raw_AllWools.description>Jede Wollsorte, die das Spiel kennt, ein Stapel je Sorte, genug Pullover für die ganze Karte.</DNDM_CP_Raw_AllWools.description>
+  <DNDM_CP_Raw_AllWools.group>Wolle</DNDM_CP_Raw_AllWools.group>
+
+  <!-- Leder nach Tier -->
+  <DNDM_CP_Raw_LeatherLivestock.label>Nutztierleder</DNDM_CP_Raw_LeatherLivestock.label>
+  <DNDM_CP_Raw_LeatherLivestock.description>Einfaches, Schweine-, Kamel- und Leichtleder, von Tieren, die es nie kommen sahen.</DNDM_CP_Raw_LeatherLivestock.description>
+  <DNDM_CP_Raw_LeatherLivestock.group>Leder nach Tier</DNDM_CP_Raw_LeatherLivestock.group>
+
+  <DNDM_CP_Raw_LeatherPredator.label>Raubtierleder</DNDM_CP_Raw_LeatherPredator.label>
+  <DNDM_CP_Raw_LeatherPredator.description>Wolfs-, Panther-, Bären- und Fuchsleder, Naturmäntel, jetzt deine Mäntel.</DNDM_CP_Raw_LeatherPredator.description>
+  <DNDM_CP_Raw_LeatherPredator.group>Leder nach Tier</DNDM_CP_Raw_LeatherPredator.group>
+
+  <DNDM_CP_Raw_LeatherMegafauna.label>Megafauna-Leder</DNDM_CP_Raw_LeatherMegafauna.label>
+  <DNDM_CP_Raw_LeatherMegafauna.description>Elefanten-, Nashorn-, Flusspferd-, Thrumbo- und Mastodonleder, schwere Rüstung und schwerer Papierkram.</DNDM_CP_Raw_LeatherMegafauna.description>
+  <DNDM_CP_Raw_LeatherMegafauna.group>Leder nach Tier</DNDM_CP_Raw_LeatherMegafauna.group>
+
+  <DNDM_CP_Raw_LeatherExotic.label>exotisches Leder</DNDM_CP_Raw_LeatherExotic.label>
+  <DNDM_CP_Raw_LeatherExotic.description>Chinchilla, Meerschweinchen, Blaufell, Nerz, Echse und Robbenleder, weich, teuer und leicht verdächtig.</DNDM_CP_Raw_LeatherExotic.description>
+  <DNDM_CP_Raw_LeatherExotic.group>Leder nach Tier</DNDM_CP_Raw_LeatherExotic.group>
+
+  <!-- Edelstoffe -->
+  <DNDM_CP_Raw_PreciousMix.label>Edelmischung</DNDM_CP_Raw_PreciousMix.label>
+  <DNDM_CP_Raw_PreciousMix.description>Gold, Silber, Jade und Uran, von allem ein bisschen, was glitzert oder leuchtet.</DNDM_CP_Raw_PreciousMix.description>
+  <DNDM_CP_Raw_PreciousMix.group>Edelstoffe</DNDM_CP_Raw_PreciousMix.group>
+
+  <DNDM_CP_Raw_UraniumCache.label>Uranvorrat</DNDM_CP_Raw_UraniumCache.label>
+  <DNDM_CP_Raw_UraniumCache.description>Uran und Plastahl für die Waffen- und Reaktorfantasien, die nächste Schleuse bitte geschlossen halten.</DNDM_CP_Raw_UraniumCache.description>
+  <DNDM_CP_Raw_UraniumCache.group>Edelstoffe</DNDM_CP_Raw_UraniumCache.group>
+
+  <!-- Industrie -->
+  <DNDM_CP_Raw_WorkshopParts.label>Werkstattteile</DNDM_CP_Raw_WorkshopParts.label>
+  <DNDM_CP_Raw_WorkshopParts.description>Industriekomponenten und Chemikalienkraftstoff für die Werkstatt und den Generator.</DNDM_CP_Raw_WorkshopParts.description>
+  <DNDM_CP_Raw_WorkshopParts.group>Industrie</DNDM_CP_Raw_WorkshopParts.group>
+
+  <DNDM_CP_Raw_SpacerParts.label>Raumfahrerteile</DNDM_CP_Raw_SpacerParts.label>
+  <DNDM_CP_Raw_SpacerParts.description>Fortgeschrittene Komponenten und Plastahl für die Wunschliste im Orbit, für alle, die vorhaben abzuhauen.</DNDM_CP_Raw_SpacerParts.description>
+  <DNDM_CP_Raw_SpacerParts.group>Industrie</DNDM_CP_Raw_SpacerParts.group>
+
+  <!-- Bau -->
+  <DNDM_CP_Raw_BasicBuildKit.label>Grundbausatz</DNDM_CP_Raw_BasicBuildKit.label>
+  <DNDM_CP_Raw_BasicBuildKit.description>Stahl, Holz, eine Komponente und Sandstein für die ersten drei Räume, perfekt, um so zu tun, als hätte man es geplant.</DNDM_CP_Raw_BasicBuildKit.description>
+  <DNDM_CP_Raw_BasicBuildKit.group>Bau</DNDM_CP_Raw_BasicBuildKit.group>
+
+  <DNDM_CP_Raw_LuxuryBuildKit.label>Luxusbausatz</DNDM_CP_Raw_LuxuryBuildKit.label>
+  <DNDM_CP_Raw_LuxuryBuildKit.description>Marmor, Gold, Silber, Jade, Hypergewebe, Teufelsfaden und Plastahl für eine Basis, die Besucher nervös macht.</DNDM_CP_Raw_LuxuryBuildKit.description>
+  <DNDM_CP_Raw_LuxuryBuildKit.group>Bau</DNDM_CP_Raw_LuxuryBuildKit.group>
+
+  <DNDM_CP_Raw_FortressBuildKit.label>Festungsbausatz</DNDM_CP_Raw_FortressBuildKit.label>
+  <DNDM_CP_Raw_FortressBuildKit.description>Stahl, Plastahl, Granit und Komponenten für Wände und Türen, bei denen Raider es sich noch mal überlegen.</DNDM_CP_Raw_FortressBuildKit.description>
+  <DNDM_CP_Raw_FortressBuildKit.group>Bau</DNDM_CP_Raw_FortressBuildKit.group>
+
+  <DNDM_CP_Raw_CozyBuildKit.label>Gemütlichkeitsbausatz</DNDM_CP_Raw_CozyBuildKit.label>
+  <DNDM_CP_Raw_CozyBuildKit.description>Holz, Stoff, Wolle und Farbstoff für eine Basis, die sich wie ein Zuhause anfühlt und nicht wie ein Bunker.</DNDM_CP_Raw_CozyBuildKit.description>
+  <DNDM_CP_Raw_CozyBuildKit.group>Bau</DNDM_CP_Raw_CozyBuildKit.group>
+
+  <!-- Odyssee und Anomalie -->
+  <DNDM_CP_Raw_BioferriteKit.label>Bioferrit-Set</DNDM_CP_Raw_BioferriteKit.label>
+  <DNDM_CP_Raw_BioferriteKit.description>Bioferrit und Schreckensleder für die Anomalie-Neugierigen, bitte nicht fragen, woher das Leder stammt.</DNDM_CP_Raw_BioferriteKit.description>
+  <DNDM_CP_Raw_BioferriteKit.group>Odyssee und Anomalie</DNDM_CP_Raw_BioferriteKit.group>
+
+  <DNDM_CP_Raw_GravliteAndObsidian.label>Gravlit und Obsidian</DNDM_CP_Raw_GravliteAndObsidian.label>
+  <DNDM_CP_Raw_GravliteAndObsidian.description>Gravlit-Paneele und vulkanischer Obsidian für Schiffsteile und scharfe Entscheidungen.</DNDM_CP_Raw_GravliteAndObsidian.description>
+  <DNDM_CP_Raw_GravliteAndObsidian.group>Odyssee und Anomalie</DNDM_CP_Raw_GravliteAndObsidian.group>
+
+  <DNDM_CP_Raw_VacstoneSet.label>Vacstein-Set</DNDM_CP_Raw_VacstoneSet.label>
+  <DNDM_CP_Raw_VacstoneSet.description>Vacsteinblöcke und -brocken, die Odyssee-Art, Mauern zu bauen, die ein bisschen spukig sind.</DNDM_CP_Raw_VacstoneSet.description>
+  <DNDM_CP_Raw_VacstoneSet.group>Odyssee und Anomalie</DNDM_CP_Raw_VacstoneSet.group>
+</LanguageData>

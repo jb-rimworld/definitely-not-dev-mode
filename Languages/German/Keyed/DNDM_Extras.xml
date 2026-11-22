@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Extras>Extras</DNDM_Tab_Extras>
+  <DNDM_Extras_Intro>Sechs weitere Spielereien für Leute, die Lager, Forschung, Stimmung, Ackerbau und Medizin ein bisschen zu sehr mögen. Jedes gibt es als Mk. I / II / III und jedes lässt sich einzeln abschalten: Ein abgeschaltetes Objekt verschwindet aus dem Baumenü (was schon steht, funktioniert weiter).</DNDM_Extras_Intro>
+  <DNDM_Extras_Never>nie</DNDM_Extras_Never>
+
+  <!-- shelf -->
+  <DNDM_Extras_On_Shelf>Teufels-Endlos-Regal: baubar</DNDM_Extras_On_Shelf>
+  <DNDM_Extras_On_Shelf_Tip>Abwählen, um die drei Regale aus dem Baumenü zu verstecken. Bestehende Regale behalten ihre Kapazität.</DNDM_Extras_On_Shelf_Tip>
+  <DNDM_Extras_ShelfBase>Stapel pro Feld bei x1 (Vanilla-Regal: 3)</DNDM_Extras_ShelfBase>
+  <DNDM_Extras_ShelfMax>Harte Obergrenze pro Feld (Performance-Ventil)</DNDM_Extras_ShelfMax>
+  <DNDM_Extras_ShelfPreview>Stapel pro Feld: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Jeder Stapel ist ein echtes Objekt auf der Karte, riesige Zahlen kosten also Bildrate. Obergrenze senken, falls das Spiel zu röcheln beginnt.</DNDM_Extras_ShelfPreview>
+
+  <!-- research bank -->
+  <DNDM_Extras_On_Bank>Teufels-Forschungsbank: baubar</DNDM_Extras_On_Bank>
+  <DNDM_Extras_On_Bank_Tip>Abwählen, um die drei Forschungsbänke aus dem Baumenü zu verstecken. Bestehende Bänke behalten ihr Tempo.</DNDM_Extras_On_Bank_Tip>
+  <DNDM_Extras_BankBase>Forschungsgeschwindigkeits-Faktor bei x1 (Hightech-Bank: 1,0)</DNDM_Extras_BankBase>
+  <DNDM_Extras_BankAny>Zählt als jede Bank und jeder Analysator</DNDM_Extras_BankAny>
+  <DNDM_Extras_BankAny_Tip>An: Die Bank erfüllt bei jedem Projekt die Anforderung „Hightech-Forschungsbank“ und „Multianalysator“ und ersetzt beide. Aus: Sie ist nur eine sehr schnelle Bank, und Projekte verlangen weiter das Original. Braucht zwei kleine Harmony-Patches.</DNDM_Extras_BankAny_Tip>
+  <DNDM_Extras_BankPreview>Forschungsfaktor: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}.</DNDM_Extras_BankPreview>
+  <DNDM_Extras_BankInspect>Zählt als jede Forschungsbank und jeder Multianalysator.</DNDM_Extras_BankInspect>
+
+  <!-- growth lamp -->
+  <DNDM_Extras_On_Lamp>Teufels-Wachstumslampe: baubar</DNDM_Extras_On_Lamp>
+  <DNDM_Extras_On_Lamp_Tip>Abwählen, um die drei Wachstumslampen aus dem Baumenü zu verstecken. Bestehende Lampen funktionieren weiter.</DNDM_Extras_On_Lamp_Tip>
+  <DNDM_Extras_LampRadius>Wachstumsradius</DNDM_Extras_LampRadius>
+  <DNDM_Extras_LampNight>Rund um die Uhr wachsen (Nachtruhe ignorieren)</DNDM_Extras_LampNight>
+  <DNDM_Extras_LampNight_Tip>Pflanzen ruhen normalerweise ab 80 % des Tages bis 25 % des nächsten. Mit dieser Option lassen die Lampen sie auch nachts wachsen. Das Licht liefert die Lampe selbst.</DNDM_Extras_LampNight_Tip>
+  <DNDM_Extras_LampCrops>Nur Nutzpflanzen (wilde Pflanzen und Bäume in Ruhe lassen)</DNDM_Extras_LampCrops>
+  <DNDM_Extras_LampPreview>Wachstumstempo: Mk. I = x{0}, Mk. II = x{1}, Mk. III = x{2} (Stufen-Faktoren aus dem Reiter Allgemein). Überlappende Lampen stapeln sich nie: Jede Pflanze bekommt die stärkste. Pflanzen jenseits des Lampenlichts brauchen nachts ihr eigenes Licht.</DNDM_Extras_LampPreview>
+
+  <!-- mood aura -->
+  <DNDM_Extras_On_Aura>Teufels-Stimmungsaura: baubar</DNDM_Extras_On_Aura>
+  <DNDM_Extras_On_Aura_Tip>Abwählen, um die drei Stimmungsauren aus dem Baumenü zu verstecken. Bestehende Auren funktionieren weiter.</DNDM_Extras_On_Aura_Tip>
+  <DNDM_Extras_AuraRadius>Aura-Radius</DNDM_Extras_AuraRadius>
+  <DNDM_Extras_AuraBase>Stimmungspunkte bei x1 (maximal 100)</DNDM_Extras_AuraBase>
+  <DNDM_Extras_AuraGuests>Auch Gäste, Gefangene und Sklaven</DNDM_Extras_AuraGuests>
+  <DNDM_Extras_AuraPreview>Stimmungsbonus: Mk. I = +{0}, Mk. II = +{1}, Mk. III = +{2}. Eine Erinnerung pro Person; die stärkste Aura in Reichweite entscheidet, nichts stapelt sich.</DNDM_Extras_AuraPreview>
+
+  <!-- healing station -->
+  <DNDM_Extras_On_Station>Teufels-Heilstation: baubar</DNDM_Extras_On_Station>
+  <DNDM_Extras_On_Station_Tip>Abwählen, um die drei Heilstationen aus dem Baumenü zu verstecken. Bestehende Stationen funktionieren weiter.</DNDM_Extras_On_Station_Tip>
+  <DNDM_Extras_HealRadius>Heilradius</DNDM_Extras_HealRadius>
+  <DNDM_Extras_HealBase>Geheilte Wund-TP pro Tag bei x1</DNDM_Extras_HealBase>
+  <DNDM_Extras_HealDisease>Abgebauter Krankheitsgrad pro Tag bei x1</DNDM_Extras_HealDisease>
+  <DNDM_Extras_HealScars>Behebt auch Narben und chronische Leiden ab</DNDM_Extras_HealScars>
+  <DNDM_Extras_HealGuests>Auch Gäste, Gefangene und Sklaven</DNDM_Extras_HealGuests>
+  <DNDM_Extras_HealAnimals>Auch Haustiere und Nutztiere</DNDM_Extras_HealAnimals>
+  <DNDM_Extras_HealPreview>Wund-TP pro Tag: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Mehrere Stationen stapeln sich nie: Die stärkste in Reichweite heilt. Verlorene Gliedmaßen und Organe wachsen nicht nach.</DNDM_Extras_HealPreview>
+
+  <!-- door -->
+  <DNDM_Extras_On_Door>Teufels-Sofort-Tür: baubar</DNDM_Extras_On_Door>
+  <DNDM_Extras_On_Door_Tip>Abwählen, um die drei Sofort-Türen aus dem Baumenü zu verstecken. Bestehende Türen funktionieren weiter.</DNDM_Extras_On_Door_Tip>
+  <DNDM_Extras_DoorTicks>Öffnungszeit bei x1 in Ticks (Vanilla-Tür: 45)</DNDM_Extras_DoorTicks>
+  <DNDM_Extras_DoorClose>Faktor für die Offenhaltezeit (1 = Vanilla 110 Ticks)</DNDM_Extras_DoorClose>
+  <DNDM_Extras_DoorPreview>Öffnungszeit: Mk. I = {0} Ticks, Mk. II = {1}, Mk. III = {2} (nie unter 1). Schließt {3} Ticks nachdem die letzte Person durch ist.</DNDM_Extras_DoorPreview>
+  <DNDM_Extras_DoorHp>Max. Trefferpunkte bei x1, vor dem Material (Vanilla-Tür: 160)</DNDM_Extras_DoorHp>
+  <DNDM_Extras_DoorHpPreview>Trefferpunkte: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}, danach mal Material (Stahl x1, Plasteel x2,8, Holz weniger).</DNDM_Extras_DoorHpPreview>
+
+  <!-- labels (Mk.-Zahl wird im Code angehängt) -->
+  <DNDM_Extras_Label_InfiniteShelf>Teufels-Endlos-Regal</DNDM_Extras_Label_InfiniteShelf>
+  <DNDM_Extras_Label_ResearchBank>Teufels-Forschungsbank</DNDM_Extras_Label_ResearchBank>
+  <DNDM_Extras_Label_GrowthLamp>Teufels-Wachstumslampe</DNDM_Extras_Label_GrowthLamp>
+  <DNDM_Extras_Label_MoodAura>Teufels-Stimmungsaura</DNDM_Extras_Label_MoodAura>
+  <DNDM_Extras_Label_HealingStation>Teufels-Heilstation</DNDM_Extras_Label_HealingStation>
+  <DNDM_Extras_Label_InstantDoor>Teufels-Sofort-Tür</DNDM_Extras_Label_InstantDoor>
+
+  <!-- descriptions -->
+  <DNDM_Extras_Desc_InfiniteShelf>Fasst {0} Stapel pro Feld statt 3, weil diesem Regal nie jemand das Handbuch gegeben hat. Nimmt alles, auch Gesteinsbrocken und verpackte Gebäude. Gelagertes verdirbt nie und beeinflusst die Schönheit nicht.</DNDM_Extras_Desc_InfiniteShelf>
+  <DNDM_Extras_Desc_ResearchBank>Forscht mit x{0} Tempo und gibt sich bei jedem Projekt stillschweigend als Hightech-Forschungsbank und Multianalysator aus. Kein Strom, keine Fragen.</DNDM_Extras_Desc_ResearchBank>
+  <DNDM_Extras_Desc_ResearchBankPlain>Forscht mit x{0} Tempo und gibt sich als nichts anderes aus, was fast enttäuschend ist. Braucht keinen Strom.</DNDM_Extras_Desc_ResearchBankPlain>
+  <DNDM_Extras_Desc_GrowthLamp>Pflanzen im Umkreis von {0} Feldern wachsen x{1} so schnell, und das Licht zählt als Sonnenlicht.</DNDM_Extras_Desc_GrowthLamp>
+  <DNDM_Extras_Desc_GrowthLampDay>Photosynthese war immer nur ein Vorschlag.</DNDM_Extras_Desc_GrowthLampDay>
+  <DNDM_Extras_Desc_GrowthLampNight>Läuft rund um die Uhr, denn „Ruhephase“ ist ein Mythos.</DNDM_Extras_Desc_GrowthLampNight>
+  <DNDM_Extras_Desc_MoodAura>Alle im Umkreis von {0} Feldern bekommen +{1} Stimmung, Wände hin oder her, und Auren stapeln sich nie. Stimmung ist ohnehin ein soziales Konstrukt.</DNDM_Extras_Desc_MoodAura>
+  <DNDM_Extras_Desc_HealingStation>Heilt pro Tag {1} TP an Wunden und {2} Punkte Krankheitsgrad im Umkreis von {0} Feldern. Medizinstudium separat erhältlich.</DNDM_Extras_Desc_HealingStation>
+  <DNDM_Extras_Desc_HealingStationScars>Heilt pro Tag {1} TP an Wunden und {2} Punkte Krankheitsgrad im Umkreis von {0} Feldern, Narben und chronische Leiden inklusive. Fragt nicht, wohin sie gehen.</DNDM_Extras_Desc_HealingStationScars>
+  <DNDM_Extras_Desc_InstantDoor>Öffnet in {0} statt 45 Ticks und schließt {1} Ticks nach der letzten Person, ganz ohne Strom. {2} Trefferpunkte, bevor das Material mitredet. Aus 1 Einheit beliebigen Materials gebaut; die Wegfindung ist zutiefst unbeeindruckt.</DNDM_Extras_Desc_InstantDoor>
+</LanguageData>

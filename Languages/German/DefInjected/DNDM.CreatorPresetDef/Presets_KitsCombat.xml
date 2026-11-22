@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Raid Defense -->
+  <DNDM_CP_KitB_RaidLineup.label>Überfall-Aufstellung</DNDM_CP_KitB_RaidLineup.label>
+  <DNDM_CP_KitB_RaidLineup.description>Ein Sturmgewehr, Flakrüstung und ein Stahl-Flakhelm für jede Person der Kolonie; niemand verlässt den Raum unzureichend gekleidet.</DNDM_CP_KitB_RaidLineup.description>
+  <DNDM_CP_KitB_RaidLineup.group>Überfallabwehr</DNDM_CP_KitB_RaidLineup.group>
+  <DNDM_CP_KitB_RaidMedkit.label>Überfall-Sanitätskasten</DNDM_CP_KitB_RaidMedkit.label>
+  <DNDM_CP_KitB_RaidMedkit.description>Industrie- und Ultratech-Medizin plus Penoxycylin für die Leute, die gleich angeschossen werden.</DNDM_CP_KitB_RaidMedkit.description>
+  <DNDM_CP_KitB_RaidMedkit.group>Überfallabwehr</DNDM_CP_KitB_RaidMedkit.group>
+  <DNDM_CP_KitB_RaidGoJuice.label>Überfall-Go-Juice</DNDM_CP_KitB_RaidGoJuice.label>
+  <DNDM_CP_KitB_RaidGoJuice.description>Go-Juice für den Ansturm, Wake-Up für die Nachtschicht und Yayo für den Kater, der das Problem des Sanitäters ist.</DNDM_CP_KitB_RaidGoJuice.description>
+  <DNDM_CP_KitB_RaidGoJuice.group>Überfallabwehr</DNDM_CP_KitB_RaidGoJuice.group>
+
+  <!-- Siege Breaker -->
+  <DNDM_CP_KitB_SiegeShells.label>Mörserhagel</DNDM_CP_KitB_SiegeShells.label>
+  <DNDM_CP_KitB_SiegeShells.description>Drei Stapel Sprenggranaten, eine Brandgranate und eine Rauchgranate für den Einmarsch; den Mörser stellst du selbst.</DNDM_CP_KitB_SiegeShells.description>
+  <DNDM_CP_KitB_SiegeShells.group>Belagerungsbrecher</DNDM_CP_KitB_SiegeShells.group>
+  <DNDM_CP_KitB_SiegeGrenades.label>Granatenkiste</DNDM_CP_KitB_SiegeGrenades.label>
+  <DNDM_CP_KitB_SiegeGrenades.description>Splitter-, Molotow- und EMP-Granaten in Massen, Sicherungsstifte nicht inbegriffen, aber stillschweigend vorausgesetzt.</DNDM_CP_KitB_SiegeGrenades.description>
+  <DNDM_CP_KitB_SiegeGrenades.group>Belagerungsbrecher</DNDM_CP_KitB_SiegeGrenades.group>
+  <DNDM_CP_KitB_SiegeToxic.label>Giftige Belagerung</DNDM_CP_KitB_SiegeToxic.label>
+  <DNDM_CP_KitB_SiegeToxic.description>Ein Giftbomben-Werfer, Giftgranaten, Giftmörsergranaten und zwei Gasmasken, damit die Mauern zum Problem des Gegners werden; die Masken sind natürlich für dich.</DNDM_CP_KitB_SiegeToxic.description>
+  <DNDM_CP_KitB_SiegeToxic.group>Belagerungsbrecher</DNDM_CP_KitB_SiegeToxic.group>
+
+  <!-- Mech Cluster Answer -->
+  <DNDM_CP_KitB_MechEMPLauncher.label>EMP-Werfer-Ladung</DNDM_CP_KitB_MechEMPLauncher.label>
+  <DNDM_CP_KitB_MechEMPLauncher.description>Ein EMP-Werfer und sechs EMP-Granaten, damit Mechanoide ihre Lebensentscheidungen noch einmal überdenken.</DNDM_CP_KitB_MechEMPLauncher.description>
+  <DNDM_CP_KitB_MechEMPLauncher.group>Mech-Cluster-Antwort</DNDM_CP_KitB_MechEMPLauncher.group>
+  <DNDM_CP_KitB_MechChargeLine.label>Ladungslinie</DNDM_CP_KitB_MechChargeLine.label>
+  <DNDM_CP_KitB_MechChargeLine.description>Ein Ladungsgewehr, ein Schildgürtel und eine Flakweste für jede Person der Kolonie; mechanoidensicher in der Theorie, grell in der Praxis.</DNDM_CP_KitB_MechChargeLine.description>
+  <DNDM_CP_KitB_MechChargeLine.group>Mech-Cluster-Antwort</DNDM_CP_KitB_MechChargeLine.group>
+  <DNDM_CP_KitB_MechSerumBag.label>Mech-Serum-Beutel</DNDM_CP_KitB_MechSerumBag.label>
+  <DNDM_CP_KitB_MechSerumBag.description>Mech-Heilserum für den Mechanitor, der zu nah rangegangen ist, dazu Ultratech-Medizin und Penoxycylin für alle anderen.</DNDM_CP_KitB_MechSerumBag.description>
+  <DNDM_CP_KitB_MechSerumBag.group>Mech-Cluster-Antwort</DNDM_CP_KitB_MechSerumBag.group>
+
+  <!-- Insect Infestation -->
+  <DNDM_CP_KitB_InsectFireLoad.label>Insekten-Feuerladung</DNDM_CP_KitB_InsectFireLoad.label>
+  <DNDM_CP_KitB_InsectFireLoad.description>Ein Brandwerfer mit Brandgranaten und Molotowcocktails: alles, was brennt, verschossen auf Dinge, die brennen.</DNDM_CP_KitB_InsectFireLoad.description>
+  <DNDM_CP_KitB_InsectFireLoad.group>Insektenplage</DNDM_CP_KitB_InsectFireLoad.group>
+  <DNDM_CP_KitB_InsectArmor.label>Insekten-Rüstung</DNDM_CP_KitB_InsectArmor.label>
+  <DNDM_CP_KitB_InsectArmor.description>Flakweste, Flakhose und ein Feuerschaum-Pop-Pack für jede Person der Kolonie; das Chitin hat die Nachricht verstanden.</DNDM_CP_KitB_InsectArmor.description>
+  <DNDM_CP_KitB_InsectArmor.group>Insektenplage</DNDM_CP_KitB_InsectArmor.group>
+  <DNDM_CP_KitB_InsectFirefoam.label>Feuerschaum-Salve</DNDM_CP_KitB_InsectFirefoam.label>
+  <DNDM_CP_KitB_InsectFirefoam.description>Zwei Stapel Feuerschaumgranaten und einer Rauchgranate für den Moment, in dem das Nest schon brennt; der Mörser ist nicht enthalten.</DNDM_CP_KitB_InsectFirefoam.description>
+  <DNDM_CP_KitB_InsectFirefoam.group>Insektenplage</DNDM_CP_KitB_InsectFirefoam.group>
+
+  <!-- Anomaly Entity Defense -->
+  <DNDM_CP_KitB_EntityWardens.label>Entitäts-Wächter</DNDM_CP_KitB_EntityWardens.label>
+  <DNDM_CP_KitB_EntityWardens.description>Disruptor-Leuchtpack, Aufklärungsrüstung und Aufklärungshelm für jede Person der Kolonie; Entitäten werden höflich gebeten zu gehen.</DNDM_CP_KitB_EntityWardens.description>
+  <DNDM_CP_KitB_EntityWardens.group>Anomalie-Entitätenabwehr</DNDM_CP_KitB_EntityWardens.group>
+  <DNDM_CP_KitB_EntitySerums.label>Entitäten-Seren</DNDM_CP_KitB_EntitySerums.label>
+  <DNDM_CP_KitB_EntitySerums.description>Leerblick-, Gedankenbetäubungs-, Metallblut- und Juggernaut-Serum, weil dein Verstand inzwischen in die Zuständigkeit anderer fällt.</DNDM_CP_KitB_EntitySerums.description>
+  <DNDM_CP_KitB_EntitySerums.group>Anomalie-Entitätenabwehr</DNDM_CP_KitB_EntitySerums.group>
+  <DNDM_CP_KitB_EntityIncineratorLoad.label>Entitäts-Verbrenner</DNDM_CP_KitB_EntityIncineratorLoad.label>
+  <DNDM_CP_KitB_EntityIncineratorLoad.description>Ein Verbrenner mit einem Stapel Chemikalienkraftstoff und zwei Molotowcocktails, für die Entitäten, die nicht durch die Tür gehen wollen.</DNDM_CP_KitB_EntityIncineratorLoad.description>
+  <DNDM_CP_KitB_EntityIncineratorLoad.group>Anomalie-Entitätenabwehr</DNDM_CP_KitB_EntityIncineratorLoad.group>
+
+  <!-- Field Hospital -->
+  <DNDM_CP_KitB_FieldHospitalStock.label>Feldlazarett-Vorrat</DNDM_CP_KitB_FieldHospitalStock.label>
+  <DNDM_CP_KitB_FieldHospitalStock.description>Kräuter-, Industrie- und Ultratech-Medizin, Penoxycylin und vier Stahlkrankenbetten; jedes Bett ist traurig, jedes Bett wird gebraucht.</DNDM_CP_KitB_FieldHospitalStock.description>
+  <DNDM_CP_KitB_FieldHospitalStock.group>Feldlazarett</DNDM_CP_KitB_FieldHospitalStock.group>
+  <DNDM_CP_KitB_FieldMedics.label>Feldmediziner</DNDM_CP_KitB_FieldMedics.label>
+  <DNDM_CP_KitB_FieldMedics.description>Zwei Laborkittel, zwei Stoffmasken und ein Stapel Industriemedizin für die Leute, die sich die Hände waschen.</DNDM_CP_KitB_FieldMedics.description>
+  <DNDM_CP_KitB_FieldMedics.group>Feldlazarett</DNDM_CP_KitB_FieldMedics.group>
+
+  <!-- Sniper Nest -->
+  <DNDM_CP_KitB_SniperNestRifles.label>Scharfschützen-Garnitur</DNDM_CP_KitB_SniperNestRifles.label>
+  <DNDM_CP_KitB_SniperNestRifles.description>Zwei exzellente Scharfschützengewehre, ein Einzelstück zum Angeben, dazu Aufklärungsrüstung und -helm, um hinter einer Wand zu beobachten.</DNDM_CP_KitB_SniperNestRifles.description>
+  <DNDM_CP_KitB_SniperNestRifles.group>Scharfschützennest</DNDM_CP_KitB_SniperNestRifles.group>
+  <DNDM_CP_KitB_SniperNestPerColonist.label>Scharfschütze pro Kopf</DNDM_CP_KitB_SniperNestPerColonist.label>
+  <DNDM_CP_KitB_SniperNestPerColonist.description>Ein Scharfschützengewehr und ein Aufklärungshelm pro Person der Kolonie; alle sind Meisterschützen, niemand ist geduldig.</DNDM_CP_KitB_SniperNestPerColonist.description>
+  <DNDM_CP_KitB_SniperNestPerColonist.group>Scharfschützennest</DNDM_CP_KitB_SniperNestPerColonist.group>
+
+  <!-- Tribal War Party -->
+  <DNDM_CP_KitB_TribalWarBows.label>Stammesbögen</DNDM_CP_KitB_TribalWarBows.label>
+  <DNDM_CP_KitB_TribalWarBows.description>Recurvebogen, Speer, Stammeskleidung und Stammeskopfschmuck für jede Person der Kolonie; uralt, ehrenhaft und irgendwie stachelig.</DNDM_CP_KitB_TribalWarBows.description>
+  <DNDM_CP_KitB_TribalWarBows.group>Stammeskriegertrupp</DNDM_CP_KitB_TribalWarBows.group>
+  <DNDM_CP_KitB_TribalWarCamp.label>Kriegslager</DNDM_CP_KitB_TribalWarCamp.label>
+  <DNDM_CP_KitB_TribalWarCamp.description>Rauchblatt, Psychitetee und Bier für den Kampfgesang davor, Kräutermedizin für das Danach.</DNDM_CP_KitB_TribalWarCamp.description>
+  <DNDM_CP_KitB_TribalWarCamp.group>Stammeskriegertrupp</DNDM_CP_KitB_TribalWarCamp.group>
+
+  <!-- Glitterworld Spec-Ops -->
+  <DNDM_CP_KitB_SpecOpsArmor.label>Spezialeinsatz-Rüstung</DNDM_CP_KitB_SpecOpsArmor.label>
+  <DNDM_CP_KitB_SpecOpsArmor.description>Prestige-Aufklärungsrüstung, Helm und Sprungpack für jede Person der Kolonie; Fliegen gilt als optional.</DNDM_CP_KitB_SpecOpsArmor.description>
+  <DNDM_CP_KitB_SpecOpsArmor.group>Glitterwelt-Spezialeinsatz</DNDM_CP_KitB_SpecOpsArmor.group>
+  <DNDM_CP_KitB_SpecOpsRifles.label>Glitzergewehre</DNDM_CP_KitB_SpecOpsRifles.label>
+  <DNDM_CP_KitB_SpecOpsRifles.description>Einzelstück-Ladungsgewehr, Strahlrepetierer und Graser; Pew pew, mit Stil.</DNDM_CP_KitB_SpecOpsRifles.description>
+  <DNDM_CP_KitB_SpecOpsRifles.group>Glitterwelt-Spezialeinsatz</DNDM_CP_KitB_SpecOpsRifles.group>
+  <DNDM_CP_KitB_SpecOpsPack.label>Spezialeinsatz-Pack</DNDM_CP_KitB_SpecOpsPack.label>
+  <DNDM_CP_KitB_SpecOpsPack.description>Ein Breitschild-Pack und ein Stapel Ultratech-Medizin für den Moment, in dem der Glitzer nachlässt.</DNDM_CP_KitB_SpecOpsPack.description>
+  <DNDM_CP_KitB_SpecOpsPack.group>Glitterwelt-Spezialeinsatz</DNDM_CP_KitB_SpecOpsPack.group>
+
+  <!-- Ohne Gruppe -->
+  <DNDM_CP_KitB_PanicButton.label>Panikknopf (Raumfahrt)</DNDM_CP_KitB_PanicButton.label>
+  <DNDM_CP_KitB_PanicButton.description>Alles Legendäre, weil die Lage inzwischen eine Lage ist; völlig kein Cheating.</DNDM_CP_KitB_PanicButton.description>
+  <DNDM_CP_KitB_GaveUp.label>Ich habe aufgegeben</DNDM_CP_KitB_GaveUp.label>
+  <DNDM_CP_KitB_GaveUp.description>Zwei Orbital-Zielgeräte, zwei Raketenwerfer, Antikorn-Sprengköpfe, ein Tornadogenerator, zwei Marinerüstungen und Glitterwelt-Medizin; wenn es vorbei ist, dann bitte laut.</DNDM_CP_KitB_GaveUp.description>
+</LanguageData>

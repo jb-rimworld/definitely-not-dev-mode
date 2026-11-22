@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_CP_CE_ColonyAmmo.label>Munition für jede Waffe, die wir haben</DNDM_CP_CE_ColonyAmmo.label>
+  <DNDM_CP_CE_ColonyAmmo.description>Schaut sich jede Fernwaffe an, die deine Kolonist:innen tragen oder herumliegen haben, und bestellt pro Waffe rund 300 Schuss ihrer Standardmunition. Der Quartiermeister, den du nie eingestellt hast.</DNDM_CP_CE_ColonyAmmo.description>
+  <DNDM_CP_CE_ColonyAmmo.group>Combat-Extended-Munition</DNDM_CP_CE_ColonyAmmo.group>
+  <DNDM_CP_CE_ColonyAmmoSiege.label>Munition für jede Waffe, Belagerungsausgabe</DNDM_CP_CE_ColonyAmmoSiege.label>
+  <DNDM_CP_CE_ColonyAmmoSiege.description>Dasselbe mal drei: rund 900 Schuss pro Waffe. Für wenn „sie kommen“ eine Vorhersage ist und kein Gefühl.</DNDM_CP_CE_ColonyAmmoSiege.description>
+  <DNDM_CP_CE_ColonyAmmoSiege.group>Combat-Extended-Munition</DNDM_CP_CE_ColonyAmmoSiege.group>
+  <DNDM_CP_CE_PrimitiveAmmo.label>Pfeile, Bolzen und Schleudersteine</DNDM_CP_CE_PrimitiveAmmo.label>
+  <DNDM_CP_CE_PrimitiveAmmo.description>Jedes neolithische und mittelalterliche Geschoss, das Combat Extended kennt. Stammeslogistik, gelöst.</DNDM_CP_CE_PrimitiveAmmo.description>
+  <DNDM_CP_CE_PrimitiveAmmo.group>Combat-Extended-Munition</DNDM_CP_CE_PrimitiveAmmo.group>
+  <DNDM_CP_CE_Grenades.label>Granatwerfer-Munition</DNDM_CP_CE_Grenades.label>
+  <DNDM_CP_CE_Grenades.description>Alle CE-Granaten, je ein Stapel. Irgendwer findet schon einen Werfer dafür.</DNDM_CP_CE_Grenades.description>
+  <DNDM_CP_CE_Grenades.group>Combat-Extended-Munition</DNDM_CP_CE_Grenades.group>
+  <DNDM_CP_CE_Shells.label>Artilleriegranaten</DNDM_CP_CE_Shells.label>
+  <DNDM_CP_CE_Shells.description>Jede CE-Granatsorte, je ein Stapel. Die Mörser-Crew bedankt sich, aus sicherer Entfernung.</DNDM_CP_CE_Shells.description>
+  <DNDM_CP_CE_Shells.group>Combat-Extended-Munition</DNDM_CP_CE_Shells.group>
+  <DNDM_CP_CE_Rockets.label>Raketen</DNDM_CP_CE_Rockets.label>
+  <DNDM_CP_CE_Rockets.description>Alle CE-Raketen, je ein Stapel. Rückstrahlbereich: überall.</DNDM_CP_CE_Rockets.description>
+  <DNDM_CP_CE_Rockets.group>Combat-Extended-Munition</DNDM_CP_CE_Rockets.group>
+</LanguageData>

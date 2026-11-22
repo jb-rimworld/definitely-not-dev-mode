@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Healing Station Mk. I / II / III =====
+       Vitals-monitor look, 1x1. No power, no cost, no ticking of its own. DNDM.DNDMExtrasMapComponent heals wounds and illnesses
+       of colonists / guests / prisoners / pets in range every 250 ticks (strongest station wins, no stacking). Rates and radii: Extras settings. -->
+  <ThingDef Name="DNDM_ExtrasStationBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <pathCost>30</pathCost>
+    <size>(1,1)</size>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <uiIconScale>0.85</uiIconScale>
+    <specialDisplayRadius>4</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>10</Mass>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Building/Misc/VitalsMonitor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shadowData>
+        <volume>(0.55, 0.30, 0.40)</volume>
+      </shadowData>
+      <damageData>
+        <rectN>(0.078125,0.46875,0.859375,0.53125)</rectN>
+        <rectS>(0.078125,0.46875,0.859375,0.53125)</rectS>
+        <rectE>(0.125,0.46875,0.625,0.296875)</rectE>
+        <rectW>(0.25,0.46875,0.625,0.296875)</rectW>
+        <cornerTR>Damage/Corner</cornerTR>
+      </damageData>
+    </graphicData>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasStationBase">
+    <defName>DNDM_Extras_HealingStation_MkI</defName>
+    <label>Devil's Healing Station Mk. I</label>
+    <description>Slowly heals everyone nearby. Medical school sold separately.</description>
+    <graphicData>
+      <color>(0.6,0.9,1)</color>
+    </graphicData>
+    <uiOrder>3141</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasStationBase">
+    <defName>DNDM_Extras_HealingStation_MkII</defName>
+    <label>Devil's Healing Station Mk. II</label>
+    <description>Slowly heals everyone nearby. Medical school sold separately.</description>
+    <graphicData>
+      <color>(0.6,1,0.7)</color>
+    </graphicData>
+    <uiOrder>3142</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ExtrasStationBase">
+    <defName>DNDM_Extras_HealingStation_MkIII</defName>
+    <label>Devil's Healing Station Mk. III</label>
+    <description>Slowly heals everyone nearby. Medical school sold separately.</description>
+    <graphicData>
+      <color>(1,0.85,0.4)</color>
+    </graphicData>
+    <uiOrder>3143</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Extras</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

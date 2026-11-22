@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Replicator_MkI.label>Teufels-Schöpfer Mk. I</DNDM_Replicator_MkI.label>
+  <DNDM_Replicator_MkI.description>Erschafft aus absolut nichts bis zu 10.000 von allem, was ein Pawn tragen kann, einzeln oder als ganze Presets. Ganz klar eine Werkbank, kein Cheat. Mk. I arbeitet x3 schneller, was nur zählt, wenn du ehrlich genug warst, in den Einstellungen Arbeitskosten festzulegen.</DNDM_Replicator_MkI.description>
+  <DNDM_Replicator_MkII.label>Teufels-Schöpfer Mk. II</DNDM_Replicator_MkII.label>
+  <DNDM_Replicator_MkII.description>Dasselbe Gratis-Mittagessen, x10 schneller serviert (Standard). Für alle, die Arbeitskosten eingestellt und es sofort bereut haben.</DNDM_Replicator_MkII.description>
+  <DNDM_Replicator_MkIII.label>Teufels-Schöpfer Mk. III</DNDM_Replicator_MkIII.label>
+  <DNDM_Replicator_MkIII.description>x100 Arbeitstempo (Standard) an einer Maschine, die ohnehin nichts kostet. Ökonomen hassen sie. Angreifer erfahren nie davon: Sie ist exakt null wert.</DNDM_Replicator_MkIII.description>
+</LanguageData>

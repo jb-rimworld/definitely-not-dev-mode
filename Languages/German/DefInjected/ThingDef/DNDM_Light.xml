@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Light_Torch.label>Teufels-Fackel</DNDM_Light_Torch.label>
+  <DNDM_Light_WallTorch.label>Teufels-Wandfackel</DNDM_Light_WallTorch.label>
+  <DNDM_Light_StandingLamp.label>Teufels-Stehlampe</DNDM_Light_StandingLamp.label>
+  <DNDM_Light_WallLamp.label>Teufels-Wandlampe</DNDM_Light_WallLamp.label>
+  <DNDM_Light_FloodLight.label>Teufels-Flutlicht</DNDM_Light_FloodLight.label>
+  <DNDM_Light_SunLampMkI.label>Teufels-Sonnenlampe Mk. I</DNDM_Light_SunLampMkI.label>
+  <DNDM_Light_SunLampMkII.label>Teufels-Sonnenlampe Mk. II</DNDM_Light_SunLampMkII.label>
+</LanguageData>

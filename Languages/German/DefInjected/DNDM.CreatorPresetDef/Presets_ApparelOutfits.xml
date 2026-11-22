@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Alltag -->
+  <DNDM_CP_AppA_DailyFabric.label>Alltagskleidung aus Stoff</DNDM_CP_AppA_DailyFabric.label>
+  <DNDM_CP_AppA_DailyFabric.description>Knopfhemd, Hose und Staubmantel für jede Kolonist:in: die Kleiderordnung, endlich schriftlich festgehalten.</DNDM_CP_AppA_DailyFabric.description>
+  <DNDM_CP_AppA_DailyFabric.group>Alltag</DNDM_CP_AppA_DailyFabric.group>
+
+  <DNDM_CP_AppA_DailyLeather.label>robuste Lederkleidung</DNDM_CP_AppA_DailyLeather.label>
+  <DNDM_CP_AppA_DailyLeather.description>Hemd, Lederhose und Lederjacke für Kolonist:innen, die vorhaben, sich schmutzig zu machen; die Jacke ist ein Initiationsritus.</DNDM_CP_AppA_DailyLeather.description>
+  <DNDM_CP_AppA_DailyLeather.group>Alltag</DNDM_CP_AppA_DailyLeather.group>
+
+  <DNDM_CP_AppA_CheapStarter.label>günstige Anfängerkleidung</DNDM_CP_AppA_CheapStarter.label>
+  <DNDM_CP_AppA_CheapStarter.description>T-Shirt, Hose und Jacke: der Anfang jeder Kolonie, abzüglich des Geheuls.</DNDM_CP_AppA_CheapStarter.description>
+  <DNDM_CP_AppA_CheapStarter.group>Alltag</DNDM_CP_AppA_CheapStarter.group>
+
+  <!-- Kälte -->
+  <DNDM_CP_AppA_ArcticDevil.label>arktisches Teufelsfaden-Set</DNDM_CP_AppA_ArcticDevil.label>
+  <DNDM_CP_AppA_ArcticDevil.description>Parka, Zipfelmütze und Unterkleidung aus Teufelsfaden für harte Winter: warm, teuer, nichts für Leute mit schmalem Geldbeutel.</DNDM_CP_AppA_ArcticDevil.description>
+  <DNDM_CP_AppA_ArcticDevil.group>Kälte</DNDM_CP_AppA_ArcticDevil.group>
+
+  <DNDM_CP_AppA_FrontierCold.label>Grenzland-Winterset</DNDM_CP_AppA_FrontierCold.label>
+  <DNDM_CP_AppA_FrontierCold.description>Lederparka, Zipfelmütze aus Stoff, Hose und Hemd: gut genug, und bis Februar beschwert sich niemand.</DNDM_CP_AppA_FrontierCold.description>
+  <DNDM_CP_AppA_FrontierCold.group>Kälte</DNDM_CP_AppA_FrontierCold.group>
+
+  <DNDM_CP_AppA_HeavyFurCold.label>schweres Pelzwinterset</DNDM_CP_AppA_HeavyFurCold.label>
+  <DNDM_CP_AppA_HeavyFurCold.description>Parka und Hose aus schwerem Fell, Hemd und Zipfelmütze aus Synthfaden: riecht wie ein Bär, hält warm wie ein Bär.</DNDM_CP_AppA_HeavyFurCold.description>
+  <DNDM_CP_AppA_HeavyFurCold.group>Kälte</DNDM_CP_AppA_HeavyFurCold.group>
+
+  <!-- Hitze -->
+  <DNDM_CP_AppA_DesertCloth.label>Wüstenstoffset</DNDM_CP_AppA_DesertCloth.label>
+  <DNDM_CP_AppA_DesertCloth.description>Einfaches Hemd, Hose und Cowboyhut: leicht, billig, Sonnenbrand optional.</DNDM_CP_AppA_DesertCloth.description>
+  <DNDM_CP_AppA_DesertCloth.group>Hitze</DNDM_CP_AppA_DesertCloth.group>
+
+  <DNDM_CP_AppA_HeatWaveTribal.label>Hitzewellen-Stammeskleidung</DNDM_CP_AppA_HeatWaveTribal.label>
+  <DNDM_CP_AppA_HeatWaveTribal.description>Stammeskleidung aus Stoff und Cowboyhut für die Hitzewelle: nackte Haut ist der Sinn der Sache.</DNDM_CP_AppA_HeatWaveTribal.description>
+  <DNDM_CP_AppA_HeatWaveTribal.group>Hitze</DNDM_CP_AppA_HeatWaveTribal.group>
+
+  <DNDM_CP_AppA_ShadeHats.label>Schattenhüte</DNDM_CP_AppA_ShadeHats.label>
+  <DNDM_CP_AppA_ShadeHats.description>Schattenkegel, Schlapphut und Cowboyhut: drei Wege, sich vor der Sonne zu verstecken, und man kann nur einen tragen.</DNDM_CP_AppA_ShadeHats.description>
+  <DNDM_CP_AppA_ShadeHats.group>Hitze</DNDM_CP_AppA_ShadeHats.group>
+
+  <!-- Stammeskleidung -->
+  <DNDM_CP_AppA_TribalWarband.label>Kriegerbund</DNDM_CP_AppA_TribalWarband.label>
+  <DNDM_CP_AppA_TribalWarband.description>Stammeskleidung aus Thrumbo-Leder und eine hölzerne Kriegsmaske: Einschüchterung, handgeschnitzt.</DNDM_CP_AppA_TribalWarband.description>
+  <DNDM_CP_AppA_TribalWarband.group>Stammeskleidung</DNDM_CP_AppA_TribalWarband.group>
+
+  <DNDM_CP_AppA_VeiledTribe.label>verschleierter Stamm</DNDM_CP_AppA_VeiledTribe.label>
+  <DNDM_CP_AppA_VeiledTribe.description>Stammeskleidung, Stammeskopfschmuck und ein schwerer Bandelier: angezogen für ein Festmahl oder einen Überfall, je nachdem, was zuerst kommt.</DNDM_CP_AppA_VeiledTribe.description>
+  <DNDM_CP_AppA_VeiledTribe.group>Stammeskleidung</DNDM_CP_AppA_VeiledTribe.group>
+
+  <DNDM_CP_AppA_NeolithicParka.label>neolithische Parka</DNDM_CP_AppA_NeolithicParka.label>
+  <DNDM_CP_AppA_NeolithicParka.description>Parka mit Lederflicken, passende Hose und Schärpe: Steinzeit, aber isoliert.</DNDM_CP_AppA_NeolithicParka.description>
+  <DNDM_CP_AppA_NeolithicParka.group>Stammeskleidung</DNDM_CP_AppA_NeolithicParka.group>
+
+  <!-- Königshof -->
+  <DNDM_CP_AppA_RoyalTierTwo.label>Hof der Stufe zwei</DNDM_CP_AppA_RoyalTierTwo.label>
+  <DNDM_CP_AppA_RoyalTierTwo.description>Barett, Umhang, formelles Hemd und formelle Weste: der erste Titel, bei dem die Leute ein wenig verbeugen.</DNDM_CP_AppA_RoyalTierTwo.description>
+  <DNDM_CP_AppA_RoyalTierTwo.group>Königshof</DNDM_CP_AppA_RoyalTierTwo.group>
+
+  <DNDM_CP_AppA_RoyalTierFive.label>Hof der Stufe fünf</DNDM_CP_AppA_RoyalTierFive.label>
+  <DNDM_CP_AppA_RoyalTierFive.description>Goldkrönchen, Umhang, Korsett und formelles Hemd; Haltung nicht inbegriffen.</DNDM_CP_AppA_RoyalTierFive.description>
+  <DNDM_CP_AppA_RoyalTierFive.group>Königshof</DNDM_CP_AppA_RoyalTierFive.group>
+
+  <DNDM_CP_AppA_RoyalTierSix.label>Hof der Stufe sechs</DNDM_CP_AppA_RoyalTierSix.label>
+  <DNDM_CP_AppA_RoyalTierSix.description>Goldkrone, Prestige-Robe, formelle Weste und formelles Hemd: Robenenergie auf dem Gipfel.</DNDM_CP_AppA_RoyalTierSix.description>
+  <DNDM_CP_AppA_RoyalTierSix.group>Königshof</DNDM_CP_AppA_RoyalTierSix.group>
+
+  <DNDM_CP_AppA_RoyalTierSeven.label>stellischer Hof</DNDM_CP_AppA_RoyalTierSeven.label>
+  <DNDM_CP_AppA_RoyalTierSeven.description>Stellische Krone und Prestige-Robe: Herrschen ist optional, sich herausputzen nicht.</DNDM_CP_AppA_RoyalTierSeven.description>
+  <DNDM_CP_AppA_RoyalTierSeven.group>Königshof</DNDM_CP_AppA_RoyalTierSeven.group>
+
+  <DNDM_CP_AppA_CourtGentlemen.label>Hofherren</DNDM_CP_AppA_CourtGentlemen.label>
+  <DNDM_CP_AppA_CourtGentlemen.description>Zylinder, formelle Weste, formelles Hemd und Hose: sieht aus wie ein Bankdirektor, benimmt sich wie ein König.</DNDM_CP_AppA_CourtGentlemen.description>
+  <DNDM_CP_AppA_CourtGentlemen.group>Königshof</DNDM_CP_AppA_CourtGentlemen.group>
+
+  <!-- Psychische Ausrüstung -->
+  <DNDM_CP_AppA_EltexPsyfocusSet.label>Eltex-Psyfokus-Set</DNDM_CP_AppA_EltexPsyfocusSet.label>
+  <DNDM_CP_AppA_EltexPsyfocusSet.description>Eltex-Hemd, Weste, Robe und Schädelkäppchen für Psycaster: ultratechnisch, ultrateuer, ultrahochnäsig.</DNDM_CP_AppA_EltexPsyfocusSet.description>
+  <DNDM_CP_AppA_EltexPsyfocusSet.group>Psychische Ausrüstung</DNDM_CP_AppA_EltexPsyfocusSet.group>
+
+  <DNDM_CP_AppA_PsychicHelmets.label>psychische Helme</DNDM_CP_AppA_PsychicHelmets.label>
+  <DNDM_CP_AppA_PsychicHelmets.description>Anti-Psi-Folienhelm und Eltex-Helm: einer für den Psycaster, einer für alle, die Stimmen hören.</DNDM_CP_AppA_PsychicHelmets.description>
+  <DNDM_CP_AppA_PsychicHelmets.group>Psychische Ausrüstung</DNDM_CP_AppA_PsychicHelmets.group>
+
+  <!-- Kopfbedeckungen -->
+  <DNDM_CP_AppA_CasualHats.label>Freizeithüte</DNDM_CP_AppA_CasualHats.label>
+  <DNDM_CP_AppA_CasualHats.description>Cowboyhut, Melone und Kapuze: die Hutablage, mit einem Klick.</DNDM_CP_AppA_CasualHats.description>
+  <DNDM_CP_AppA_CasualHats.group>Kopfbedeckungen</DNDM_CP_AppA_CasualHats.group>
+
+  <DNDM_CP_AppA_CommHeadsets.label>Kommunikations-Headsets</DNDM_CP_AppA_CommHeadsets.label>
+  <DNDM_CP_AppA_CommHeadsets.description>Airwire-, Array- und Integrator-Headsets für Kolonist:innen, die um 3 Uhr morgens den Funk beantworten müssen.</DNDM_CP_AppA_CommHeadsets.description>
+  <DNDM_CP_AppA_CommHeadsets.group>Kopfbedeckungen</DNDM_CP_AppA_CommHeadsets.group>
+
+  <DNDM_CP_AppA_HazardMasks.label>Gefahrenmasken</DNDM_CP_AppA_HazardMasks.label>
+  <DNDM_CP_AppA_HazardMasks.description>Gasmaske und Stoffmaske für verrauchte Tage und düstere.</DNDM_CP_AppA_HazardMasks.description>
+  <DNDM_CP_AppA_HazardMasks.group>Kopfbedeckungen</DNDM_CP_AppA_HazardMasks.group>
+
+  <!-- Ideologie -->
+  <DNDM_CP_AppA_IdeoHeadwear.label>Ideologie-Kopfbedeckungen</DNDM_CP_AppA_IdeoHeadwear.label>
+  <DNDM_CP_AppA_IdeoHeadwear.description>Kopfwickel, Breitwickel, Schattenkegel, Schlapphut, Autoritätskappe und Schweifkappe: Ideologie in einer Box, Hut für Hut.</DNDM_CP_AppA_IdeoHeadwear.description>
+  <DNDM_CP_AppA_IdeoHeadwear.group>Ideologie</DNDM_CP_AppA_IdeoHeadwear.group>
+
+  <DNDM_CP_AppA_IdeoBurkaSet.label>Burka-Set</DNDM_CP_AppA_IdeoBurkaSet.label>
+  <DNDM_CP_AppA_IdeoBurkaSet.description>Burka, Hemd und Hose aus Synthfaden: bescheiden, regelkonform, sehr Ideologie.</DNDM_CP_AppA_IdeoBurkaSet.description>
+  <DNDM_CP_AppA_IdeoBurkaSet.group>Ideologie</DNDM_CP_AppA_IdeoBurkaSet.group>
+
+  <!-- Anomalie -->
+  <DNDM_CP_AppA_CultistHoraxSet.label>Horax-Kultist</DNDM_CP_AppA_CultistHoraxSet.label>
+  <DNDM_CP_AppA_CultistHoraxSet.description>Horax-Ritualmaske und Kultistenrobe: Bioferrit inklusive, Fragen nicht.</DNDM_CP_AppA_CultistHoraxSet.description>
+  <DNDM_CP_AppA_CultistHoraxSet.group>Anomalie</DNDM_CP_AppA_CultistHoraxSet.group>
+
+  <DNDM_CP_AppA_LabResearcher.label>Laborforscher</DNDM_CP_AppA_LabResearcher.label>
+  <DNDM_CP_AppA_LabResearcher.description>Laborkittel, Hose und Knopfhemd: die Uniform der Forschenden, für alle, die kein zweites Outfit besitzen.</DNDM_CP_AppA_LabResearcher.description>
+  <DNDM_CP_AppA_LabResearcher.group>Anomalie</DNDM_CP_AppA_LabResearcher.group>
+
+  <!-- Kinderkleidung -->
+  <DNDM_CP_AppA_KidStarter.label>Kinder-Starterset</DNDM_CP_AppA_KidStarter.label>
+  <DNDM_CP_AppA_KidStarter.description>Kinderhemd, Kinderhose und Kinderparka, je zwei Stück: Kinder wachsen schnell, Kleidung kommt nicht hinterher.</DNDM_CP_AppA_KidStarter.description>
+  <DNDM_CP_AppA_KidStarter.group>Kinderkleidung</DNDM_CP_AppA_KidStarter.group>
+
+  <DNDM_CP_AppA_KidWinter.label>Kinder-Winterset</DNDM_CP_AppA_KidWinter.label>
+  <DNDM_CP_AppA_KidWinter.description>Kinderparka, Kinderhemd und Kinderhose aus Teufelsfaden, je zwei Stück: warme Kinder, ruhige Eltern.</DNDM_CP_AppA_KidWinter.description>
+  <DNDM_CP_AppA_KidWinter.group>Kinderkleidung</DNDM_CP_AppA_KidWinter.group>
+
+  <!-- Ohne Gruppe -->
+  <DNDM_CP_AppA_AllNobleWear.label>gesamte Adelskleidung</DNDM_CP_AppA_AllNobleWear.label>
+  <DNDM_CP_AppA_AllNobleWear.description>Jedes Adelsstück, das das Spiel herstellen kann, bis zu einer vernünftigen Grenze: königlicher Shoppingrausch, ohne Belege.</DNDM_CP_AppA_AllNobleWear.description>
+
+  <DNDM_CP_AppA_AllHeadgear.label>gesamte Kopfbedeckungen</DNDM_CP_AppA_AllHeadgear.label>
+  <DNDM_CP_AppA_AllHeadgear.description>Jede gewöhnliche Kopfbedeckung, die das Spiel herstellen kann, abzüglich der Gefängnisvarianten: Hüte für jeden Anlass.</DNDM_CP_AppA_AllHeadgear.description>
+
+</LanguageData>

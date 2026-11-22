@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_FloorGroup_Mud.label>Teufels-Schlammboden</DNDM_FloorGroup_Mud.label>
+  <DNDM_FloorGroup_Plasteel.label>Teufels-Plasteel-Fliese</DNDM_FloorGroup_Plasteel.label>
+  <DNDM_FloorGroup_Heal.label>Teufels-Heilboden</DNDM_FloorGroup_Heal.label>
+  <DNDM_FloorGroup_Light.label>Teufels-Lichtboden</DNDM_FloorGroup_Light.label>
+  <DNDM_FloorGroup_Fertile.label>Teufels-Fruchtbarkeitsboden</DNDM_FloorGroup_Fertile.label>
+  <DNDM_FloorGroup_Prison.label>Teufels-Gefängnisboden</DNDM_FloorGroup_Prison.label>
+</LanguageData>

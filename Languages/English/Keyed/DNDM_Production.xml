@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Production>Production</DNDM_Tab_Production>
+  <DNDM_Prod_Intro>Rewrites the crafting recipes of every workbench, modded ones included. Off by default, because it meddles with other mods' recipes and we would like to stay friends with them. Only ordinary crafting recipes are touched: surgery, butchering, smelting, mechs and anything with a custom worker are left alone. Products that cannot stack (weapons, apparel, art) still get cheaper and faster, they just never come in multiples.</DNDM_Prod_Intro>
+  <DNDM_Prod_Ingredients>Ingredients</DNDM_Prod_Ingredients>
+  <DNDM_Prod_Ing_Off>Leave them alone (boring, but honest)</DNDM_Prod_Ing_Off>
+  <DNDM_Prod_Ing_Off_Tip>Recipes keep their vanilla ingredients.</DNDM_Prod_Ing_Off_Tip>
+  <DNDM_Prod_Ing_One>One unit of one ingredient</DNDM_Prod_Ing_One>
+  <DNDM_Prod_Ing_One_Tip>Every recipe keeps only one ingredient slot (the first one, or the material slot for things made from stuff), and only one unit of it. The classic "prove that you tried" cost.</DNDM_Prod_Ing_One_Tip>
+  <DNDM_Prod_Ing_None>No ingredients at all</DNDM_Prod_Ing_None>
+  <DNDM_Prod_Ing_None_Tip>Recipes need nothing. Recipes that would crash without a material (anything made from stuff, anything with an unfinished stage) keep one unit of stuff, because we like you better than that.</DNDM_Prod_Ing_None_Tip>
+  <DNDM_Prod_ZeroSkills>Skill requirements: 0</DNDM_Prod_ZeroSkills>
+  <DNDM_Prod_ZeroSkills_Tip>Every crafting recipe can be done by every colonist. Quality still depends on the real skill, so no, your sculptor is not secretly a master.</DNDM_Prod_ZeroSkills_Tip>
+  <DNDM_Prod_WorkFactor>Work amount factor</DNDM_Prod_WorkFactor>
+  <DNDM_Prod_WorkFactor_Tip>1.00 is vanilla, 0 is "as fast as the game allows" (minimum 1 work unit). Also applies to things whose work depends on the chosen material (weapons, apparel, furniture).</DNDM_Prod_WorkFactor_Tip>
+  <DNDM_Prod_OutputFactor>Output factor</DNDM_Prod_OutputFactor>
+  <DNDM_Prod_OutputFactor_Tip>Product counts are multiplied and rounded (never below 1). Big factors drop big piles: 75 steel at x100 is a hundred stacks.</DNDM_Prod_OutputFactor_Tip>
+  <DNDM_Prod_Excluded>Excluded mods (package ids, separated by commas)</DNDM_Prod_Excluded>
+  <DNDM_Prod_Excluded_Tip>Recipes from these mods are not touched at all. If a modded workbench starts acting strange, exclude its mod here and blame us.</DNDM_Prod_Excluded_Tip>
+  <DNDM_Prod_PickMods>Pick mods to exclude...</DNDM_Prod_PickMods>
+  <DNDM_Prod_Stats>Currently rewriting {0} of {1} eligible recipes.</DNDM_Prod_Stats>
+</LanguageData>

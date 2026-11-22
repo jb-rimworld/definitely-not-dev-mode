@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Ohne Gruppe -->
+
+  <DNDM_CP_Item_LootPile.label>Beutehaufen</DNDM_CP_Item_LootPile.label>
+  <DNDM_CP_Item_LootPile.description>Schädel, Fässer, Hörner, Stoßzähne, zwei Lehrbücher, eine Karte und ein goldener Würfel, die Beute eines Überfalls, der sehr gut lief.</DNDM_CP_Item_LootPile.description>
+
+  <DNDM_CP_Item_SeedBank.label>Samenbank</DNDM_CP_Item_SeedBank.label>
+  <DNDM_CP_Item_SeedBank.description>Gauranlen-, Polux-, Archean- und Harbinger-Samen, je ein Stapel, zum Anpflanzen oder Horten. Niemand wird urteilen.</DNDM_CP_Item_SeedBank.description>
+
+  <DNDM_CP_Item_CoresAndGadgets.label>Kerne und Gadgets</DNDM_CP_Item_CoresAndGadgets.label>
+  <DNDM_CP_Item_CoresAndGadgets.description>Persona-Kern, Techprof-Subpersona-Kern und Breitschild-Kern, Gehirne in einer Kiste, separat zu verkaufen.</DNDM_CP_Item_CoresAndGadgets.description>
+
+  <DNDM_CP_Item_AllItems.label>alle Gegenstände</DNDM_CP_Item_AllItems.label>
+  <DNDM_CP_Item_AllItems.description>Alles auf diesem Reiter außer Körperteilen, die zum Reiter Implantate gehören. Ein Klick und ein gewaltiger Arbeitsstau.</DNDM_CP_Item_AllItems.description>
+
+  <DNDM_CP_Item_AnimalTrophies.label>Tiertrophäen</DNDM_CP_Item_AnimalTrophies.label>
+  <DNDM_CP_Item_AnimalTrophies.description>Thrumbo-Hörner, das Alpha-Thrumbo-Horn und zwei Arten von Stoßzähnen, je ein Stapel, um die Wände mit den größten Tieren der Zone zu schmücken.</DNDM_CP_Item_AnimalTrophies.description>
+
+  <DNDM_CP_Item_SkullsAndBarrels.label>Schädel und Fässer</DNDM_CP_Item_SkullsAndBarrels.label>
+  <DNDM_CP_Item_SkullsAndBarrels.description>Ein Stapel Schädel und ein Stapel verstärkter Fässer, rustikal, düster und sehr passend.</DNDM_CP_Item_SkullsAndBarrels.description>
+
+  <!-- Psychic Artifacts -->
+
+  <DNDM_CP_Item_PsychicPulsers.label>psychische Pulser</DNDM_CP_Item_PsychicPulsers.label>
+  <DNDM_CP_Item_PsychicPulsers.description>Tierpulser und Beruhigungspulser, psychische Leinen für tierfreundliche Gemüter.</DNDM_CP_Item_PsychicPulsers.description>
+  <DNDM_CP_Item_PsychicPulsers.group>Psychische Artefakte</DNDM_CP_Item_PsychicPulsers.group>
+
+  <DNDM_CP_Item_AllArtifacts.label>alle Artefakte</DNDM_CP_Item_AllArtifacts.label>
+  <DNDM_CP_Item_AllArtifacts.description>Jedes Artefakt, das das Spiel kennt, also vier Pulser, denn die Lanzen liegen auf dem Reiter Kleidung.</DNDM_CP_Item_AllArtifacts.description>
+  <DNDM_CP_Item_AllArtifacts.group>Psychische Artefakte</DNDM_CP_Item_AllArtifacts.group>
+
+  <!-- Anomaly -->
+
+  <DNDM_CP_Item_ShardKit.label>Scherbenset</DNDM_CP_Item_ShardKit.label>
+  <DNDM_CP_Item_ShardKit.description>Zwei Stapel Scherben mit dem Scherbentier-Pulser und dem Biomutationspulser. Die eine Hälfte leuchtet, die andere wirkt unheilvoll.</DNDM_CP_Item_ShardKit.description>
+  <DNDM_CP_Item_ShardKit.group>Anomalie</DNDM_CP_Item_ShardKit.group>
+
+  <DNDM_CP_Item_StudySamples.label>Anomalie-Studienproben</DNDM_CP_Item_StudySamples.label>
+  <DNDM_CP_Item_StudySamples.description>Graues Fleisch, Fleischmasse-Knollen, Revenant-Fleischstücke und -Wirbelsäule sowie Monolithsplitter, alles, was deine Forscher verlangen.</DNDM_CP_Item_StudySamples.description>
+  <DNDM_CP_Item_StudySamples.group>Anomalie</DNDM_CP_Item_StudySamples.group>
+
+  <DNDM_CP_Item_HarbingerKit.label>Harbinger-Set</DNDM_CP_Item_HarbingerKit.label>
+  <DNDM_CP_Item_HarbingerKit.description>Harbinger-Samen, eine Revenant-Wirbelsäule und Monolithsplitter. Die Samen schlafen, meistens.</DNDM_CP_Item_HarbingerKit.description>
+  <DNDM_CP_Item_HarbingerKit.group>Anomalie</DNDM_CP_Item_HarbingerKit.group>
+
+  <!-- Books -->
+
+  <DNDM_CP_Item_AllBooks.label>alle Bücher</DNDM_CP_Item_AllBooks.label>
+  <DNDM_CP_Item_AllBooks.description>Lehrbücher, Schaltpläne, Romane, Wälzer und Karten, Wissen in Kisten.</DNDM_CP_Item_AllBooks.description>
+  <DNDM_CP_Item_AllBooks.group>Bücher</DNDM_CP_Item_AllBooks.group>
+
+  <DNDM_CP_Item_StudyStock.label>Lernvorrat</DNDM_CP_Item_StudyStock.label>
+  <DNDM_CP_Item_StudyStock.description>Fünf Lehrbücher, drei Schaltpläne und zwei Romane, genug Lesestoff für die ganze Kolonie, falls sie lesen.</DNDM_CP_Item_StudyStock.description>
+  <DNDM_CP_Item_StudyStock.group>Bücher</DNDM_CP_Item_StudyStock.group>
+
+  <DNDM_CP_Item_ResearchTomes.label>Wälzer und Karten</DNDM_CP_Item_ResearchTomes.label>
+  <DNDM_CP_Item_ResearchTomes.description>Zwei Wälzer und zwei Karten für Ambitionierte. Die Karten führen vermutlich irgendwohin.</DNDM_CP_Item_ResearchTomes.description>
+  <DNDM_CP_Item_ResearchTomes.group>Bücher</DNDM_CP_Item_ResearchTomes.group>
+
+  <!-- Relics -->
+
+  <DNDM_CP_Item_AllInertRelics.label>alle inerten Relikte</DNDM_CP_Item_AllInertRelics.label>
+  <DNDM_CP_Item_AllInertRelics.description>Alle acht inerten Relikte, die nichts tun, außer in einem Raum großartig auszusehen.</DNDM_CP_Item_AllInertRelics.description>
+  <DNDM_CP_Item_AllInertRelics.group>Relikte</DNDM_CP_Item_AllInertRelics.group>
+
+  <DNDM_CP_Item_MetalRelics.label>Metallrelikte</DNDM_CP_Item_MetalRelics.label>
+  <DNDM_CP_Item_MetalRelics.description>Fünf inerte Relikte, aus Stahl gegossen, schwer im Wert und noch schwerer im Regal.</DNDM_CP_Item_MetalRelics.description>
+  <DNDM_CP_Item_MetalRelics.group>Relikte</DNDM_CP_Item_MetalRelics.group>
+
+  <DNDM_CP_Item_StoneRelics.label>Steinrelikte</DNDM_CP_Item_StoneRelics.label>
+  <DNDM_CP_Item_StoneRelics.description>Vier inerte Relikte aus Marmor gemeißelt, uralt, kalt und verdächtig schwer.</DNDM_CP_Item_StoneRelics.description>
+  <DNDM_CP_Item_StoneRelics.group>Relikte</DNDM_CP_Item_StoneRelics.group>
+
+  <!-- Biotech -->
+
+  <DNDM_CP_Item_GeneStarter.label>Gen-Startset</DNDM_CP_Item_GeneStarter.label>
+  <DNDM_CP_Item_GeneStarter.description>Drei Genpakete und ein Xenokeim, um dein genetisches Imperium zu beginnen, eine vererbte Katastrophe nach der anderen.</DNDM_CP_Item_GeneStarter.description>
+  <DNDM_CP_Item_GeneStarter.group>Biotech</DNDM_CP_Item_GeneStarter.group>
+
+  <DNDM_CP_Item_BiotechOddments.label>Biotech-Kleinkram</DNDM_CP_Item_BiotechOddments.label>
+  <DNDM_CP_Item_BiotechOddments.description>Archit-Kapseln, Giftabfallpacks und Mechanoiden-Transponder, je ein Stapel, nützlich für Handel und fragwürdige Hobbys.</DNDM_CP_Item_BiotechOddments.description>
+  <DNDM_CP_Item_BiotechOddments.group>Biotech</DNDM_CP_Item_BiotechOddments.group>
+</LanguageData>
