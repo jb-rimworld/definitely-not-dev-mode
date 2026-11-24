@@ -8,10 +8,9 @@
     <thingClass>Building</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/WindTurbine/WindTurbineBody</texPath>
+      <texPath>Things/DNDM/Power/DevilWindTurbineBody</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(5,2)</drawSize>
-      <color>(170,255,215)</color>
       <shadowData>
         <volume>(0.6, 1.0, 1.6)</volume>
         <offset>(-0.1,0,-0.08)</offset>
@@ -20,7 +19,7 @@
         <rect>(2,0.15,1,1.4)</rect>
       </damageData>
     </graphicData>
-    <uiIconPath>Things/Building/Power/WindTurbine/WindTurbine_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Power/DevilWindTurbineBody_south</uiIconPath>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
@@ -77,10 +76,9 @@
     <thingClass>Building</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/SolarCollector</texPath>
+      <texPath>Things/DNDM/Power/DevilSolarPanel</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(4,4)</drawSize>
-      <color>(255,235,150)</color>
       <shadowData>
         <volume>(3.5,0.75,3.4)</volume>
         <offset>(0,0,0)</offset>

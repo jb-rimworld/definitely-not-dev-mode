@@ -38,33 +38,48 @@
     <defName>DNDM_Wall_Stuff_MkI</defName>
     <label>Devil's Wall Mk. I</label>
     <description>A wall made from one single unit of anything. Physics was not consulted.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Walls/DevilWall_MkI</texPath>
+    </graphicData>
+    <uiIconPath>Things/DNDM/Walls/Icons/DevilWall_MkI_Smooth_MenuIcon</uiIconPath>
     <uiOrder>2010</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>1</tier></li>
       <li Class="DNDM.DNDMWallExt"><kind>Stuff</kind></li>
     </modExtensions>
+    <uiIconPathsStuff Inherit="False"><li><appearance>Planks</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkI_Planks_MenuIcon</iconPath></li><li><appearance>Bricks</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkI_Bricks_MenuIcon</iconPath></li><li><appearance>Metal</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkI_Metal_MenuIcon</iconPath></li></uiIconPathsStuff>
   </ThingDef>
 
   <ThingDef ParentName="DNDM_WallStuffBase">
     <defName>DNDM_Wall_Stuff_MkII</defName>
     <label>Devil's Wall Mk. II</label>
     <description>A wall made from one single unit of anything. Physics was not consulted.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Walls/DevilWall_MkII</texPath>
+    </graphicData>
+    <uiIconPath>Things/DNDM/Walls/Icons/DevilWall_MkII_Smooth_MenuIcon</uiIconPath>
     <uiOrder>2011</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>2</tier></li>
       <li Class="DNDM.DNDMWallExt"><kind>Stuff</kind></li>
     </modExtensions>
+    <uiIconPathsStuff Inherit="False"><li><appearance>Planks</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkII_Planks_MenuIcon</iconPath></li><li><appearance>Bricks</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkII_Bricks_MenuIcon</iconPath></li><li><appearance>Metal</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkII_Metal_MenuIcon</iconPath></li></uiIconPathsStuff>
   </ThingDef>
 
   <ThingDef ParentName="DNDM_WallStuffBase">
     <defName>DNDM_Wall_Stuff_MkIII</defName>
     <label>Devil's Wall Mk. III</label>
     <description>A wall made from one single unit of anything. Physics was not consulted.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Walls/DevilWall_MkIII</texPath>
+    </graphicData>
+    <uiIconPath>Things/DNDM/Walls/Icons/DevilWall_MkIII_Smooth_MenuIcon</uiIconPath>
     <uiOrder>2012</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>3</tier></li>
       <li Class="DNDM.DNDMWallExt"><kind>Stuff</kind></li>
     </modExtensions>
+    <uiIconPathsStuff Inherit="False"><li><appearance>Planks</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkIII_Planks_MenuIcon</iconPath></li><li><appearance>Bricks</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkIII_Bricks_MenuIcon</iconPath></li><li><appearance>Metal</appearance><iconPath>Things/DNDM/Walls/Icons/DevilWall_MkIII_Metal_MenuIcon</iconPath></li></uiIconPathsStuff>
   </ThingDef>
 
   <ThingDef ParentName="DNDM_WallFreeBase">
@@ -72,13 +87,16 @@
     <label>Devil's Free Wall Mk. I</label>
     <description>A wall made from nothing. Accounting is thrilled.</description>
     <graphicData>
-      <color>(0.92,0.92,0.96)</color>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/DNDM/Walls/DevilFreeWall_MkI</texPath>
     </graphicData>
+    <uiIconPath>Things/DNDM/Walls/Icons/DevilFreeWall_MkI_MenuIcon</uiIconPath>
     <uiOrder>2020</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>1</tier></li>
       <li Class="DNDM.DNDMWallExt"><kind>Free</kind></li>
     </modExtensions>
+    <uiIconPathsStuff Inherit="False" />
   </ThingDef>
 
   <ThingDef ParentName="DNDM_WallFreeBase">
@@ -86,13 +104,16 @@
     <label>Devil's Free Wall Mk. II</label>
     <description>A wall made from nothing. Accounting is thrilled.</description>
     <graphicData>
-      <color>(0.62,0.82,1)</color>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/DNDM/Walls/DevilFreeWall_MkII</texPath>
     </graphicData>
+    <uiIconPath>Things/DNDM/Walls/Icons/DevilFreeWall_MkII_MenuIcon</uiIconPath>
     <uiOrder>2021</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>2</tier></li>
       <li Class="DNDM.DNDMWallExt"><kind>Free</kind></li>
     </modExtensions>
+    <uiIconPathsStuff Inherit="False" />
   </ThingDef>
 
   <ThingDef ParentName="DNDM_WallFreeBase">
@@ -100,13 +121,16 @@
     <label>Devil's Free Wall Mk. III</label>
     <description>A wall made from nothing. Accounting is thrilled.</description>
     <graphicData>
-      <color>(1,0.82,0.42)</color>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/DNDM/Walls/DevilFreeWall_MkIII</texPath>
     </graphicData>
+    <uiIconPath>Things/DNDM/Walls/Icons/DevilFreeWall_MkIII_MenuIcon</uiIconPath>
     <uiOrder>2022</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>3</tier></li>
       <li Class="DNDM.DNDMWallExt"><kind>Free</kind></li>
     </modExtensions>
+    <uiIconPathsStuff Inherit="False" />
   </ThingDef>
 
   <ThingDef ParentName="DNDM_WallBase">
@@ -120,13 +144,16 @@
       <isAirtight>true</isAirtight>
     </building>
     <graphicData>
-      <color>(0.55,0.3,0.75)</color>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/DNDM/Walls/DevilEverlastingWall</texPath>
     </graphicData>
+    <uiIconPath>Things/DNDM/Walls/Icons/DevilEverlastingWall_MenuIcon</uiIconPath>
     <uiOrder>2030</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension"><category>Walls</category><tier>0</tier></li>
       <li Class="DNDM.DNDMWallExt"><kind>Everlasting</kind></li>
     </modExtensions>
+    <uiIconPathsStuff Inherit="False" />
   </ThingDef>
 
   <DesignatorDropdownGroupDef>

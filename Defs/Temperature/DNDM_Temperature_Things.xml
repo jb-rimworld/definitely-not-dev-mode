@@ -46,16 +46,15 @@
     <thingClass>Building_WorkTable</thingClass>
     <category>Building</category>
     <graphicData>
-      <texPath>Things/Building/Misc/Campfire</texPath>
+      <texPath>Things/DNDM/Temperature/DevilCampfire</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawRotated>false</drawRotated>
       <allowFlip>false</allowFlip>
-      <color>(255,235,200)</color>
       <damageData>
         <rect>(0.2,0,0.6,0.1)</rect>
       </damageData>
     </graphicData>
-    <uiIconPath>Things/Building/Misc/Campfire_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Temperature/DevilCampfire_MenuIcon</uiIconPath>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <pathCost>42</pathCost>
@@ -125,9 +124,8 @@
     <description>Pretends to be an air conditioner. Sets the room to 18 °C by default (see settings), however large the room and however rude the weather. Indoors only.</description>
     <rotatable>false</rotatable>
     <graphicData>
-      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <texPath>Things/DNDM/Temperature/DevilCooler_MkI</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(235,245,255)</color>
       <shadowData>
         <volume>(0.5,0.3,0.7)</volume>
         <offset>(0,0,-0.15)</offset>
@@ -167,9 +165,8 @@
     <description>Fridge-grade pretending. Sets the room to 6 °C by default (see settings). Food stays happy; colonists in T-shirts, less so. Indoors only.</description>
     <rotatable>false</rotatable>
     <graphicData>
-      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <texPath>Things/DNDM/Temperature/DevilCooler_MkII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(205,225,255)</color>
       <shadowData>
         <volume>(0.5,0.3,0.7)</volume>
         <offset>(0,0,-0.15)</offset>
@@ -209,9 +206,8 @@
     <description>Freezer-grade pretending. Sets the room to -18 °C by default (see settings). Dress warmly or reconsider your life choices. Indoors only.</description>
     <rotatable>false</rotatable>
     <graphicData>
-      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <texPath>Things/DNDM/Temperature/DevilCooler_MkIII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(175,200,255)</color>
       <shadowData>
         <volume>(0.5,0.3,0.7)</volume>
         <offset>(0,0,-0.15)</offset>
@@ -254,9 +250,8 @@
     <drawerType>RealtimeOnly</drawerType>
     <rotatable>false</rotatable>
     <graphicData>
-      <texPath>Things/Building/Misc/TempControl/Heater</texPath>
+      <texPath>Things/DNDM/Temperature/DevilHellfire</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(255,90,45)</color>
       <shadowData>
         <volume>(0.5,0.3,0.7)</volume>
         <offset>(0,0,-0.15)</offset>
@@ -306,9 +301,8 @@
     <description>Sets the room to -273 °C by default (see settings), which is as close to absolute zero as the game lets us sneak. Excellent for a Freeze-Box. WARNING: anything alive inside becomes very still. Indoors only.</description>
     <rotatable>false</rotatable>
     <graphicData>
-      <texPath>DNDM/Temperature/DevilsCooler</texPath>
+      <texPath>Things/DNDM/Temperature/DevilSpaceFreezer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(225,250,255)</color>
       <shadowData>
         <volume>(0.5,0.3,0.7)</volume>
         <offset>(0,0,-0.15)</offset>
@@ -350,9 +344,8 @@
     <description>Heater, cooler and questionable decision in one box. Pick any temperature from -273 to +1000 °C and it makes the room exactly that, however huge. The safe range is entirely up to you (hint: above 240 °C the furniture starts burning on its own). Indoors only.</description>
     <rotatable>false</rotatable>
     <graphicData>
-      <texPath>Things/Building/Misc/TempControl/Heater</texPath>
+      <texPath>Things/DNDM/Temperature/DevilUltimateTemperatureUnit</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(190,120,255)</color>
       <shadowData>
         <volume>(0.5,0.3,0.7)</volume>
         <offset>(0,0,-0.15)</offset>

@@ -30,7 +30,7 @@
     <label>Devil's Growth Lamp Mk. I</label>
     <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
     <graphicData>
-      <color>(0.6,0.9,1)</color>
+      <texPath>Things/DNDM/Extras/DevilGrowthLamp_MkI</texPath>
     </graphicData>
     <uiOrder>3121</uiOrder>
     <comps>
@@ -53,7 +53,7 @@
     <label>Devil's Growth Lamp Mk. II</label>
     <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
     <graphicData>
-      <color>(0.6,1,0.7)</color>
+      <texPath>Things/DNDM/Extras/DevilGrowthLamp_MkII</texPath>
     </graphicData>
     <uiOrder>3122</uiOrder>
     <comps>
@@ -76,7 +76,7 @@
     <label>Devil's Growth Lamp Mk. III</label>
     <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
     <graphicData>
-      <color>(1,0.85,0.4)</color>
+      <texPath>Things/DNDM/Extras/DevilGrowthLamp_MkIII</texPath>
     </graphicData>
     <uiOrder>3123</uiOrder>
     <comps>

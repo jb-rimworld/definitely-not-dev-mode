@@ -8,7 +8,7 @@
     <graphicData>
       <texPath>Things/Building/Special/PsychicEmanator</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2, 2)</drawSize>
+      <drawSize>(1.5,1.5)</drawSize>
       <shadowData>
         <volume>(0.3, 0.6, 0.3)</volume>
         <offset>(0.0, 0.0, -0.1)</offset>
@@ -54,7 +54,7 @@
     <label>Devil's Psychic Emanator Mk. I</label>
     <description>A psychic emanator you didn't have to beg a quest for. Radius 45 cells, +15 mood, +50% psyfocus a day. Works through walls, and through your conscience.</description>
     <graphicData>
-      <color>(200,170,255)</color>
+      <texPath>Things/DNDM/Furniture/DevilEmanator_MkI</texPath>
     </graphicData>
     <uiOrder>2910</uiOrder>
     <modExtensions>
@@ -70,7 +70,7 @@
     <label>Devil's Psychic Emanator Mk. II</label>
     <description>Louder vibes. Radius 150 cells, +30 mood, +200% psyfocus a day, and neural heat quietly evaporates.</description>
     <graphicData>
-      <color>(160,110,255)</color>
+      <texPath>Things/DNDM/Furniture/DevilEmanator_MkII</texPath>
     </graphicData>
     <uiOrder>2911</uiOrder>
     <modExtensions>
@@ -86,7 +86,7 @@
     <label>Devil's Psychic Emanator Mk. III</label>
     <description>Covers the whole map in suspiciously good feelings: +60 mood, +1000% psyfocus a day, neural heat basically optional.</description>
     <graphicData>
-      <color>(255,214,96)</color>
+      <texPath>Things/DNDM/Furniture/DevilEmanator_MkIII</texPath>
     </graphicData>
     <uiOrder>2912</uiOrder>
     <modExtensions>

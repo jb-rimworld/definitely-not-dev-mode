@@ -22,9 +22,8 @@
     <label>Devil's Standing Lamp</label>
     <description>A standing lamp that runs on vibes instead of electricity. The cable is purely decorative.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/LampStanding</texPath>
+      <texPath>Things/DNDM/Light/DevilStandingLamp</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(0.6,0.9,1)</color>
       <shadowData>
         <volume>(0.3, 0.6, 0.3)</volume>
         <offset>(0,0,-0.1)</offset>
@@ -58,9 +57,8 @@
     <description>A wall lamp that needs a wall and nothing else. Electricity was never invited.</description>
     <rotatable>true</rotatable>
     <graphicData>
-      <texPath>Things/Building/Furniture/WallLamp/WallLamp</texPath>
+      <texPath>Things/DNDM/Light/DevilWallLamp</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <color>(0.6,0.9,1)</color>
       <drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
       <drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
       <drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
@@ -69,7 +67,7 @@
         <enabled>false</enabled>
       </damageData>
     </graphicData>
-    <uiIconPath>Things/Building/Furniture/WallLamp/WallLamp_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Light/DevilWallLamp_north</uiIconPath>
     <altitudeLayer>BuildingOnTop</altitudeLayer>
     <statBases>
       <MaxHitPoints>35</MaxHitPoints>
@@ -111,10 +109,9 @@
     <label>Devil's Floodlight</label>
     <description>A floodlight for people who consider "outdoors" a lighting problem. Visible from space, probably.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/FloodLight</texPath>
+      <texPath>Things/DNDM/Light/DevilFloodLight</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(0.55,1,0.85)</color>
-      <drawSize>2.5</drawSize>
+      <drawSize>2</drawSize>
       <addTopAltitudeBias>true</addTopAltitudeBias>
       <shadowData>
         <volume>(0.2, 0.7, 0.2)</volume>
@@ -152,9 +149,8 @@
     <description>Grows crops like a vanilla sun lamp, minus the power bill. Sleeps through nothing.</description>
     <thingClass>Building_SunLamp</thingClass>
     <graphicData>
-      <texPath>Things/Building/Production/LampSun</texPath>
+      <texPath>Things/DNDM/Light/DevilSunLamp_MkI</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(1,0.92,0.55)</color>
       <shadowData>
         <volume>(0.3, 0.6, 0.3)</volume>
         <offset>(0,0,-0.1)</offset>
@@ -202,9 +198,8 @@
     <description>The Mk. I, but it took a few confidence courses. Grows crops across a ridiculous area.</description>
     <thingClass>Building_SunLamp</thingClass>
     <graphicData>
-      <texPath>Things/Building/Production/LampSun</texPath>
+      <texPath>Things/DNDM/Light/DevilSunLamp_MkII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(1,0.7,0.45)</color>
       <drawSize>1.35</drawSize>
       <shadowData>
         <volume>(0.3, 0.6, 0.3)</volume>

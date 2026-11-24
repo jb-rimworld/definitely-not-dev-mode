@@ -54,7 +54,7 @@
     <graphicData>
       <texPath>Things/Building/Special/PsychicEmanator</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2, 2)</drawSize>
+      <drawSize>(1.5,1.5)</drawSize>
       <shadowData>
         <volume>(0.3, 0.6, 0.3)</volume>
         <offset>(0.0, 0.0, -0.1)</offset>
@@ -79,7 +79,7 @@
     <label>Devil's Mood Aura Mk. I</label>
     <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
     <graphicData>
-      <color>(0.6,0.9,1)</color>
+      <texPath>Things/DNDM/Extras/DevilMoodAura_MkI</texPath>
     </graphicData>
     <uiOrder>3131</uiOrder>
     <modExtensions>
@@ -95,7 +95,7 @@
     <label>Devil's Mood Aura Mk. II</label>
     <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
     <graphicData>
-      <color>(0.6,1,0.7)</color>
+      <texPath>Things/DNDM/Extras/DevilMoodAura_MkII</texPath>
     </graphicData>
     <uiOrder>3132</uiOrder>
     <modExtensions>
@@ -111,7 +111,7 @@
     <label>Devil's Mood Aura Mk. III</label>
     <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
     <graphicData>
-      <color>(1,0.85,0.4)</color>
+      <texPath>Things/DNDM/Extras/DevilMoodAura_MkIII</texPath>
     </graphicData>
     <uiOrder>3133</uiOrder>
     <modExtensions>

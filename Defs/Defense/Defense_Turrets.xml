@@ -97,8 +97,7 @@
     <defName>DNDM_Defense_BulletMkI</defName>
     <label>devil's bullet Mk. I</label>
     <graphicData>
-      <texPath>Things/Projectile/Bullet_Small</texPath>
-      <color>(140,255,170)</color>
+      <texPath>Things/DNDM/Defense/DevilBullet_MkI</texPath>
     </graphicData>
     <projectile>
       <damageDef>Bullet</damageDef>
@@ -112,9 +111,8 @@
     <label>devil's turret gun Mk. I</label>
     <description>The part of the Devil's Turret Mk. I that does the paperwork.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <texPath>Things/DNDM/Defense/DevilTurret_MkI_Top</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,255,170)</color>
     </graphicData>
     <statBases>
       <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
@@ -139,10 +137,9 @@
     <label>Devil's Turret Mk. I</label>
     <description>A mini-turret that went to therapy: no ammo, no power, no friendly fire. 45 tiles, 36 damage per bullet, a burst every 1.6 s.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretMini_Base</texPath>
+      <texPath>Things/DNDM/Defense/DevilTurret_MkI_Base</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(3,3)</drawSize>
-      <color>(140,255,170)</color>
+      <drawSize>(1,1)</drawSize>
       <damageData>
         <rect>(0.2,0.2,0.6,0.6)</rect>
       </damageData>
@@ -151,9 +148,8 @@
         <offset>(0,0,0)</offset>
       </shadowData>
     </graphicData>
-    <uiIconPath>Things/Building/Security/TurretMini_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Defense/DevilTurret_MkI_MenuIcon</uiIconPath>
     <uiIconScale>0.90</uiIconScale>
-    <uiIconColor>(140,255,170)</uiIconColor>
     <uiOrder>2100</uiOrder>
     <fillPercent>0.4</fillPercent>
     <statBases>
@@ -167,6 +163,7 @@
     <building>
       <ai_combatDangerous>true</ai_combatDangerous>
       <turretGunDef>DNDM_Defense_TurretGunMkI</turretGunDef>
+      <turretTopDrawSize>2</turretTopDrawSize>
       <turretBurstCooldownTime>1.6</turretBurstCooldownTime>
       <turretBurstWarmupTime>0.2~0.4</turretBurstWarmupTime>
     </building>
@@ -184,8 +181,7 @@
     <defName>DNDM_Defense_BulletMkII</defName>
     <label>devil's bullet Mk. II</label>
     <graphicData>
-      <texPath>Things/Projectile/Bullet_Big</texPath>
-      <color>(120,190,255)</color>
+      <texPath>Things/DNDM/Defense/DevilBullet_MkII</texPath>
     </graphicData>
     <projectile>
       <damageDef>Bullet</damageDef>
@@ -200,9 +196,8 @@
     <label>devil's turret gun Mk. II</label>
     <description>The part of the Devil's Turret Mk. II that files the complaints.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretAutocannon_Top</texPath>
+      <texPath>Things/DNDM/Defense/DevilTurret_MkII_Top</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(120,190,255)</color>
     </graphicData>
     <statBases>
       <RangedWeapon_Cooldown>0.48</RangedWeapon_Cooldown>
@@ -227,11 +222,9 @@
     <label>Devil's Turret Mk. II</label>
     <description>An autocannon with the barrel paperwork lost on purpose. 62 tiles, 120 damage per shell, a burst every 0.48 s.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretHeavy_Base</texPath>
+      <texPath>Things/DNDM/Defense/DevilTurret_MkII_Base</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.5, 1.5)</drawSize>
-      <drawOffset>(0,0,-0.1)</drawOffset>
-      <color>(120,190,255)</color>
+      <drawSize>(2,2)</drawSize>
       <damageData>
         <rect>(0.2,0.2,0.6,0.6)</rect>
       </damageData>
@@ -240,9 +233,8 @@
         <offset>(0,0,-0.05)</offset>
       </shadowData>
     </graphicData>
-    <uiIconPath>Things/Building/Security/TurretAutocannon_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Defense/DevilTurret_MkII_MenuIcon</uiIconPath>
     <uiIconScale>0.95</uiIconScale>
-    <uiIconColor>(120,190,255)</uiIconColor>
     <uiOrder>2101</uiOrder>
     <size>(2,2)</size>
     <fillPercent>0.5</fillPercent>
@@ -276,8 +268,7 @@
     <defName>DNDM_Defense_BulletMkIII</defName>
     <label>devil's bullet Mk. III</label>
     <graphicData>
-      <texPath>Things/Projectile/Bullet_Big</texPath>
-      <color>(230,140,255)</color>
+      <texPath>Things/DNDM/Defense/DevilBullet_MkIII</texPath>
     </graphicData>
     <projectile>
       <damageDef>Bullet</damageDef>
@@ -292,9 +283,8 @@
     <label>devil's turret gun Mk. III</label>
     <description>The part of the Devil's Turret Mk. III that ends the discussion.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretSniper_Top</texPath>
+      <texPath>Things/DNDM/Defense/DevilTurret_MkIII_Top</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(230,140,255)</color>
     </graphicData>
     <statBases>
       <RangedWeapon_Cooldown>0.25</RangedWeapon_Cooldown>
@@ -319,11 +309,9 @@
     <label>Devil's Turret Mk. III</label>
     <description>Definitely not an admin tool. 79 tiles, 1200 damage per slug, a burst every 0.25 s, misses only on paper.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretHeavy_Base</texPath>
+      <texPath>Things/DNDM/Defense/DevilTurret_MkIII_Base</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.5, 1.5)</drawSize>
-      <drawOffset>(0,0,-0.1)</drawOffset>
-      <color>(230,140,255)</color>
+      <drawSize>(2,2)</drawSize>
       <damageData>
         <rect>(0.2,0.2,0.6,0.6)</rect>
       </damageData>
@@ -332,9 +320,8 @@
         <offset>(0,0,-0.05)</offset>
       </shadowData>
     </graphicData>
-    <uiIconPath>Things/Building/Security/TurretSniper_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Defense/DevilTurret_MkIII_MenuIcon</uiIconPath>
     <uiIconScale>0.95</uiIconScale>
-    <uiIconColor>(230,140,255)</uiIconColor>
     <uiOrder>2102</uiOrder>
     <size>(2,2)</size>
     <fillPercent>0.5</fillPercent>

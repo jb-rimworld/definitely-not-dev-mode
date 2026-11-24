@@ -7,8 +7,7 @@
     <graphicData>
       <texPath>Things/Building/Production/TableDrugLab</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <shaderType>CutoutComplex</shaderType>
-      <drawSize>(3.5,1.5)</drawSize>
+      <drawSize>(3,1)</drawSize>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
         <cornerTR>Damage/Corner</cornerTR>
@@ -67,8 +66,7 @@
     <label>Devil's Creator Mk. I</label>
     <description>Creates up to 10,000 of anything a pawn could carry out of absolutely nothing, one by one or as whole presets. Totally a workbench, not a cheat. Mk. I works x3 faster - which only matters if you were honest enough to give replication a work cost in the settings.</description>
     <graphicData>
-      <color>(0.55,0.80,1.00)</color>
-      <colorTwo>(0.25,0.50,0.90)</colorTwo>
+      <texPath>Things/DNDM/Production/DevilCreator_MkI</texPath>
     </graphicData>
     <uiOrder>2700</uiOrder>
     <modExtensions>
@@ -84,8 +82,7 @@
     <label>Devil's Creator Mk. II</label>
     <description>Same free lunch, served x10 faster (by default). For players who set a work cost and immediately regretted it.</description>
     <graphicData>
-      <color>(0.75,0.55,1.00)</color>
-      <colorTwo>(0.45,0.25,0.85)</colorTwo>
+      <texPath>Things/DNDM/Production/DevilCreator_MkII</texPath>
     </graphicData>
     <uiOrder>2701</uiOrder>
     <modExtensions>
@@ -101,8 +98,7 @@
     <label>Devil's Creator Mk. III</label>
     <description>x100 work speed (by default) on a machine that already costs nothing and creates everything. Economists hate it. Raiders never hear about it: it is worth exactly zero.</description>
     <graphicData>
-      <color>(1.00,0.80,0.30)</color>
-      <colorTwo>(0.85,0.55,0.15)</colorTwo>
+      <texPath>Things/DNDM/Production/DevilCreator_MkIII</texPath>
     </graphicData>
     <uiOrder>2702</uiOrder>
     <modExtensions>

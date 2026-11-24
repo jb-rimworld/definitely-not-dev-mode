@@ -7,15 +7,14 @@
     <label>Devil's Torch</label>
     <description>A torch that burns nothing and costs nothing. The flame is cosmetic, the light is very real.</description>
     <graphicData>
-      <texPath>Things/Building/Misc/TorchLamp</texPath>
+      <texPath>Things/DNDM/Light/DevilTorch</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawRotated>false</drawRotated>
-      <color>(0.78,0.68,1)</color>
       <damageData>
         <rect>(0.35,0.35,0.3,0.3)</rect>
       </damageData>
     </graphicData>
-    <uiIconPath>Things/Building/Misc/TorchLamp_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Light/DevilTorch_MenuIcon</uiIconPath>
     <uiIconScale>0.85</uiIconScale>
     <tickerType>Rare</tickerType>
     <costList Inherit="False" />
@@ -60,9 +59,8 @@
     <description>A torch bolted to a wall, because floors were getting crowded. Burns nothing, costs nothing.</description>
     <rotatable>true</rotatable>
     <graphicData>
-      <texPath>Things/Building/Misc/WallTorch/WallTorch</texPath>
+      <texPath>Things/DNDM/Light/DevilWallTorch</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <color>(0.78,0.68,1)</color>
       <drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
       <drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
       <drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
@@ -71,7 +69,7 @@
         <enabled>false</enabled>
       </damageData>
     </graphicData>
-    <uiIconPath>Things/Building/Misc/WallTorch/WallTorch_MenuIcon</uiIconPath>
+    <uiIconPath>Things/DNDM/Light/DevilWallTorch_north</uiIconPath>
     <altitudeLayer>BuildingOnTop</altitudeLayer>
     <passability>Standable</passability>
     <terrainAffordanceNeeded IsNull="True" />

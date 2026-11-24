@@ -37,10 +37,9 @@
     <label>Devil's Concierge Mk. I</label>
     <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/Dresser</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilConcierge_MkI</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
-      <color>(1,0.85,0.4)</color>
     </graphicData>
     <size>(2,1)</size>
     <uiOrder>3141</uiOrder>
@@ -60,10 +59,9 @@
     <label>Devil's Concierge Mk. II</label>
     <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/Dresser</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilConcierge_MkII</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
-      <color>(1,0.7,0.2)</color>
     </graphicData>
     <size>(2,1)</size>
     <uiOrder>3141</uiOrder>
@@ -83,10 +81,9 @@
     <label>Devil's Concierge Mk. III</label>
     <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/Dresser</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilConcierge_MkIII</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
-      <color>(1,0.45,0.1)</color>
     </graphicData>
     <size>(2,1)</size>
     <uiOrder>3141</uiOrder>
@@ -106,9 +103,8 @@
     <label>Devil's ATM Mk. I</label>
     <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
     <graphicData>
-      <texPath>Things/Building/Misc/VitalsMonitor</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilATM_MkI</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <color>(0.6,1,0.7)</color>
     </graphicData>
     <size>(1,1)</size>
     <uiOrder>3142</uiOrder>
@@ -128,9 +124,8 @@
     <label>Devil's ATM Mk. II</label>
     <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
     <graphicData>
-      <texPath>Things/Building/Misc/VitalsMonitor</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilATM_MkII</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <color>(0.4,1,0.5)</color>
     </graphicData>
     <size>(1,1)</size>
     <uiOrder>3142</uiOrder>
@@ -150,9 +145,8 @@
     <label>Devil's ATM Mk. III</label>
     <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
     <graphicData>
-      <texPath>Things/Building/Misc/VitalsMonitor</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilATM_MkIII</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <color>(0.9,1,0.3)</color>
     </graphicData>
     <size>(1,1)</size>
     <uiOrder>3142</uiOrder>
@@ -172,10 +166,9 @@
     <label>Devil's Croupier</label>
     <description>Sits in your casino and has opinions about the odds. One switch: house always wins, house always loses, or honest vanilla odds.</description>
     <graphicData>
-      <texPath>Things/Building/Special/PsychicEmanator</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilCroupier</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2, 2)</drawSize>
-      <color>(1,0.3,0.3)</color>
+      <drawSize>(1.5,1.5)</drawSize>
       <shadowData>
         <volume>(0.3, 0.6, 0.3)</volume>
         <offset>(0.0, 0.0, -0.1)</offset>
@@ -200,10 +193,9 @@
     <label>Devil's Critic</label>
     <description>A comfortable armchair with a very kind reviewer in it. Every departure report from your guests gets five stars.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/Armchair</texPath>
+      <texPath>Things/DNDM/Hospitality/DevilCriticThrone</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(3,3)</drawSize>
-      <color>(1,0.85,0.2)</color>
+      <drawSize>(1,1)</drawSize>
     </graphicData>
     <size>(1,1)</size>
     <uiOrder>3144</uiOrder>

@@ -16,6 +16,7 @@
       <DoorOpenSpeed>1</DoorOpenSpeed>
     </statBases>
     <graphicData>
+      <shaderType>CutoutComplex</shaderType>
       <texPath>Things/Building/Door/DoorSimple_Mover</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <damageData>
@@ -35,8 +36,9 @@
     <label>Devil's Instant Door Mk. I</label>
     <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
     <graphicData>
-      <color>(0.6,0.9,1)</color>
+      <texPath>Things/DNDM/Extras/DevilInstantDoor_MkI_Mover</texPath>
     </graphicData>
+    <uiIconPath>Things/DNDM/Extras/DevilInstantDoor_MkI_MenuIcon</uiIconPath>
     <uiOrder>3151</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension">
@@ -51,8 +53,9 @@
     <label>Devil's Instant Door Mk. II</label>
     <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
     <graphicData>
-      <color>(0.6,1,0.7)</color>
+      <texPath>Things/DNDM/Extras/DevilInstantDoor_MkII_Mover</texPath>
     </graphicData>
+    <uiIconPath>Things/DNDM/Extras/DevilInstantDoor_MkII_MenuIcon</uiIconPath>
     <uiOrder>3152</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension">
@@ -67,8 +70,9 @@
     <label>Devil's Instant Door Mk. III</label>
     <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
     <graphicData>
-      <color>(1,0.85,0.4)</color>
+      <texPath>Things/DNDM/Extras/DevilInstantDoor_MkIII_Mover</texPath>
     </graphicData>
+    <uiIconPath>Things/DNDM/Extras/DevilInstantDoor_MkIII_MenuIcon</uiIconPath>
     <uiOrder>3153</uiOrder>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension">

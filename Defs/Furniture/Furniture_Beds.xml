@@ -51,11 +51,11 @@
     <label>Devil's Bed</label>
     <description>A bed for people who consider sleep a bug. Instant rest, wounds close at 300 HP per hour, limbs grow back and psyfocus refills by 200% a day. Totally not Dev Mode.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/Bed/Bed</texPath>
+      <texPath>Things/DNDM/Furniture/DevilBed</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <shaderType>CutoutComplex</shaderType>
-      <drawSize>(2,2)</drawSize>
-      <color>(176,132,255)</color>
+      <drawSize>(1,2)</drawSize>
+      <color>(255,255,255)</color>
       <colorTwo>(255,214,96)</colorTwo>
       <damageData>
         <rect>(0,0.05,1,1.95)</rect>
@@ -80,11 +80,11 @@
     <label>Devil's Double Bed</label>
     <description>Same miracle, twice the mattress. Instant rest, wounds close at 300 HP per hour, limbs grow back and psyfocus refills by 200% a day. Counts as a royal bed, because who would check.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/Bed/RoyalBed</texPath>
+      <texPath>Things/DNDM/Furniture/DevilDoubleBed</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <shaderType>CutoutComplex</shaderType>
-      <drawSize>(2.05,2.05)</drawSize>
-      <color>(176,132,255)</color>
+      <drawSize>(2,2)</drawSize>
+      <color>(255,255,255)</color>
       <colorTwo>(255,214,96)</colorTwo>
       <damageData>
         <rect>(0,0.05,2,1.95)</rect>

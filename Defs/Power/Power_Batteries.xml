@@ -8,10 +8,9 @@
     <thingClass>DNDM.Building_DNDMBattery</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/Battery</texPath>
+      <texPath>Things/DNDM/Power/DevilBattery_MkI</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(2,3)</drawSize>
-      <color>(160,205,255)</color>
+      <drawSize>(1,2)</drawSize>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
         <cornerTR>Damage/Corner</cornerTR>
@@ -70,10 +69,9 @@
     <thingClass>DNDM.Building_DNDMBattery</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/Battery</texPath>
+      <texPath>Things/DNDM/Power/DevilBattery_MkII</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(2,3)</drawSize>
-      <color>(170,255,170)</color>
+      <drawSize>(1,2)</drawSize>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
         <cornerTR>Damage/Corner</cornerTR>
@@ -132,10 +130,9 @@
     <thingClass>DNDM.Building_DNDMBattery</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/Battery</texPath>
+      <texPath>Things/DNDM/Power/DevilBattery_MkIII</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(2,3)</drawSize>
-      <color>(255,160,235)</color>
+      <drawSize>(1,2)</drawSize>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
         <cornerTR>Damage/Corner</cornerTR>

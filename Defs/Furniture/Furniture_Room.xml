@@ -11,9 +11,8 @@
     <surfaceType>Item</surfaceType>
     <uiOrder>2061</uiOrder>
     <graphicData>
-      <texPath>Things/Building/Furniture/EndTable</texPath>
+      <texPath>Things/DNDM/Furniture/DevilEndTable</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <color>(176,132,255)</color>
       <shadowData>
         <volume>(0.3, 0.6, 0.3)</volume>
       </shadowData>
@@ -59,10 +58,9 @@
     <label>Devil's Dresser</label>
     <description>Holds no clothes, only confidence. Adds +80 impressiveness to its room and pampers every bed within 8 cells. Up to 4 stack per bed.</description>
     <graphicData>
-      <texPath>Things/Building/Furniture/Dresser</texPath>
+      <texPath>Things/DNDM/Furniture/DevilDresser</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
-      <color>(176,132,255)</color>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
         <cornerTR>Damage/Corner</cornerTR>
@@ -115,9 +113,8 @@
     <label>Devil's Noble Bureau</label>
     <description>Files all the paperwork so nobody has to build a real throne room. Every royal (and ideological) room requirement in its room counts as met: size, floor, beauty, furniture, the lot.</description>
     <graphicData>
-      <texPath>Things/Building/Misc/AncientTerminal/AncientTerminal</texPath>
+      <texPath>Things/DNDM/Furniture/DevilNobleBureau</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <color>(255,214,96)</color>
       <shadowData>
         <volume>(0.55, 0.30, 0.40)</volume>
       </shadowData>

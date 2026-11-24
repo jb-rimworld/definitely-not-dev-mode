@@ -8,10 +8,9 @@
     <thingClass>Building</thingClass>
     <drawerType>MapMeshOnly</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/ChemfuelPoweredGenerator</texPath>
+      <texPath>Things/DNDM/Power/DevilReactor_MkI</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2,2)</drawSize>
-      <color>(150,215,255)</color>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
@@ -63,10 +62,9 @@
     <thingClass>Building</thingClass>
     <drawerType>MapMeshOnly</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/ChemfuelPoweredGenerator</texPath>
+      <texPath>Things/DNDM/Power/DevilReactor_MkII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2,2)</drawSize>
-      <color>(165,255,150)</color>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
@@ -118,10 +116,9 @@
     <thingClass>Building</thingClass>
     <drawerType>MapMeshOnly</drawerType>
     <graphicData>
-      <texPath>Things/Building/Power/ChemfuelPoweredGenerator</texPath>
+      <texPath>Things/DNDM/Power/DevilReactor_MkIII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3,3)</drawSize>
-      <color>(255,150,235)</color>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>

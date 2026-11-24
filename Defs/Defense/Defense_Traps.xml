@@ -33,14 +33,12 @@
     <label>Devil's Spike Trap Mk. I</label>
     <description>Five spikes with a strong opinion about trespassers and none about you. 300 damage per spring, enemies only.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TrapSpikeArmed</texPath>
+      <texPath>Things/DNDM/Defense/DevilSpikeTrap_MkI</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,255,170)</color>
       <damageData>
         <rect>(0,0,1,0.15)</rect>
       </damageData>
     </graphicData>
-    <uiIconColor>(140,255,170)</uiIconColor>
     <uiOrder>2110</uiOrder>
     <statBases>
       <Mass>2.5</Mass>
@@ -64,14 +62,12 @@
     <label>Devil's Spike Trap Mk. II</label>
     <description>Like Mk. I, but it read the manual. 1000 damage per spring, enemies only.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TrapSpikeArmed</texPath>
+      <texPath>Things/DNDM/Defense/DevilSpikeTrap_MkII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(120,190,255)</color>
       <damageData>
         <rect>(0,0,1,0.15)</rect>
       </damageData>
     </graphicData>
-    <uiIconColor>(120,190,255)</uiIconColor>
     <uiOrder>2111</uiOrder>
     <statBases>
       <Mass>2.5</Mass>
@@ -95,14 +91,12 @@
     <label>Devil's Spike Trap Mk. III</label>
     <description>A floor tile with a deletion policy. 10000 damage per spring, enemies only.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TrapSpikeArmed</texPath>
+      <texPath>Things/DNDM/Defense/DevilSpikeTrap_MkIII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(230,140,255)</color>
       <damageData>
         <rect>(0,0,1,0.15)</rect>
       </damageData>
     </graphicData>
-    <uiIconColor>(230,140,255)</uiIconColor>
     <uiOrder>2112</uiOrder>
     <statBases>
       <Mass>2.5</Mass>
