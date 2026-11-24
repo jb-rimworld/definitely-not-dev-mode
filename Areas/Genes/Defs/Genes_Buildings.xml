@@ -51,6 +51,7 @@
 
   <ThingDef Name="DNDM_GenesBuildingBase" ParentName="BuildingBase" Abstract="True">
     <designationCategory>Biotech</designationCategory>
+    <tradeability>None</tradeability>  <!-- merge step: never stocked or bought by traders, like the other areas -->
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <fillPercent>0.4</fillPercent>

@@ -21,17 +21,20 @@ namespace DNDM
         }
     }
 
-    /// <summary>Devil's Notary (setting waiveApparelFood): no title forbids any food while a Notary stands on a home map.</summary>
+    /// <summary>Devil's Notary (setting waiveApparelFood): no title forbids any food for the colony's own pawns while a Notary stands on a home map.</summary>
     [HarmonyPatch(typeof(FoodUtility), nameof(FoodUtility.InappropriateForTitle))]
     public static class Patch_DevilsNotaryFood
     {
         static bool Prepare() => ModsConfig.RoyaltyActive;
 
-        static void Postfix(ref bool __result)
+        static void Postfix(Pawn __1, ref bool __result)  // __1 = Pawn p (by index, robust against renamed parameters)
         {
-            if (!__result || !Waived()) return;
+            if (!__result || !Ours(__1) || !Waived()) return;
             __result = false;
         }
+
+        /// <summary>Merge step: only the colony's own nobles; visiting Empire pawns keep vanilla rules.</summary>
+        internal static bool Ours(Pawn p) => p != null && p.Faction == Faction.OfPlayer;
 
         internal static bool Waived()
         {
@@ -46,9 +49,9 @@ namespace DNDM
     {
         static bool Prepare() => ModsConfig.RoyaltyActive;
 
-        static void Postfix(ref ThoughtState __result)
+        static void Postfix(Pawn __0, ref ThoughtState __result)
         {
-            if (__result.Active && Patch_DevilsNotaryFood.Waived()) __result = ThoughtState.Inactive;
+            if (__result.Active && Patch_DevilsNotaryFood.Ours(__0) && Patch_DevilsNotaryFood.Waived()) __result = ThoughtState.Inactive;
         }
     }
 
@@ -58,9 +61,9 @@ namespace DNDM
     {
         static bool Prepare() => ModsConfig.RoyaltyActive;
 
-        static void Postfix(ref ThoughtState __result)
+        static void Postfix(Pawn __0, ref ThoughtState __result)
         {
-            if (__result.Active && Patch_DevilsNotaryFood.Waived()) __result = ThoughtState.Inactive;
+            if (__result.Active && Patch_DevilsNotaryFood.Ours(__0) && Patch_DevilsNotaryFood.Waived()) __result = ThoughtState.Inactive;
         }
     }
 }

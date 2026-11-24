@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
-  <v1.7><li>Common</li><li>1.7</li></v1.7>
+  <v1.7>
+    <li>Common</li>
+    <li>1.7</li>
+    <!-- Conditional areas: one folder per area, loaded only with its DLC / mod (same list as DNDMAreas.Conditional) -->
+    <li IfModActive="Ludeon.RimWorld.Royalty">Areas/Royalty</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">Areas/Ideology</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Areas/Genes</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">Areas/Anomaly</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">Areas/Gravship</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Areas/VEF</li>
+    <li IfModActive="Haplo.Miscellaneous.Robots">Areas/MiscRobots</li>
+  </v1.7>
 </loadFolders>

@@ -15,6 +15,49 @@ namespace DNDM
     {
         static readonly Dictionary<string, DNDMModule> byId = new Dictionary<string, DNDMModule>();
 
+        /// <summary>
+        /// Every area of the mod with the package that must be active for it (null = always, folder <c>Common/</c>).
+        /// Conditional areas load <c>Areas/&lt;Id&gt;/</c> through <c>LoadFolders.xml</c> with exactly this packageId
+        /// (<c>IfModActive</c>); their module's <see cref="DNDMModule.Available"/> asks the same package, so the C# side
+        /// and the XML side switch together. <c>tools/check/static_check.py</c> keeps this table, LoadFolders.xml
+        /// and the module classes in sync.
+        /// </summary>
+        public static readonly (string id, string packageId)[] All =
+        {
+            ("Light", null), ("Floors", null), ("Walls", null), ("Furniture", null), ("Power", null),
+            ("Temperature", null), ("Defense", null), ("Extras", null), ("Replicator", null), ("Production", null),
+            ("ZeroBuild", null), ("Wealth", null), ("Console", null),
+            ("Hospitality", "juliusberger00.hearthharbor"),  // no folder: its defs live in Common, gated by HHBridge
+            ("Royalty", "Ludeon.RimWorld.Royalty"),
+            ("Ideology", "Ludeon.RimWorld.Ideology"),
+            ("Genes", "Ludeon.RimWorld.Biotech"),
+            ("Anomaly", "Ludeon.RimWorld.Anomaly"),
+            ("Gravship", "Ludeon.RimWorld.Odyssey"),
+            ("VEF", "OskarPotocki.VanillaFactionsExpanded.Core"),
+            ("MiscRobots", "Haplo.Miscellaneous.Robots"),
+        };
+
+        /// <summary>True when the area's DLC/mod is present (its module is registered and <see cref="DNDMModule.Available"/>).</summary>
+        public static bool Available(string areaId)
+        {
+            if (string.IsNullOrEmpty(areaId)) return true;
+            int slash = areaId.IndexOf('/');
+            DNDMModule m = Module(slash < 0 ? areaId : areaId.Substring(0, slash));
+            return m != null && m.Available;
+        }
+
+        /// <summary>Startup check: a conditional area's module must be registered exactly when its package is active.</summary>
+        public static void Verify()
+        {
+            foreach (var (id, pkg) in All)
+            {
+                if (id == "Hospitality") continue;  // availability comes from HHBridge (soft detection), not a load folder
+                bool want = pkg == null || ModsConfig.IsActive(pkg);
+                bool have = Module(id) != null;
+                if (want != have) DNDMLog.Warn("area " + id + ": package " + (pkg ?? "-") + (want ? " active but module missing" : " inactive but module registered"));
+            }
+        }
+
         static DNDMModule Module(string id)
         {
             if (id == null) return null;

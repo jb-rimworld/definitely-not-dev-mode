@@ -64,20 +64,6 @@
     </items>
   </DNDM.CreatorPresetDef>
 
-  <DNDM.CreatorPresetDef>
-    <defName>DNDM_CP_Ody_VacsuitSet</defName>
-    <label>vacsuit set</label>
-    <description>A vacsuit and helmet for every colonist. Space is cold and does not negotiate.</description>
-    <tab>Odyssey</tab>
-    <group>Vacuum</group>
-    <order>10</order>
-    <perColonist>true</perColonist>
-    <quality>Good</quality>
-    <items>
-      <li><thing>Apparel_Vacsuit</thing></li>
-      <li><thing>Apparel_VacsuitHelmet</thing></li>
-    </items>
-  </DNDM.CreatorPresetDef>
 
   <DNDM.CreatorPresetDef>
     <defName>DNDM_CP_Ody_VacuumBody</defName>

@@ -27,20 +27,6 @@
     </items>
   </DNDM.CreatorPresetDef>
 
-  <DNDM.CreatorPresetDef>
-    <defName>DNDM_CP_Ano_Serums</defName>
-    <label>serum cabinet</label>
-    <description>Juggernaut, metalblood, mind-numb, voidsight and ghoul resurrection serum. Side effects in the small print, which is in the void.</description>
-    <tab>Anomaly</tab>
-    <order>10</order>
-    <items>
-      <li><thing>JuggernautSerum</thing></li>
-      <li><thing>MetalbloodSerum</thing></li>
-      <li><thing>MindNumbSerum</thing></li>
-      <li><thing>VoidsightSerum</thing></li>
-      <li><thing>GhoulResurrectionSerum</thing></li>
-    </items>
-  </DNDM.CreatorPresetDef>
 
   <DNDM.CreatorPresetDef>
     <defName>DNDM_CP_Ano_GhoulParts</defName>

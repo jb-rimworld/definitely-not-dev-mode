@@ -128,7 +128,7 @@ namespace DNDM
             float f = 1f;
             foreach (var d in Lecterns)
                 if (map.listerThings.AnyThingWithDef(d))
-                    f = Math.Max(f, d.GetCompProperties<CompProperties_DevilsLectern>()?.factor ?? 1f);
+                    f = Math.Max(f, d.GetCompProperties<CompProperties_DevilsResearchLectern>()?.factor ?? 1f);
             return f;
         }
 

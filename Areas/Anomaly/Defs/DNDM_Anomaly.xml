@@ -346,7 +346,7 @@
     <size>(1,1)</size>
     <uiOrder>3225</uiOrder>
     <comps>
-      <li Class="DNDM.CompProperties_DevilsLectern">
+      <li Class="DNDM.CompProperties_DevilsResearchLectern">
         <factor>3</factor>
       </li>
     </comps>
@@ -371,7 +371,7 @@
     <size>(1,1)</size>
     <uiOrder>3225</uiOrder>
     <comps>
-      <li Class="DNDM.CompProperties_DevilsLectern">
+      <li Class="DNDM.CompProperties_DevilsResearchLectern">
         <factor>10</factor>
       </li>
     </comps>
@@ -396,7 +396,7 @@
     <size>(1,1)</size>
     <uiOrder>3225</uiOrder>
     <comps>
-      <li Class="DNDM.CompProperties_DevilsLectern">
+      <li Class="DNDM.CompProperties_DevilsResearchLectern">
         <factor>100</factor>
       </li>
     </comps>

@@ -136,14 +136,14 @@ namespace DNDM
     }
 
     // ======================================================================= Devil's Research Lectern
-    public class CompProperties_DevilsLectern : CompProperties
+    public class CompProperties_DevilsResearchLectern : CompProperties
     {
         /// <summary>Multiplier on Anomaly knowledge from every study on the map (strongest lectern counts).</summary>
         public float factor = 3f;
-        public CompProperties_DevilsLectern() { compClass = typeof(CompDevilsLectern); }
+        public CompProperties_DevilsResearchLectern() { compClass = typeof(CompDevilsResearchLectern); }
     }
 
-    public class CompDevilsLectern : ThingComp
+    public class CompDevilsResearchLectern : ThingComp
     {
         public override string CompInspectStringExtra()
             => parent.Spawned ? "DNDM_Anomaly_LecternInspect".Translate(AnomalyModule.LecternFactor(parent.Map).ToString("0.#")) : null;

@@ -242,6 +242,7 @@ namespace DNDM
                 try { m.OnDefsLoaded(); } catch (Exception e) { DNDMLog.Err("OnDefsLoaded " + m.Id + ": " + e); }
             }
             All();
+            DNDMAreas.Verify();
             DNDMLog.Msg("loaded " + DNDMRegistry.Modules.Count + " modules: " + string.Join(", ", DNDMRegistry.Modules.Select(m => m.Id)));
         }
 

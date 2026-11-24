@@ -8,6 +8,9 @@
 6. every DNDM def that is buildable has label and description (DesignatorDropdownGroupDef / DesignationCategoryDef too)
 7. textures: tools/art/needs.py
 8. the decompiled 1.7 source has every member this mod patches or reaches by name (list below)
+9. conditional areas Areas/<AreaId>/: tools/check/areas_check.py (LoadFolders <-> DNDMAreas.All <-> modules, references
+   available under each area's condition, EN/DE parity per scope, textures, no defName collisions with each other or vanilla/DLC)
+10. Other mods areas: tools/check/othermods_check.py
 Exit code 0 = all fine."""
 import re, sys, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
@@ -185,6 +188,9 @@ for f, r in trees.items():
 p = subprocess.run([sys.executable, "-I", str(R / "tools/check/othermods_check.py")], capture_output=True, text=True)
 if p.returncode != 0: bad += [l for l in p.stdout.splitlines() if l.startswith("FAIL")] or ["othermods_check failed: " + p.stderr.strip()[-200:]]
 # --- end Other mods areas ---
+p = subprocess.run([sys.executable, "-I", str(R / "tools/check/areas_check.py")], capture_output=True, text=True)
+print(p.stdout.splitlines()[0] if p.stdout else "[areas] no output")
+if p.returncode != 0: bad += [l[5:] for l in p.stdout.splitlines() if l.startswith("FAIL")] or ["areas_check failed: " + p.stderr.strip()[-200:]]
 if DECOMP.exists():
     for rel, rx in members:
         f = DECOMP / rel
