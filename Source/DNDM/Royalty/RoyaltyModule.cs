@@ -24,6 +24,7 @@ namespace DNDM
         public override string Id => "Royalty";
         public override int Order => 970;
         public override bool Available => ModsConfig.RoyaltyActive;
+        public override int ArchitectSection => 24;  // merge step: own block in the Devil's tab (Genes 11, Console 12, Gravship 21, Anomaly 22, Ideology 23, Royalty 24, other mods 30)
 
         // ---------------- settings (Scribe key "Royalty_<field>") ----------------
         public bool[] on = { true, true, true, true };

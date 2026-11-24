@@ -24,6 +24,7 @@ namespace DNDM
         public override string Id => "Ideology";
         public override int Order => 960;
         public override bool Available => ModsConfig.IdeologyActive;
+        public override int ArchitectSection => 23;  // merge step: own block in the Devil's tab (Genes 11, Console 12, Gravship 21, Anomaly 22, Ideology 23, Royalty 24, other mods 30)
 
         // ---------------- settings (field, Scribe key "Ideology_<field>") ----------------
         /// <summary>Family switches (sub areas), index = <see cref="Fam"/>.</summary>
