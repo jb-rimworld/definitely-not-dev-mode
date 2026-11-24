@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Genes>Genes &amp; Mechs</DNDM_Tab_Genes>
+
+  <!-- descriptions (numbers come from the settings) -->
+  <DNDM_Genes_Desc_GenePrinter>Pick any gene from a searchable list of every gene the game knows, and the printer makes a genepack with it. Instantly, for free, no donor involved.</DNDM_Genes_Desc_GenePrinter>
+  <DNDM_Genes_Desc_GenePrinterArchite>Archite genes included. Nobody asks for capsules.</DNDM_Genes_Desc_GenePrinterArchite>
+  <DNDM_Genes_Desc_GenePrinterBank>The pack goes straight into the nearest gene bank with room within {0} cells, otherwise onto the floor.</DNDM_Genes_Desc_GenePrinterBank>
+  <DNDM_Genes_Desc_GeneBank>Holds {0} genepacks without power and keeps them fresh. Adds {1} complexity to every gene assembler within {2} cells.</DNDM_Genes_Desc_GeneBank>
+  <DNDM_Genes_Desc_GeneBankArchite>Gene assemblers linked to this one need no archite capsules.</DNDM_Genes_Desc_GeneBankArchite>
+  <DNDM_Genes_Desc_Implanter>Pick a xenogerm lying on this map and a colonist, prisoner or slave: done. No surgery, no coma, no regrowing. Fair warning: it replaces the old xenogenes, like any xenogerm.</DNDM_Genes_Desc_Implanter>
+  <DNDM_Genes_Desc_ImplanterAura>It also ends xenogermination comas and gene regrowing of your people within {0} cells.</DNDM_Genes_Desc_ImplanterAura>
+  <DNDM_Genes_Desc_GrowthVat>A growth vat in a hurry: children grow and embryos gestate at x{0}, x{1} or x{2} the vanilla vat speed (Mk. I, II, III, set on the vat). Vat learning keeps its own pace, so fast-grown children learn less.</DNDM_Genes_Desc_GrowthVat>
+  <DNDM_Genes_Desc_GrowthVatFree>Needs no power and no food.</DNDM_Genes_Desc_GrowthVatFree>
+  <DNDM_Genes_Desc_BandNode>Adds {0} bandwidth to every mechanitor of the colony, wherever they are. No tuning.</DNDM_Genes_Desc_BandNode>
+  <DNDM_Genes_Desc_BandNodeRange>Mechanitors with Devil's band command their mechs anywhere on the map.</DNDM_Genes_Desc_BandNodeRange>
+  <DNDM_Genes_Desc_BandNodeWarn>Fair warning: deconstruct it while the mechs use that bandwidth and the extra ones go uncontrolled.</DNDM_Genes_Desc_BandNodeWarn>
+  <DNDM_Genes_Desc_Gestator>Pick a mechanitor and a mech: the mech walks out, bound to that mechanitor. No resources, no gestation time, bandwidth still applies.</DNDM_Genes_Desc_Gestator>
+  <DNDM_Genes_Desc_GestatorAll>Every mech is on the list, researched or not.</DNDM_Genes_Desc_GestatorAll>
+  <DNDM_Genes_Desc_Recharger>Keeps every colony mech within {0} cells at full energy. No waste, no plugging in.</DNDM_Genes_Desc_Recharger>
+  <DNDM_Genes_Desc_RechargerMap>Keeps every colony mech on this map at full energy. No waste, no plugging in.</DNDM_Genes_Desc_RechargerMap>
+
+  <!-- gizmos, dialogs, messages -->
+  <DNDM_Genes_Print>Print genepack...</DNDM_Genes_Print>
+  <DNDM_Genes_Print_Desc>Pick a gene. The printer makes a genepack with it, as often as you click.</DNDM_Genes_Print_Desc>
+  <DNDM_Genes_PickGene>Print which gene?</DNDM_Genes_PickGene>
+  <DNDM_Genes_ArchiteTag> (archite)</DNDM_Genes_ArchiteTag>
+  <DNDM_Genes_Search>Search...</DNDM_Genes_Search>
+  <DNDM_Genes_Printed>Genepack printed: {0}.</DNDM_Genes_Printed>
+  <DNDM_Genes_PrintedInto>Genepack printed: {0}, stored in {1}.</DNDM_Genes_PrintedInto>
+  <DNDM_Genes_Implant>Implant xenogerm...</DNDM_Genes_Implant>
+  <DNDM_Genes_Implant_Desc>Pick a xenogerm on this map, then who gets it. Instant, no coma, no regrowing.</DNDM_Genes_Implant_Desc>
+  <DNDM_Genes_NoXenogerm>There is no xenogerm on this map. The gene assembler makes them.</DNDM_Genes_NoXenogerm>
+  <DNDM_Genes_NoReceiver>Nobody on this map can take a xenogerm.</DNDM_Genes_NoReceiver>
+  <DNDM_Genes_Implanted>{0} now carries {1}.</DNDM_Genes_Implanted>
+  <DNDM_Genes_VatSpeed>Speed: Mk. {0} (x{1})</DNDM_Genes_VatSpeed>
+  <DNDM_Genes_VatSpeed_Desc>Switch the speed of this vat. The occupant stays inside.</DNDM_Genes_VatSpeed_Desc>
+  <DNDM_Genes_MakeMech>Make mech...</DNDM_Genes_MakeMech>
+  <DNDM_Genes_MakeMech_Desc>Pick a mech. It walks out right away, bound to the mechanitor, if the bandwidth allows.</DNDM_Genes_MakeMech_Desc>
+  <DNDM_Genes_PickMech>Which mech for {0}?</DNDM_Genes_PickMech>
+  <DNDM_Genes_MechCost>Bandwidth: {0}</DNDM_Genes_MechCost>
+  <DNDM_Genes_NoMechanitor>There is no mechanitor on this map.</DNDM_Genes_NoMechanitor>
+  <DNDM_Genes_NoBandwidth>{0} has no bandwidth for a {1}: needs {2}, has {3} free.</DNDM_Genes_NoBandwidth>
+  <DNDM_Genes_MechMade>{0} is ready and answers to {1}.</DNDM_Genes_MechMade>
+  <DNDM_Genes_BandInspect>Bandwidth for every mechanitor: +{0}</DNDM_Genes_BandInspect>
+  <DNDM_Genes_RechargerRange>Charges colony mechs within {0} cells.</DNDM_Genes_RechargerRange>
+  <DNDM_Genes_RechargerMap>Charges colony mechs on the whole map.</DNDM_Genes_RechargerMap>
+</LanguageData>
