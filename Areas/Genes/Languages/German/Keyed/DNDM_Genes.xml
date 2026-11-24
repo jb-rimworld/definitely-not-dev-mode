@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Genes>Gene &amp; Mechs</DNDM_Tab_Genes>
+
+  <DNDM_Genes_Desc_GenePrinter>Wähle ein beliebiges Gen aus einer durchsuchbaren Liste aller Gene, die das Spiel kennt, und der Drucker macht daraus ein Genpaket. Sofort, kostenlos, ohne Spender.</DNDM_Genes_Desc_GenePrinter>
+  <DNDM_Genes_Desc_GenePrinterArchite>Archotech-Gene inklusive. Niemand fragt nach Kapseln.</DNDM_Genes_Desc_GenePrinterArchite>
+  <DNDM_Genes_Desc_GenePrinterBank>Das Paket landet direkt in der nächsten Genbank mit Platz im Umkreis von {0} Feldern, sonst auf dem Boden.</DNDM_Genes_Desc_GenePrinterBank>
+  <DNDM_Genes_Desc_GeneBank>Fasst {0} Genpakete ohne Strom und hält sie frisch. Gibt jedem Genassembler im Umkreis von {2} Feldern {1} Komplexität dazu.</DNDM_Genes_Desc_GeneBank>
+  <DNDM_Genes_Desc_GeneBankArchite>Genassembler, die mit dieser Bank verbunden sind, brauchen keine Archotech-Kapseln.</DNDM_Genes_Desc_GeneBankArchite>
+  <DNDM_Genes_Desc_Implanter>Wähle ein Xenogerm auf dieser Karte und eine Person aus Kolonie, Gefängnis oder Sklaverei: fertig. Keine Operation, kein Koma, kein Nachwachsen. Fairer Hinweis: Es ersetzt die alten Xenogene, wie jedes Xenogerm.</DNDM_Genes_Desc_Implanter>
+  <DNDM_Genes_Desc_ImplanterAura>Außerdem beendet es Xenogerminationskoma und Gen-Nachwachsen deiner Leute im Umkreis von {0} Feldern.</DNDM_Genes_Desc_ImplanterAura>
+  <DNDM_Genes_Desc_GrowthVat>Ein Wachstumstank in Eile: Kinder wachsen und Embryonen reifen mit x{0}, x{1} oder x{2} der Geschwindigkeit des Vanilla-Tanks (Mk. I, II, III, am Tank einstellbar). Das Tanklernen behält sein eigenes Tempo, schnell gewachsene Kinder lernen also weniger.</DNDM_Genes_Desc_GrowthVat>
+  <DNDM_Genes_Desc_GrowthVatFree>Braucht weder Strom noch Nahrung.</DNDM_Genes_Desc_GrowthVatFree>
+  <DNDM_Genes_Desc_BandNode>Gibt jedem Mechanitor der Kolonie {0} Bandbreite, egal wo er gerade ist. Ohne Abstimmen.</DNDM_Genes_Desc_BandNode>
+  <DNDM_Genes_Desc_BandNodeRange>Mechanitoren mit Teufelsband befehligen ihre Mechs überall auf der Karte.</DNDM_Genes_Desc_BandNodeRange>
+  <DNDM_Genes_Desc_BandNodeWarn>Fairer Hinweis: Wer ihn abreißt, während die Mechs die Bandbreite nutzen, hat danach unkontrollierte Mechs.</DNDM_Genes_Desc_BandNodeWarn>
+  <DNDM_Genes_Desc_Gestator>Wähle einen Mechanitor und einen Mech: Der Mech läuft heraus, an diesen Mechanitor gebunden. Ohne Rohstoffe, ohne Brutzeit, die Bandbreite gilt trotzdem.</DNDM_Genes_Desc_Gestator>
+  <DNDM_Genes_Desc_GestatorAll>Jeder Mech steht auf der Liste, erforscht oder nicht.</DNDM_Genes_Desc_GestatorAll>
+  <DNDM_Genes_Desc_Recharger>Hält jeden Kolonie-Mech im Umkreis von {0} Feldern voll geladen. Ohne Abfall, ohne Einstöpseln.</DNDM_Genes_Desc_Recharger>
+  <DNDM_Genes_Desc_RechargerMap>Hält jeden Kolonie-Mech auf dieser Karte voll geladen. Ohne Abfall, ohne Einstöpseln.</DNDM_Genes_Desc_RechargerMap>
+
+  <DNDM_Genes_Print>Genpaket drucken...</DNDM_Genes_Print>
+  <DNDM_Genes_Print_Desc>Wähle ein Gen. Der Drucker macht daraus ein Genpaket, so oft du klickst.</DNDM_Genes_Print_Desc>
+  <DNDM_Genes_PickGene>Welches Gen drucken?</DNDM_Genes_PickGene>
+  <DNDM_Genes_ArchiteTag> (Archotech)</DNDM_Genes_ArchiteTag>
+  <DNDM_Genes_Search>Suchen...</DNDM_Genes_Search>
+  <DNDM_Genes_Printed>Genpaket gedruckt: {0}.</DNDM_Genes_Printed>
+  <DNDM_Genes_PrintedInto>Genpaket gedruckt: {0}, eingelagert in {1}.</DNDM_Genes_PrintedInto>
+  <DNDM_Genes_Implant>Xenogerm einpflanzen...</DNDM_Genes_Implant>
+  <DNDM_Genes_Implant_Desc>Wähle ein Xenogerm auf dieser Karte, dann wer es bekommt. Sofort, ohne Koma, ohne Nachwachsen.</DNDM_Genes_Implant_Desc>
+  <DNDM_Genes_NoXenogerm>Auf dieser Karte liegt kein Xenogerm. Der Genassembler stellt welche her.</DNDM_Genes_NoXenogerm>
+  <DNDM_Genes_NoReceiver>Auf dieser Karte kann niemand ein Xenogerm aufnehmen.</DNDM_Genes_NoReceiver>
+  <DNDM_Genes_Implanted>{0} trägt jetzt {1}.</DNDM_Genes_Implanted>
+  <DNDM_Genes_VatSpeed>Tempo: Mk. {0} (x{1})</DNDM_Genes_VatSpeed>
+  <DNDM_Genes_VatSpeed_Desc>Schaltet das Tempo dieses Tanks um. Wer drin ist, bleibt drin.</DNDM_Genes_VatSpeed_Desc>
+  <DNDM_Genes_MakeMech>Mech herstellen...</DNDM_Genes_MakeMech>
+  <DNDM_Genes_MakeMech_Desc>Wähle einen Mech. Er läuft sofort heraus, an den Mechanitor gebunden, wenn die Bandbreite reicht.</DNDM_Genes_MakeMech_Desc>
+  <DNDM_Genes_PickMech>Welcher Mech für {0}?</DNDM_Genes_PickMech>
+  <DNDM_Genes_MechCost>Bandbreite: {0}</DNDM_Genes_MechCost>
+  <DNDM_Genes_NoMechanitor>Auf dieser Karte gibt es keinen Mechanitor.</DNDM_Genes_NoMechanitor>
+  <DNDM_Genes_NoBandwidth>{0} hat keine Bandbreite für {1}: braucht {2}, frei sind {3}.</DNDM_Genes_NoBandwidth>
+  <DNDM_Genes_MechMade>{0} ist bereit und hört auf {1}.</DNDM_Genes_MechMade>
+  <DNDM_Genes_BandInspect>Bandbreite für jeden Mechanitor: +{0}</DNDM_Genes_BandInspect>
+  <DNDM_Genes_RechargerRange>Lädt Kolonie-Mechs im Umkreis von {0} Feldern.</DNDM_Genes_RechargerRange>
+  <DNDM_Genes_RechargerMap>Lädt Kolonie-Mechs auf der ganzen Karte.</DNDM_Genes_RechargerMap>
+</LanguageData>

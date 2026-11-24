@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Area "Genes": the vanilla gene assembler links to the Devil's Gene Banks (storage + complexity) like to its own banks.
+       Only loaded with Biotech (folder condition). Plain def data, no code: CompProperties_Facility.ResolveReferences
+       builds the reverse list from this. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="GeneAssembler"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <value>
+      <li>DNDM_Genes_GeneBank_MkI</li>
+      <li>DNDM_Genes_GeneBank_MkII</li>
+      <li>DNDM_Genes_GeneBank_MkIII</li>
+    </value>
+  </Operation>
+</Patch>

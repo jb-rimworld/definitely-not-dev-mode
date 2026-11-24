@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Area "Genes" (Biotech): Devil's Gene Lab + Devil's Mech Bay =====
+       Loaded only with Biotech (LoadFolders condition Ludeon.RimWorld.Biotech). Free, no power, no research.
+       Descriptions with numbers are rewritten from Keyed strings by GenesModule.Apply (the ones here are fallbacks).
+       Sub areas (GenesModule.SubAreaOf): GenePrinter, GeneBank, Implanter, GrowthVat, BandNode, Gestator, Recharger. -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GenePrinter</defName>
+    <label>Devil's Gene Printer</label>
+    <description>Prints any genepack you pick. Archite genes included, capsules not required.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GeneBank</defName>
+    <label>Devil's Gene Bank</label>
+    <description>Mk. I to III. Stores genepacks and adds complexity to every gene assembler in range.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Implanter</defName>
+    <label>Devil's Xenogerm Implanter</label>
+    <description>Implants a xenogerm on the spot. No surgery, no coma, no regrowing.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GrowthVat</defName>
+    <label>Devil's Growth Vat</label>
+    <description>Grows embryos and children very fast. Speed Mk. I to III is set on the vat.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_BandNode</defName>
+    <label>Devil's Band Node</label>
+    <description>Mk. I to III. Bandwidth for every mechanitor of the colony, no tuning.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Gestator</defName>
+    <label>Devil's Gestator</label>
+    <description>Makes the mech you pick, now, for free.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Recharger</defName>
+    <label>Devil's Recharger</label>
+    <description>Mk. I to III. Keeps the colony's mechs in range fully charged. No waste.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef Name="DNDM_GenesBuildingBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>Biotech</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>20</Mass>
+    </statBases>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+  </ThingDef>
+
+  <!-- ===== Devil's Gene Printer: gizmo opens a searchable list of every gene (Dialog_DNDMPick), prints a genepack ===== -->
+  <ThingDef ParentName="DNDM_GenesBuildingBase">
+    <defName>DNDM_Genes_GenePrinter</defName>
+    <designatorDropdown>DNDM_Group_GenePrinter</designatorDropdown>
+    <label>Devil's Gene Printer</label>
+    <description>Prints any genepack you pick.</description>
+    <thingClass>DNDM.Building_DNDMGenePrinter</thingClass>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilGenePrinter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>4101</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Genes</category></li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Devil's Gene Bank Mk. I / II / III: gene bank + gene processor in one, self powered =====
+       Linked to the vanilla gene assembler by Areas/Genes/Patches/Genes_GeneAssembler.xml. Capacity (maxCapacity) and
+       GeneticComplexityIncrease are written by GenesModule.Apply from the settings. -->
+  <ThingDef Name="DNDM_GenesBankBase" ParentName="DNDM_GenesBuildingBase" Abstract="True">
+    <size>(2,1)</size>
+    <tickerType>Rare</tickerType>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <statBases>
+      <GeneticComplexityIncrease>25</GeneticComplexityIncrease>
+    </statBases>
+    <inspectorTabs>
+      <li>ITab_ContentsGenepackHolder</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <comps>
+      <li Class="CompProperties_GenepackContainer">
+        <compClass>DNDM.CompDNDMGeneBank</compClass>
+        <maxCapacity>20</maxCapacity>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMFreePower</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_Facility">
+        <maxSimultaneous>100</maxSimultaneous>
+        <maxDistance>12.9</maxDistance>
+        <showMaxSimultaneous>false</showMaxSimultaneous>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesBankBase">
+    <defName>DNDM_Genes_GeneBank_MkI</defName>
+    <designatorDropdown>DNDM_Group_GeneBank</designatorDropdown>
+    <label>Devil's Gene Bank Mk. I</label>
+    <description>Stores genepacks and raises the complexity limit of nearby gene assemblers.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilGeneBank_MkI</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <uiOrder>4111</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>1</tier></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesBankBase">
+    <defName>DNDM_Genes_GeneBank_MkII</defName>
+    <designatorDropdown>DNDM_Group_GeneBank</designatorDropdown>
+    <label>Devil's Gene Bank Mk. II</label>
+    <description>Stores genepacks and raises the complexity limit of nearby gene assemblers.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilGeneBank_MkII</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <uiOrder>4112</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>2</tier></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesBankBase">
+    <defName>DNDM_Genes_GeneBank_MkIII</defName>
+    <designatorDropdown>DNDM_Group_GeneBank</designatorDropdown>
+    <label>Devil's Gene Bank Mk. III</label>
+    <description>Stores genepacks and raises the complexity limit of nearby gene assemblers.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilGeneBank_MkIII</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <uiOrder>4113</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>3</tier></li></modExtensions>
+  </ThingDef>
+
+  <!-- ===== Devil's Xenogerm Implanter: gizmo implants a xenogerm from the map into a colonist; aura clears coma/regrowing ===== -->
+  <ThingDef ParentName="DNDM_GenesBuildingBase">
+    <defName>DNDM_Genes_Implanter</defName>
+    <designatorDropdown>DNDM_Group_Implanter</designatorDropdown>
+    <label>Devil's Xenogerm Implanter</label>
+    <description>Implants xenogerms without surgery, coma or regrowing.</description>
+    <thingClass>DNDM.Building_DNDMImplanter</thingClass>
+    <tickerType>Rare</tickerType>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>8</specialDisplayRadius>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilImplanter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiOrder>4121</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Genes</category></li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Devil's Growth Vat: Building_GrowthVat subclass. Speed Mk. I-III per vat (gizmo), self powered, self fed ===== -->
+  <ThingDef ParentName="DNDM_GenesBuildingBase">
+    <defName>DNDM_Genes_GrowthVat</defName>
+    <designatorDropdown>DNDM_Group_GrowthVat</designatorDropdown>
+    <label>Devil's Growth Vat</label>
+    <description>A growth vat in a hurry.</description>
+    <thingClass>DNDM.Building_DNDMGrowthVat</thingClass>
+    <containedPawnsSelectable>true</containedPawnsSelectable>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilGrowthVat</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,2)</drawSize>
+    </graphicData>
+    <defaultPlacingRot>East</defaultPlacingRot>
+    <size>(1,2)</size>
+    <pathCost>42</pathCost>
+    <blockWind>true</blockWind>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <inspectorTabs>
+      <li>ITab_BiosculpterNutritionStorage</li>
+      <li>ITab_Genes</li>
+    </inspectorTabs>
+    <building>
+      <haulToContainerDuration>120</haulToContainerDuration>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>Foods</li>
+          </categories>
+          <specialFiltersToDisallow>
+            <li>AllowPlantFood</li>
+          </specialFiltersToDisallow>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <filter>
+          <categories>
+            <li>Foods</li>
+          </categories>
+          <disallowedCategories>
+            <li>EggsFertilized</li>
+          </disallowedCategories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DNDM.CompDNDMFreePower</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+    </comps>
+    <uiOrder>4131</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Genes</category></li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Devil's Band Node Mk. I / II / III: bandwidth through Hediff_DNDMBand on every player mechanitor ===== -->
+  <ThingDef Name="DNDM_GenesBandBase" ParentName="DNDM_GenesBuildingBase" Abstract="True">
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMBandNode"/>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesBandBase">
+    <defName>DNDM_Mechs_BandNode_MkI</defName>
+    <designatorDropdown>DNDM_Group_BandNode</designatorDropdown>
+    <label>Devil's Band Node Mk. I</label>
+    <description>Adds bandwidth to every mechanitor of the colony.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilBandNode_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>4211</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>1</tier></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesBandBase">
+    <defName>DNDM_Mechs_BandNode_MkII</defName>
+    <designatorDropdown>DNDM_Group_BandNode</designatorDropdown>
+    <label>Devil's Band Node Mk. II</label>
+    <description>Adds bandwidth to every mechanitor of the colony.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilBandNode_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>4212</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>2</tier></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesBandBase">
+    <defName>DNDM_Mechs_BandNode_MkIII</defName>
+    <designatorDropdown>DNDM_Group_BandNode</designatorDropdown>
+    <label>Devil's Band Node Mk. III</label>
+    <description>Adds bandwidth to every mechanitor of the colony.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilBandNode_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>4213</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>3</tier></li></modExtensions>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>DNDM_Mechs_DevilsBand</defName>
+    <hediffClass>DNDM.Hediff_DNDMBand</hediffClass>
+    <label>Devil's band</label>
+    <description>Bandwidth supplied by the colony's Devil's band nodes.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+  </HediffDef>
+
+  <!-- ===== Devil's Gestator: gizmo -> pick mechanitor -> pick mech -> mech spawns, bound to the mechanitor ===== -->
+  <ThingDef ParentName="DNDM_GenesBuildingBase">
+    <defName>DNDM_Mechs_Gestator</defName>
+    <designatorDropdown>DNDM_Group_Gestator</designatorDropdown>
+    <label>Devil's Gestator</label>
+    <description>Makes the mech you pick, now, for free.</description>
+    <thingClass>DNDM.Building_DNDMGestator</thingClass>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilGestator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>4221</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension"><category>Genes</category></li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Devil's Recharger Mk. I / II / III: tops up mech energy in range every 250 ticks (radius from settings) ===== -->
+  <ThingDef Name="DNDM_GenesRechargerBase" ParentName="DNDM_GenesBuildingBase" Abstract="True">
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <tickerType>Rare</tickerType>
+    <specialDisplayRadius>8</specialDisplayRadius>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMRecharger"/>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesRechargerBase">
+    <defName>DNDM_Mechs_Recharger_MkI</defName>
+    <designatorDropdown>DNDM_Group_Recharger</designatorDropdown>
+    <label>Devil's Recharger Mk. I</label>
+    <description>Keeps the colony's mechs in range fully charged.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilRecharger_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiOrder>4231</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>1</tier></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesRechargerBase">
+    <defName>DNDM_Mechs_Recharger_MkII</defName>
+    <designatorDropdown>DNDM_Group_Recharger</designatorDropdown>
+    <label>Devil's Recharger Mk. II</label>
+    <description>Keeps the colony's mechs in range fully charged.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilRecharger_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiOrder>4232</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>2</tier></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GenesRechargerBase">
+    <defName>DNDM_Mechs_Recharger_MkIII</defName>
+    <designatorDropdown>DNDM_Group_Recharger</designatorDropdown>
+    <label>Devil's Recharger Mk. III</label>
+    <description>Keeps the colony's mechs in range fully charged.</description>
+    <graphicData>
+      <texPath>DNDM/Genes/Buildings/DevilRecharger_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiOrder>4233</uiOrder>
+    <modExtensions><li Class="DNDM.DNDMDefExtension"><category>Genes</category><tier>3</tier></li></modExtensions>
+  </ThingDef>
+
+</Defs>

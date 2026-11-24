@@ -13,9 +13,12 @@ import re, sys, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 DECOMP = R.parent / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"
+if not DECOMP.exists():  # [Genes] worktrees live one level deeper (22_RimWorld/DNDM_wt/<area>)
+    DECOMP = R.parents[1] / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"
 bad = []
 
 xmls = list((R / "Common").rglob("*.xml")) + list((R / "About").rglob("*.xml")) + [R / "LoadFolders.xml"]
+xmls += list((R / "Areas").rglob("*.xml"))  # [Genes] DLC/mod areas live in Areas/<AreaId>/
 trees = {}
 for f in xmls:
     try: trees[f] = ET.parse(f).getroot()
@@ -40,7 +43,7 @@ for (t, n), d in defs.items():
 
 def keyed(lang):
     k = {}
-    for f in (R / "Common/Languages" / lang / "Keyed").glob("*.xml"):
+    for f in list((R / "Common/Languages" / lang / "Keyed").glob("*.xml")) + list(R.glob("Areas/*/Languages/%s/Keyed/*.xml" % lang)):  # [Genes] + Areas
         r = trees.get(f)
         if r is None: continue
         for e in r: k[e.tag] = f.name
@@ -54,7 +57,7 @@ used |= set(re.findall(r'(?:Check|Slider|ProdUi\.T|ProdUi\.Hint|TierSliders)\([^
 for k in sorted(used):
     if k not in en: bad.append(f"Keyed {k} used in code, missing in English")
 
-for f in (R / "Common/Languages/German/DefInjected").rglob("*.xml"):
+for f in list((R / "Common/Languages/German/DefInjected").rglob("*.xml")) + list(R.glob("Areas/*/Languages/German/DefInjected/*/*.xml")):  # [Genes] + Areas
     r = trees.get(f)
     if r is None: continue
     typ = f.parent.name
@@ -89,6 +92,40 @@ members = [  # file, regex that must match (signature as patched / reflected)
     ("Verse/Gizmo.cs", r"public virtual void ProcessGroupInput\(Event ev, List<Gizmo> group\)"),
     ("Verse/WipeMode.cs", r"VanishOrMoveAside"),
 ]
+# [Genes] area Genes (Biotech): patched / reflected / subclassed members
+members += [
+    ("Verse/PawnGenerator.cs", r"public static void AdjustXenotypeForFactionlessPawn\(Pawn pawn, ref PawnGenerationRequest request, ref XenotypeDef xenotype\)"),
+    ("RimWorld/Building_GeneAssembler.cs", r"public int ArchitesRequiredNow =>"),
+    ("RimWorld/Building_GeneAssembler.cs", r"public List<Thing> ConnectedFacilities =>"),
+    ("RimWorld/Dialog_CreateXenogerm.cs", r"private bool ColonyHasEnoughArchites\(\)"),
+    ("RimWorld/Dialog_CreateXenogerm.cs", r"private Building_GeneAssembler geneAssembler;"),
+    ("RimWorld/Pawn_MechanitorTracker.cs", r"public bool CanCommandTo\(LocalTargetInfo target\)"),
+    ("RimWorld/Pawn_MechanitorTracker.cs", r"private Pawn pawn;"),
+    ("RimWorld/Building_GrowthVat.cs", r"private float containedNutrition;"),
+    ("RimWorld/Building_GrowthVat.cs", r"protected override void Tick\(\)"),
+    ("RimWorld/Building_GrowthVat.cs", r"public const int AgeTicksPerTickInGrowthVat = 20;"),
+    ("RimWorld/Building_Enterable.cs", r"protected int startTick = -1;"),
+    ("Verse/Pawn_AgeTracker.cs", r"public void Notify_TickedInGrowthVat\(int ticks\)"),
+    ("RimWorld/CompGenepackContainer.cs", r"innerContainer.ClearAndDestroyContents\(\);"),
+    ("RimWorld/GeneSet.cs", r"if \(!gene.canGenerateInGeneSet\)"),
+    ("RimWorld/GeneUtility.cs", r"TryRandomElementByWeight\(\(GeneDef x\) => x.selectionWeight"),
+    ("RimWorld/GeneUtility.cs", r"public static void ImplantXenogermItem\(Pawn pawn, Xenogerm xenogerm\)"),
+    ("RimWorld/Genepack.cs", r"public void Initialize\(List<GeneDef> genes\)"),
+    ("Verse/Hediff_BandNode.cs", r"pawn.mechanitor\?.Notify_BandwidthChanged\(\);"),
+    ("MechanitorUtility.cs", r"public static List<RecipeDef> MechRecipes"),
+    ("RimWorld/Bill_ProductionMech.cs", r"AddDirectRelation\(PawnRelationDefOf.Overseer, pawn2\)"),
+]
+# [Genes] every Devil's gene inherits DNDM_GeneBase, and the base carries the NPC/budget/wealth flags
+for f, r in trees.items():
+    if "Genes" not in f.parts or "Defs" not in f.parts: continue
+    for d in r:
+        if d.tag != "GeneDef": continue
+        if d.get("Name") == "DNDM_GeneBase":
+            want = {"biostatCpx": "0", "biostatMet": "0", "biostatArc": "0", "selectionWeight": "0", "canGenerateInGeneSet": "false", "marketValueFactor": "0"}
+            for k, v in want.items():
+                if d.findtext(k) != v: bad.append(f"DNDM_GeneBase: {k} must be {v}")
+        elif d.get("ParentName") != "DNDM_GeneBase" or any(d.find(k) is not None for k in ("biostatCpx", "biostatMet", "biostatArc", "selectionWeight", "canGenerateInGeneSet")):
+            bad.append(f"GeneDef {d.findtext('defName')}: must inherit DNDM_GeneBase and not override its flags")
 if DECOMP.exists():
     for rel, rx in members:
         f = DECOMP / rel
