@@ -164,6 +164,8 @@ namespace DNDM
     public class CompDevilsMonolithDial : ThingComp
     {
         public bool hold;
+        /// <summary>The monolith's own auto-activation tick (set by a quest) that Hold cleared; given back, at least a day ahead, when Hold is switched off.</summary>
+        public int heldAutoTick = -1;
         static readonly AccessTools.FieldRef<Building_VoidMonolith, int> autoTickRef = AccessTools.FieldRefAccess<Building_VoidMonolith, int>("autoActivateTick");
 
         static Building_VoidMonolith Monolith => Find.Anomaly?.monolith is Building_VoidMonolith b && b.Spawned ? b : null;
@@ -173,7 +175,22 @@ namespace DNDM
             base.CompTickRare();
             if (!hold || !AnomalyModule.FamWorks("MonolithDial")) return;
             var mono = Monolith;
-            if (mono != null && autoTickRef(mono) > 0) autoTickRef(mono) = -99999;
+            if (mono != null && autoTickRef(mono) > 0) { heldAutoTick = autoTickRef(mono); autoTickRef(mono) = -99999; }
+        }
+
+        void Release()
+        {
+            hold = false;
+            var mono = Monolith;
+            if (mono != null && heldAutoTick > 0 && autoTickRef(mono) <= 0) autoTickRef(mono) = System.Math.Max(heldAutoTick, Find.TickManager.TicksGame + GenDate.TicksPerDay);
+            heldAutoTick = -1;
+        }
+
+        public override void PostExposeData()
+        {
+            base.PostExposeData();
+            Scribe_Values.Look(ref hold, "dndmHold", false);
+            Scribe_Values.Look(ref heldAutoTick, "dndmHeldAutoTick", -1);
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -208,7 +225,7 @@ namespace DNDM
                 isActive = () => hold,
                 toggleAction = () =>
                 {
-                    if (hold) { hold = false; return; }
+                    if (hold) { Release(); return; }
                     Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation("DNDM_Anomaly_DialHoldConfirm".Translate(), () => hold = true, destructive: true));
                 }
             }, parent);
@@ -222,8 +239,6 @@ namespace DNDM
             if (hold) s += "\n" + "DNDM_Anomaly_DialHeld".Translate();
             return s;
         }
-
-        public override void PostExposeData() { base.PostExposeData(); Scribe_Values.Look(ref hold, "dndmHold", false); }
     }
 
     // ======================================================================= Devil's Ritual Focus

@@ -5,7 +5,7 @@
   <DNDM_Anomaly_HoldingPlatform_MkII.label>Teufels-Halteplattform Mk. II</DNDM_Anomaly_HoldingPlatform_MkII.label>
   <DNDM_Anomaly_HoldingPlatform_MkII.description>Eine Halteplattform mit 150 zusätzlicher Eindämmungsstärke zu der des Raums. Ausbrüche werden zum Gerücht.</DNDM_Anomaly_HoldingPlatform_MkII.description>
   <DNDM_Anomaly_HoldingPlatform_MkIII.label>Teufels-Halteplattform Mk. III</DNDM_Anomaly_HoldingPlatform_MkIII.label>
-  <DNDM_Anomaly_HoldingPlatform_MkIII.description>Eine Halteplattform mit 1.000 zusätzlicher Eindämmungsstärke. Absolut: Nichts, was hier liegt, versucht je auszubrechen, und seine Aktivität bleibt bei null (in den Mod-Einstellungen abschaltbar). Freilassen bleibt deine Entscheidung.</DNDM_Anomaly_HoldingPlatform_MkIII.description>
+  <DNDM_Anomaly_HoldingPlatform_MkIII.description>Eine Halteplattform mit 1.000 zusätzlicher Eindämmungsstärke. Absolut: Nichts, was hier liegt, versucht je auszubrechen, und seine Aktivität bleibt bei null (in den Mod-Einstellungen abschaltbar). Sie nimmt keinen Schaden, also befreit kein Überfall und keine Explosion, was sie hält. Freilassen bleibt deine Entscheidung.</DNDM_Anomaly_HoldingPlatform_MkIII.description>
   <DNDM_Anomaly_Warden.label>Teufels-Wärter</DNDM_Anomaly_Warden.label>
   <DNDM_Anomaly_Warden.description>Solange er auf einer Karte steht, versucht nichts auf einer Halteplattform dort auszubrechen, und keine gehaltene Entität wird aktiver (in den Mod-Einstellungen abschaltbar). Was nie rauskommt, greift auch niemanden an. Unfair gegenüber den Entitäten. Na gut.</DNDM_Anomaly_Warden.description>
   <DNDM_Anomaly_BioferriteHarvester_MkI.label>Teufels-Bioferritkollektor Mk. I</DNDM_Anomaly_BioferriteHarvester_MkI.label>

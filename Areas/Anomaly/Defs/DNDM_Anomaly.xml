@@ -117,7 +117,7 @@
     <defName>DNDM_Anomaly_HoldingPlatform_MkIII</defName>
     <designatorDropdown>DNDM_Group_AnoPlatform</designatorDropdown>
     <label>Devil's Holding Platform Mk. III</label>
-    <description>A holding platform with 1,000 extra containment strength. Absolute: nothing held here ever tries to escape, and its activity stays at zero (switchable in the mod settings). Releasing it is still your call.</description>
+    <description>A holding platform with 1,000 extra containment strength. Absolute: nothing held here ever tries to escape, and its activity stays at zero (switchable in the mod settings). It cannot be damaged, so no raid or explosion frees what it holds. Releasing it is still your call.</description>
     <graphicData>
       <texPath>DNDM/Anomaly/DevilHoldingPlatform_MkIII</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -127,6 +127,7 @@
     <uiOrder>3221</uiOrder>
     <minMonolithLevel>0</minMonolithLevel>
     <tradeability>None</tradeability>
+    <useHitPoints>false</useHitPoints>
     <statBases>
       <MaxHitPoints>2000</MaxHitPoints>
       <WorkToBuild>10</WorkToBuild>

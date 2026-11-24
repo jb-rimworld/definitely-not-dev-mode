@@ -14,7 +14,7 @@
   <DNDM_Anomaly_DialNoMonolith>There is no void monolith in this world.</DNDM_Anomaly_DialNoMonolith>
   <DNDM_Anomaly_DialNoNext>The monolith cannot be pushed further from here.</DNDM_Anomaly_DialNoNext>
   <DNDM_Anomaly_DialHold>Hold the monolith</DNDM_Anomaly_DialHold>
-  <DNDM_Anomaly_DialHoldDesc>While on, the void monolith never activates by itself. Quests that wait for the next level wait as long as you hold it.</DNDM_Anomaly_DialHoldDesc>
+  <DNDM_Anomaly_DialHoldDesc>While on, the void monolith never activates by itself. Quests that wait for the next level wait as long as you hold it. Letting go gives a waiting countdown back, at least one day ahead.</DNDM_Anomaly_DialHoldDesc>
   <DNDM_Anomaly_DialHoldConfirm>Hold the monolith? The story stops at this level until you let go. Quests waiting for the next level wait too.</DNDM_Anomaly_DialHoldConfirm>
   <DNDM_Anomaly_DialInspect>Monolith level: {0}.</DNDM_Anomaly_DialInspect>
   <DNDM_Anomaly_DialHeld>Held: it will not activate by itself.</DNDM_Anomaly_DialHeld>

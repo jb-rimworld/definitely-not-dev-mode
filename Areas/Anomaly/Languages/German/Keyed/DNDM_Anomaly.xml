@@ -14,7 +14,7 @@
   <DNDM_Anomaly_DialNoMonolith>In dieser Welt gibt es keinen Monolithen der Leere.</DNDM_Anomaly_DialNoMonolith>
   <DNDM_Anomaly_DialNoNext>Weiter lässt sich der Monolith von hier aus nicht schieben.</DNDM_Anomaly_DialNoNext>
   <DNDM_Anomaly_DialHold>Monolith anhalten</DNDM_Anomaly_DialHold>
-  <DNDM_Anomaly_DialHoldDesc>Solange an, aktiviert sich der Monolith der Leere nie von selbst. Quests, die auf die nächste Stufe warten, warten genauso lange.</DNDM_Anomaly_DialHoldDesc>
+  <DNDM_Anomaly_DialHoldDesc>Solange an, aktiviert sich der Monolith der Leere nie von selbst. Quests, die auf die nächste Stufe warten, warten genauso lange. Loslassen gibt einen wartenden Countdown zurück, mindestens einen Tag voraus.</DNDM_Anomaly_DialHoldDesc>
   <DNDM_Anomaly_DialHoldConfirm>Den Monolithen anhalten? Die Geschichte bleibt auf dieser Stufe stehen, bis du loslässt. Quests, die auf die nächste Stufe warten, warten mit.</DNDM_Anomaly_DialHoldConfirm>
   <DNDM_Anomaly_DialInspect>Monolith-Stufe: {0}.</DNDM_Anomaly_DialInspect>
   <DNDM_Anomaly_DialHeld>Angehalten: Er aktiviert sich nicht von selbst.</DNDM_Anomaly_DialHeld>
