@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Console_Devil.label>Teufels-Konsole</DNDM_Console_Devil.label>
+  <DNDM_Console_Devil.description>Ein Podest mit einem Terminal, das noch nie nach einem Passwort gefragt hat. Wer darauf steht oder in der Nähe ist, lässt sich umschreiben: Fähigkeiten, Leidenschaften, Merkmale, Gesundheit, Bedürfnisse, Alter, Hintergrund, Name, Beziehungen, Glaube, Gene, Titel. Jede Änderung lässt sich rückgängig machen, solange das Fenster offen ist. Die wenigen, bei denen das nicht geht, werden vorher angekündigt. Ein Kassenbuch erledigt den Papierkram.</DNDM_Console_Devil.description>
+  <DNDM_Console_Pocket.label>Teufels-Taschenkonsole</DNDM_Console_Pocket.label>
+  <DNDM_Console_Pocket.description>Dasselbe Terminal, auf ein Feld gefaltet, für Basen, die keine vier übrig haben. Gleiche Macht, kürzere Reichweite.</DNDM_Console_Pocket.description>
+</LanguageData>

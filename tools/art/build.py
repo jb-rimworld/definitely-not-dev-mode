@@ -21,6 +21,7 @@ import dndmart.all  # noqa: F401
 import dndmart.genes  # noqa: F401  [Genes] area Genes (Biotech)
 import dndmart.ideology, dndmart.royalty  # noqa: F401,E401  (faith wave: Ideology + Royalty areas)
 import dndmart.gravship, dndmart.anomaly  # noqa: F401  [areas Gravship/Anomaly]
+import dndmart.console  # noqa: F401  (area Console)
 
 ROOT = HERE.parents[1]
 TEX = ROOT / "Common" / "Textures"

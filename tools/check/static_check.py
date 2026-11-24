@@ -138,6 +138,14 @@ members = [  # file, regex that must match (signature as patched / reflected)
     ("RimWorld/CompProducesBioferrite.cs", r"public static float BioferritePerDay\(Pawn pawn\)"),
     ("RimWorld/CompPowerPlant.cs", r"protected virtual float DesiredPowerOutput"),
     ("RimWorld/Building_HoldingPlatform.cs", r"public Pawn HeldPawn"),
+    # [Console] patched getters and the debug-action calls the console window reuses
+    ("Verse/Pawn.cs", r"public WorkTags CombinedDisabledWorkTags"), ("Verse/Pawn.cs", r"public List<WorkTypeDef> GetDisabledWorkTypes\(bool permanentOnly = false\)"),
+    ("Verse/Pawn_AgeTracker.cs", r"public void DebugSetAge\(long finalAgeTicks\)"), ("RimWorld/Pawn_IdeoTracker.cs", r"public void Debug_ReduceCertainty\(float amt\)"),
+    ("RimWorld/InteractionWorker_RecruitAttempt.cs", r"public static void DoRecruit\(Pawn recruiter, Pawn recruitee, bool useAudiovisualEffects = true\)"),
+    ("RimWorld/ResurrectionUtility.cs", r"public static bool TryResurrect\(Pawn pawn, ResurrectionParams parms = null\)"),
+    ("RimWorld/Pawn_RoyaltyTracker.cs", r"public void SetTitle\(Faction faction, RoyalTitleDef title, bool grantRewards, bool rewardsOnlyForNewestTitle = false, bool sendLetter = true\)"),
+    ("Verse/Hediff_Psylink.cs", r"public void ChangeLevel\(int levelOffset, bool sendLetter\)"), ("RimWorld/Pawn_GeneTracker.cs", r"public void SetXenotypeDirect\(XenotypeDef xenotype\)"),
+    ("RimWorld/MutantUtility.cs", r"public static void SetPawnAsMutantInstantly\(Pawn pawn, MutantDef mutant"), ("RimWorld/Thought_MemorySocial.cs", r"public float opinionOffset;"),
 ]
 # [Genes] area Genes (Biotech): patched / reflected / subclassed members
 members += [

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== DNDM area "Console": Devil's Console (2x2 dais) and Devil's Pocket Console (1x1 plate) =====
+       Pawns stand on it. Gizmo opens DNDM.Dialog_DNDMConsole for the pawn on it or anyone in range (radius and
+       "whole map" from the Console settings). No power, no ticking, no cost. The ledger tab shows what the Devil did.
+       No DLC needed. Not tradeable, never scattered on map generation. -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Console</defName>
+    <label>Devil's Console</label>
+    <description>Stand on it, become someone else. A 2x2 dais and a 1x1 pocket plate. Definitely not a character editor.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef Name="DNDM_ConsoleBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>DNDM.Building_DNDMConsole</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <rotatable>false</rotatable>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <tradeability>None</tradeability>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <designationCategory>Misc</designationCategory>
+    <canOverlapZones>true</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>30</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+      <Mass>12</Mass>
+    </statBases>
+    <inspectorTabs>
+      <li>DNDM.ITab_DNDMConsoleLedger</li>
+    </inspectorTabs>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+      <wakeDormantPawnsOnConstruction>false</wakeDormantPawnsOnConstruction>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ConsoleBase">
+    <defName>DNDM_Console_Devil</defName>
+    <designatorDropdown>DNDM_Group_Console</designatorDropdown>
+    <label>Devil's Console</label>
+    <description>A dais with a terminal that has never asked for a password. Whoever stands on it, or anyone nearby, can be rewritten: skills, passions, traits, health, needs, age, backstory, name, relations, faith, genes, titles. Every edit can be undone while the window is open. The few that cannot are announced first. A ledger keeps the paperwork.</description>
+    <size>(2,2)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Console/DevilConsole</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>3601</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Console</category>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_ConsoleBase">
+    <defName>DNDM_Console_Pocket</defName>
+    <designatorDropdown>DNDM_Group_Console</designatorDropdown>
+    <label>Devil's Pocket Console</label>
+    <description>The same terminal, folded to one tile for bases that cannot spare four. Same powers, shorter reach.</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Console/DevilPocketConsole</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <statBases>
+      <Mass>4</Mass>
+    </statBases>
+    <uiOrder>3602</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Console</category>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Opinion set on the console (Social page). The value is written into Thought_MemorySocial.opinionOffset;
+       30000 days means it does not fade in any colony that lives to see it. One per other pawn. -->
+  <ThoughtDef>
+    <defName>DNDM_Console_DevilsWord</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>30000</durationDays>
+    <stackLimit>300</stackLimit>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+    <stages>
+      <li>
+        <label>the Devil's word</label>
+        <baseOpinionOffset>10</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

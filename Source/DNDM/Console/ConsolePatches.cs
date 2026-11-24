@@ -1,0 +1,34 @@
+using System.Collections.Generic;
+using HarmonyLib;
+using RimWorld;
+using Verse;
+
+namespace DNDM
+{
+    // "Free from work incapabilities": vanilla has no switch for this; the disabled tags come from backstories, traits,
+    // genes, titles, roles and hediffs at read time. Two postfixes clear them for the pawns listed in
+    // GameComponent_DNDMConsole.Freed. Cost for every other pawn: one HashSet count check.
+    // With the Console area switched off the pawns fall back to their vanilla incapabilities (the list is kept).
+
+    [HarmonyPatch(typeof(Pawn), nameof(Pawn.CombinedDisabledWorkTags), MethodType.Getter)]
+    static class Patch_ConsoleFreedWorkTags
+    {
+        static void Postfix(Pawn __instance, ref WorkTags __result)
+        {
+            if (__result == WorkTags.None || GameComponent_DNDMConsole.Freed.Count == 0) return;
+            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.On("Console")) return;
+            __result = WorkTags.None;
+        }
+    }
+
+    [HarmonyPatch(typeof(Pawn), nameof(Pawn.GetDisabledWorkTypes))]
+    static class Patch_ConsoleFreedWorkTypes
+    {
+        static void Postfix(Pawn __instance, List<WorkTypeDef> __result)
+        {
+            if (__result == null || __result.Count == 0 || GameComponent_DNDMConsole.Freed.Count == 0) return;
+            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.On("Console")) return;
+            __result.Clear(); // the pawn's own cache list; Notify_DisabledWorkTypesChanged rebuilds it when the flag goes
+        }
+    }
+}
