@@ -134,6 +134,7 @@
 
   <ThingDef ParentName="DNDM_Defense_TurretBase">
     <defName>DNDM_Defense_TurretMkI</defName>
+    <designatorDropdown>DNDM_Group_Turret</designatorDropdown>
     <label>Devil's Turret Mk. I</label>
     <description>A mini-turret that went to therapy: no ammo, no power, no friendly fire. 45 tiles, 36 damage per bullet, a burst every 1.6 s.</description>
     <graphicData>
@@ -219,6 +220,7 @@
 
   <ThingDef ParentName="DNDM_Defense_TurretBase">
     <defName>DNDM_Defense_TurretMkII</defName>
+    <designatorDropdown>DNDM_Group_Turret</designatorDropdown>
     <label>Devil's Turret Mk. II</label>
     <description>An autocannon with the barrel paperwork lost on purpose. 62 tiles, 120 damage per shell, a burst every 0.48 s.</description>
     <graphicData>
@@ -306,6 +308,7 @@
 
   <ThingDef ParentName="DNDM_Defense_TurretBase">
     <defName>DNDM_Defense_TurretMkIII</defName>
+    <designatorDropdown>DNDM_Group_Turret</designatorDropdown>
     <label>Devil's Turret Mk. III</label>
     <description>Definitely not an admin tool. 79 tiles, 1200 damage per slug, a burst every 0.25 s, misses only on paper.</description>
     <graphicData>

@@ -2,4 +2,6 @@
 <LanguageData>
   <DNDM_WallGroup_Stuff.label>Teufels-Wand</DNDM_WallGroup_Stuff.label>
   <DNDM_WallGroup_Free.label>Teufels-Gratiswand</DNDM_WallGroup_Free.label>
+  <DNDM_WallGroup_Stuff.description>Mk. I bis III brauchen eine Einheit eines beliebigen Materials, damit sie danach aussehen. Die Ewige Wand braucht nichts. Erst die Stufe, dann das Material.</DNDM_WallGroup_Stuff.description>
+  <DNDM_WallGroup_Free.description>Nicht mehr benutzt: Die Gratiswände sind in den Eintrag Teufels-Wand gezogen. Bleibt, damit nichts bricht, was darauf verweist.</DNDM_WallGroup_Free.description>
 </LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_InstantDoor.label>Teufels-Sofort-Tür</DNDM_Group_InstantDoor.label>
+  <DNDM_Group_InstantDoor.description>Mk. I bis III. Braucht eine Einheit eines beliebigen Materials, damit sie danach aussieht. Erst die Stufe, dann das Material.</DNDM_Group_InstantDoor.description>
+  <DNDM_Group_InfiniteShelf.label>Teufels-Endlos-Regal</DNDM_Group_InfiniteShelf.label>
+  <DNDM_Group_InfiniteShelf.description>Mk. I bis III. Mehr Stapel pro Feld, als Regale halten sollten.</DNDM_Group_InfiniteShelf.description>
+  <DNDM_Group_ResearchBank.label>Teufels-Forschungsbank</DNDM_Group_ResearchBank.label>
+  <DNDM_Group_ResearchBank.description>Mk. I bis III. Forschung in einem Tempo, das die Fakultät verdächtig fände.</DNDM_Group_ResearchBank.description>
+  <DNDM_Group_GrowthLamp.label>Teufels-Wachstumslampe</DNDM_Group_GrowthLamp.label>
+  <DNDM_Group_GrowthLamp.description>Mk. I bis III. Pflanzen in der Nähe wachsen schneller. Gefragt wurden sie nicht.</DNDM_Group_GrowthLamp.description>
+  <DNDM_Group_MoodAura.label>Teufels-Stimmungsaura</DNDM_Group_MoodAura.label>
+  <DNDM_Group_MoodAura.description>Mk. I bis III. Gute Laune im Umkreis, Wände hin oder her.</DNDM_Group_MoodAura.description>
+  <DNDM_Group_HealingStation.label>Teufels-Heilstation</DNDM_Group_HealingStation.label>
+  <DNDM_Group_HealingStation.description>Mk. I bis III. Wunden schließen sich im Umkreis. Definitiv kein Krankenhaus.</DNDM_Group_HealingStation.description>
+  <DNDM_Group_Turret.label>Teufels-Geschütz</DNDM_Group_Turret.label>
+  <DNDM_Group_Turret.description>Mk. I bis III. Keine Munition, kein Strom, kein Eigenbeschuss.</DNDM_Group_Turret.description>
+  <DNDM_Group_SpikeTrap.label>Teufels-Stachelfalle</DNDM_Group_SpikeTrap.label>
+  <DNDM_Group_SpikeTrap.description>Mk. I bis III. Nur für Feinde. Spannt sich selbst wieder.</DNDM_Group_SpikeTrap.description>
+  <DNDM_Group_Cover.label>Teufels-Deckung</DNDM_Group_Cover.label>
+  <DNDM_Group_Cover.description>Sandsäcke und Barrikade. Verbündete dahinter sind schwer zu treffen.</DNDM_Group_Cover.description>
+  <DNDM_Group_Reactor.label>Teufels-Reaktor</DNDM_Group_Reactor.label>
+  <DNDM_Group_Reactor.description>Mk. I bis III. Dauerstrom, kein Brennstoff, keine Fragen.</DNDM_Group_Reactor.description>
+  <DNDM_Group_Battery.label>Teufels-Batterie</DNDM_Group_Battery.label>
+  <DNDM_Group_Battery.description>Mk. I bis III. Speichert viel, explodiert nie.</DNDM_Group_Battery.description>
+  <DNDM_Group_Renewables.label>Teufels-Wind und -Sonne</DNDM_Group_Renewables.label>
+  <DNDM_Group_Renewables.description>Windrad und Solarpaneel mit Vanilla-Mechanik und mehr Leistung.</DNDM_Group_Renewables.description>
+  <DNDM_Group_Climate.label>Teufels-Klima</DNDM_Group_Climate.label>
+  <DNDM_Group_Climate.description>Lagerfeuer, Kühler, Höllenfeuer, Weltraum-Tiefkühler und die Ultimative Temperatureinheit. Sie heizen und kühlen nicht. Sie bestimmen.</DNDM_Group_Climate.description>
+  <DNDM_Group_Lights.label>Teufels-Licht</DNDM_Group_Lights.label>
+  <DNDM_Group_Lights.description>Fackeln, Lampen, Flutlicht und Sonnenlampen. Kein Strom, kein Brennstoff.</DNDM_Group_Lights.description>
+  <DNDM_Group_Beds.label>Teufels-Betten</DNDM_Group_Beds.label>
+  <DNDM_Group_Beds.description>Bed und Double Bed. Schlaf heilt mehr, als er sollte.</DNDM_Group_Beds.description>
+  <DNDM_Group_RoomFurniture.label>Teufels-Raummöbel</DNDM_Group_RoomFurniture.label>
+  <DNDM_Group_RoomFurniture.description>End Table, Dresser und Noble Bureau.</DNDM_Group_RoomFurniture.description>
+  <DNDM_Group_Emanator.label>Teufels-Psychoemitter</DNDM_Group_Emanator.label>
+  <DNDM_Group_Emanator.description>Mk. I bis III. Stimmung und Psyfokus für die eigenen Leute.</DNDM_Group_Emanator.description>
+  <DNDM_Group_Creator.label>Teufels-Schöpfer</DNDM_Group_Creator.label>
+  <DNDM_Group_Creator.description>Mk. I bis III. Macht Dinge aus nichts.</DNDM_Group_Creator.description>
+  <DNDM_Group_Concierge.label>Teufels-Concierge</DNDM_Group_Concierge.label>
+  <DNDM_Group_Concierge.description>Mk. I bis III. Schickt Gäste in dein Gasthaus. Nur mit Hearth &amp; Harbor.</DNDM_Group_Concierge.description>
+  <DNDM_Group_Atm.label>Teufels-Geldautomat</DNDM_Group_Atm.label>
+  <DNDM_Group_Atm.description>Mk. I bis III. Bucht Silber auf dein Silverline-Konto. Nur mit Hearth &amp; Harbor.</DNDM_Group_Atm.description>
+</LanguageData>

@@ -7,4 +7,17 @@
   <DNDM_General_Tiers>Stufen-Faktoren (Mk. I / II / III). Überall, wo ein Gebäude in drei Stärken kommt, gilt dieser Faktor.</DNDM_General_Tiers>
   <DNDM_ReapplyNow>Einstellungen jetzt anwenden</DNDM_ReapplyNow>
   <DNDM_ZeroWealth>Definitely Not Dev Mode: zählt nichts für Kolonie-Wert.</DNDM_ZeroWealth>
+  <DNDM_AreaOff>Dieser Teufels-Bereich ist in den Mod-Einstellungen ausgeschaltet.</DNDM_AreaOff>
+  <DNDM_General_UseDevilsTab>Eigener Architekt-Reiter „Teufelskram“</DNDM_General_UseDevilsTab>
+  <DNDM_General_UseDevilsTab_Tip>Alles Teufels-Zeug in einem Reiter, ein Eintrag pro Familie. Aus: Es steht stattdessen in den Vanilla-Reitern, aus denen es kam.</DNDM_General_UseDevilsTab_Tip>
+  <DNDM_General_AlsoVanillaTabs>Zusätzlich in den Vanilla-Reitern zeigen</DNDM_General_AlsoVanillaTabs>
+  <DNDM_General_AlsoVanillaTabs_Tip>Dieselben Einträge ein zweites Mal unter Struktur, Möbel, Strom und den übrigen. Unordnung auf Wunsch.</DNDM_General_AlsoVanillaTabs_Tip>
+  <DNDM_General_BuildRule>Bauregel: Teufels-Zeug kostet nichts. Teufels-Wände Mk. I bis III und Sofort-Türen brauchen genau 1 Einheit eines beliebigen Materials, damit sie danach aussehen; das Material wählst du direkt nach der Stufe.</DNDM_General_BuildRule>
+  <DNDM_Material_Other>Andere Materialien ({0}, keins auf der Karte) ...</DNDM_Material_Other>
+  <DNDM_Material_NoneOnMap>(keins auf der Karte, der Bauplan wartet auf 1)</DNDM_Material_NoneOnMap>
+  <DNDM_Tier_Change>Stufe ändern</DNDM_Tier_Change>
+  <DNDM_Tier_ChangeDesc>Tauscht dieses Gebäude gegen eine andere Mk. derselben Familie, an Ort und Stelle, gratis. Material, Anteil der Trefferpunkte, Farbe, Lager-Einstellungen, eingelagerte Dinge, Schöpfer-Aufträge und Batterieladung bleiben.</DNDM_Tier_ChangeDesc>
+  <DNDM_Tier_MakeIt>Zu {0} machen</DNDM_Tier_MakeIt>
+  <DNDM_Tier_MakeItCount>Zu Mk. {0} machen ({1})</DNDM_Tier_MakeItCount>
+  <DNDM_Tier_SomeFailed>{0} konnten die Stufe nicht ändern. Der Grund steht im Log.</DNDM_Tier_SomeFailed>
 </LanguageData>

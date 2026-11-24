@@ -27,6 +27,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasLampBase">
     <defName>DNDM_Extras_GrowthLamp_MkI</defName>
+    <designatorDropdown>DNDM_Group_GrowthLamp</designatorDropdown>
     <label>Devil's Growth Lamp Mk. I</label>
     <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
     <graphicData>
@@ -50,6 +51,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasLampBase">
     <defName>DNDM_Extras_GrowthLamp_MkII</defName>
+    <designatorDropdown>DNDM_Group_GrowthLamp</designatorDropdown>
     <label>Devil's Growth Lamp Mk. II</label>
     <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
     <graphicData>
@@ -73,6 +75,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasLampBase">
     <defName>DNDM_Extras_GrowthLamp_MkIII</defName>
+    <designatorDropdown>DNDM_Group_GrowthLamp</designatorDropdown>
     <label>Devil's Growth Lamp Mk. III</label>
     <description>Plants nearby grow faster. Photosynthesis was only ever a suggestion.</description>
     <graphicData>

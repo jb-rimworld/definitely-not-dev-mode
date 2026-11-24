@@ -30,6 +30,7 @@
 
   <ThingDef ParentName="DNDM_Defense_SpikeTrapBase">
     <defName>DNDM_Defense_SpikeTrapMkI</defName>
+    <designatorDropdown>DNDM_Group_SpikeTrap</designatorDropdown>
     <label>Devil's Spike Trap Mk. I</label>
     <description>Five spikes with a strong opinion about trespassers and none about you. 300 damage per spring, enemies only.</description>
     <graphicData>
@@ -59,6 +60,7 @@
 
   <ThingDef ParentName="DNDM_Defense_SpikeTrapBase">
     <defName>DNDM_Defense_SpikeTrapMkII</defName>
+    <designatorDropdown>DNDM_Group_SpikeTrap</designatorDropdown>
     <label>Devil's Spike Trap Mk. II</label>
     <description>Like Mk. I, but it read the manual. 1000 damage per spring, enemies only.</description>
     <graphicData>
@@ -88,6 +90,7 @@
 
   <ThingDef ParentName="DNDM_Defense_SpikeTrapBase">
     <defName>DNDM_Defense_SpikeTrapMkIII</defName>
+    <designatorDropdown>DNDM_Group_SpikeTrap</designatorDropdown>
     <label>Devil's Spike Trap Mk. III</label>
     <description>A floor tile with a deletion policy. 10000 damage per spring, enemies only.</description>
     <graphicData>

@@ -51,6 +51,7 @@
 
   <ThingDef ParentName="DNDM_FurnEmanatorBase">
     <defName>DNDM_PsychicEmanator_I</defName>
+    <designatorDropdown>DNDM_Group_Emanator</designatorDropdown>
     <label>Devil's Psychic Emanator Mk. I</label>
     <description>A psychic emanator you didn't have to beg a quest for. Radius 45 cells, +15 mood, +50% psyfocus a day. Works through walls, and through your conscience.</description>
     <graphicData>
@@ -67,6 +68,7 @@
 
   <ThingDef ParentName="DNDM_FurnEmanatorBase">
     <defName>DNDM_PsychicEmanator_II</defName>
+    <designatorDropdown>DNDM_Group_Emanator</designatorDropdown>
     <label>Devil's Psychic Emanator Mk. II</label>
     <description>Louder vibes. Radius 150 cells, +30 mood, +200% psyfocus a day, and neural heat quietly evaporates.</description>
     <graphicData>
@@ -83,6 +85,7 @@
 
   <ThingDef ParentName="DNDM_FurnEmanatorBase">
     <defName>DNDM_PsychicEmanator_III</defName>
+    <designatorDropdown>DNDM_Group_Emanator</designatorDropdown>
     <label>Devil's Psychic Emanator Mk. III</label>
     <description>Covers the whole map in suspiciously good feelings: +60 mood, +1000% psyfocus a day, neural heat basically optional.</description>
     <graphicData>

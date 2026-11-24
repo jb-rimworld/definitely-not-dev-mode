@@ -47,6 +47,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasStationBase">
     <defName>DNDM_Extras_HealingStation_MkI</defName>
+    <designatorDropdown>DNDM_Group_HealingStation</designatorDropdown>
     <label>Devil's Healing Station Mk. I</label>
     <description>Slowly heals everyone nearby. Medical school sold separately.</description>
     <graphicData>
@@ -63,6 +64,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasStationBase">
     <defName>DNDM_Extras_HealingStation_MkII</defName>
+    <designatorDropdown>DNDM_Group_HealingStation</designatorDropdown>
     <label>Devil's Healing Station Mk. II</label>
     <description>Slowly heals everyone nearby. Medical school sold separately.</description>
     <graphicData>
@@ -79,6 +81,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasStationBase">
     <defName>DNDM_Extras_HealingStation_MkIII</defName>
+    <designatorDropdown>DNDM_Group_HealingStation</designatorDropdown>
     <label>Devil's Healing Station Mk. III</label>
     <description>Slowly heals everyone nearby. Medical school sold separately.</description>
     <graphicData>

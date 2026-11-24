@@ -7,4 +7,17 @@
   <DNDM_General_Tiers>Tier multipliers (Mk. I / II / III). One tier factor is applied wherever a building comes in three strengths.</DNDM_General_Tiers>
   <DNDM_ReapplyNow>Re-apply settings now</DNDM_ReapplyNow>
   <DNDM_ZeroWealth>Definitely Not Dev Mode: counts for nothing in colony wealth.</DNDM_ZeroWealth>
+  <DNDM_AreaOff>This Devil's area is switched off in the mod settings.</DNDM_AreaOff>
+  <DNDM_General_UseDevilsTab>Own architect tab "Devil's"</DNDM_General_UseDevilsTab>
+  <DNDM_General_UseDevilsTab_Tip>All Devil's things in one tab, one entry per family. Off: they appear in the vanilla tabs they came from instead.</DNDM_General_UseDevilsTab_Tip>
+  <DNDM_General_AlsoVanillaTabs>Also list them in the vanilla tabs</DNDM_General_AlsoVanillaTabs>
+  <DNDM_General_AlsoVanillaTabs_Tip>The same entries a second time in Structure, Furniture, Power and the rest. Clutter on request.</DNDM_General_AlsoVanillaTabs_Tip>
+  <DNDM_General_BuildRule>Building rule: Devil's things cost nothing. Devil's Walls Mk. I to III and Instant Doors take exactly 1 unit of any material, so they look like it; you pick the material right after the tier.</DNDM_General_BuildRule>
+  <DNDM_Material_Other>Other materials ({0}, none on the map)...</DNDM_Material_Other>
+  <DNDM_Material_NoneOnMap>(none on the map, the blueprint waits for 1)</DNDM_Material_NoneOnMap>
+  <DNDM_Tier_Change>Change tier</DNDM_Tier_Change>
+  <DNDM_Tier_ChangeDesc>Swap this building for another Mk. of the same family, on the spot, free. Material, hit point ratio, paint, storage settings, stored items, Creator bills and battery charge stay.</DNDM_Tier_ChangeDesc>
+  <DNDM_Tier_MakeIt>Make it {0}</DNDM_Tier_MakeIt>
+  <DNDM_Tier_MakeItCount>Make them Mk. {0} ({1})</DNDM_Tier_MakeItCount>
+  <DNDM_Tier_SomeFailed>{0} could not change tier. The log says why.</DNDM_Tier_SomeFailed>
 </LanguageData>

@@ -76,6 +76,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasAuraBase">
     <defName>DNDM_Extras_MoodAura_MkI</defName>
+    <designatorDropdown>DNDM_Group_MoodAura</designatorDropdown>
     <label>Devil's Mood Aura Mk. I</label>
     <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
     <graphicData>
@@ -92,6 +93,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasAuraBase">
     <defName>DNDM_Extras_MoodAura_MkII</defName>
+    <designatorDropdown>DNDM_Group_MoodAura</designatorDropdown>
     <label>Devil's Mood Aura Mk. II</label>
     <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
     <graphicData>
@@ -108,6 +110,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasAuraBase">
     <defName>DNDM_Extras_MoodAura_MkIII</defName>
+    <designatorDropdown>DNDM_Group_MoodAura</designatorDropdown>
     <label>Devil's Mood Aura Mk. III</label>
     <description>Everyone nearby feels a bit better. Mood is a social construct anyway.</description>
     <graphicData>

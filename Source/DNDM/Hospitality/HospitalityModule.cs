@@ -142,14 +142,22 @@ namespace DNDM
             }
             SetText(defs[2, 0], "DNDM_Hospitality_Label_Croupier", "", "DNDM_Hospitality_Desc_Croupier".Translate(croupierLoseFactor.ToString("0.#")).Resolve());
             SetText(defs[3, 0], "DNDM_Hospitality_Label_Critic", "", "DNDM_Hospitality_Desc_Critic".Translate().Resolve());
-            for (int f = 0; f < 4; f++)
-                for (int t = 1; t <= (f < 2 ? 3 : 1); t++)
-                {
-                    var d = defs[f, t - 1]; if (d == null) continue;
-                    var original = Orig.Remember(d, "designationCategory", d.designationCategory);
-                    d.designationCategory = on[f] ? original : null;
-                }
-            DefDatabase<DesignationCategoryDef>.AllDefs.ToList().ForEach(c => c.ResolveReferences());
+        }
+
+        // Areas: read by DNDMAreas / PlaceWorker_DNDMGate (B2: no category rebuild).
+        public override string SubAreaOf(Def d)
+        {
+            if (d is ThingDef td)
+                for (int f = 0; f < 4; f++)
+                    for (int t = 0; t < 3; t++)
+                        if (ReferenceEquals(defs[f, t], td)) return FamName[f];
+            return null;
+        }
+
+        public override bool SubAreaOn(string sub)
+        {
+            int i = Array.IndexOf(FamName, sub);
+            return i < 0 || on[i];
         }
 
         static AccessTools.FieldRef<ThingDef, string> descCache;

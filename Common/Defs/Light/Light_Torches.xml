@@ -4,6 +4,7 @@
   <!-- ===== Torch: vanilla TorchBase without fuel, wood cost and meditation parts ===== -->
   <ThingDef ParentName="TorchBase">
     <defName>DNDM_Light_Torch</defName>
+    <designatorDropdown>DNDM_Group_Lights</designatorDropdown>
     <label>Devil's Torch</label>
     <description>A torch that burns nothing and costs nothing. The flame is cosmetic, the light is very real.</description>
     <graphicData>
@@ -55,6 +56,7 @@
   <!-- ===== Wall torch ===== -->
   <ThingDef ParentName="TorchBase">
     <defName>DNDM_Light_WallTorch</defName>
+    <designatorDropdown>DNDM_Group_Lights</designatorDropdown>
     <label>Devil's Wall Torch</label>
     <description>A torch bolted to a wall, because floors were getting crowded. Burns nothing, costs nothing.</description>
     <rotatable>true</rotatable>

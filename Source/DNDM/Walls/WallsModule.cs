@@ -34,6 +34,8 @@ namespace DNDM
         public float hpBase = 300f;        // max hit points at x1 (vanilla wall: 300; the material factor comes on top)
         public float freeHpBase = 500f;    // free walls have no material, so they get their own base
         public float beautyBase = 1f;      // beauty per wall at x1 (vanilla wall: 0); walls count for the rooms they border
+        /// <summary>M3: Devil's Free Wall Mk. I-III in the architect menu (default off: one rule, walls take 1 unit of any material). Standing ones keep working either way.</summary>
+        public bool showFreeWalls = false;
 
         readonly List<(ThingDef def, DNDMWallKind kind, int tier)> walls = new List<(ThingDef, DNDMWallKind, int)>();
 
@@ -52,6 +54,7 @@ namespace DNDM
             Scribe_Values.Look(ref hpBase, "Walls_hpBase", 300f);
             Scribe_Values.Look(ref freeHpBase, "Walls_freeHpBase", 500f);
             Scribe_Values.Look(ref beautyBase, "Walls_beautyBase", 1f);
+            Scribe_Values.Look(ref showFreeWalls, "Walls_showFreeWalls", false);
         }
 
         public override void DrawSettings(Listing_Standard l)
@@ -69,7 +72,12 @@ namespace DNDM
             l.Label("DNDM_Walls_BeautyPreview".Translate(Beauty(DNDMWallKind.Stuff, 1).ToString("0.#"), Beauty(DNDMWallKind.Stuff, 2).ToString("0.#"),
                 Beauty(DNDMWallKind.Stuff, 3).ToString("0.#"), Beauty(DNDMWallKind.Everlasting, 0).ToString("0.#")));
             l.Label("DNDM_Walls_ApplyNote".Translate());
+            Check(l, "DNDM_Walls_ShowFree", ref showFreeWalls);
         }
+
+        public override string SubAreaOf(Def d) => d.GetModExtension<DNDMWallExt>()?.kind == DNDMWallKind.Free ? "Free" : null;
+
+        public override bool SubAreaOn(string sub) => sub != "Free" || showFreeWalls;
 
         public override void OnDefsLoaded()
         {

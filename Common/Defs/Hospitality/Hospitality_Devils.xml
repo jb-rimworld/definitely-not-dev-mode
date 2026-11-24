@@ -34,6 +34,7 @@
 
   <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
     <defName>DNDM_Hospitality_Concierge_MkI</defName>
+    <designatorDropdown>DNDM_Group_Concierge</designatorDropdown>
     <label>Devil's Concierge Mk. I</label>
     <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
     <graphicData>
@@ -56,6 +57,7 @@
 
   <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
     <defName>DNDM_Hospitality_Concierge_MkII</defName>
+    <designatorDropdown>DNDM_Group_Concierge</designatorDropdown>
     <label>Devil's Concierge Mk. II</label>
     <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
     <graphicData>
@@ -78,6 +80,7 @@
 
   <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
     <defName>DNDM_Hospitality_Concierge_MkIII</defName>
+    <designatorDropdown>DNDM_Group_Concierge</designatorDropdown>
     <label>Devil's Concierge Mk. III</label>
     <description>A desk that sends guests to your inn every day. Nobody asked them. They come anyway.</description>
     <graphicData>
@@ -100,6 +103,7 @@
 
   <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
     <defName>DNDM_Hospitality_Atm_MkI</defName>
+    <designatorDropdown>DNDM_Group_Atm</designatorDropdown>
     <label>Devil's ATM Mk. I</label>
     <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
     <graphicData>
@@ -121,6 +125,7 @@
 
   <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
     <defName>DNDM_Hospitality_Atm_MkII</defName>
+    <designatorDropdown>DNDM_Group_Atm</designatorDropdown>
     <label>Devil's ATM Mk. II</label>
     <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
     <graphicData>
@@ -142,6 +147,7 @@
 
   <ThingDef ParentName="DNDM_HospitalityBase" MayRequire="juliusberger00.hearthharbor">
     <defName>DNDM_Hospitality_Atm_MkIII</defName>
+    <designatorDropdown>DNDM_Group_Atm</designatorDropdown>
     <label>Devil's ATM Mk. III</label>
     <description>A cash machine that pays money into your Silverline account every day. It does not take cards. It does not take anything.</description>
     <graphicData>

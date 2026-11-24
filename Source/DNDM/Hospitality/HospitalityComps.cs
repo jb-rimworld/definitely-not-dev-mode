@@ -15,7 +15,7 @@ namespace DNDM
     }
 
     /// <summary>Once a day lets guests arrive through H&amp;H's own arrival incident (Mk. I..III = more guests). Rare tick only.</summary>
-    public class CompDevilsConcierge : ThingComp
+    public class CompDevilsConcierge : ThingComp, IDNDMTierState
     {
         public const int Day = 60000, Unset = int.MinValue;
         int lastTick = Unset;
@@ -66,6 +66,12 @@ namespace DNDM
         }
 
         public override void PostExposeData() { Scribe_Values.Look(ref lastTick, "dndmLastTick", Unset); }
+
+        /// <summary>Tier change keeps the daily rhythm (no fresh "first arrivals in an hour").</summary>
+        public void CopyTierStateFrom(ThingComp other)
+        {
+            if (other is CompDevilsConcierge o) { lastTick = o.lastTick; lastWhy = o.lastWhy; lastCount = o.lastCount; }
+        }
     }
 
     // ---------------------------------------------------------------------------------------------- ATM
@@ -75,7 +81,7 @@ namespace DNDM
     }
 
     /// <summary>Once a day books silver into the Silverline colony account (not into the world as silver). Without an account: nothing happens.</summary>
-    public class CompDevilsAtm : ThingComp
+    public class CompDevilsAtm : ThingComp, IDNDMTierState
     {
         int lastTick = CompDevilsConcierge.Unset;
         double lastAmount = -1;
@@ -112,6 +118,12 @@ namespace DNDM
         }
 
         public override void PostExposeData() { Scribe_Values.Look(ref lastTick, "dndmLastTick", CompDevilsConcierge.Unset); }
+
+        /// <summary>Tier change keeps the daily rhythm (no fresh payout an hour later).</summary>
+        public void CopyTierStateFrom(ThingComp other)
+        {
+            if (other is CompDevilsAtm o) { lastTick = o.lastTick; lastAmount = o.lastAmount; }
+        }
     }
 
     // ---------------------------------------------------------------------------------------------- Croupier

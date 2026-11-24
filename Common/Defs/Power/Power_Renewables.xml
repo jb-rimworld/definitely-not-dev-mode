@@ -3,6 +3,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_WindTurbine</defName>
+    <designatorDropdown>DNDM_Group_Renewables</designatorDropdown>
     <label>Devil's Wind Turbine</label>
     <description>A wind turbine that believes in itself: vanilla wind mechanics, ten times the output (adjustable in the mod settings). It still wants a clear path, because even Devil's air has standards.</description>
     <thingClass>Building</thingClass>
@@ -71,6 +72,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_SolarPanel</defName>
+    <designatorDropdown>DNDM_Group_Renewables</designatorDropdown>
     <label>Devil's Solar Panel</label>
     <description>Vanilla solar mechanics with ten times the enthusiasm (adjustable in the mod settings). Still does not work in the dark, because physics were not part of the cheat menu.</description>
     <thingClass>Building</thingClass>

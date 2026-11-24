@@ -6,6 +6,7 @@
 
   <ThingDef ParentName="FurnitureWithQualityBase">
     <defName>DNDM_EndTable</defName>
+    <designatorDropdown>DNDM_Group_RoomFurniture</designatorDropdown>
     <label>Devil's End Table</label>
     <description>A nightstand with an ego. Adds +50 impressiveness to its room and pampers every bed within 8 cells. Up to 4 stack per bed, because one was never enough.</description>
     <surfaceType>Item</surfaceType>
@@ -55,6 +56,7 @@
 
   <ThingDef ParentName="FurnitureWithQualityBase">
     <defName>DNDM_Dresser</defName>
+    <designatorDropdown>DNDM_Group_RoomFurniture</designatorDropdown>
     <label>Devil's Dresser</label>
     <description>Holds no clothes, only confidence. Adds +80 impressiveness to its room and pampers every bed within 8 cells. Up to 4 stack per bed.</description>
     <graphicData>
@@ -110,6 +112,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_NobleBureau</defName>
+    <designatorDropdown>DNDM_Group_RoomFurniture</designatorDropdown>
     <label>Devil's Noble Bureau</label>
     <description>Files all the paperwork so nobody has to build a real throne room. Every royal (and ideological) room requirement in its room counts as met: size, floor, beauty, furniture, the lot.</description>
     <graphicData>

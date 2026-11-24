@@ -19,6 +19,7 @@
   <!-- ===== Standing lamp ===== -->
   <ThingDef ParentName="DNDM_LightLampBase">
     <defName>DNDM_Light_StandingLamp</defName>
+    <designatorDropdown>DNDM_Group_Lights</designatorDropdown>
     <label>Devil's Standing Lamp</label>
     <description>A standing lamp that runs on vibes instead of electricity. The cable is purely decorative.</description>
     <graphicData>
@@ -53,6 +54,7 @@
   <!-- ===== Wall lamp ===== -->
   <ThingDef ParentName="DNDM_LightLampBase">
     <defName>DNDM_Light_WallLamp</defName>
+    <designatorDropdown>DNDM_Group_Lights</designatorDropdown>
     <label>Devil's Wall Lamp</label>
     <description>A wall lamp that needs a wall and nothing else. Electricity was never invited.</description>
     <rotatable>true</rotatable>
@@ -106,6 +108,7 @@
   <!-- ===== Flood light ===== -->
   <ThingDef ParentName="DNDM_LightLampBase">
     <defName>DNDM_Light_FloodLight</defName>
+    <designatorDropdown>DNDM_Group_Lights</designatorDropdown>
     <label>Devil's Floodlight</label>
     <description>A floodlight for people who consider "outdoors" a lighting problem. Visible from space, probably.</description>
     <graphicData>
@@ -145,6 +148,7 @@
   <!-- ===== Sun lamp Mk. I (vanilla-sized plant light, no power, no day/night shutdown unless enabled in the settings) ===== -->
   <ThingDef ParentName="DNDM_LightLampBase">
     <defName>DNDM_Light_SunLampMkI</defName>
+    <designatorDropdown>DNDM_Group_Lights</designatorDropdown>
     <label>Devil's Sun Lamp Mk. I</label>
     <description>Grows crops like a vanilla sun lamp, minus the power bill. Sleeps through nothing.</description>
     <thingClass>Building_SunLamp</thingClass>
@@ -194,6 +198,7 @@
   <!-- ===== Sun lamp Mk. II (very large radius; see settings, engine limit 40 cells) ===== -->
   <ThingDef ParentName="DNDM_LightLampBase">
     <defName>DNDM_Light_SunLampMkII</defName>
+    <designatorDropdown>DNDM_Group_Lights</designatorDropdown>
     <label>Devil's Sun Lamp Mk. II</label>
     <description>The Mk. I, but it took a few confidence courses. Grows crops across a ridiculous area.</description>
     <thingClass>Building_SunLamp</thingClass>

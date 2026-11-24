@@ -16,6 +16,8 @@ namespace DNDM
         public int tier;
         /// <summary>Counts for nothing in colony wealth / raid points (MarketValue forced to 0).</summary>
         public bool zeroWealth = true;
+        /// <summary>Runtime only: the vanilla architect tab the def was in before it moved to the Devil's tab (for the mirror entries).</summary>
+        [Unsaved(false)] public DesignationCategoryDef vanillaTab;
     }
 
     /// <summary>Persistent restore-points so Apply() can run repeatedly without compounding changes.</summary>
@@ -56,10 +58,16 @@ namespace DNDM
         public virtual string LabelKey => "DNDM_Tab_" + Id;
         /// <summary>Sort order in the settings tabs.</summary>
         public virtual int Order => 100;
-        /// <summary>Master switch. When false the module's buildable defs disappear from the architect menu.</summary>
+        /// <summary>Master switch (area on/off, read through <see cref="DNDMAreas.On"/>). When false the module's buildables are hidden in the architect menu; standing ones keep working.</summary>
         public bool enabled = true;
         /// <summary>False when the module needs something that is not there (another mod): it is then not registered at all (no tab, no settings, no Apply).</summary>
         public virtual bool Available => true;
+        /// <summary>Sub area of one of this module's defs ("InstantDoor"), or null. Read by <see cref="DNDMAreas"/>.</summary>
+        public virtual string SubAreaOf(Def d) => null;
+        /// <summary>Whether a sub area is switched on (the module itself is checked by <see cref="DNDMAreas.On"/>).</summary>
+        public virtual bool SubAreaOn(string sub) => true;
+        /// <summary>Section in the Devil's architect tab for modules the core does not know yet (new areas sort after the old ones).</summary>
+        public virtual int ArchitectSection => 20 + Order / 100;
 
         public virtual void ExposeData() { }
         public virtual void DrawSettings(Listing_Standard list) { }
@@ -114,6 +122,10 @@ namespace DNDM
         /// <summary>Tier factors for Mk. I / II / III (vanilla = 1). Defaults: x3, x10, x100.</summary>
         public float[] tierFactor = { 3f, 10f, 100f };
         public bool showFlavor = true;
+        /// <summary>M2: DNDM entries live in their own architect tab "Devil's" (default on).</summary>
+        public bool useDevilsTab = true;
+        /// <summary>M2: also list the entries in the vanilla tabs they used to be in (default off). Forced on while the Devil's tab is off.</summary>
+        public bool alsoInVanillaTabs = false;
 
         public float Tier(int tier) => tier >= 1 && tier <= 3 ? tierFactor[tier - 1] : 1f;
 
@@ -121,6 +133,8 @@ namespace DNDM
         {
             for (int i = 0; i < 3; i++) Scribe_Values.Look(ref tierFactor[i], "tierFactor" + (i + 1), new[] { 3f, 10f, 100f }[i]);
             Scribe_Values.Look(ref showFlavor, "showFlavor", true);
+            Scribe_Values.Look(ref useDevilsTab, "useDevilsTab", true);
+            Scribe_Values.Look(ref alsoInVanillaTabs, "alsoInVanillaTabs", false);
             foreach (var m in DNDMRegistry.Modules)
             {
                 Scribe_Values.Look(ref m.enabled, m.Id + "_enabled", true);
@@ -202,6 +216,10 @@ namespace DNDM
                 Settings.tierFactor[i] = Mathf.Round(l.Slider(Settings.tierFactor[i], 1f, 1000f));
             }
             l.GapLine();
+            l.CheckboxLabeled("DNDM_General_UseDevilsTab".Translate(), ref Settings.useDevilsTab, "DNDM_General_UseDevilsTab_Tip".Translate());
+            l.CheckboxLabeled("DNDM_General_AlsoVanillaTabs".Translate(), ref Settings.alsoInVanillaTabs, "DNDM_General_AlsoVanillaTabs_Tip".Translate());
+            l.Label("DNDM_General_BuildRule".Translate());
+            l.GapLine();
             if (l.ButtonText("DNDM_ReapplyNow".Translate())) DNDMApply.All();
         }
 
@@ -209,6 +227,7 @@ namespace DNDM
         {
             base.WriteSettings();
             if (Current.ProgramState == ProgramState.Playing || DefDatabase<ThingDef>.DefCount > 0) DNDMApply.All();
+            DNDMArchitect.RefreshTabs();
         }
     }
 
@@ -230,20 +249,10 @@ namespace DNDM
         {
             foreach (var m in DNDMRegistry.Modules)
             {
-                try { ApplyVisibility(m); if (m.enabled) m.Apply(); }
+                // Visibility is not handled here any more: PlaceWorker_DNDMGate asks DNDMAreas.On per designator (B2).
+                try { if (m.enabled) m.Apply(); }
                 catch (Exception e) { DNDMLog.Err("Apply " + m.Id + ": " + e); }
             }
-        }
-
-        /// <summary>Hides a disabled module's buildables from the architect menu (and restores them when re-enabled).</summary>
-        static void ApplyVisibility(DNDMModule m)
-        {
-            foreach (var d in m.OwnedDefs())
-            {
-                var original = Orig.Remember(d, "designationCategory", d.designationCategory);
-                d.designationCategory = m.enabled ? original : null;
-            }
-            DefDatabase<DesignationCategoryDef>.AllDefs.ToList().ForEach(c => c.ResolveReferences());
         }
     }
 

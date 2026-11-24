@@ -55,6 +55,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasShelfBase">
     <defName>DNDM_Extras_InfiniteShelf_MkI</defName>
+    <designatorDropdown>DNDM_Group_InfiniteShelf</designatorDropdown>
     <label>Devil's Infinite Shelf Mk. I</label>
     <description>A shelf that holds far more per cell than shelves are supposed to, and physics has filed a complaint. Takes anything, chunks and boxed-up buildings included. Stored items never deteriorate.</description>
     <graphicData>
@@ -71,6 +72,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasShelfBase">
     <defName>DNDM_Extras_InfiniteShelf_MkII</defName>
+    <designatorDropdown>DNDM_Group_InfiniteShelf</designatorDropdown>
     <label>Devil's Infinite Shelf Mk. II</label>
     <description>A shelf that holds far more per cell than shelves are supposed to, and physics has filed a complaint. Takes anything, chunks and boxed-up buildings included. Stored items never deteriorate.</description>
     <graphicData>
@@ -87,6 +89,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasShelfBase">
     <defName>DNDM_Extras_InfiniteShelf_MkIII</defName>
+    <designatorDropdown>DNDM_Group_InfiniteShelf</designatorDropdown>
     <label>Devil's Infinite Shelf Mk. III</label>
     <description>A shelf that holds far more per cell than shelves are supposed to, and physics has filed a complaint. Takes anything, chunks and boxed-up buildings included. Stored items never deteriorate.</description>
     <graphicData>

@@ -41,6 +41,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Campfire</defName>
+    <designatorDropdown>DNDM_Group_Climate</designatorDropdown>
     <label>Devil's Campfire</label>
     <description>A campfire with the fuel logistics deleted. Cooks meals, glows, and holds the room at a fixed 23 °C by default (see settings), whether that means heating or cooling. Indoors only, because physics still gets a vote.</description>
     <thingClass>Building_WorkTable</thingClass>
@@ -120,6 +121,7 @@
 
   <ThingDef ParentName="DNDM_TempDeviceBase">
     <defName>DNDM_CoolerMkI</defName>
+    <designatorDropdown>DNDM_Group_Climate</designatorDropdown>
     <label>Devil's Cooler Mk. I</label>
     <description>Pretends to be an air conditioner. Sets the room to 18 °C by default (see settings), however large the room and however rude the weather. Indoors only.</description>
     <rotatable>false</rotatable>
@@ -161,6 +163,7 @@
 
   <ThingDef ParentName="DNDM_TempDeviceBase">
     <defName>DNDM_CoolerMkII</defName>
+    <designatorDropdown>DNDM_Group_Climate</designatorDropdown>
     <label>Devil's Cooler Mk. II</label>
     <description>Fridge-grade pretending. Sets the room to 6 °C by default (see settings). Food stays happy; colonists in T-shirts, less so. Indoors only.</description>
     <rotatable>false</rotatable>
@@ -202,6 +205,7 @@
 
   <ThingDef ParentName="DNDM_TempDeviceBase">
     <defName>DNDM_CoolerMkIII</defName>
+    <designatorDropdown>DNDM_Group_Climate</designatorDropdown>
     <label>Devil's Cooler Mk. III</label>
     <description>Freezer-grade pretending. Sets the room to -18 °C by default (see settings). Dress warmly or reconsider your life choices. Indoors only.</description>
     <rotatable>false</rotatable>
@@ -245,6 +249,7 @@
 
   <ThingDef ParentName="DNDM_TempDeviceBase">
     <defName>DNDM_Hellfire</defName>
+    <designatorDropdown>DNDM_Group_Climate</designatorDropdown>
     <label>Devil's Hellfire</label>
     <description>Sets the room to 1000 °C by default (see settings), and one is enough for a cathedral. Colonists inside will have strong opinions about this, briefly. WARNING: lethal to anything alive, and above 240 °C anything flammable in the room catches fire by itself. Indoors only.</description>
     <drawerType>RealtimeOnly</drawerType>
@@ -297,6 +302,7 @@
 
   <ThingDef ParentName="DNDM_TempDeviceBase">
     <defName>DNDM_SpaceFreezer</defName>
+    <designatorDropdown>DNDM_Group_Climate</designatorDropdown>
     <label>Devil's Space Freezer</label>
     <description>Sets the room to -273 °C by default (see settings), which is as close to absolute zero as the game lets us sneak. Excellent for a Freeze-Box. WARNING: anything alive inside becomes very still. Indoors only.</description>
     <rotatable>false</rotatable>
@@ -340,6 +346,7 @@
 
   <ThingDef ParentName="DNDM_TempDeviceBase">
     <defName>DNDM_UltimateTemperatureUnit</defName>
+    <designatorDropdown>DNDM_Group_Climate</designatorDropdown>
     <label>Devil's Ultimate Temperature Unit</label>
     <description>Heater, cooler and questionable decision in one box. Pick any temperature from -273 to +1000 °C and it makes the room exactly that, however huge. The safe range is entirely up to you (hint: above 240 °C the furniture starts burning on its own). Indoors only.</description>
     <rotatable>false</rotatable>

@@ -4,7 +4,9 @@
   <!-- Module "Walls": Devil's walls in three families. Labels, descriptions, hit points and beauty are written live by
        WallsModule.Apply (labels from the Keyed strings, so the German texts need no DefInjected file).
        - Devil's Wall Mk. I-III: any wall material, 1 unit. Looks like the material (planks, bricks, smooth, metal).
-       - Devil's Free Wall Mk. I-III: no material at all, tinted smooth wall, free.
+       - Devil's Free Wall Mk. I-III: no material at all, free. Hidden in the architect menu by default since 2.0 (setting
+         "Walls_showFreeWalls"): one rule, walls and doors take one unit of any material. Standing ones keep working.
+       All seven sit in one architect entry (DNDM_WallGroup_Stuff): tier first, then the material menu.
        - Devil's Everlasting Wall: free and indestructible (useHitPoints false).
        All inherit vanilla "Wall" (linking, roof support, replace-over-wall, paintable). -->
 
@@ -22,13 +24,11 @@
 
   <ThingDef Name="DNDM_WallStuffBase" ParentName="DNDM_WallBase" Abstract="True">
     <costStuffCount>1</costStuffCount>
-    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
   </ThingDef>
 
   <ThingDef Name="DNDM_WallFreeBase" ParentName="DNDM_WallBase" Abstract="True">
     <costStuffCount>0</costStuffCount>
     <stuffCategories Inherit="False" />
-    <designatorDropdown>DNDM_WallGroup_Free</designatorDropdown>
     <building>
       <isAirtight>true</isAirtight>
     </building>
@@ -36,6 +36,7 @@
 
   <ThingDef ParentName="DNDM_WallStuffBase">
     <defName>DNDM_Wall_Stuff_MkI</defName>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
     <label>Devil's Wall Mk. I</label>
     <description>A wall made from one single unit of anything. Physics was not consulted.</description>
     <graphicData>
@@ -52,6 +53,7 @@
 
   <ThingDef ParentName="DNDM_WallStuffBase">
     <defName>DNDM_Wall_Stuff_MkII</defName>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
     <label>Devil's Wall Mk. II</label>
     <description>A wall made from one single unit of anything. Physics was not consulted.</description>
     <graphicData>
@@ -68,6 +70,7 @@
 
   <ThingDef ParentName="DNDM_WallStuffBase">
     <defName>DNDM_Wall_Stuff_MkIII</defName>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
     <label>Devil's Wall Mk. III</label>
     <description>A wall made from one single unit of anything. Physics was not consulted.</description>
     <graphicData>
@@ -84,6 +87,7 @@
 
   <ThingDef ParentName="DNDM_WallFreeBase">
     <defName>DNDM_Wall_Free_MkI</defName>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
     <label>Devil's Free Wall Mk. I</label>
     <description>A wall made from nothing. Accounting is thrilled.</description>
     <graphicData>
@@ -101,6 +105,7 @@
 
   <ThingDef ParentName="DNDM_WallFreeBase">
     <defName>DNDM_Wall_Free_MkII</defName>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
     <label>Devil's Free Wall Mk. II</label>
     <description>A wall made from nothing. Accounting is thrilled.</description>
     <graphicData>
@@ -118,6 +123,7 @@
 
   <ThingDef ParentName="DNDM_WallFreeBase">
     <defName>DNDM_Wall_Free_MkIII</defName>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
     <label>Devil's Free Wall Mk. III</label>
     <description>A wall made from nothing. Accounting is thrilled.</description>
     <graphicData>
@@ -135,6 +141,7 @@
 
   <ThingDef ParentName="DNDM_WallBase">
     <defName>DNDM_Wall_Everlasting</defName>
+    <designatorDropdown>DNDM_WallGroup_Stuff</designatorDropdown>
     <label>Devil's Everlasting Wall</label>
     <description>A wall that does not take damage. Not "a lot of hit points". None needed. Raiders may file their complaints at the door.</description>
     <costStuffCount>0</costStuffCount>
@@ -159,11 +166,13 @@
   <DesignatorDropdownGroupDef>
     <defName>DNDM_WallGroup_Stuff</defName>
     <label>Devil's Wall</label>
+    <description>Mk. I to III take one unit of any material, so they look like it. The Everlasting Wall takes nothing. Pick the tier, then the material.</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
   <DesignatorDropdownGroupDef>
     <defName>DNDM_WallGroup_Free</defName>
     <label>Devil's Free Wall</label>
+    <description>No longer used: the free walls moved into the Devil's Wall entry. Kept so nothing that refers to it breaks.</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
 

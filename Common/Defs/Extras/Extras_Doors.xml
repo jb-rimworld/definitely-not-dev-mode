@@ -33,6 +33,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasDoorBase">
     <defName>DNDM_Extras_InstantDoor_MkI</defName>
+    <designatorDropdown>DNDM_Group_InstantDoor</designatorDropdown>
     <label>Devil's Instant Door Mk. I</label>
     <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
     <graphicData>
@@ -50,6 +51,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasDoorBase">
     <defName>DNDM_Extras_InstantDoor_MkII</defName>
+    <designatorDropdown>DNDM_Group_InstantDoor</designatorDropdown>
     <label>Devil's Instant Door Mk. II</label>
     <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
     <graphicData>
@@ -67,6 +69,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasDoorBase">
     <defName>DNDM_Extras_InstantDoor_MkIII</defName>
+    <designatorDropdown>DNDM_Group_InstantDoor</designatorDropdown>
     <label>Devil's Instant Door Mk. III</label>
     <description>A door that opens faster than doors are meant to. Pathing is deeply unimpressed.</description>
     <graphicData>

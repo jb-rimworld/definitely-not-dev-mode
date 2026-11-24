@@ -293,7 +293,22 @@ namespace DNDM
             StatDefOf.MaxHitPoints?.Worker?.TryClearCache();
 
             UpdateTexts();
-            ApplyMenuVisibility();
+        }
+
+        // ---------------- areas (read by DNDMAreas / PlaceWorker_DNDMGate; no def or category is changed) ----------------
+        public override string SubAreaOf(Def d)
+        {
+            if (d is ThingDef td)
+                for (int f = 0; f < FamCount; f++)
+                    for (int t = 0; t < 3; t++)
+                        if (ReferenceEquals(defs[f, t], td)) return FamName[f];
+            return null;
+        }
+
+        public override bool SubAreaOn(string sub)
+        {
+            int i = Array.IndexOf(FamName, sub);
+            return i < 0 || on[i];
         }
 
         void Clamp()
@@ -314,23 +329,6 @@ namespace DNDM
                 auraRadius[i] = Mathf.Clamp(auraRadius[i], 2f, 30f);
                 healRadius[i] = Mathf.Clamp(healRadius[i], 2f, 20f);
             }
-        }
-
-        /// <summary>
-        /// Per-object availability. Core's ApplyVisibility ran just before this and restored the original category when
-        /// the module is enabled; here the single objects that are switched off are taken out of the architect menu again.
-        /// </summary>
-        void ApplyMenuVisibility()
-        {
-            for (int f = 0; f < FamCount; f++)
-                for (int t = 1; t <= 3; t++)
-                {
-                    ThingDef d = defs[f, t - 1];
-                    if (d == null) continue;
-                    DesignationCategoryDef original = Orig.Remember(d, "designationCategory", d.designationCategory);
-                    d.designationCategory = on[f] ? original : null;
-                }
-            DefDatabase<DesignationCategoryDef>.AllDefs.ToList().ForEach(c => c.ResolveReferences());
         }
 
         void UpdateTexts()

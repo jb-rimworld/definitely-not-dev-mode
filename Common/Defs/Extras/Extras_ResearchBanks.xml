@@ -43,6 +43,7 @@
   <!-- Mk. I: the small bench -->
   <ThingDef ParentName="DNDM_ExtrasBankBase">
     <defName>DNDM_Extras_ResearchBank_MkI</defName>
+    <designatorDropdown>DNDM_Group_ResearchBank</designatorDropdown>
     <label>Devil's Research Bank Mk. I</label>
     <description>A research bench that does not believe in research speed limits. It also claims to be every bench and analyzer at once, and nobody has checked.</description>
     <size>(3,2)</size>
@@ -69,6 +70,7 @@
   <!-- Mk. II and III: the hi-tech bench footprint -->
   <ThingDef ParentName="DNDM_ExtrasBankBase">
     <defName>DNDM_Extras_ResearchBank_MkII</defName>
+    <designatorDropdown>DNDM_Group_ResearchBank</designatorDropdown>
     <label>Devil's Research Bank Mk. II</label>
     <description>A research bench that does not believe in research speed limits. It also claims to be every bench and analyzer at once, and nobody has checked.</description>
     <size>(5,2)</size>
@@ -94,6 +96,7 @@
 
   <ThingDef ParentName="DNDM_ExtrasBankBase">
     <defName>DNDM_Extras_ResearchBank_MkIII</defName>
+    <designatorDropdown>DNDM_Group_ResearchBank</designatorDropdown>
     <label>Devil's Research Bank Mk. III</label>
     <description>A research bench that does not believe in research speed limits. It also claims to be every bench and analyzer at once, and nobody has checked.</description>
     <size>(5,2)</size>

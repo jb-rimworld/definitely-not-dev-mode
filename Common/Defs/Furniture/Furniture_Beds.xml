@@ -48,6 +48,7 @@
 
   <ThingDef ParentName="DNDM_FurnBedBase">
     <defName>DNDM_Bed</defName>
+    <designatorDropdown>DNDM_Group_Beds</designatorDropdown>
     <label>Devil's Bed</label>
     <description>A bed for people who consider sleep a bug. Instant rest, wounds close at 300 HP per hour, limbs grow back and psyfocus refills by 200% a day. Totally not Dev Mode.</description>
     <graphicData>
@@ -77,6 +78,7 @@
 
   <ThingDef ParentName="DNDM_FurnBedBase">
     <defName>DNDM_DoubleBed</defName>
+    <designatorDropdown>DNDM_Group_Beds</designatorDropdown>
     <label>Devil's Double Bed</label>
     <description>Same miracle, twice the mattress. Instant rest, wounds close at 300 HP per hour, limbs grow back and psyfocus refills by 200% a day. Counts as a royal bed, because who would check.</description>
     <graphicData>

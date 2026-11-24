@@ -3,6 +3,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Battery_MkI</defName>
+    <designatorDropdown>DNDM_Group_Battery</designatorDropdown>
     <label>Devil's Battery Mk. I</label>
     <description>A battery that never leaks and never explodes in the rain. Stores about 1,800 Wd (adjustable in the mod settings).</description>
     <thingClass>DNDM.Building_DNDMBattery</thingClass>
@@ -64,6 +65,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Battery_MkII</defName>
+    <designatorDropdown>DNDM_Group_Battery</designatorDropdown>
     <label>Devil's Battery Mk. II</label>
     <description>The battery you buy when 1,800 Wd feels like a personal insult. Stores about 6,000 Wd (adjustable in the mod settings).</description>
     <thingClass>DNDM.Building_DNDMBattery</thingClass>
@@ -125,6 +127,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Battery_MkIII</defName>
+    <designatorDropdown>DNDM_Group_Battery</designatorDropdown>
     <label>Devil's Battery Mk. III</label>
     <description>Stores about 60,000 Wd. Technically still a battery, practically a small argument against balance (adjustable in the mod settings).</description>
     <thingClass>DNDM.Building_DNDMBattery</thingClass>

@@ -10,6 +10,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Defense_Sandbags</defName>
+    <designatorDropdown>DNDM_Group_Cover</designatorDropdown>
     <label>Devil's Sandbags</label>
     <description>Sandbags with a protective streak. Allies behind them are missed 95 % of the time, and shooting over them is somebody else's problem.</description>
     <thingClass>Building</thingClass>
@@ -67,6 +68,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Defense_Barricade</defName>
+    <designatorDropdown>DNDM_Group_Cover</designatorDropdown>
     <label>Devil's Barricade</label>
     <description>A waist-high wall of plot armor. Allies behind it are missed 95 % of the time; it still stops animals like a fence.</description>
     <thingClass>Building</thingClass>

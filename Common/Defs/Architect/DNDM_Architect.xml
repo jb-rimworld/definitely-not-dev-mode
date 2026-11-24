@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- M2: the "Devil's" architect tab. DNDMArchitect.Prepare moves every DNDM buildable here at startup and remembers
+       its old vanilla tab for the optional mirror entries. order 3 = last tab, after the DLC tabs, so no vanilla tab moves. -->
+  <DesignationCategoryDef>
+    <defName>DNDM_Devils</defName>
+    <label>Devil's</label>
+    <description>Everything from Definitely Not Dev Mode in one tab, one entry per family.</description>
+    <order>3</order>
+    <specialDesignatorClasses>
+      <li>Designator_Cancel</li>
+      <li>Designator_Deconstruct</li>
+      <li>Designator_RemoveFloor</li>
+    </specialDesignatorClasses>
+  </DesignationCategoryDef>
+
+  <!-- M1: one architect entry per family. Tiers keep their own defNames and art; the entry opens a tier menu, and for
+       walls and doors the material menu right after it (Designator_DNDMDropdown). -->
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_InstantDoor</defName>
+    <label>Devil's Instant Door</label>
+    <description>Mk. I to III. Takes one unit of any material, so it looks like it. Pick the tier, then the material.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_InfiniteShelf</defName>
+    <label>Devil's Infinite Shelf</label>
+    <description>Mk. I to III. More stacks per cell than shelves are meant to hold.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_ResearchBank</defName>
+    <label>Devil's Research Bank</label>
+    <description>Mk. I to III. Research at a speed the faculty would call suspicious.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GrowthLamp</defName>
+    <label>Devil's Growth Lamp</label>
+    <description>Mk. I to III. Plants nearby grow faster. They were not asked.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_MoodAura</defName>
+    <label>Devil's Mood Aura</label>
+    <description>Mk. I to III. Good mood in a radius, walls or not.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_HealingStation</defName>
+    <label>Devil's Healing Station</label>
+    <description>Mk. I to III. Wounds close in a radius. Definitely not a hospital.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Turret</defName>
+    <label>Devil's Turret</label>
+    <description>Mk. I to III. No ammo, no power, no friendly fire.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_SpikeTrap</defName>
+    <label>Devil's Spike Trap</label>
+    <description>Mk. I to III. Enemies only. Re-arms itself.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Cover</defName>
+    <label>Devil's Cover</label>
+    <description>Sandbags and barricade. Allies behind them are hard to hit.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Reactor</defName>
+    <label>Devil's Reactor</label>
+    <description>Mk. I to III. Constant power, no fuel, no questions.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Battery</defName>
+    <label>Devil's Battery</label>
+    <description>Mk. I to III. Stores a lot, never explodes.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Renewables</defName>
+    <label>Devil's Wind and Sun</label>
+    <description>Wind turbine and solar panel with vanilla mechanics and more output.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Climate</defName>
+    <label>Devil's Climate</label>
+    <description>Campfire, coolers, Hellfire, Space Freezer and the Ultimate Temperature Unit. They do not heat or cool. They declare.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Lights</defName>
+    <label>Devil's Lights</label>
+    <description>Torches, lamps, floodlight and sun lamps. No power, no fuel.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Beds</defName>
+    <label>Devil's Beds</label>
+    <description>Bed and double bed. Sleep heals more than it should.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_RoomFurniture</defName>
+    <label>Devil's Room Furniture</label>
+    <description>End table, dresser and noble bureau.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Emanator</defName>
+    <label>Devil's Psychic Emanator</label>
+    <description>Mk. I to III. Mood and psyfocus for your own people.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Creator</defName>
+    <label>Devil's Creator</label>
+    <description>Mk. I to III. Makes things out of nothing.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Concierge</defName>
+    <label>Devil's Concierge</label>
+    <description>Mk. I to III. Sends guests to your inn. Only with Hearth &amp; Harbor.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Atm</defName>
+    <label>Devil's ATM</label>
+    <description>Mk. I to III. Books silver into your Silverline account. Only with Hearth &amp; Harbor.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+</Defs>
