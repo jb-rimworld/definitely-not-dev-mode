@@ -31,7 +31,7 @@
   <DNDM.Section.genes>Gene &amp; Mechs</DNDM.Section.genes>
   <DNDM.Section.genes.Desc>Gendrucker, Genbank, Xenokeim-Implantierer, Wachstumskapsel, Bandknoten, Mech-Gestator und Mech-Ladestation (Biotech).</DNDM.Section.genes.Desc>
   <DNDM.Section.ideology>Glaube</DNDM.Section.ideology>
-  <DNDM.Section.ideology.Desc>Altar, Lesepult, Skriptorium, Reliquiar, Aufseherposten und Sanduhr (Ideology).</DNDM.Section.ideology.Desc>
+  <DNDM.Section.ideology.Desc>Altar, Rednerpult, Skriptorium, Reliquienschrein, Aufseherposten und Sanduhr (Ideology).</DNDM.Section.ideology.Desc>
   <DNDM.Section.royalty>Krone</DNDM.Section.royalty>
   <DNDM.Section.royalty.Desc>Notar, Psylink-Quelle, Haushofmeister und Animastein (Royalty).</DNDM.Section.royalty.Desc>
   <DNDM.Section.gravship>Gravschiff</DNDM.Section.gravship>
@@ -500,11 +500,11 @@
   <DNDM.Setting.dndm.genesNpcGenes.Desc>Aus (Standard): NPC-Fraktionen erzeugen nie Personen mit den Schummel-Genen dieser Mod.</DNDM.Setting.dndm.genesNpcGenes.Desc>
   <DNDM.Setting.dndm.ideologyOnAltar>Teufels-Altar</DNDM.Setting.dndm.ideologyOnAltar>
   <DNDM.Setting.dndm.ideologyOnAltar.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.ideologyOnAltar.Desc>
-  <DNDM.Setting.dndm.ideologyOnLectern>Teufels-Lesepult</DNDM.Setting.dndm.ideologyOnLectern>
+  <DNDM.Setting.dndm.ideologyOnLectern>Teufels-Rednerpult</DNDM.Setting.dndm.ideologyOnLectern>
   <DNDM.Setting.dndm.ideologyOnLectern.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.ideologyOnLectern.Desc>
   <DNDM.Setting.dndm.ideologyOnScriptorium>Teufels-Skriptorium</DNDM.Setting.dndm.ideologyOnScriptorium>
   <DNDM.Setting.dndm.ideologyOnScriptorium.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.ideologyOnScriptorium.Desc>
-  <DNDM.Setting.dndm.ideologyOnReliquary>Teufels-Reliquiar</DNDM.Setting.dndm.ideologyOnReliquary>
+  <DNDM.Setting.dndm.ideologyOnReliquary>Teufels-Reliquienschrein</DNDM.Setting.dndm.ideologyOnReliquary>
   <DNDM.Setting.dndm.ideologyOnReliquary.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.ideologyOnReliquary.Desc>
   <DNDM.Setting.dndm.ideologyOnOverseer>Teufels-Aufseherposten</DNDM.Setting.dndm.ideologyOnOverseer>
   <DNDM.Setting.dndm.ideologyOnOverseer.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.ideologyOnOverseer.Desc>
@@ -522,14 +522,14 @@
   <DNDM.Setting.dndm.ideologyCertaintyPerDayMkII.Desc>Glauben an die eigene Ideologie, den der Altar Mk. II Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkII.Desc>
   <DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII>Altar Mk. III: Glaube pro Tag</DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII>
   <DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII.Desc>Glauben an die eigene Ideologie, den der Altar Mk. III Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII.Desc>
-  <DNDM.Setting.dndm.ideologyRitualBonusMkI>Lesepult Mk. I: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkI>
-  <DNDM.Setting.dndm.ideologyRitualBonusMkI.Desc>Qualitätsbonus für Rituale am Lesepult Mk. I.</DNDM.Setting.dndm.ideologyRitualBonusMkI.Desc>
-  <DNDM.Setting.dndm.ideologyRitualBonusMkII>Lesepult Mk. II: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkII>
-  <DNDM.Setting.dndm.ideologyRitualBonusMkII.Desc>Qualitätsbonus für Rituale am Lesepult Mk. II.</DNDM.Setting.dndm.ideologyRitualBonusMkII.Desc>
-  <DNDM.Setting.dndm.ideologyRitualBonusMkIII>Lesepult Mk. III: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkIII>
-  <DNDM.Setting.dndm.ideologyRitualBonusMkIII.Desc>Qualitätsbonus für Rituale am Lesepult Mk. III.</DNDM.Setting.dndm.ideologyRitualBonusMkIII.Desc>
-  <DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII>Lesepult Mk. III erzwingt das beste Ergebnis</DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII>
-  <DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII.Desc>Rituale am Lesepult Mk. III enden immer mit dem besten Ergebnis.</DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII.Desc>
+  <DNDM.Setting.dndm.ideologyRitualBonusMkI>Rednerpult Mk. I: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkI>
+  <DNDM.Setting.dndm.ideologyRitualBonusMkI.Desc>Qualitätsbonus für Rituale am Rednerpult Mk. I.</DNDM.Setting.dndm.ideologyRitualBonusMkI.Desc>
+  <DNDM.Setting.dndm.ideologyRitualBonusMkII>Rednerpult Mk. II: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkII>
+  <DNDM.Setting.dndm.ideologyRitualBonusMkII.Desc>Qualitätsbonus für Rituale am Rednerpult Mk. II.</DNDM.Setting.dndm.ideologyRitualBonusMkII.Desc>
+  <DNDM.Setting.dndm.ideologyRitualBonusMkIII>Rednerpult Mk. III: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkIII>
+  <DNDM.Setting.dndm.ideologyRitualBonusMkIII.Desc>Qualitätsbonus für Rituale am Rednerpult Mk. III.</DNDM.Setting.dndm.ideologyRitualBonusMkIII.Desc>
+  <DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII>Rednerpult Mk. III erzwingt das beste Ergebnis</DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII>
+  <DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII.Desc>Rituale am Rednerpult Mk. III enden immer mit dem besten Ergebnis.</DNDM.Setting.dndm.ideologyBestOutcomeAtMkIII.Desc>
   <DNDM.Setting.dndm.ideologyReformNoLimit>Skriptorium: unbegrenzte Änderungen pro Reform</DNDM.Setting.dndm.ideologyReformNoLimit>
   <DNDM.Setting.dndm.ideologyReformNoLimit.Desc>Mit einem Teufels-Skriptorium darf eine Reform beliebig viele Meme und Gebote ändern.</DNDM.Setting.dndm.ideologyReformNoLimit.Desc>
   <DNDM.Setting.dndm.royaltyOnNotary>Teufels-Notar</DNDM.Setting.dndm.royaltyOnNotary>

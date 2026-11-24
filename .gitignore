@@ -1,3 +1,4 @@
 Source/**/obj/
 Source/**/bin/
 .DS_Store
+__pycache__/

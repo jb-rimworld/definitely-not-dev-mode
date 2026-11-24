@@ -3,16 +3,16 @@
   <DNDM_Tab_Ideology>Ideology</DNDM_Tab_Ideology>
 
   <DNDM_Ideology_Label_Altar>Teufels-Altar</DNDM_Ideology_Label_Altar>
-  <DNDM_Ideology_Label_Lectern>Teufels-Lesepult</DNDM_Ideology_Label_Lectern>
+  <DNDM_Ideology_Label_Lectern>Teufels-Rednerpult</DNDM_Ideology_Label_Lectern>
   <DNDM_Ideology_Label_Scriptorium>Teufels-Skriptorium</DNDM_Ideology_Label_Scriptorium>
-  <DNDM_Ideology_Label_Reliquary>Teufels-Reliquiar</DNDM_Ideology_Label_Reliquary>
+  <DNDM_Ideology_Label_Reliquary>Teufels-Reliquienschrein</DNDM_Ideology_Label_Reliquary>
   <DNDM_Ideology_Label_Overseer>Teufels-Aufseherposten</DNDM_Ideology_Label_Overseer>
   <DNDM_Ideology_Label_Hourglass>Teufels-Sanduhr</DNDM_Ideology_Label_Hourglass>
 
   <DNDM_Ideology_Desc_Altar>Ein Altar, der die Predigt überspringt. Gläubige der Kolonie-Ideologie {1} gewinnen {0} Glauben am Tag. Zwei Knöpfe erledigen den Rest: Glauben auf 100 % für alle Gläubigen auf der Karte und Bekehrung jeder Person aus Kolonie, Sklaven oder Gefangenen auf der Stelle, mit 100 % Glauben.\n\nWer bekehrt wird, bekommt, was die neue Ideologie über Ehepartner, Bett und gebundenes Tier denkt. Eheberatung macht der Altar nicht.</DNDM_Ideology_Desc_Altar>
-  <DNDM_Ideology_Desc_Lectern>Ein Lesepult für einen Prediger, der nie kommt. Jedes qualitätsbasierte Ritual auf dieser Karte bekommt +{0} Qualität, bis zum Höchstwert des Rituals. Es zählt das stärkste Lesepult der Karte. Zwei Knöpfe setzen die Abklingzeiten aller Rituale (samt Wiederholungsmalus) und aller Rollenfähigkeiten deiner Leute auf der Karte zurück.\n\nDas Ritualfenster zeigt den Bonus als eigene Qualitätszeile.</DNDM_Ideology_Desc_Lectern>
-  <DNDM_Ideology_Factor_Lectern>Teufels-Lesepult Mk. {0}</DNDM_Ideology_Factor_Lectern>
-  <DNDM_Ideology_Factor_LecternTip>Ein Teufels-Lesepult auf dieser Karte gibt am Ende des Rituals {0} Qualität dazu, bis zum Höchstwert des Rituals.</DNDM_Ideology_Factor_LecternTip>
+  <DNDM_Ideology_Desc_Lectern>Ein Rednerpult für einen Prediger, der nie kommt. Jedes qualitätsbasierte Ritual auf dieser Karte bekommt +{0} Qualität, bis zum Höchstwert des Rituals. Es zählt das stärkste Rednerpult der Karte. Zwei Knöpfe setzen die Abklingzeiten aller Rituale (samt Wiederholungsmalus) und aller Rollenfähigkeiten deiner Leute auf der Karte zurück.\n\nDas Ritualfenster zeigt den Bonus als eigene Qualitätszeile.</DNDM_Ideology_Desc_Lectern>
+  <DNDM_Ideology_Factor_Lectern>Teufels-Rednerpult Mk. {0}</DNDM_Ideology_Factor_Lectern>
+  <DNDM_Ideology_Factor_LecternTip>Ein Teufels-Rednerpult auf dieser Karte gibt am Ende des Rituals {0} Qualität dazu, bis zum Höchstwert des Rituals.</DNDM_Ideology_Factor_LecternTip>
   <DNDM_Ideology_Desc_LecternBest>Mk. III spart sich außerdem das Würfeln: Jedes Ritual auf der Karte endet mit dem besten Ergebnis, das es zulässt. Geburten und Prozesse würfeln weiter, mit Bonus.</DNDM_Ideology_Desc_LecternBest>
   <DNDM_Ideology_Desc_Scriptorium>Ein Schreibpult, das Entwicklungspunkte direkt in deine fluide Ideologie schreibt, bis zur nächsten Reform. Ein zweiter Knopf setzt die Reformkosten auf die der ersten Reform zurück. Ein dritter macht eine feste Ideologie fluid, einmal, mit Warnung.</DNDM_Ideology_Desc_Scriptorium>
   <DNDM_Ideology_Desc_ScriptoriumNoLimit>Solange ein Skriptorium auf einer deiner Heimatkarten steht, darf eine Reform Struktur, Glaubensgrundlagen und Stile gleichzeitig ändern. Der Knopf „Änderungen zurücksetzen“ im Reformfenster fehlt so lange.</DNDM_Ideology_Desc_ScriptoriumNoLimit>
@@ -50,14 +50,14 @@
   <DNDM_Ideology_Inspect_Scriptorium>Entwicklungspunkte: {0} / {1} (bisherige Reformen: {2})</DNDM_Ideology_Inspect_Scriptorium>
 
   <DNDM_Ideology_Cmd_Relic_Label>Reliquie liefern ({0})</DNDM_Ideology_Cmd_Relic_Label>
-  <DNDM_Ideology_Cmd_Relic_Desc>Wähle eine Reliquie der Kolonie-Ideologie, die nicht in deinen Händen ist. Sie erscheint neben dem Reliquiar.</DNDM_Ideology_Cmd_Relic_Desc>
+  <DNDM_Ideology_Cmd_Relic_Desc>Wähle eine Reliquie der Kolonie-Ideologie, die nicht in deinen Händen ist. Sie erscheint neben dem Reliquienschrein.</DNDM_Ideology_Cmd_Relic_Desc>
   <DNDM_Ideology_Opt_Relic>{0} ({1})</DNDM_Ideology_Opt_Relic>
   <DNDM_Ideology_Opt_RelicAll>Alle fehlenden Reliquien ({0})</DNDM_Ideology_Opt_RelicAll>
   <DNDM_Ideology_Msg_Relic>{0} wurde geliefert. Bitte hier unterschreiben.</DNDM_Ideology_Msg_Relic>
 
   <DNDM_Ideology_Inspect_Altar>Glaube: +{0} am Tag {1}</DNDM_Ideology_Inspect_Altar>
   <DNDM_Ideology_Inspect_Lectern>Ritualqualität auf dieser Karte: +{0}</DNDM_Ideology_Inspect_Lectern>
-  <DNDM_Ideology_Inspect_LecternOutranked>Auf dieser Karte zählt stattdessen ein Lesepult Mk. {0}.</DNDM_Ideology_Inspect_LecternOutranked>
+  <DNDM_Ideology_Inspect_LecternOutranked>Auf dieser Karte zählt stattdessen ein Rednerpult Mk. {0}.</DNDM_Ideology_Inspect_LecternOutranked>
   <DNDM_Ideology_Inspect_Range>Wirkt {0}</DNDM_Ideology_Inspect_Range>
 
   <DNDM_Ideology_Off_Classic>Der klassische Modus kennt weder Glauben noch Bekehrung.</DNDM_Ideology_Off_Classic>

@@ -730,11 +730,11 @@ b("npcGenes", "Genes_npcGenes", "NPCs may get custom xenotypes with Devil's gene
 # =====================================================================================================================
 section("ideology", "IdeologyModule", "Faith",
         "Altar, lectern, scriptorium, reliquary, overseer post and hourglass (Ideology).",
-        "Glaube", "Altar, Lesepult, Skriptorium, Reliquiar, Aufseherposten und Sanduhr (Ideology).",
+        "Glaube", "Altar, Rednerpult, Skriptorium, Reliquienschrein, Aufseherposten und Sanduhr (Ideology).",
         "DNDM/Ideology/DevilAltar_MkIII", only="ludeon.rimworld.ideology", only_name="Ideology", legacy="Ideology_enabled")
 group("Buildings", "Gebäude")
-for i, (fam, en, de) in enumerate([("Altar", "Devil's Altar", "Teufels-Altar"), ("Lectern", "Devil's Lectern", "Teufels-Lesepult"),
-                                   ("Scriptorium", "Devil's Scriptorium", "Teufels-Skriptorium"), ("Reliquary", "Devil's Reliquary", "Teufels-Reliquiar"),
+for i, (fam, en, de) in enumerate([("Altar", "Devil's Altar", "Teufels-Altar"), ("Lectern", "Devil's Lectern", "Teufels-Rednerpult"),
+                                   ("Scriptorium", "Devil's Scriptorium", "Teufels-Skriptorium"), ("Reliquary", "Devil's Reliquary", "Teufels-Reliquienschrein"),
                                    ("Overseer", "Devil's Overseer Post", "Teufels-Aufseherposten"), ("Hourglass", "Devil's Hourglass", "Teufels-Sanduhr")]):
     b("on[%d]" % i, "Ideology_on_" + fam, en, "Shown in the architect menu; off hides it (built ones keep working).",
       de, "Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).")
@@ -750,10 +750,10 @@ for i in range(3):
 for i in range(3):
     row("P", "ritualBonus[%d]" % i, "Ideology_ritualBonus_Mk" + R[i], (0, 1), "Lectern Mk. %s: ritual quality bonus" % R[i],
         "Quality bonus of rituals held at the Mk. %s lectern." % R[i],
-        "Lesepult Mk. %s: Ritualqualität" % R[i], "Qualitätsbonus für Rituale am Lesepult Mk. %s." % R[i], "step=0.01")
+        "Rednerpult Mk. %s: Ritualqualität" % R[i], "Qualitätsbonus für Rituale am Rednerpult Mk. %s." % R[i], "step=0.01")
 b("bestOutcomeAtMkIII", "Ideology_bestOutcomeAtMkIII", "Lectern Mk. III forces the best outcome",
   "Rituals at the Mk. III lectern always end with the best outcome.",
-  "Lesepult Mk. III erzwingt das beste Ergebnis", "Rituale am Lesepult Mk. III enden immer mit dem besten Ergebnis.")
+  "Rednerpult Mk. III erzwingt das beste Ergebnis", "Rituale am Rednerpult Mk. III enden immer mit dem besten Ergebnis.")
 b("reformNoLimit", "Ideology_reformNoLimit", "Scriptorium: unlimited changes per reform",
   "With a Devil's Scriptorium a reform may change as many memes and precepts as you like.",
   "Skriptorium: unbegrenzte Änderungen pro Reform", "Mit einem Teufels-Skriptorium darf eine Reform beliebig viele Meme und Gebote ändern.")
