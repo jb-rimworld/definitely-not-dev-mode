@@ -13,9 +13,11 @@ import re, sys, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 DECOMP = R.parent / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"
+DECOMP = DECOMP if DECOMP.exists() else next((q / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7" for q in R.parents if (q / "_Planung_Hospitality_2026-11-22").exists()), DECOMP)  # worktrees (Other mods wave)
 bad = []
 
 xmls = list((R / "Common").rglob("*.xml")) + list((R / "About").rglob("*.xml")) + [R / "LoadFolders.xml"]
+xmls += list((R / "Areas").rglob("*.xml")) if (R / "Areas").exists() else []  # Areas/<AreaId> (conditional folders)
 trees = {}
 for f in xmls:
     try: trees[f] = ET.parse(f).getroot()
@@ -40,7 +42,7 @@ for (t, n), d in defs.items():
 
 def keyed(lang):
     k = {}
-    for f in (R / "Common/Languages" / lang / "Keyed").glob("*.xml"):
+    for f in list((R / "Common/Languages" / lang / "Keyed").glob("*.xml")) + list(R.glob("Areas/*/Languages/%s/Keyed/*.xml" % lang)):  # + Areas
         r = trees.get(f)
         if r is None: continue
         for e in r: k[e.tag] = f.name
@@ -54,7 +56,7 @@ used |= set(re.findall(r'(?:Check|Slider|ProdUi\.T|ProdUi\.Hint|TierSliders)\([^
 for k in sorted(used):
     if k not in en: bad.append(f"Keyed {k} used in code, missing in English")
 
-for f in (R / "Common/Languages/German/DefInjected").rglob("*.xml"):
+for f in list((R / "Common/Languages/German/DefInjected").rglob("*.xml")) + list(R.glob("Areas/*/Languages/German/DefInjected/**/*.xml")):  # + Areas
     r = trees.get(f)
     if r is None: continue
     typ = f.parent.name
@@ -89,6 +91,10 @@ members = [  # file, regex that must match (signature as patched / reflected)
     ("Verse/Gizmo.cs", r"public virtual void ProcessGroupInput\(Event ev, List<Gizmo> group\)"),
     ("Verse/WipeMode.cs", r"VanishOrMoveAside"),
 ]
+# --- Other mods areas (VEF, MiscRobots): own checks, see tools/check/othermods_check.py ---
+p = subprocess.run([sys.executable, "-I", str(R / "tools/check/othermods_check.py")], capture_output=True, text=True)
+if p.returncode != 0: bad += [l for l in p.stdout.splitlines() if l.startswith("FAIL")] or ["othermods_check failed: " + p.stderr.strip()[-200:]]
+# --- end Other mods areas ---
 if DECOMP.exists():
     for rel, rx in members:
         f = DECOMP / rel
