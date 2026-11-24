@@ -13,9 +13,11 @@ import re, sys, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 DECOMP = R.parent / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"
+if not DECOMP.exists(): DECOMP = R.parent.parent / DECOMP.relative_to(R.parent)  # [areas] also works from a worktree under DNDM_wt/
 bad = []
 
 xmls = list((R / "Common").rglob("*.xml")) + list((R / "About").rglob("*.xml")) + [R / "LoadFolders.xml"]
+xmls += list((R / "Areas").rglob("*.xml"))  # [areas] conditional DLC folders (Areas/<AreaId>/Defs|Patches|Languages)
 trees = {}
 for f in xmls:
     try: trees[f] = ET.parse(f).getroot()
@@ -40,7 +42,7 @@ for (t, n), d in defs.items():
 
 def keyed(lang):
     k = {}
-    for f in (R / "Common/Languages" / lang / "Keyed").glob("*.xml"):
+    for f in list((R / "Common/Languages" / lang / "Keyed").glob("*.xml")) + list((R / "Areas").glob("*/Languages/" + lang + "/Keyed/*.xml")):  # [areas]
         r = trees.get(f)
         if r is None: continue
         for e in r: k[e.tag] = f.name
@@ -54,7 +56,7 @@ used |= set(re.findall(r'(?:Check|Slider|ProdUi\.T|ProdUi\.Hint|TierSliders)\([^
 for k in sorted(used):
     if k not in en: bad.append(f"Keyed {k} used in code, missing in English")
 
-for f in (R / "Common/Languages/German/DefInjected").rglob("*.xml"):
+for f in list((R / "Common/Languages/German/DefInjected").rglob("*.xml")) + list((R / "Areas").glob("*/Languages/German/DefInjected/*/*.xml")):  # [areas]
     r = trees.get(f)
     if r is None: continue
     typ = f.parent.name
@@ -88,6 +90,28 @@ members = [  # file, regex that must match (signature as patched / reflected)
     ("RimWorld/BillStack.cs", r"public void AddBill\(Bill bill\)"),
     ("Verse/Gizmo.cs", r"public virtual void ProcessGroupInput\(Event ev, List<Gizmo> group\)"),
     ("Verse/WipeMode.cs", r"VanishOrMoveAside"),
+    # [areas Gravship/Anomaly] patched or reached by name
+    ("RimWorld/RitualOutcomeEffectWorker_GravshipLaunch.cs", r"public override void Apply\(float progress, Dictionary<Pawn, int> totalPresence, LordJob_Ritual jobRitual\)"),
+    ("Verse/WorldComponent_GravshipController.cs", r"private void LandingEnded\(\)"),
+    ("Verse/WorldComponent_GravshipController.cs", r"private Gravship gravship;"),
+    ("Verse/WorldComponent_GravshipController.cs", r"private bool mapHasGravAnchor;"),
+    ("Verse/WorldComponent_GravshipController.cs", r"public void InitiateTakeoff\(Building_GravEngine engine, PlanetTile targetTile\)"),
+    ("Verse/Map.cs", r"public bool AnyBuildingBlockingMapRemoval"),
+    ("RimWorld/GravshipUtility.cs", r"public static void PreLaunchConfirmation\(Building_GravEngine engine, Action launchAction\)"),
+    ("Verse/Room.cs", r"public float Vacuum"),
+    ("RimWorld/Building_GravEngine.cs", r"public int cooldownCompleteTick = -1;"),
+    ("RimWorld/Building_GravEngine.cs", r"public bool OnValidSubstructure\(Thing thing\)"),
+    ("RimWorld/Building_GravEngine.cs", r"public void Inspect\(bool silent = false\)"),
+    ("RimWorld/CompGravshipFacility.cs", r"public Building_GravEngine engine;"),
+    ("Verse/ContainmentUtility.cs", r"public static float InitiateEscapeMtbDays\(Pawn pawn, StringBuilder sb = null\)"),
+    ("RimWorld/CompActivity.cs", r"public void SetActivity\(float activity, bool dontDirtyGraphic = false\)"),
+    ("RimWorld/StudyManager.cs", r"public void StudyAnomaly\(Thing studiedThing, Pawn studier, float knowledgeAmount, KnowledgeCategoryDef knowledgeCategory\)"),
+    ("RimWorld/Building_VoidMonolith.cs", r"private int autoActivateTick = -99999;"),
+    ("RimWorld/Building_VoidMonolith.cs", r"public void Activate\(Pawn pawn\)"),
+    ("RimWorld/GameComponent_PsychicRitualManager.cs", r"public void ClearCooldown\(PsychicRitualDef psychicRitualDef\)"),
+    ("RimWorld/CompProducesBioferrite.cs", r"public static float BioferritePerDay\(Pawn pawn\)"),
+    ("RimWorld/CompPowerPlant.cs", r"protected virtual float DesiredPowerOutput"),
+    ("RimWorld/Building_HoldingPlatform.cs", r"public Pawn HeldPawn"),
 ]
 if DECOMP.exists():
     for rel, rx in members:
@@ -95,6 +119,31 @@ if DECOMP.exists():
         if not f.exists() or not re.search(rx, f.read_text()): bad.append(f"decomp: {rel} has no /{rx}/")
 else:
     bad.append(f"decompiled source not found at {DECOMP}")
+
+# [areas Gravship/Anomaly] numbers in descriptions (EN def + DE DefInjected) are the def's own numbers
+def _num_ok(text, v):
+    t = re.sub(r"(?<=\d)[.,](?=\d{3}\b)", "", text or "")
+    return any(x in t for x in {v, v.rstrip("0").rstrip(".") if "." in v else v, v.replace(".", ",")})
+NUMTAGS = ("GravshipRange", "fuelCapacity", "SubstructureSupport", "ContainmentStrength", "factor", "radius")
+de_txt = {}
+for f in (R / "Areas").glob("*/Languages/German/DefInjected/ThingDef/*.xml"):
+    for e in trees.get(f, []): de_txt[e.tag] = e.text
+nchecked = 0
+for (t, n), d in defs.items():
+    if t != "ThingDef" or not (n.startswith("DNDM_Gravship_") or n.startswith("DNDM_Anomaly_")): continue
+    for tag in NUMTAGS:
+        for el in d.iter(tag):
+            v = (el.text or "").strip()
+            if not v or float(v) in (0.0, 1.0) or tag == "radius" and d.find(".//li[@Class='DNDM.CompProperties_DevilsLifeSupport']") is None and float(v) < 20: continue
+            nchecked += 1
+            if not _num_ok(d.findtext("description"), v): bad.append(f"{n}: {tag} {v} not in the English description")
+            if not _num_ok(de_txt.get(n + ".description"), v): bad.append(f"{n}: {tag} {v} not in the German description")
+    q = d.find(".//PsychicRitualQuality")
+    if q is not None:
+        nchecked += 1
+        pct = str(round(float(q.text) * 100))
+        if pct + "%" not in d.findtext("description") or pct + " %" not in (de_txt.get(n + ".description") or ""): bad.append(f"{n}: quality {pct} % not in the descriptions")
+print(f"[areas] {nchecked} description numbers checked against def data")
 
 for b in bad: print("FAIL", b)
 print(f"{len(trees)} XML files, {len(defs)} defs, {len(en)} keyed keys, {len(used)} keys used in code, {len(members)} members checked: {len(bad)} problem(s)")

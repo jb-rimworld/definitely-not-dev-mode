@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Devil's gravship facilities link to the grav engine (CompProperties_Facility.linkableBuildings is built from this list). -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="GravEngine"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <value>
+      <li>DNDM_Gravship_Thruster_MkI</li>
+      <li>DNDM_Gravship_Thruster_MkII</li>
+      <li>DNDM_Gravship_Thruster_MkIII</li>
+      <li>DNDM_Gravship_FuelTank_MkI</li>
+      <li>DNDM_Gravship_FuelTank_MkII</li>
+      <li>DNDM_Gravship_FuelTank_MkIII</li>
+      <li>DNDM_Gravship_FieldExtender_MkI</li>
+      <li>DNDM_Gravship_FieldExtender_MkII</li>
+      <li>DNDM_Gravship_FieldExtender_MkIII</li>
+      <li>DNDM_Gravship_FlightComputer</li>
+    </value>
+  </Operation>
+</Patch>

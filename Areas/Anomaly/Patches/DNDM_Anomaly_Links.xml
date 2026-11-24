@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Devil's Ritual Focus links to the psychic ritual spot (quality offset through the vanilla facility code). -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="PsychicRitualSpot"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <value>
+      <li>DNDM_Anomaly_RitualFocus_MkI</li>
+      <li>DNDM_Anomaly_RitualFocus_MkII</li>
+      <li>DNDM_Anomaly_RitualFocus_MkIII</li>
+    </value>
+  </Operation>
+</Patch>

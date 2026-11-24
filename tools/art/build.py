@@ -18,6 +18,7 @@ import resvg_py
 from PIL import Image, ImageDraw, ImageFont
 from dndmart.reg import REG
 import dndmart.all  # noqa: F401
+import dndmart.gravship, dndmart.anomaly  # noqa: F401  [areas Gravship/Anomaly]
 
 ROOT = HERE.parents[1]
 TEX = ROOT / "Common" / "Textures"

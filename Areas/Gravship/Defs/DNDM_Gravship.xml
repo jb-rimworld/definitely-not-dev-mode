@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ===== Devil's Gravship (only loaded with Odyssey: Areas/Gravship, LoadFolders IfModActive Ludeon.RimWorld.Odyssey) =====
+       Free, no research, no power. Strengths are def data (stat offsets / comp props): the descriptions quote them.
+       Never tradeable, no trade tags, no thing set tags: nothing here reaches traders, quests, raids or NPC bases. -->
+  <ThingDef Name="DNDM_GravshipBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>Odyssey</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <genericMarketSellable>false</genericMarketSellable>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>20</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_Thruster_MkI</defName>
+    <designatorDropdown>DNDM_Group_GravThruster</designatorDropdown>
+    <label>Devil's Thruster Mk. I</label>
+    <description>A thruster that adds 50 to gravship range. A small vanilla thruster adds 10. It still wants an empty strip behind it, because even the devil respects exhaust.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilThruster_MkI</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,2)</drawSize>
+    </graphicData>
+    <size>(1,2)</size>
+    <uiOrder>3211</uiOrder>
+    <rotatable>true</rotatable>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <holdsRoof>true</holdsRoof>
+    <blockLight>true</blockLight>
+    <blockWind>true</blockWind>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <placeWorkers>
+      <li>PlaceWorker_GravshipThruster</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <building>
+      <isAirtight>true</isAirtight>
+      <isInert>true</isInert>
+    </building>
+    <comps>
+      <li Class="CompProperties_GravshipThruster">
+        <statOffsets>
+          <GravshipRange>50</GravshipRange>
+        </statOffsets>
+        <componentTypeDef>Thruster</componentTypeDef>
+        <exclusionAreaSize>(1, 0, 5)</exclusionAreaSize>
+        <exclusionAreaOffset>(0, 0, -5)</exclusionAreaOffset>
+        <directionInfluence>20</directionInfluence>
+        <flameSize>4.0</flameSize>
+        <flameOffsetsPerDirection>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+        </flameOffsetsPerDirection>
+        <flameShaderType>MoteGlow</flameShaderType>
+        <flameShaderParameters>
+          <_MainTex>/Things/Mote/SmallThruster_Burn</_MainTex>
+        </flameShaderParameters>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>10</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+        <exhaustSettings>
+          <exhaustFleckDef>GravshipThrusterExhaust</exhaustFleckDef>
+          <emissionsPerSecond>40.0</emissionsPerSecond>
+          <spawnRadiusRange>0.0~0.5</spawnRadiusRange>
+          <velocity>(0.0,0.0,-20.0)</velocity>
+          <velocityRotationRange>-10.0~10.0</velocityRotationRange>
+          <velocityMultiplierRange>0.8~1.2</velocityMultiplierRange>
+          <rotationOverTimeRange>-180.0~180.0</rotationOverTimeRange>
+          <scaleRange>1.5~3.0</scaleRange>
+        </exhaustSettings>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_Thruster_MkII</defName>
+    <designatorDropdown>DNDM_Group_GravThruster</designatorDropdown>
+    <label>Devil's Thruster Mk. II</label>
+    <description>A thruster that adds 200 to gravship range. Bring a book for the flight.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilThruster_MkII</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,2)</drawSize>
+    </graphicData>
+    <size>(1,2)</size>
+    <uiOrder>3211</uiOrder>
+    <rotatable>true</rotatable>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <holdsRoof>true</holdsRoof>
+    <blockLight>true</blockLight>
+    <blockWind>true</blockWind>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <placeWorkers>
+      <li>PlaceWorker_GravshipThruster</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <building>
+      <isAirtight>true</isAirtight>
+      <isInert>true</isInert>
+    </building>
+    <comps>
+      <li Class="CompProperties_GravshipThruster">
+        <statOffsets>
+          <GravshipRange>200</GravshipRange>
+        </statOffsets>
+        <componentTypeDef>Thruster</componentTypeDef>
+        <exclusionAreaSize>(1, 0, 5)</exclusionAreaSize>
+        <exclusionAreaOffset>(0, 0, -5)</exclusionAreaOffset>
+        <directionInfluence>20</directionInfluence>
+        <flameSize>4.0</flameSize>
+        <flameOffsetsPerDirection>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+        </flameOffsetsPerDirection>
+        <flameShaderType>MoteGlow</flameShaderType>
+        <flameShaderParameters>
+          <_MainTex>/Things/Mote/SmallThruster_Burn</_MainTex>
+        </flameShaderParameters>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>10</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+        <exhaustSettings>
+          <exhaustFleckDef>GravshipThrusterExhaust</exhaustFleckDef>
+          <emissionsPerSecond>40.0</emissionsPerSecond>
+          <spawnRadiusRange>0.0~0.5</spawnRadiusRange>
+          <velocity>(0.0,0.0,-20.0)</velocity>
+          <velocityRotationRange>-10.0~10.0</velocityRotationRange>
+          <velocityMultiplierRange>0.8~1.2</velocityMultiplierRange>
+          <rotationOverTimeRange>-180.0~180.0</rotationOverTimeRange>
+          <scaleRange>1.5~3.0</scaleRange>
+        </exhaustSettings>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_Thruster_MkIII</defName>
+    <designatorDropdown>DNDM_Group_GravThruster</designatorDropdown>
+    <label>Devil's Thruster Mk. III</label>
+    <description>A thruster that adds 1,000 to gravship range. Most of the planet is now next door.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilThruster_MkIII</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,2)</drawSize>
+    </graphicData>
+    <size>(1,2)</size>
+    <uiOrder>3211</uiOrder>
+    <rotatable>true</rotatable>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <holdsRoof>true</holdsRoof>
+    <blockLight>true</blockLight>
+    <blockWind>true</blockWind>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <placeWorkers>
+      <li>PlaceWorker_GravshipThruster</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <building>
+      <isAirtight>true</isAirtight>
+      <isInert>true</isInert>
+    </building>
+    <comps>
+      <li Class="CompProperties_GravshipThruster">
+        <statOffsets>
+          <GravshipRange>1000</GravshipRange>
+        </statOffsets>
+        <componentTypeDef>Thruster</componentTypeDef>
+        <exclusionAreaSize>(1, 0, 5)</exclusionAreaSize>
+        <exclusionAreaOffset>(0, 0, -5)</exclusionAreaOffset>
+        <directionInfluence>20</directionInfluence>
+        <flameSize>4.0</flameSize>
+        <flameOffsetsPerDirection>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+          <li>(0, 0, 0.5)</li>
+        </flameOffsetsPerDirection>
+        <flameShaderType>MoteGlow</flameShaderType>
+        <flameShaderParameters>
+          <_MainTex>/Things/Mote/SmallThruster_Burn</_MainTex>
+        </flameShaderParameters>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>10</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+        <exhaustSettings>
+          <exhaustFleckDef>GravshipThrusterExhaust</exhaustFleckDef>
+          <emissionsPerSecond>40.0</emissionsPerSecond>
+          <spawnRadiusRange>0.0~0.5</spawnRadiusRange>
+          <velocity>(0.0,0.0,-20.0)</velocity>
+          <velocityRotationRange>-10.0~10.0</velocityRotationRange>
+          <velocityMultiplierRange>0.8~1.2</velocityMultiplierRange>
+          <rotationOverTimeRange>-180.0~180.0</rotationOverTimeRange>
+          <scaleRange>1.5~3.0</scaleRange>
+        </exhaustSettings>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_FuelTank_MkI</defName>
+    <designatorDropdown>DNDM_Group_GravFuelTank</designatorDropdown>
+    <label>Devil's Fuel Tank Mk. I</label>
+    <description>Holds 1,000 chemfuel for the grav engine and is full again a few seconds after every flight. Does not explode, which the vanilla tank cannot say.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilFuelTank_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3212</uiOrder>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <fillPercent>0.6</fillPercent>
+    <comps>
+      <li Class="CompProperties_GravshipFacility">
+        <providesFuel>true</providesFuel>
+        <componentTypeDef>FuelStorage</componentTypeDef>
+        <showMaxSimultaneous>false</showMaxSimultaneous>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>9999</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+      </li>
+      <li Class="CompProperties_Refuelable">
+        <fuelCapacity>1000</fuelCapacity>
+        <initialFuelPercent>1</initialFuelPercent>
+        <fuelFilter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </fuelFilter>
+        <fuelLabel>Chemfuel</fuelLabel>
+        <fuelGizmoLabel>Chemfuel</fuelGizmoLabel>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <autoRefuelPercent>0</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+        <showAllowAutoRefuelToggle>false</showAllowAutoRefuelToggle>
+        <canEjectFuel>false</canEjectFuel>
+        <drawFuelGaugeInMap>false</drawFuelGaugeInMap>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsFuelTank" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_FuelTank_MkII</defName>
+    <designatorDropdown>DNDM_Group_GravFuelTank</designatorDropdown>
+    <label>Devil's Fuel Tank Mk. II</label>
+    <description>Holds 5,000 chemfuel and refills itself. The fuel comes from somewhere. Do not ask where.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilFuelTank_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3212</uiOrder>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <fillPercent>0.6</fillPercent>
+    <comps>
+      <li Class="CompProperties_GravshipFacility">
+        <providesFuel>true</providesFuel>
+        <componentTypeDef>FuelStorage</componentTypeDef>
+        <showMaxSimultaneous>false</showMaxSimultaneous>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>9999</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+      </li>
+      <li Class="CompProperties_Refuelable">
+        <fuelCapacity>5000</fuelCapacity>
+        <initialFuelPercent>1</initialFuelPercent>
+        <fuelFilter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </fuelFilter>
+        <fuelLabel>Chemfuel</fuelLabel>
+        <fuelGizmoLabel>Chemfuel</fuelGizmoLabel>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <autoRefuelPercent>0</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+        <showAllowAutoRefuelToggle>false</showAllowAutoRefuelToggle>
+        <canEjectFuel>false</canEjectFuel>
+        <drawFuelGaugeInMap>false</drawFuelGaugeInMap>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsFuelTank" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_FuelTank_MkIII</defName>
+    <designatorDropdown>DNDM_Group_GravFuelTank</designatorDropdown>
+    <label>Devil's Fuel Tank Mk. III</label>
+    <description>Holds 50,000 chemfuel and refills itself. Range is now a question of thrusters, never of fuel.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilFuelTank_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3212</uiOrder>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <fillPercent>0.6</fillPercent>
+    <comps>
+      <li Class="CompProperties_GravshipFacility">
+        <providesFuel>true</providesFuel>
+        <componentTypeDef>FuelStorage</componentTypeDef>
+        <showMaxSimultaneous>false</showMaxSimultaneous>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>9999</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+      </li>
+      <li Class="CompProperties_Refuelable">
+        <fuelCapacity>50000</fuelCapacity>
+        <initialFuelPercent>1</initialFuelPercent>
+        <fuelFilter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </fuelFilter>
+        <fuelLabel>Chemfuel</fuelLabel>
+        <fuelGizmoLabel>Chemfuel</fuelGizmoLabel>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <autoRefuelPercent>0</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+        <showAllowAutoRefuelToggle>false</showAllowAutoRefuelToggle>
+        <canEjectFuel>false</canEjectFuel>
+        <drawFuelGaugeInMap>false</drawFuelGaugeInMap>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsFuelTank" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_FieldExtender_MkI</defName>
+    <designatorDropdown>DNDM_Group_GravFieldExtender</designatorDropdown>
+    <label>Devil's Field Extender Mk. I</label>
+    <description>Adds 1,000 substructure support and lets substructure be built within 24.9 cells of it. It must stand within 24.9 cells of the grav engine. A vanilla extender adds 250.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilFieldExtender_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3213</uiOrder>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <placeWorkers>
+      <li>PlaceWorker_InRangeOfGravEngine</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_SubstructureFootprint">
+        <radius>24.9</radius>
+      </li>
+      <li Class="CompProperties_GravshipFacility">
+        <statOffsets>
+          <SubstructureSupport>1000</SubstructureSupport>
+        </statOffsets>
+        <onlyRequiresLooseConnection>true</onlyRequiresLooseConnection>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>6</maxSimultaneous>
+        <maxDistance>24.9</maxDistance>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_FieldExtender_MkII</defName>
+    <designatorDropdown>DNDM_Group_GravFieldExtender</designatorDropdown>
+    <label>Devil's Field Extender Mk. II</label>
+    <description>Adds 5,000 substructure support and lets substructure be built within 36.9 cells of it. It must stand within 36.9 cells of the grav engine. A small town takes off.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilFieldExtender_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3213</uiOrder>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <placeWorkers>
+      <li>PlaceWorker_InRangeOfGravEngine</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_SubstructureFootprint">
+        <radius>36.9</radius>
+      </li>
+      <li Class="CompProperties_GravshipFacility">
+        <statOffsets>
+          <SubstructureSupport>5000</SubstructureSupport>
+        </statOffsets>
+        <onlyRequiresLooseConnection>true</onlyRequiresLooseConnection>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>6</maxSimultaneous>
+        <maxDistance>36.9</maxDistance>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_FieldExtender_MkIII</defName>
+    <designatorDropdown>DNDM_Group_GravFieldExtender</designatorDropdown>
+    <label>Devil's Field Extender Mk. III</label>
+    <description>Adds 100,000 substructure support and lets substructure be built within 56.9 cells of it. It must stand within 56.9 cells of the grav engine. The limit is now the map.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilFieldExtender_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3213</uiOrder>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <placeWorkers>
+      <li>PlaceWorker_InRangeOfGravEngine</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_SubstructureFootprint">
+        <radius>56.9</radius>
+      </li>
+      <li Class="CompProperties_GravshipFacility">
+        <statOffsets>
+          <SubstructureSupport>100000</SubstructureSupport>
+        </statOffsets>
+        <onlyRequiresLooseConnection>true</onlyRequiresLooseConnection>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>6</maxSimultaneous>
+        <maxDistance>56.9</maxDistance>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_FlightComputer</defName>
+    <label>Devil's Flight Computer</label>
+    <description>Stand it on the gravship. The grav engine has no launch cooldown, every launch counts as perfect and no landing goes wrong, whoever holds the stick. Can also inspect the grav engine for you if nobody got round to it.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilFlightComputer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3214</uiOrder>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <comps>
+      <li Class="CompProperties_GravshipFacility">
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>1</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsFlightComputer" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_LifeSupport_MkI</defName>
+    <designatorDropdown>DNDM_Group_GravLifeSupport</designatorDropdown>
+    <label>Devil's Life Support Mk. I</label>
+    <description>Keeps the room it stands in full of air and between the temperatures set in the mod settings (18 to 24 C by default). Sealed rooms only: a hole to space still wins.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilLifeSupport_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3215</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsLifeSupport">
+        <radius>0</radius>
+        <breachProof>false</breachProof>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_LifeSupport_MkII</defName>
+    <designatorDropdown>DNDM_Group_GravLifeSupport</designatorDropdown>
+    <label>Devil's Life Support Mk. II</label>
+    <description>Keeps every room within 14.9 cells full of air and at a pleasant temperature (the range is in the mod settings). Sealed rooms only.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilLifeSupport_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3215</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsLifeSupport">
+        <radius>14.9</radius>
+        <breachProof>false</breachProof>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_LifeSupport_MkIII</defName>
+    <designatorDropdown>DNDM_Group_GravLifeSupport</designatorDropdown>
+    <label>Devil's Life Support Mk. III</label>
+    <description>Keeps every room within 39.9 cells full of air and at a pleasant temperature, holes in the hull included. Outdoors stays outdoors. Physics has filed a complaint.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilLifeSupport_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3215</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsLifeSupport">
+        <radius>39.9</radius>
+        <breachProof>true</breachProof>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_GravshipBase">
+    <defName>DNDM_Gravship_GravAnchor</defName>
+    <label>Devil's Grav Anchor</label>
+    <description>Keeps the map you take off from, like the vanilla grav anchor, for free and in a fraction of the space. Build it beside the ship, not on it. Every anchored map stays in the game forever, and the game will run like it.</description>
+    <graphicData>
+      <texPath>DNDM/Gravship/DevilGravAnchor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3216</uiOrder>
+    <placeWorkers>
+      <li>PlaceWorker_InvalidOverSubstructure</li>
+    </placeWorkers>
+    <preventSkyfallersLandingOn>true</preventSkyfallersLandingOn>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsGravAnchor" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Gravship</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>
