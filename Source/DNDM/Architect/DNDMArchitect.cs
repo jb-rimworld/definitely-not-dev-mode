@@ -138,7 +138,11 @@ namespace DNDM
                     }
                     else if (IsOwn(list[i]) && !(list[i] is Designator_Dropdown))
                     {
-                        list[i].Order = SectionOrder(new[] { DefOf(list[i]) });
+                        // vanilla's Designator_Build answers Order with the def's uiOrder (a setter does nothing), so a single entry
+                        // would sort before every family; our subclass keeps the section order
+                        if (list[i].GetType() == typeof(Designator_Build) && DefOf(list[i]) is BuildableDef bd)
+                            list[i] = new Designator_DNDMBuild(bd, SectionOrder(new[] { bd }));
+                        else list[i].Order = SectionOrder(new[] { DefOf(list[i]) });
                     }
                 }
                 return;
@@ -244,6 +248,15 @@ namespace DNDM
             var tab = DNDMArchitect.Devils;
             panels(__instance)?.RemoveAll(p => p.def == tab);
         }
+    }
+
+    /// <summary>
+    /// A single (family-less) Devil's building in the Devil's tab: vanilla's build designator with the section order of the tab.</summary>
+    public class Designator_DNDMBuild : Designator_Build
+    {
+        readonly float order;
+        public Designator_DNDMBuild(BuildableDef def, float order) : base(def) { this.order = order; }
+        public override float Order => order;
     }
 
     /// <summary>
