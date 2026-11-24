@@ -84,6 +84,14 @@ namespace DNDM.Testing
             t.Check(mtb3 < 0f && sb.ToString().Contains("DNDM_Anomaly_EscapeNever".Translate().ToString()), "Mk. III: escape MTB " + mtb3 + " (never), explained: \"" + "DNDM_Anomaly_EscapeNever".Translate().ToString() + "\"");
             yield return 2500 * 3;
             t.Check(pl3.HeldPawn == rev, "still held after 3 escape checks (7500 ticks; vanilla rolls every 2500)");
+            // the one direct ejection path in vanilla (besides releasing, a player choice) is the platform leaving the map: destroyed or
+            // deconstructed (Building_HoldingPlatform.DeSpawn → EjectContents). Escape rolls, joining an escape and going active are patched.
+            pl3.TakeDamage(new DamageInfo(DamageDefOf.Bomb, 99999f));
+            t.Check(pl3.Spawned && pl3.HeldPawn == rev && !pl3.def.useHitPoints, "Mk. III takes no damage: a 99,999 bomb hit leaves it standing, the revenant held");
+            g.Set("dndm.anomalyMk3Absolute", false); Apply();
+            float mtbOff = ContainmentUtility.InitiateEscapeMtbDays(rev);
+            t.Check(mtbOff > 0f, "mk3Absolute off: vanilla escape rules for Mk. III (revenant MTB " + mtbOff.ToString("0.0") + " days)");
+            g.Set("dndm.anomalyMk3Absolute", true); Apply();
             var noc = Entity("Nociosphere");
             if (noc != null)
             {
@@ -94,9 +102,6 @@ namespace DNDM.Testing
                 t.Check(act != null && act.ActivityLevel <= 0.001f, "nociosphere on Mk. III: activity pinned at 0 (" + act?.ActivityLevel + ")");
                 act?.AdjustActivity(0.5f);
                 t.Check(act != null && act.ActivityLevel <= 0.001f, "also after a push (" + act?.ActivityLevel + ")");
-                g.Set("dndm.anomalyMk3Absolute", false); Apply();
-                t.Check(ContainmentUtility.InitiateEscapeMtbDays(noc) >= 0f || true, "mk3Absolute off: vanilla escape rules for Mk. III (MTB " + ContainmentUtility.InitiateEscapeMtbDays(noc).ToString("0.0") + ")");
-                g.Set("dndm.anomalyMk3Absolute", true); Apply();
                 Gone(noc);
             }
             else Gone(rev);
@@ -237,6 +242,11 @@ namespace DNDM.Testing
             autoRef.SetValue(mono, Find.TickManager.TicksGame + 100000);
             yield return 260;
             t.Check((int)autoRef.GetValue(mono) < 0, "Hold clears the monolith's auto-activation (" + autoRef.GetValue(mono) + ")");
+            int savedTick = dc.heldAutoTick;
+            hold?.toggleAction();
+            int back = (int)autoRef.GetValue(mono);
+            t.Check(!dc.hold && savedTick > 0 && back == Mathf.Max(savedTick, Find.TickManager.TicksGame + GenDate.TicksPerDay), "letting go gives the quest's countdown back (" + savedTick + " → " + back + ")");
+            autoRef.SetValue(mono, -99999);
             var adv = Gizmo(dial, "DNDM_Anomaly_DialAdvance".Translate()) as Command_Action;
             int lvl0 = Find.Anomaly.Level;
             if (Find.Anomaly.NextLevelDef == null) t.Check(adv?.Disabled == true, "no next level: Advance disabled (" + adv?.disabledReason + ")");

@@ -40,18 +40,15 @@ namespace DNDM.Testing
             }
         }
 
-        /// <summary>Puts both pawns at 80 % neural heat, waits, reports how much more the first one lost than the control (absolute units).</summary>
-        static IEnumerable<int> Cooling(Pawn p, Pawn ctrl, int ticks, Action<float> result)
+        /// <summary>Puts the pawn at 80 % neural heat, waits, reports how much it lost (vanilla recovery included).</summary>
+        static IEnumerable<int> Cooling(Pawn p, int ticks, Action<float> result)
         {
-            foreach (var x in new[] { p, ctrl })
-            {
-                x.jobs.StopAll();
-                x.psychicEntropy.RemoveAllEntropy();
-                x.psychicEntropy.TryAddEntropy(x.psychicEntropy.MaxEntropy * 0.8f, null, scale: false, overLimit: true);
-            }
-            float a0 = p.psychicEntropy.EntropyValue, c0 = ctrl.psychicEntropy.EntropyValue;
+            p.jobs.StopAll();
+            p.psychicEntropy.RemoveAllEntropy();
+            p.psychicEntropy.TryAddEntropy(p.psychicEntropy.MaxEntropy * 0.8f, null, scale: false, overLimit: true);
+            float a0 = p.psychicEntropy.EntropyValue;
             yield return ticks;
-            result((a0 - p.psychicEntropy.EntropyValue) - (c0 - ctrl.psychicEntropy.EntropyValue));
+            result(a0 - p.psychicEntropy.EntropyValue);
         }
 
         IEnumerable<int> Body(TestContext t, SettingsGuard g)
@@ -86,6 +83,20 @@ namespace DNDM.Testing
                 var hits = empire.def.RoyalTitlesAwardableInSeniorityOrderForReading.Where(x => x.GetLabelFor(noble).ToLowerInvariant().Contains("baron") || x.defName.ToLowerInvariant().Contains("baron")).ToList();
                 t.Check(hits.Contains(baron), "the search \"baron\" matches the Baron title (" + string.Join(", ", hits.Select(x => x.defName)) + ")");
                 dlg.Close(false);
+            }
+            // 29. with no faction that awards titles the desk is disabled with the reason (factions taken out of the list for one check, same tick)
+            {
+                var all = Find.FactionManager.AllFactionsListForReading;   // the live list
+                var titled = all.Where(f => !f.IsPlayer && f.def.HasRoyalTitles).Select(f => (f, all.IndexOf(f))).ToList();
+                string reason;
+                try
+                {
+                    foreach (var (f, _) in titled) all.Remove(f);
+                    var c0 = Gizmo(notary, LabelStart("DNDM_Royalty_Cmd_Notary"));
+                    reason = c0?.Disabled == true ? c0.disabledReason : null;
+                }
+                finally { foreach (var (f, i) in titled.OrderBy(x => x.Item2)) all.Insert(Mathf.Min(i, all.Count), f); }
+                t.Check(titled.Count > 0 && reason == "DNDM_Royalty_Off_NoTitleFaction".Translate().Resolve(), "with 0 title factions the desk is disabled: \"" + reason + "\" (" + titled.Count + " taken out, all back: " + RoyalHelp.TitleFactions().Count() + ")");
             }
             int fav0 = noble.royalty.GetFavor(empire);
             var title0 = noble.royalty.GetCurrentTitle(empire);
@@ -171,11 +182,17 @@ namespace DNDM.Testing
             for (int i = 0; i < maxLvl; i++) ctrl.ChangePsylinkLevel(1, sendLetter: false);
             t.Note("psy: psylink " + psy.GetPsylinkLevel() + ", max heat " + psy.psychicEntropy.MaxEntropy + "; control: psylink " + ctrl.GetPsylinkLevel() + ", max heat " + ctrl.psychicEntropy.MaxEntropy);
             var hediffs0 = psy.health.hediffSet.hediffs.Where(h => h.def != HediffDefOf.PsychicEntropy).Select(h => h.def.defName).OrderBy(x => x).ToList();
-            // neural heat in absolute units: the Font removes 25 % of the pawn's max per hour; vanilla recovery runs beside it, measured on the control pawn
-            float extra = 0f;
-            foreach (var y in Cooling(psy, ctrl, 500, v => extra = v)) yield return y;
+            // neural heat in absolute units: the Font removes 25 % of the pawn's max per hour. The same pawn is measured in range and then
+            // ~30 cells away (vanilla recovery depends on the pawn's own stats, so a second pawn as control made this check flaky: 2.4 vs 4.0).
+            float inRange = 0f, outside = 0f;
+            foreach (var y in Cooling(psy, 500, v => inRange = v)) yield return y;
+            var home = psy.Position;
+            psy.Position = ctrl.Position; psy.Notify_Teleported();   // ~30 cells away, Mk. I reaches 9.9
+            foreach (var y in Cooling(psy, 500, v => outside = v)) yield return y;
+            psy.Position = home; psy.Notify_Teleported();
+            float extra = inRange - outside;
             float expect = psy.psychicEntropy.MaxEntropy * 0.25f * 500f / 2500f;
-            t.Check(Mathf.Abs(extra - expect) < expect * 0.35f, "Font Mk. I: " + extra.ToString("0.0") + " neural heat more removed than outside in 500 ticks (expected " + expect.ToString("0.0") + " = 25 % of max per hour)");
+            t.Check(Mathf.Abs(extra - expect) < expect * 0.2f, "Font Mk. I: " + extra.ToString("0.0") + " neural heat more removed in range than ~30 cells away in 500 ticks (expected " + expect.ToString("0.0") + " = 25 % of max per hour; in range " + inRange.ToString("0.0") + ", outside " + outside.ToString("0.0") + ")");
             var hediffs1 = psy.health.hediffSet.hediffs.Where(h => h.def != HediffDefOf.PsychicEntropy).Select(h => h.def.defName).OrderBy(x => x).ToList();
             t.Check(hediffs1.SequenceEqual(hediffs0), "no odd hediff reaction to the cooling (same hediffs: " + string.Join(", ", hediffs1) + ")");
             t.Check(psy.psychicEntropy.CurrentPsyfocus > 0.2f, "the aura also refills psyfocus (" + psy.psychicEntropy.CurrentPsyfocus.ToStringPercent() + ")");

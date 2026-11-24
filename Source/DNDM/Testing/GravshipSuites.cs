@@ -197,7 +197,7 @@ namespace DNDM.Testing
             room.Temperature = -20f;
             yield return 260;
             t.Check(inner.CenterCell.GetRoom(map).Temperature >= m.tempMin - 0.5f, "and from -20 °C (" + inner.CenterCell.GetRoom(map).Temperature.ToString("0.0") + ")");
-            t.Note("vacuum (Mk. I-III, breach proof) needs an orbit map: not generated here (" + (map.Biome.inVacuum ? "vacuum map" : "planet map") + ")");
+            t.Note("vacuum (Mk. I-III, breach proof): on an orbit map at the end of this suite");
             t.Check(Patched(typeof(Room), "get_Vacuum") || Patched(AccessTools.PropertyGetter(typeof(Room), "Vacuum")), "the Room.Vacuum getter is patched (breach proof)");
             Gone(ls);
             foreach (var w in walls) Gone(w);
@@ -238,6 +238,87 @@ namespace DNDM.Testing
             yield return 2;
             t.Check(!DNDMAnchorCheck.Any(map.listerThings, ThingDefOf.GravAnchor), "anchor deconstructed: vanilla again (same tile refused)");
             t.Check(!map.AnyBuildingBlockingMapRemoval || map.listerThings.AnyThingWithDef(ThingDefOf.GravEngine) || map.listerThings.AnyThingWithDef(ThingDefOf.GravAnchor), "without anchor and engine the map is no longer kept by a building");
+
+            foreach (var y in Space(t, g, m)) yield return y;
+        }
+
+        /// <summary>
+        /// 42 in vacuum: an orbit map is generated (an empty "Space" site on a free orbit tile), rooms of steel walls on substructure
+        /// are built there, then removed again with the map. Mk. I: own room; Mk. II: rooms within 14.9; Mk. III: a hole in the roof
+        /// (ExposedToSpace) still reads vacuum 0; breachProof off: vanilla vacuum again.
+        /// </summary>
+        IEnumerable<int> Space(TestContext t, SettingsGuard g, GravshipModule m)
+        {
+            var home = t.Map;
+            var layer = Find.WorldGrid.Orbit;
+            if (layer == null) { t.Check(false, "an orbit layer exists"); yield break; }
+            PlanetTile tile = PlanetTile.Invalid;
+            for (int i = 0; i < 300 && !tile.Valid; i++)
+            {
+                var c = new PlanetTile(Rand.Range(0, layer.TilesCount), layer);
+                if (!Find.WorldObjects.AnyWorldObjectAt(c)) tile = c;
+            }
+            if (!tile.Valid) { t.Check(false, "a free orbit tile"); yield break; }
+            // the plain "Space" world object (map generator Space, what a gravship gets on an empty orbit tile); a settlement def made
+            // the settlement gen steps log red errors (no SpawnRect) in run dar1
+            var parent = (MapParent)WorldObjectMaker.MakeWorldObject(DefDatabase<WorldObjectDef>.GetNamed("Space"));
+            parent.Tile = tile;
+            if (parent.def.canHaveFaction) parent.SetFaction(Faction.OfPlayer);
+            Find.WorldObjects.Add(parent);
+            Map sm = null;
+            try { sm = GetOrGenerateMapUtility.GetOrGenerateMap(tile, new IntVec3(70, 1, 70), null); }
+            catch (Exception e) { t.Check(false, "orbit map generated: " + e.GetType().Name + " " + e.Message); }
+            Current.Game.CurrentMap = home;
+            if (sm == null) { parent.Destroy(); yield break; }
+            t.Check(sm.Biome.inVacuum, "an orbit map (" + sm.Biome.defName + ", vacuum " + sm.Biome.inVacuum + ")");
+            var local = new List<Thing>();
+            try
+            {
+                var ctr = sm.Center;
+                // four 3x3 rooms: A, B (6 cells east), C (6 north), D far away (26 east, outside Mk. II's 14.9)
+                var rects = new[] { new IntVec3(0, 0, 0), new IntVec3(6, 0, 0), new IntVec3(0, 0, 6), new IntVec3(26, 0, 0) }
+                    .Select(o => new CellRect(ctr.x - 12 + o.x, ctr.z - 6 + o.z, 3, 3)).ToArray();
+                foreach (var rc in rects)
+                {
+                    foreach (var c in rc.ExpandedBy(1)) { foreach (var x in c.GetThingList(sm).ToList()) if (!(x is Pawn)) x.Destroy(DestroyMode.Vanish); Substructure(sm, c); }
+                    BuildRoom(sm, rc, local);
+                }
+                yield return 5;
+                Room R(int i) => rects[i].CenterCell.GetRoom(sm);
+                void Air(float v) { for (int i = 0; i < 4; i++) { var rr = R(i); if (rr != null) rr.Vacuum = v; } }
+                t.Check(Enumerable.Range(0, 4).All(i => R(i) != null && !R(i).TouchesMapEdge && !R(i).ExposedToSpace), "four sealed rooms on substructure in orbit");
+                Air(1f);
+                float v0 = R(0).Vacuum;
+                var ls1 = Put(sm, T2("LifeSupport", 1), rects[0].CenterCell); local.Add(ls1);
+                yield return 260;
+                t.Check(v0 > 0.5f && R(0).Vacuum <= 0.001f && R(1).Vacuum > 0.5f, "Life Support Mk. I: its own room from vacuum " + v0.ToString("0.00") + " to " + R(0).Vacuum.ToString("0.00") + "; the room next door stays at " + R(1).Vacuum.ToString("0.00"));
+                Gone(ls1);
+                Air(1f);
+                var ls2 = Put(sm, T2("LifeSupport", 2), rects[0].CenterCell); local.Add(ls2);
+                yield return 260;
+                t.Check(R(0).Vacuum <= 0.001f && R(1).Vacuum <= 0.001f && R(2).Vacuum <= 0.001f && R(3).Vacuum > 0.5f, "Life Support Mk. II: the 3 rooms within 14.9 at vacuum 0 (" + string.Join("/", Enumerable.Range(0, 3).Select(i => R(i).Vacuum.ToString("0.00"))) + "), the one 26 cells away untouched (" + R(3).Vacuum.ToString("0.00") + ")");
+                Gone(ls2);
+                // a hole in the roof of room A: vanilla says vacuum 1 (exposed to space)
+                var hole = rects[0].Cells.First(c => c != rects[0].CenterCell);
+                sm.roofGrid.SetRoof(hole, null);
+                yield return 5;
+                t.Check(R(0).ExposedToSpace && R(0).Vacuum >= 0.99f, "a hole in the roof: vanilla vacuum " + R(0).Vacuum.ToString("0.00") + " (exposed " + R(0).ExposedToSpace + ")");
+                var ls3 = Put(sm, T2("LifeSupport", 3), rects[1].CenterCell); local.Add(ls3);
+                yield return 260;
+                t.Check(R(0).Vacuum <= 0.001f, "Life Support Mk. III (in the room next door): the holed room reads vacuum 0 (" + R(0).Vacuum.ToString("0.00") + ")");
+                g.Set("dndm.gravshipBreachProof", false); Apply();
+                yield return 320;
+                t.Check(R(0).Vacuum >= 0.99f, "breachProof off: the hole wins again (" + R(0).Vacuum.ToString("0.00") + ")");
+                g.Set("dndm.gravshipBreachProof", true); Apply();
+            }
+            finally
+            {
+                foreach (var x in local) if (!x.Destroyed) x.Destroy(DestroyMode.Vanish);
+                Current.Game.DeinitAndRemoveMap(sm, false);
+                if (!parent.Destroyed) parent.Destroy();
+                Current.Game.CurrentMap = home;
+            }
+            t.Check(!Find.Maps.Contains(sm), "the orbit map is removed again");
         }
     }
 }

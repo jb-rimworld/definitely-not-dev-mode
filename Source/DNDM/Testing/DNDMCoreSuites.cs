@@ -299,6 +299,9 @@ namespace DNDM.Testing
             {
                 if (wallDef == null || doorDef == null) { t.Check(false, "defs for the door-on-wall case"); continue; }
                 var c = new IntVec3(col, 0, z); col += 3;
+                // the test field may lie on soft ground (marsh, sand): a door needs Light, a spawned wall does not ask (run final1 failed so)
+                var need = doorDef.terrainAffordanceNeeded;
+                if (need != null && !map.terrainGrid.TerrainAt(c).affordances.Contains(need)) map.terrainGrid.SetTerrain(c, TerrainDefOf.Concrete);
                 var wall = Spawn(map, wallDef, wallStuff, c, Rot4.North);
                 Drop(map, doorStuff, Math.Max(5, doorDef.CostListAdjusted(doorStuff).Sum(x => x.count) + 5), r.CenterCell);
                 var ok = GenConstruct.CanPlaceBlueprintAt(doorDef, c, Rot4.North, map, false, null, null, doorStuff);
