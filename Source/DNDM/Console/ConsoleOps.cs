@@ -4,6 +4,7 @@ using System.Linq;
 using RimWorld;
 using UnityEngine;
 using Verse;
+using Verse.AI.Group;
 
 namespace DNDM
 {
@@ -215,11 +216,18 @@ namespace DNDM
                 a.relations.AddDirectRelation(PawnRelationDefOf.Lover, b);
         }
 
-        /// <summary>DebugToolsPawns.TryDevelopBoundRelation with certainty.</summary>
+        /// <summary>
+        /// The vanilla bond (TryDevelopBondRelation with certainty: tale, thoughts). Where vanilla would refuse (too dumb an animal, a
+        /// psychopath, a bond factor of 0, an ideoligion against it, an animal bonded elsewhere), the Devil adds the relation anyway.
+        /// Only real animals.
+        /// </summary>
         public static bool Bond(Pawn humanlike, Pawn animal)
         {
+            if (!animal.IsAnimal || !humanlike.RaceProps.Humanlike) return false;
             if (humanlike.relations.DirectRelationExists(PawnRelationDefOf.Bond, animal)) return true;
-            return RelationsUtility.TryDevelopBondRelation(humanlike, animal, 999999f);
+            if (RelationsUtility.TryDevelopBondRelation(humanlike, animal, 999999f)) return true;
+            humanlike.relations.AddDirectRelation(PawnRelationDefOf.Bond, animal);
+            return true;
         }
 
         /// <summary>
@@ -259,10 +267,33 @@ namespace DNDM
             InteractionWorker_RecruitAttempt.DoRecruit(null, p, false);
         }
 
-        /// <summary>DebugToolsPawns.AddGuest(Prisoner) path: Pawn_GuestTracker.SetGuestStatus.</summary>
+        /// <summary>
+        /// A real capture (Pawn_GuestTracker.CapturedBy without a capturing pawn): the home faction takes the vanilla goodwill hit for a
+        /// captured member (the warning says so), the pawn leaves its group, no tale. A pawn without a home faction just becomes a prisoner.
+        /// </summary>
         public static void MakePrisoner(Pawn p)
         {
-            p.guest.SetGuestStatus(Faction.OfPlayer, GuestStatus.Prisoner);
+            if (p.HomeFaction != null && p.HomeFaction != Faction.OfPlayer) p.guest.CapturedBy(Faction.OfPlayer);
+            else p.guest.SetGuestStatus(Faction.OfPlayer, GuestStatus.Prisoner);
+        }
+
+        /// <summary>
+        /// Moves a pawn to another faction. Vanilla's SetFaction leaves a pawn of another faction on your map without a group, standing
+        /// around; so a pawn that ends up there gets the group a vanilla pawn of that faction would have: hostile = attacks the colony,
+        /// otherwise it walks off the map to its new people. Prisoners and slaves keep their status (vanilla rule of SetFaction).
+        /// </summary>
+        public static void SetFaction(Pawn p, Faction f)
+        {
+            if (p.Faction == f) return;
+            if (p.IsPrisonerOfColony || p.IsSlaveOfColony) { p.SetFaction(f); return; }
+            p.SetFaction(f);
+            if (f == Faction.OfPlayer || !p.Spawned || p.Dead || p.Downed || p.GetLord() != null) return;
+            Map map = p.Map;
+            if (p.jobs != null) p.jobs.StopAll();
+            if (f.HostileTo(Faction.OfPlayer))
+                Verse.AI.Group.LordMaker.MakeNewLord(f, new LordJob_AssaultColony(f, canKidnap: false, canTimeoutOrFlee: true, canSteal: false), map, new[] { p });
+            else
+                Verse.AI.Group.LordMaker.MakeNewLord(f, new Verse.AI.Group.LordJob_ExitMapBest(Verse.AI.LocomotionUrgency.Walk, canDig: false, canDefendSelf: true), map, new[] { p });
         }
 
         /// <summary>DebugToolsPawns.AddGuest(Slave) path (Ideology).</summary>

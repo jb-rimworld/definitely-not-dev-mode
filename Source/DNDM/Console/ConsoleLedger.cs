@@ -113,11 +113,27 @@ namespace DNDM
 
         static readonly Dictionary<int, Pawn> tmpById = new Dictionary<int, Pawn>();
 
+        bool lastWorks = true;
+
+        /// <summary>
+        /// Freed pawns' disabled work lists are cached by vanilla (and emptied by our postfix); when the Console area stops or starts
+        /// working, those caches are rebuilt so the old incapabilities come back at once (and go again).
+        /// </summary>
+        void CheckAreaSwitch(bool works)
+        {
+            if (works == lastWorks) return;
+            lastWorks = works;
+            if (Freed.Count == 0) return;
+            foreach (Pawn p in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive)
+                if (Freed.Contains(p.thingIDNumber)) p.Notify_DisabledWorkTypesChanged();
+        }
+
         public override void GameComponentTick()
         {
-            if (frozen.Count == 0) return;
             if (Find.TickManager.TicksGame % 60 != 0) return;
-            if (!DNDMAreas.Works("Console")) return;
+            bool works = DNDMAreas.Works("Console");
+            CheckAreaSwitch(works);
+            if (frozen.Count == 0 || !works) return;
             tmpById.Clear();
             foreach (Pawn p in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive) tmpById[p.thingIDNumber] = p;
             for (int i = 0; i < frozen.Count; i++)

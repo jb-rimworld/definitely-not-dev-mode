@@ -94,7 +94,7 @@
   <DNDM_Console_Freed>Von allen Arbeitsunfähigkeiten befreien</DNDM_Console_Freed>
   <DNDM_Console_L_Freed>Von Arbeitsunfähigkeiten befreit</DNDM_Console_L_Freed>
   <DNDM_Console_L_Unfreed>Arbeitsunfähigkeiten zurück</DNDM_Console_L_Unfreed>
-  <DNDM_Console_FreedNote>Hintergrund, Merkmale, Gene, Titel und Rollen sperren keine Arbeit mehr. Nichts wird umgeschrieben: Haken weg, und die alten Ausreden sind zurück. Abschalten des Bereichs Konsole wirkt genauso, bis er wieder an ist.</DNDM_Console_FreedNote>
+  <DNDM_Console_FreedNote>Hintergrund, Merkmale, Gene, Titel und Rollen blockieren keine Arbeit mehr. Nichts wird umgeschrieben: Haken weg, und die alten Ausreden sind zurück.</DNDM_Console_FreedNote>
   <DNDM_Console_H_Status>Status</DNDM_Console_H_Status>
   <DNDM_Console_StatusNow>Jetzt: {0}</DNDM_Console_StatusNow>
   <DNDM_Console_Recruit>In die Kolonie aufnehmen</DNDM_Console_Recruit>
@@ -116,7 +116,7 @@
   <DNDM_Console_NeedsIdeology>Braucht Ideology.</DNDM_Console_NeedsIdeology>
   <DNDM_Console_SetFaction>Fraktion: {0} (ändern...)</DNDM_Console_SetFaction>
   <DNDM_Console_H_Faction>Zu Fraktion wechseln</DNDM_Console_H_Faction>
-  <DNDM_Console_Faction_Warn>{0} wechselt zu {1}. Wer die Kolonie so verlässt, folgt der Logik der neuen Fraktion; wer feindlich auf deiner Karte steht, fängt an zu kämpfen. Pläne überleben das nicht immer.</DNDM_Console_Faction_Warn>
+  <DNDM_Console_Faction_Warn>{0} wechselt zu {1}. Auf deiner Karte greift ein Mitglied einer feindlichen Fraktion die Kolonie an; alle anderen gehen zu ihren neuen Leuten. Gefangene und Sklaven bleiben gefangen.</DNDM_Console_Faction_Warn>
   <DNDM_Console_L_Faction>Zu Fraktion {0} gewechselt</DNDM_Console_L_Faction>
   <DNDM_Console_H_Recent>Letzter Papierkram</DNDM_Console_H_Recent>
 
@@ -197,7 +197,7 @@
   <DNDM_Console_MakeLovers>Zum Liebespaar machen</DNDM_Console_MakeLovers>
   <DNDM_Console_L_Lovers>Jetzt ein Paar mit {0}</DNDM_Console_L_Lovers>
   <DNDM_Console_Bond>Binden</DNDM_Console_Bond>
-  <DNDM_Console_Bond_Tip>Die Vanilla-Tierbindung, mit sicherer Chance. Manche Tiere können sich gar nicht binden.</DNDM_Console_Bond_Tip>
+  <DNDM_Console_Bond_Tip>Die Tierbindung aus dem Hauptspiel, diesmal sicher. Wo das Spiel ablehnen würde (zu einfaches Tier, Psychopath, ein Glaube dagegen), unterschreibt der Teufel trotzdem.</DNDM_Console_Bond_Tip>
   <DNDM_Console_L_Bond>{0} und {1} gebunden</DNDM_Console_L_Bond>
   <DNDM_Console_H_Relations>Beziehungen ({0})</DNDM_Console_H_Relations>
   <DNDM_Console_L_RelationOff>Beziehung entfernt: {0} {1}</DNDM_Console_L_RelationOff>
@@ -227,8 +227,8 @@
 
   <!-- Adel -->
   <DNDM_Console_H_Titles>Adelstitel</DNDM_Console_H_Titles>
-  <DNDM_Console_TitleRewards>Mitgeben, was der Titel bringt (Psylink-Stufen, Befugnisse)</DNDM_Console_TitleRewards>
-  <DNDM_Console_TitleRewards_Tip>Rückgängig setzt den alten Titel, die Psylink-Stufe und die Fähigkeiten zurück. Was die Belohnung sonst noch verteilt hat, kann bleiben.</DNDM_Console_TitleRewards_Tip>
+  <DNDM_Console_TitleRewards>Auch die Belohnungen des Titels schicken (Abwurfkapsel)</DNDM_Console_TitleRewards>
+  <DNDM_Console_TitleRewards_Tip>Die Belohnungen jedes neuen Titels aus dem Hauptspiel, etwa Psylink-Neuroformer, kommen per Abwurfkapsel. Rückgängig nimmt den Titel zurück, nicht die Lieferung. Psylink-Stufen gibt es über die Verleihungszeremonie oder den Abschnitt Psylink weiter unten.</DNDM_Console_TitleRewards_Tip>
   <DNDM_Console_NoTitle>kein Titel</DNDM_Console_NoTitle>
   <DNDM_Console_L_Title2>Titel {0} von {1}</DNDM_Console_L_Title2>
   <DNDM_Console_H_Psylink>Psylink</DNDM_Console_H_Psylink>
@@ -288,4 +288,12 @@
   <DNDM_Console_L_Resurrect>Wiederbelebt</DNDM_Console_L_Resurrect>
   <DNDM_Console_Discarded>Dieser Körper ist nicht mehr zu retten.</DNDM_Console_Discarded>
   <DNDM_Console_CorpseNote>Die Leiche auf die Konsole tragen. Unnatürliche Leichen weigern sich, wie in Vanilla.</DNDM_Console_CorpseNote>
+  <DNDM_Console_BondRefused>Der Teufel hat es versucht, aber {0} bindet sich an niemanden. Manche Tiere können das nicht.</DNDM_Console_BondRefused>
+  <DNDM_Console_ResurrectRefused>{0} ist nicht aufgestanden. Manche Körper weigern sich, wie im Hauptspiel.</DNDM_Console_ResurrectRefused>
+  <DNDM_Console_Unnatural>Eine unnatürliche Leiche. Die steht für niemanden auf, auch nicht für den Teufel.</DNDM_Console_Unnatural>
+  <DNDM_Console_Back>Zurück</DNDM_Console_Back>
+  <DNDM_Console_PassionTip>Leidenschaft: {0}. Klick für {1}.</DNDM_Console_PassionTip>
+  <DNDM_Console_JustNow>gerade eben</DNDM_Console_JustNow>
+  <DNDM_Console_Ago>vor {0}</DNDM_Console_Ago>
+  <DNDM_Console_Wild>wild</DNDM_Console_Wild>
 </LanguageData>

@@ -56,8 +56,11 @@ namespace DNDM
             return i < 0 || on[i];
         }
 
-        /// <summary>True when the Console area and the given page are on (null page = area only).</summary>
-        public static bool PageOn(string sub) => DNDMAreas.On(sub == null ? "Console" : "Console/" + sub);
+        /// <summary>
+        /// True when standing consoles work (switch-off rule: an area that is off still works unless "switched-off areas also stop working")
+        /// and the given page is switched on (null page = area only).
+        /// </summary>
+        public static bool PageOn(string sub) => DNDMAreas.Works("Console") && (sub == null || Instance == null || Instance.SubAreaOn(sub));
 
 
         public void Clamp()

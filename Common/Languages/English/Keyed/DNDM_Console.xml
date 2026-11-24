@@ -94,7 +94,7 @@
   <DNDM_Console_Freed>Free from all work incapabilities</DNDM_Console_Freed>
   <DNDM_Console_L_Freed>Freed from work incapabilities</DNDM_Console_L_Freed>
   <DNDM_Console_L_Unfreed>Work incapabilities back</DNDM_Console_L_Unfreed>
-  <DNDM_Console_FreedNote>Backstory, traits, genes, titles and roles stop blocking work. Nothing is rewritten: switch it off and the old excuses return. Switching the Console area off does the same until it is back on.</DNDM_Console_FreedNote>
+  <DNDM_Console_FreedNote>Backstory, traits, genes, titles and roles stop blocking work. Nothing is rewritten: untick it and the old excuses return.</DNDM_Console_FreedNote>
   <DNDM_Console_H_Status>Status</DNDM_Console_H_Status>
   <DNDM_Console_StatusNow>Now: {0}</DNDM_Console_StatusNow>
   <DNDM_Console_Recruit>Recruit to the colony</DNDM_Console_Recruit>
@@ -116,7 +116,7 @@
   <DNDM_Console_NeedsIdeology>Needs Ideology.</DNDM_Console_NeedsIdeology>
   <DNDM_Console_SetFaction>Faction: {0} (change...)</DNDM_Console_SetFaction>
   <DNDM_Console_H_Faction>Move to faction</DNDM_Console_H_Faction>
-  <DNDM_Console_Faction_Warn>{0} moves to {1}. A colonist moved away walks off with the new faction's logic; a hostile one on your map starts fighting. Plans may not survive this.</DNDM_Console_Faction_Warn>
+  <DNDM_Console_Faction_Warn>{0} moves to {1}. On your map, a member of a hostile faction attacks the colony; anyone else walks off to their new people. Prisoners and slaves stay captive.</DNDM_Console_Faction_Warn>
   <DNDM_Console_L_Faction>Moved to faction {0}</DNDM_Console_L_Faction>
   <DNDM_Console_H_Recent>Recent paperwork</DNDM_Console_H_Recent>
 
@@ -197,7 +197,7 @@
   <DNDM_Console_MakeLovers>Make them lovers</DNDM_Console_MakeLovers>
   <DNDM_Console_L_Lovers>Now lovers with {0}</DNDM_Console_L_Lovers>
   <DNDM_Console_Bond>Bond them</DNDM_Console_Bond>
-  <DNDM_Console_Bond_Tip>The vanilla animal bond, with the chance set to certain. Some animals cannot bond at all.</DNDM_Console_Bond_Tip>
+  <DNDM_Console_Bond_Tip>The vanilla animal bond, certain this time. Where vanilla would refuse (too simple an animal, a psychopath, a faith against it), the Devil signs it anyway.</DNDM_Console_Bond_Tip>
   <DNDM_Console_L_Bond>Bonded {0} and {1}</DNDM_Console_L_Bond>
   <DNDM_Console_H_Relations>Relations ({0})</DNDM_Console_H_Relations>
   <DNDM_Console_L_RelationOff>Relation removed: {0} {1}</DNDM_Console_L_RelationOff>
@@ -227,8 +227,8 @@
 
   <!-- royalty -->
   <DNDM_Console_H_Titles>Royal titles</DNDM_Console_H_Titles>
-  <DNDM_Console_TitleRewards>Grant what the title brings (psylink levels, permits)</DNDM_Console_TitleRewards>
-  <DNDM_Console_TitleRewards_Tip>Undo puts back the old title, psylink level and abilities. Anything else the rewards handed out may stay.</DNDM_Console_TitleRewards_Tip>
+  <DNDM_Console_TitleRewards>Also send the title's rewards (drop pod)</DNDM_Console_TitleRewards>
+  <DNDM_Console_TitleRewards_Tip>The vanilla rewards of each new title, such as psylink neuroformers, arrive by drop pod. Undo takes the title back, not the delivery. Psylink levels come from the bestowing ceremony or the Psylink section below.</DNDM_Console_TitleRewards_Tip>
   <DNDM_Console_NoTitle>no title</DNDM_Console_NoTitle>
   <DNDM_Console_L_Title2>Title {0} of {1}</DNDM_Console_L_Title2>
   <DNDM_Console_H_Psylink>Psylink</DNDM_Console_H_Psylink>
@@ -288,4 +288,12 @@
   <DNDM_Console_L_Resurrect>Resurrected</DNDM_Console_L_Resurrect>
   <DNDM_Console_Discarded>This body is past saving.</DNDM_Console_Discarded>
   <DNDM_Console_CorpseNote>Carry the corpse onto the console. Unnatural corpses refuse, as in vanilla.</DNDM_Console_CorpseNote>
+  <DNDM_Console_BondRefused>The Devil tried, but {0} will not bond with anyone. Some animals cannot.</DNDM_Console_BondRefused>
+  <DNDM_Console_ResurrectRefused>{0} did not get up. Some bodies refuse, as in vanilla.</DNDM_Console_ResurrectRefused>
+  <DNDM_Console_Unnatural>An unnatural corpse. It does not get up for anyone, the Devil included.</DNDM_Console_Unnatural>
+  <DNDM_Console_Back>Back</DNDM_Console_Back>
+  <DNDM_Console_PassionTip>Passion: {0}. Click for {1}.</DNDM_Console_PassionTip>
+  <DNDM_Console_JustNow>just now</DNDM_Console_JustNow>
+  <DNDM_Console_Ago>{0} ago</DNDM_Console_Ago>
+  <DNDM_Console_Wild>wild</DNDM_Console_Wild>
 </LanguageData>

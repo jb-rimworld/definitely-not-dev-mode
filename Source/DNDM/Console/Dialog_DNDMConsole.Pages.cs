@@ -13,7 +13,9 @@ namespace DNDM
         enum Pick { None, Childhood, Adulthood, Inspiration, Faction, Xenotype, Title, Other }
         Pick pick = Pick.None;
         Faction pickFaction;
-        Pawn other;
+        internal Pawn other;
+        /// <summary>Opens one of the right-hand pickers by name (Childhood, Adulthood, Inspiration, Faction, Xenotype).</summary>
+        internal void OpenPick(string which) { if (System.Enum.TryParse(which, out Pick k)) pick = k; }
         bool geneXeno = true;
         bool titleRewards = true;
         BodyPartRecord hediffPart;
@@ -45,7 +47,7 @@ namespace DNDM
         void PageOverview(Rect r)
         {
             Pawn p = pawn;
-            float lw = r.width * 0.56f;
+            float lw = r.width * 0.54f;
             Rect left = new Rect(r.x, r.y, lw, r.height);
             Rect right = new Rect(r.x + lw + 10f, r.y, r.width - lw - 10f, r.height);
             Lay l = BeginScroll("ov", left);
@@ -53,21 +55,14 @@ namespace DNDM
             Head(l, "DNDM_Console_H_Quick".Translate());
             Rect[] q = Cols(l.Next(), 0f, 0f);
             if (Btn(q[0], "DNDM_Console_DevilsDeal".Translate(), "DNDM_Console_DevilsDeal_Tip".Translate()))
-                Run("DNDM_Console_L_Deal".Translate(), ConsoleAspect.Skills | ConsoleAspect.Health | ConsoleAspect.Needs | ConsoleAspect.Memories, () =>
-                {
-                    ConsoleOps.AllSkills(p, 20);
-                    ConsoleOps.AllPassions(p, Passion.Major);
-                    ConsoleOps.HealAll(p);
-                    ConsoleOps.FillAll(p);
-                    ConsoleOps.ClearBadMemories(p);
-                });
+                ActDeal();
             if (Btn(q[1], "DNDM_Console_HealAll".Translate(), "DNDM_Console_HealAll_Tip".Translate()))
-                Run("DNDM_Console_L_HealAll".Translate(), ConsoleAspect.Health, () => ConsoleOps.HealAll(p));
+                ActHealAll();
             q = Cols(l.Next(), 0f, 0f);
             if (p.needs != null && Btn(q[0], "DNDM_Console_FillAll".Translate()))
-                Run("DNDM_Console_L_FillAll".Translate(), ConsoleAspect.Needs, () => ConsoleOps.FillAll(p));
+                ActFillAll();
             if (p.needs?.mood != null && Btn(q[1], "DNDM_Console_ClearBad".Translate()))
-                Run("DNDM_Console_L_ClearBad".Translate(), ConsoleAspect.Memories, () => ConsoleOps.ClearBadMemories(p));
+                ActClearBad();
 
             if (p.Name != null)
             {
@@ -82,14 +77,14 @@ namespace DNDM
                     TooltipHandler.TipRegion(c[1], "DNDM_Console_Nick".Translate());
                     TooltipHandler.TipRegion(c[2], "DNDM_Console_Last".Translate());
                     if (Btn(c[3], "DNDM_Console_Rename".Translate()))
-                        Run("DNDM_Console_L_Name".Translate(f + " '" + n + "' " + la), ConsoleAspect.Story, () => ConsoleOps.SetName(p, f, n, la));
+                        ActName(f, n, la);
                 }
                 else
                 {
                     Rect[] c = Cols(l.Next(), 0f, 80f);
                     string n = TextField(c[0], "single", p.Name.ToStringShort);
                     if (Btn(c[1], "DNDM_Console_Rename".Translate()))
-                        Run("DNDM_Console_L_Name".Translate(n), ConsoleAspect.Story, () => ConsoleOps.SetName(p, n, n, null));
+                        ActName(n, n, null);
                 }
                 if (p.story != null)
                 {
@@ -97,7 +92,7 @@ namespace DNDM
                     LabelMid(c[0], "DNDM_Console_Title".Translate());
                     string t = TextField(c[1], "title", p.story.Title);
                     if (Btn(c[2], "DNDM_Console_Set".Translate()))
-                        Run("DNDM_Console_L_Title".Translate(t), ConsoleAspect.Story, () => p.story.Title = t);
+                        ActTitle(t);
                     c = Cols(l.Next(), 90f, 0f);
                     LabelMid(c[0], "DNDM_Console_Childhood".Translate());
                     if (Btn(c[1], p.story.Childhood?.TitleCapFor(p.gender) ?? "-")) pick = Pick.Childhood;
@@ -110,66 +105,72 @@ namespace DNDM
             if (p.ageTracker != null)
             {
                 Head(l, "DNDM_Console_H_Age".Translate());
-                Rect[] c = Cols(l.Next(), 120f, 70f, 70f, 0f);
+                Rect[] c = Cols(l.Next(), 160f, 70f, 70f, 0f);
                 LabelMid(c[0], "DNDM_Console_AgeBio".Translate());
                 float bio = NumField(c[1], "bio", (float)Math.Round(p.ageTracker.AgeBiologicalYearsFloat, 1), 0f, 100000f);
                 if (Btn(c[2], "DNDM_Console_Set".Translate()))
-                    Run("DNDM_Console_L_AgeBio".Translate(bio.ToString("0.#")), ConsoleAspect.Age | ConsoleAspect.Health, () => ConsoleOps.SetBioAge(p, bio));
+                    ActBioAge(bio);
                 LabelMid(c[3], "DNDM_Console_AgeNow".Translate(p.ageTracker.AgeBiologicalYears, p.ageTracker.AgeChronologicalYears), Color.gray);
-                c = Cols(l.Next(), 120f, 70f, 70f, 0f);
+                c = Cols(l.Next(), 160f, 70f, 70f, 0f);
                 LabelMid(c[0], "DNDM_Console_AgeChrono".Translate());
                 float chrono = NumField(c[1], "chrono", p.ageTracker.AgeChronologicalYears, 0f, 100000f);
                 if (Btn(c[2], "DNDM_Console_Set".Translate()))
-                    Run("DNDM_Console_L_AgeChrono".Translate(chrono.ToString("0.#")), ConsoleAspect.Age, () => ConsoleOps.SetChronoAge(p, chrono));
+                    ActChronoAge(chrono);
                 if (p.RaceProps.Humanlike) Note(l, "DNDM_Console_AgeNote".Translate());
             }
 
-            if (p.mindState?.inspirationHandler != null && p.RaceProps.Humanlike)
-            {
-                Head(l, "DNDM_Console_H_Mind".Translate());
-                Rect[] c = Cols(l.Next(), 120f, 0f);
-                LabelMid(c[0], "DNDM_Console_Inspiration".Translate());
-                InspirationDef cur = p.mindState.inspirationHandler.CurStateDef;
-                if (Btn(c[1], cur != null ? (string)cur.LabelCap : "DNDM_Console_Grant".Translate().ToString())) pick = Pick.Inspiration;
-                bool freed = GameComponent_DNDMConsole.Freed.Contains(p.thingIDNumber), was = freed;
-                Widgets.CheckboxLabeled(l.Next(), "DNDM_Console_Freed".Translate(), ref freed);
-                if (freed != was)
-                    Run(freed ? "DNDM_Console_L_Freed".Translate() : "DNDM_Console_L_Unfreed".Translate(), ConsoleAspect.Freed, () => GameComponent_DNDMConsole.SetFreed(p, freed));
-                Note(l, "DNDM_Console_FreedNote".Translate());
-            }
-
-            if (ConsoleModule.PageOn("Status")) DrawStatus(l, p);
             EndScroll("ov", l);
 
             DrawOverviewPick(right, p);
         }
 
+        void DrawMind(Lay l, Pawn p)
+        {
+            if (p.mindState?.inspirationHandler == null || !p.RaceProps.Humanlike) return;
+            Head(l, "DNDM_Console_H_Mind".Translate());
+            Rect[] c = Cols(l.Next(), 100f, 0f);
+            LabelMid(c[0], "DNDM_Console_Inspiration".Translate());
+            InspirationDef cur = p.mindState.inspirationHandler.CurStateDef;
+            if (Btn(c[1], cur != null ? (string)cur.LabelCap : "DNDM_Console_Grant".Translate().ToString())) pick = Pick.Inspiration;
+            bool freed = GameComponent_DNDMConsole.Freed.Contains(p.thingIDNumber), was = freed;
+            Rect fr = l.Next();
+            Widgets.CheckboxLabeled(fr, "DNDM_Console_Freed".Translate(), ref freed);
+            TooltipHandler.TipRegion(fr, "DNDM_Console_FreedNote".Translate());
+            if (freed != was) ActFreed(freed);
+        }
+
+        /// <summary>Only the status steps that make sense for this pawn right now (a colonist sees no "recruit", a visitor no "release").</summary>
         void DrawStatus(Lay l, Pawn p)
         {
             Head(l, "DNDM_Console_H_Status".Translate());
             Note(l, "DNDM_Console_StatusNow".Translate(KindOf(p)));
             bool colony = p.Faction == Faction.OfPlayer && !p.IsPrisoner && !p.IsSlave;
-            Rect[] c = Cols(l.Next(), 0f, 0f);
-            if (Btn(c[0], "DNDM_Console_Recruit".Translate(), "DNDM_Console_Recruit_Tip".Translate(), colony ? "DNDM_Console_AlreadyColony".Translate().ToString() : null))
-                RunFinal("DNDM_Console_L_Recruit".Translate(), "DNDM_Console_Recruit_Warn".Translate(p.LabelShortCap), () => ConsoleOps.Recruit(p));
-            string release = p.IsPrisonerOfColony || p.IsSlaveOfColony ? null : "DNDM_Console_NotCaptive".Translate().ToString();
-            if (Btn(c[1], "DNDM_Console_Release".Translate(), null, release))
-                RunFinal("DNDM_Console_L_Release".Translate(), "DNDM_Console_Release_Warn".Translate(p.LabelShortCap), () => ConsoleOps.Release(p));
+            bool captive = p.IsPrisonerOfColony || p.IsSlaveOfColony;
+            var steps = new List<(string label, string tip, Action act)>();
+            if (!colony) steps.Add(("DNDM_Console_Recruit".Translate(), "DNDM_Console_Recruit_Tip".Translate(), ActRecruit));
             if (p.RaceProps.Humanlike && p.guest != null)
             {
-                c = Cols(l.Next(), 0f, 0f);
-                string pr = p.Faction == Faction.OfPlayer ? "DNDM_Console_OwnPeople".Translate().ToString() : p.IsPrisonerOfColony ? "DNDM_Console_AlreadyIs".Translate().ToString() : null;
-                if (Btn(c[0], "DNDM_Console_MakePrisoner".Translate(), null, pr))
-                    RunFinal("DNDM_Console_L_Prisoner".Translate(), "DNDM_Console_Prisoner_Warn".Translate(p.LabelShortCap), () => ConsoleOps.MakePrisoner(p));
-                string sl = !ModsConfig.IdeologyActive ? "DNDM_Console_NeedsIdeology".Translate().ToString() : p.IsSlaveOfColony ? "DNDM_Console_AlreadyIs".Translate().ToString() : null;
-                if (Btn(c[1], "DNDM_Console_MakeSlave".Translate(), null, sl))
-                    RunFinal("DNDM_Console_L_Slave".Translate(), "DNDM_Console_Slave_Warn".Translate(p.LabelShortCap), () => ConsoleOps.MakeSlave(p));
+                if (p.Faction != Faction.OfPlayer && !p.IsPrisonerOfColony) steps.Add(("DNDM_Console_MakePrisoner".Translate(), null, ActPrisoner));
+                if (ModsConfig.IdeologyActive && !p.IsSlaveOfColony) steps.Add(("DNDM_Console_MakeSlave".Translate(), null, ActSlave));
+            }
+            if (captive) steps.Add(("DNDM_Console_Release".Translate(), null, ActRelease));
+            for (int i = 0; i < steps.Count; i += 2)
+            {
+                Rect[] c = i + 1 < steps.Count ? Cols(l.Next(), 0f, 0f) : new[] { l.Next() };
+                for (int k = 0; k < c.Length; k++)
+                    if (Btn(c[k], steps[i + k].label, steps[i + k].tip)) steps[i + k].act();
             }
             if (Btn(l.Next(), "DNDM_Console_SetFaction".Translate(p.Faction?.Name ?? "DNDM_Console_S_NoFaction".Translate().ToString()))) pick = Pick.Faction;
         }
 
         void DrawOverviewPick(Rect r, Pawn p)
         {
+            if (pick != Pick.None)
+            {
+                // a picker replaces the right column until "Back" (or another page) is chosen
+                if (Widgets.ButtonText(new Rect(r.xMax - 90f, r.y, 90f, 24f), "DNDM_Console_Back".Translate())) { pick = Pick.None; return; }
+                r = new Rect(r.x, r.y + 28f, r.width, r.height - 28f);
+            }
             switch (pick)
             {
                 case Pick.Childhood:
@@ -179,7 +180,7 @@ namespace DNDM
                     if (Picker("bs" + slot, r, Backstories(slot), b => b.TitleCapFor(p.gender), out BackstoryDef b,
                         x => (x == (slot == BackstorySlot.Childhood ? p.story.Childhood : p.story.Adulthood) ? Good : (Color?)null, x.FullDescriptionFor(p).Resolve(), null),
                         slot == BackstorySlot.Childhood ? "DNDM_Console_Childhood".Translate() : "DNDM_Console_Adulthood".Translate()))
-                        Run("DNDM_Console_L_Backstory".Translate(b.TitleCapFor(p.gender)), ConsoleAspect.Story | ConsoleAspect.Abilities, () => ConsoleOps.SetBackstory(p, b));
+                        ActBackstory(b);
                     return;
                 }
                 case Pick.Inspiration:
@@ -188,12 +189,7 @@ namespace DNDM
                     if (Picker("insp", r, list, d => d.LabelCap, out InspirationDef d,
                         x => (null, x.description, x.Worker.InspirationCanOccur(p) ? null : "DNDM_Console_CannotOccur".Translate().ToString()),
                         "DNDM_Console_Inspiration".Translate()))
-                        Run("DNDM_Console_L_Inspiration".Translate(d.LabelCap), ConsoleAspect.Inspiration, () =>
-                        {
-                            InspirationHandler h = p.mindState.inspirationHandler;
-                            if (h.Inspired) h.EndInspiration(h.CurState);
-                            h.TryStartInspiration(d, "DNDM_Console_Reason".Translate(), sendLetter: false);
-                        });
+                        ActInspiration(d);
                     return;
                 }
                 case Pick.Faction:
@@ -202,28 +198,48 @@ namespace DNDM
                     if (Picker("fac", r, list, f => f.Name, out Faction f,
                         x => (x == p.Faction ? Good : (Color?)null, x.def.LabelCap, x == p.Faction ? "DNDM_Console_AlreadyIs".Translate().ToString() : null),
                         "DNDM_Console_H_Faction".Translate()))
-                        RunFinal("DNDM_Console_L_Faction".Translate(f.Name), "DNDM_Console_Faction_Warn".Translate(p.LabelShortCap, f.Name), () => p.SetFaction(f));
+                        ActFaction(f);
                     return;
                 }
             }
-            // nothing to pick: the pawn's recent ledger
-            Lay l = new Lay(r.x, r.y, r.width);
+            // nothing to pick: mind and work, status, and what the Devil did to this pawn
+            Lay l = BeginScroll("ovr", r);
+            DrawMind(l, p);
+            if (ConsoleModule.PageOn("Status")) DrawStatus(l, p);
             Head(l, "DNDM_Console_H_Recent".Translate());
+            DrawPawnLedger(l, p);
+            EndScroll("ovr", l);
+        }
+
+        /// <summary>"just now" for less than an in-game hour, else "3 hours ago" / "2 days ago".</summary>
+        internal static string Ago(int tick)
+        {
+            int d = Find.TickManager.TicksGame - tick;
+            return d < GenDate.TicksPerHour ? "DNDM_Console_JustNow".Translate().ToString() : "DNDM_Console_Ago".Translate(d.ToStringTicksToPeriod(allowSeconds: false)).ToString();
+        }
+
+        /// <summary>This pawn's ledger lines, newest first, with how long ago.</summary>
+        void DrawPawnLedger(Lay l, Pawn p)
+        {
             var comp = GameComponent_DNDMConsole.Get();
-            if (comp == null) return;
-            Text.Font = GameFont.Tiny;
-            int shown = 0;
-            for (int i = comp.ledger.Count - 1; i >= 0 && shown < 14 && l.y < r.yMax - 20f; i--)
+            int n = 0;
+            if (comp != null && p != null)
             {
-                ConsoleLedgerEntry e = comp.ledger[i];
-                if (e.pawnId != p.thingIDNumber) continue;
-                string line = (e.final ? "DNDM_Console_FinalMark".Translate().ToString() + " " : "") + e.text;
-                float h = Text.CalcHeight(line, l.w);
-                Widgets.Label(l.Next(h), line);
-                shown++;
+                Text.Font = GameFont.Tiny;
+                for (int i = comp.ledger.Count - 1; i >= 0; i--)
+                {
+                    ConsoleLedgerEntry e = comp.ledger[i];
+                    if (e.pawnId != p.thingIDNumber) continue;
+                    string line = Ago(e.tick) + "  " + (e.final ? "DNDM_Console_FinalMark".Translate().ToString() + " " : "") + e.text;
+                    float h = Text.CalcHeight(line, l.w);
+                    if (e.final) GUI.color = Warn;
+                    Widgets.Label(l.Next(h), line);
+                    GUI.color = Color.white;
+                    n++;
+                }
+                Text.Font = GameFont.Small;
             }
-            if (shown == 0) { GUI.color = Color.gray; Widgets.Label(l.Next(40f), "DNDM_Console_LedgerEmptyPawn".Translate()); GUI.color = Color.white; }
-            Text.Font = GameFont.Small;
+            if (n == 0) Note(l, "DNDM_Console_LedgerEmptyPawn".Translate());
         }
 
         // ================================================================ Skills
@@ -235,32 +251,30 @@ namespace DNDM
             LabelMid(top[0], "DNDM_Console_AllTo".Translate());
             int all = IntField(top[1], "all", 20, 0, 20);
             if (Btn(top[2], "DNDM_Console_Set".Translate()))
-                Run("DNDM_Console_L_AllSkills".Translate(all), ConsoleAspect.Skills, () => ConsoleOps.AllSkills(p, all));
+                ActAllSkills(all);
             if (Btn(top[3], "DNDM_Console_AllMajor".Translate()))
-                Run("DNDM_Console_L_AllMajor".Translate(), ConsoleAspect.Skills, () => ConsoleOps.AllPassions(p, Passion.Major));
+                ActAllPassions(Passion.Major);
             if (Btn(top[4], "DNDM_Console_AllMinor".Translate()))
-                Run("DNDM_Console_L_AllMinor".Translate(), ConsoleAspect.Skills, () => ConsoleOps.AllPassions(p, Passion.Minor));
+                ActAllPassions(Passion.Minor);
             if (Btn(top[5], "DNDM_Console_AllNone".Translate()))
-                Run("DNDM_Console_L_AllNone".Translate(), ConsoleAspect.Skills, () => ConsoleOps.AllPassions(p, Passion.None));
+                ActAllPassions(Passion.None);
             l.Skip(6f);
             foreach (SkillRecord s in p.skills.skills)
             {
                 SkillDef d = s.def;
                 Rect row = l.Next();
                 Widgets.DrawHighlightIfMouseover(row);
-                Rect[] c = Cols(row, 120f, 50f, 50f, 26f, 26f, 26f, 26f, 26f, 0f);
+                Rect[] c = Cols(row, 120f, 50f, 50f, 26f, 26f, 26f, 0f);
                 LabelMid(c[0], d.skillLabel.CapitalizeFirst(), s.TotallyDisabled ? Color.gray : (Color?)null);
                 int lv = IntField(c[1], "sk" + d.defName, s.Level, 0, 20);
                 if (Btn(c[2], "DNDM_Console_Set".Translate(), null, lv == s.Level ? "DNDM_Console_Same".Translate().ToString() : null))
-                    Run("DNDM_Console_L_Skill".Translate(d.skillLabel, lv), ConsoleAspect.Skills, () => ConsoleOps.SetSkill(p, d, lv));
+                    ActSkill(d, lv);
                 if (Btn(c[3], "-", null, s.Level <= 0 ? "" : null))
-                    Run("DNDM_Console_L_Skill".Translate(d.skillLabel, s.Level - 1), ConsoleAspect.Skills, () => ConsoleOps.SetSkill(p, d, s.Level - 1));
+                    ActSkill(d, s.Level - 1);
                 if (Btn(c[4], "+", null, s.Level >= 20 ? "" : null))
-                    Run("DNDM_Console_L_Skill".Translate(d.skillLabel, s.Level + 1), ConsoleAspect.Skills, () => ConsoleOps.SetSkill(p, d, s.Level + 1));
-                PassionButton(c[5], p, s, Passion.None, null);
-                PassionButton(c[6], p, s, Passion.Minor, SkillUI.PassionMinorIcon);
-                PassionButton(c[7], p, s, Passion.Major, SkillUI.PassionMajorIcon);
-                Rect bar = c[8].ContractedBy(0f, 5f);
+                    ActSkill(d, s.Level + 1);
+                PassionButton(c[5], p, s);
+                Rect bar = c[6].ContractedBy(0f, 5f);
                 Widgets.FillableBar(bar, s.Level / 20f);
                 Text.Font = GameFont.Tiny;
                 Text.Anchor = TextAnchor.MiddleCenter;
@@ -272,16 +286,16 @@ namespace DNDM
             EndScroll("sk", l);
         }
 
-        void PassionButton(Rect r, Pawn p, SkillRecord s, Passion passion, Texture2D icon)
+        /// <summary>One passion button like the vanilla skill bar: shows the current passion, a click goes none, interested, burning, none.</summary>
+        void PassionButton(Rect r, Pawn p, SkillRecord s)
         {
-            if (s.passion == passion) Widgets.DrawBoxSolid(r, new Color(0.55f, 0.16f, 0.12f, 0.6f));
-            bool click;
-            if (icon != null) click = Widgets.ButtonImage(r.ContractedBy(3f), icon);
-            else click = Widgets.ButtonText(r, "-", drawBackground: false);
-            string label = passion == Passion.None ? "DNDM_Console_PassionNone".Translate() : passion == Passion.Minor ? "DNDM_Console_PassionMinor".Translate() : "DNDM_Console_PassionMajor".Translate();
-            TooltipHandler.TipRegion(r, label);
-            if (click && s.passion != passion)
-                Run("DNDM_Console_L_Passion".Translate(s.def.skillLabel, label), ConsoleAspect.Skills, () => ConsoleOps.SetPassion(p, s.def, passion));
+            Widgets.DrawBoxSolid(r, new Color(1f, 1f, 1f, 0.06f));
+            Widgets.DrawHighlightIfMouseover(r);
+            Texture2D icon = s.passion == Passion.Major ? SkillUI.PassionMajorIcon : s.passion == Passion.Minor ? SkillUI.PassionMinorIcon : null;
+            if (icon != null) GUI.DrawTexture(r.ContractedBy(3f), icon);
+            Passion next = s.passion == Passion.None ? Passion.Minor : s.passion == Passion.Minor ? Passion.Major : Passion.None;
+            TooltipHandler.TipRegion(r, "DNDM_Console_PassionTip".Translate(PassionLabel(s.passion), PassionLabel(next)));
+            if (Widgets.ButtonInvisible(r)) ActPassion(s.def, next);
         }
 
         // ================================================================ Traits
@@ -304,7 +318,7 @@ namespace DNDM
                 TooltipHandler.TipRegion(c[0], t.TipString(p));
                 if (t.sourceGene == null && Widgets.ButtonImage(c[1].ContractedBy(4f), TexButton.Delete)) remove = t;
             }
-            if (remove != null) Run("DNDM_Console_L_TraitOff".Translate(remove.LabelCap), ConsoleAspect.Traits | ConsoleAspect.Abilities | ConsoleAspect.Skills, () => ConsoleOps.RemoveTrait(p, remove));
+            if (remove != null) ActTraitOff(remove);
             if (p.story.traits.allTraits.Count == 0) Note(l, "DNDM_Console_NoTraits".Translate());
             l.Skip(6f);
             Note(l, "DNDM_Console_TraitNote".Translate());
@@ -319,8 +333,7 @@ namespace DNDM
                     return (null, o.def.DataAtDegree(o.degree).description, null);
                 }, "DNDM_Console_AddTrait".Translate()))
             {
-                TraitOpt o = pickT;
-                Run("DNDM_Console_L_TraitOn".Translate(o.label), ConsoleAspect.Traits | ConsoleAspect.Abilities | ConsoleAspect.Skills, () => ConsoleOps.AddTrait(p, o.def, o.degree));
+                ActTraitOn(pickT.def, pickT.degree, pickT.label);
             }
         }
 
@@ -336,12 +349,16 @@ namespace DNDM
             int healable = p.health.hediffSet.hediffs.Count(h => ConsoleOps.HealRemoves(p, h));
             int missing = p.health.hediffSet.GetMissingPartsCommonAncestors().Count;
             if (Btn(c[0], "DNDM_Console_HealAll".Translate() + " (" + (healable + missing) + ")", "DNDM_Console_HealAll_Tip".Translate()))
-                Run("DNDM_Console_L_HealAll".Translate(), ConsoleAspect.Health, () => ConsoleOps.HealAll(p));
+                ActHealAll();
             if (Btn(c[1], "DNDM_Console_RestoreAll".Translate() + " (" + missing + ")", null, missing == 0 ? "DNDM_Console_NothingMissing".Translate().ToString() : null))
-                Run("DNDM_Console_L_RestoreAll".Translate(), ConsoleAspect.Health, () => ConsoleOps.RestoreAllParts(p));
-            Head(l, "DNDM_Console_H_Hediffs".Translate(p.health.hediffSet.hediffs.Count));
+                ActRestoreAll();
+            // like the vanilla health tab: parts that are missing because a parent part is missing or replaced are not listed
+            HediffSet set = p.health.hediffSet;
+            var common = set.GetMissingPartsCommonAncestors();
+            var shown = set.hediffs.Where(h => !(h is Hediff_MissingPart mp) || (common.Contains(mp) && !set.PartOrAnyAncestorHasDirectlyAddedParts(mp.Part))).ToList();
+            Head(l, "DNDM_Console_H_Hediffs".Translate(shown.Count));
             Hediff remove = null;
-            foreach (Hediff h in p.health.hediffSet.hediffs)
+            foreach (Hediff h in shown)
             {
                 Rect row = l.Next(24f);
                 Widgets.DrawHighlightIfMouseover(row);
@@ -350,13 +367,12 @@ namespace DNDM
                 LabelMid(cc[0], label, h.def.isBad ? (Color?)null : Good);
                 TooltipHandler.TipRegion(cc[0], h.GetTooltip(p, false));
                 Text.Font = GameFont.Tiny;
-                LabelMid(cc[1], h.Severity.ToString("0.##"), Color.gray);
+                if (!(h is Hediff_MissingPart) && !(h is Hediff_AddedPart)) LabelMid(cc[1], h.Severity.ToString("0.##"), Color.gray);
                 Text.Font = GameFont.Small;
                 if (Widgets.ButtonImage(cc[2].ContractedBy(3f), TexButton.Delete)) remove = h;
                 TooltipHandler.TipRegion(cc[2], h is Hediff_MissingPart ? "DNDM_Console_RestorePart".Translate() : "DNDM_Console_RemoveHediff".Translate());
             }
-            if (remove != null)
-                Run((remove is Hediff_MissingPart ? "DNDM_Console_L_Restore" : "DNDM_Console_L_HediffOff").Translate(remove.LabelCap + (remove.Part != null ? " (" + remove.Part.Label + ")" : "")), ConsoleAspect.Health | ConsoleAspect.Abilities, () => ConsoleOps.RemoveHediff(p, remove));
+            if (remove != null) ActHediffOff(remove);
             EndScroll("he", l);
 
             // add any hediff: part (auto = surgery part of the implant) and severity, then pick
@@ -381,11 +397,7 @@ namespace DNDM
             TooltipHandler.TipRegion(top[2], "DNDM_Console_Severity_Tip".Translate());
             Rect pr = new Rect(right.x, right.y + RowH + Gap, right.width, right.height - RowH - Gap);
             if (Picker("hediffs", pr, HediffDefs, HediffLabel, out HediffDef hd, d => (null, d.description, null), "DNDM_Console_AddHediff".Translate()))
-            {
-                BodyPartRecord part = hediffPartChosen ? hediffPart : ConsoleOps.DefaultPart(p, hd);
-                float s = sev;
-                Run("DNDM_Console_L_HediffOn".Translate(HediffLabel(hd) + (part != null ? " (" + part.Label + ")" : "")), ConsoleAspect.Health | ConsoleAspect.Abilities, () => ConsoleOps.AddHediff(p, hd, part, s));
-            }
+                ActHediffOn(hd, hediffPartChosen, hediffPart, sev);
         }
 
         // ================================================================ Needs
@@ -399,12 +411,9 @@ namespace DNDM
             Lay l = BeginScroll("ne", left);
             Rect[] top = Cols(l.Next(), 0f, 0f);
             if (Btn(top[0], "DNDM_Console_FillAll".Translate()))
-                Run("DNDM_Console_L_FillAll".Translate(), ConsoleAspect.Needs, () => ConsoleOps.FillAll(p));
+                ActFillAll();
             if (comp != null && Btn(top[1], "DNDM_Console_FreezeAll".Translate(), "DNDM_Console_Freeze_Tip".Translate()))
-                Run("DNDM_Console_L_FreezeAll".Translate(), ConsoleAspect.Frozen | ConsoleAspect.Needs, () =>
-                {
-                    foreach (Need n in p.needs.AllNeeds) { comp.SetFrozen(p, n.def, true); ConsoleOps.FillNeed(n); }
-                });
+                ActFreezeAll();
             l.Skip(4f);
             foreach (Need n in p.needs.AllNeeds.ToList())
             {
@@ -417,17 +426,12 @@ namespace DNDM
                 Text.Font = GameFont.Small;
                 Need local = n;
                 if (Btn(c[3], "DNDM_Console_Fill".Translate()))
-                    Run("DNDM_Console_L_Fill".Translate(n.LabelCap), ConsoleAspect.Needs, () => ConsoleOps.FillNeed(local));
+                    ActFill(local);
                 if (comp != null)
                 {
                     bool fr = comp.IsFrozen(p, n.def), was = fr;
                     Widgets.CheckboxLabeled(l.Next(22f), "    " + "DNDM_Console_Freeze".Translate(), ref fr);
-                    if (fr != was)
-                        Run((fr ? "DNDM_Console_L_Freeze" : "DNDM_Console_L_Unfreeze").Translate(n.LabelCap), ConsoleAspect.Frozen | ConsoleAspect.Needs, () =>
-                        {
-                            comp.SetFrozen(p, local.def, fr);
-                            if (fr) ConsoleOps.FillNeed(local);
-                        });
+                    if (fr != was) ActFreeze(local, fr);
                 }
             }
             Note(l, "DNDM_Console_FreezeNote".Translate());
@@ -439,7 +443,7 @@ namespace DNDM
             MemoryThoughtHandler mem = p.needs.mood.thoughts.memories;
             Head(m, "DNDM_Console_H_Memories".Translate(mem.Memories.Count));
             if (Btn(m.Next(), "DNDM_Console_ClearBad".Translate()))
-                Run("DNDM_Console_L_ClearBad".Translate(), ConsoleAspect.Memories, () => ConsoleOps.ClearBadMemories(p));
+                ActClearBad();
             Thought_Memory remove = null;
             foreach (Thought_Memory t in mem.Memories)
             {
@@ -453,7 +457,7 @@ namespace DNDM
                 LabelMid(c[1], val, mood < 0f || (t is Thought_MemorySocial s2 && s2.opinionOffset < 0f) ? Warn : Good);
                 if (Widgets.ButtonImage(c[2].ContractedBy(3f), TexButton.Delete)) remove = t;
             }
-            if (remove != null) Run("DNDM_Console_L_MemoryOff".Translate(remove.LabelCap), ConsoleAspect.Memories, () => mem.RemoveMemory(remove));
+            if (remove != null) ActMemoryOff(remove);
             EndScroll("mem", m);
         }
     }

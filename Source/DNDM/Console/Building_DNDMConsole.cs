@@ -19,7 +19,7 @@ namespace DNDM
 
         public bool Allowed(Pawn p)
         {
-            if (p == null || p.Destroyed) return false;
+            if (p == null || (p.Destroyed && !p.Dead)) return false;   // a dead pawn inside a corpse counts as destroyed
             if (M == null || M.allowStrangers) return true;
             return p.Faction == Faction.OfPlayer || p.IsPrisonerOfColony || p.IsSlaveOfColony || p.HostFaction == Faction.OfPlayer;
         }
@@ -80,7 +80,7 @@ namespace DNDM
                     Find.WindowStack.Add(new Dialog_DNDMConsole(this, pick));
                 },
             };
-            if (!DNDMAreas.On("Console")) cmd.Disable("DNDM_AreaOff".Translate());
+            if (!DNDMAreas.Works("Console")) cmd.Disable("DNDM_AreaOff".Translate());
             yield return cmd;
         }
 
@@ -142,7 +142,7 @@ namespace DNDM
             Text.Font = GameFont.Tiny;
             foreach (var e in rows)
             {
-                string line = GenDate.ToStringTicksToPeriod(Find.TickManager.TicksGame - e.tick, allowSeconds: false) + "  " + e.pawnLabel + ": " + e.text;
+                string line = Dialog_DNDMConsole.Ago(e.tick) + "  " + e.pawnLabel + ": " + e.text;
                 float h = Text.CalcHeight(line, view.width);
                 if (e.final) GUI.color = new Color(1f, 0.75f, 0.6f);
                 Widgets.Label(new Rect(0f, y, view.width, h), line);

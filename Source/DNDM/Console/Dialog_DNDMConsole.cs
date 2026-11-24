@@ -20,10 +20,10 @@ namespace DNDM
         const float RowH = 26f, Gap = 4f;
 
         readonly Building_DNDMConsole console;
-        Pawn pawn;
-        Corpse corpse;
-        string tab = "Overview";
-        string lastLine;
+        internal Pawn pawn;
+        internal Corpse corpse;
+        internal string tab = "Overview";
+        internal string lastLine;
 
         sealed class Step
         {
@@ -33,10 +33,12 @@ namespace DNDM
             public Action extra;
         }
         readonly List<Step> undo = new List<Step>();
+        internal int UndoCount => undo.Count;
+        internal string UndoTop => undo.Count > 0 ? undo[undo.Count - 1].label : null;
 
         // targets (refreshed twice a second)
-        List<Pawn> pawnsOn = new List<Pawn>(), pawnsNear = new List<Pawn>();
-        List<Corpse> corpses = new List<Corpse>();
+        internal List<Pawn> pawnsOn = new List<Pawn>(), pawnsNear = new List<Pawn>();
+        internal List<Corpse> corpses = new List<Corpse>();
         float nextRefresh;
         readonly QuickSearchWidget targetSearch = new QuickSearchWidget();
         Vector2 targetScroll;
@@ -60,7 +62,7 @@ namespace DNDM
         }
 
         // ---------------- selection ----------------
-        void Select(Thing t)
+        internal void Select(Thing t)
         {
             pawn = t as Pawn;
             corpse = t as Corpse;
@@ -71,7 +73,7 @@ namespace DNDM
             if (!Pages().Contains(tab)) tab = corpse != null ? "Corpse" : "Overview";
         }
 
-        void RefreshTargets(bool force = false)
+        internal void RefreshTargets(bool force = false)
         {
             if (!force && Time.realtimeSinceStartup < nextRefresh) return;
             nextRefresh = Time.realtimeSinceStartup + 0.5f;
@@ -112,6 +114,7 @@ namespace DNDM
         {
             Pawn p = pawn;
             Corpse c = corpse;
+            Pawn who = p ?? c?.InnerPawn;        // the corpse's pawn is gone from it once it is resurrected
             void Go()
             {
                 try { op(); }
@@ -121,7 +124,7 @@ namespace DNDM
                     Messages.Message("DNDM_Console_Failed".Translate(label, e.Message), MessageTypeDefOf.RejectInput, false);
                     return;
                 }
-                Done(p ?? c?.InnerPawn, label, true);
+                Done(who, label, true);
                 RefreshTargets(true);
             }
             if (M == null || M.confirmFinal)
@@ -137,7 +140,7 @@ namespace DNDM
             if (p != null && p.Spawned) DebugActionsUtility.DustPuffFrom(p);
         }
 
-        void Undo()
+        internal void Undo()
         {
             if (undo.Count == 0) return;
             Step s = undo[undo.Count - 1];
@@ -151,12 +154,24 @@ namespace DNDM
         }
 
         // ---------------- window ----------------
+        /// <summary>Where the parts of the window were drawn in the last frame (read by the in-game layout suite).</summary>
+        internal struct LayoutInfo
+        {
+            public int Frame;
+            public string Page;
+            public Rect In, Targets, Header, UndoButton, Tabs, Body, Foot;
+            public int TabRows;
+            public string PageError;
+        }
+        internal LayoutInfo Last;
+
         public override void DoWindowContents(Rect inRect)
         {
             if (console == null || console.Destroyed || !console.Spawned) { Close(); return; }
             RefreshTargets();
             Text.Font = GameFont.Small;
             float lw = Mathf.Clamp(inRect.width * 0.21f, 150f, 210f);
+            Last = new LayoutInfo { Frame = Time.frameCount, In = inRect, Targets = new Rect(inRect.x, inRect.y, lw, inRect.height) };
             DrawTargets(new Rect(inRect.x, inRect.y, lw, inRect.height));
             Rect right = new Rect(inRect.x + lw + 10f, inRect.y, inRect.width - lw - 10f, inRect.height);
             Widgets.DrawLineVertical(right.x - 5f, right.y, right.height);
@@ -170,17 +185,25 @@ namespace DNDM
                 return;
             }
             float y = right.y;
-            DrawHeader(new Rect(right.x, y, right.width - 30f, 44f));
+            Last.Header = new Rect(right.x, y, right.width - 30f, 44f);
+            DrawHeader(Last.Header);
             y += 48f;
-            y += DrawPageTabs(new Rect(right.x, y, right.width, 200f)) + 6f;
+            float th = DrawPageTabs(new Rect(right.x, y, right.width, 200f));
+            Last.Tabs = new Rect(right.x, y, right.width, th);
+            Last.TabRows = Mathf.RoundToInt((th - 26f) / 28f) + 1;
+            y += th + 6f;
             Rect foot = new Rect(right.x, right.yMax - 22f, right.width, 22f);
             Rect body = new Rect(right.x, y, right.width, foot.y - y - 4f);
+            Last.Body = body;
+            Last.Foot = foot;
+            Last.Page = tab;
             try { DrawPage(body); }
             catch (Exception e)
             {
                 Text.Anchor = TextAnchor.UpperLeft;
                 GUI.color = Color.white;
-                DNDMLog.Warn("Console page " + tab + ": " + e.Message);
+                DNDMLog.Warn("Console page " + tab + ": " + e);
+                Last.PageError = tab + ": " + e.Message;
                 tab = "Overview";
             }
             Text.Anchor = TextAnchor.UpperLeft;
@@ -273,6 +296,7 @@ namespace DNDM
             GUI.color = Color.white;
             Text.Font = GameFont.Small;
             Rect ub = new Rect(r.xMax - uw, r.y + 6f, uw, 30f);
+            Last.UndoButton = ub;
             if (undo.Count > 0)
             {
                 Step s = undo[undo.Count - 1];
@@ -286,10 +310,10 @@ namespace DNDM
         }
 
         // ---------------- pages ----------------
-        List<string> Pages()
+        internal List<string> Pages()
         {
             var res = new List<string>();
-            if (corpse != null) { res.Add("Corpse"); res.Add("Log"); return res; }
+            if (corpse != null) { res.Add("Corpse"); return res; }
             Pawn p = pawn;
             if (p == null) return res;
             res.Add("Overview");
@@ -304,7 +328,6 @@ namespace DNDM
             if (ModsConfig.AnomalyActive && p.RaceProps.Humanlike && ConsoleModule.PageOn("Anomaly")) res.Add("Anomaly");
             if (p.IsAnimal) res.Add("Animal");
             if (p.RaceProps.IsMechanoid) res.Add("Mech");
-            res.Add("Log");
             return res;
         }
 
@@ -370,7 +393,7 @@ namespace DNDM
                 case "Animal": PageAnimal(r); break;
                 case "Mech": PageMech(r); break;
                 case "Corpse": PageCorpse(r); break;
-                default: PageLog(r); break;
+                default: PageOverview(r); break;
             }
         }
     }

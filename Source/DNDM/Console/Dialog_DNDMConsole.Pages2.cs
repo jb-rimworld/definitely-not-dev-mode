@@ -28,7 +28,7 @@ namespace DNDM
             if (p.RaceProps.Humanlike && p.needs?.mood != null)
             {
                 if (Btn(l.Next(), "DNDM_Console_ClearRivals".Translate(), "DNDM_Console_ClearRivals_Tip".Translate()))
-                    RunX("DNDM_Console_L_ClearRivals".Translate(), ConsoleAspect.Memories, () => ConsoleOps.ClearRivalries(p, out _));
+                    ActClearRivals();
             }
 
             Head(l, "DNDM_Console_H_With".Translate(other != null ? other.LabelShortCap : "-"));
@@ -44,23 +44,12 @@ namespace DNDM
                     LabelMid(c[0], "DNDM_Console_Bonus".Translate());
                     float val = NumField(c[1], "bonus", 50f, -100f, 100f);
                     if (Btn(c[2], "DNDM_Console_BonusOne".Translate(p.LabelShort), "DNDM_Console_Bonus_Tip".Translate()))
-                        Run("DNDM_Console_L_Bonus".Translate(o.LabelShort, val.ToString("+0;-0")), ConsoleAspect.Memories, () => ConsoleOps.SetOpinionBonus(p, o, val));
+                        ActBonusOne(o, val);
                     if (Btn(c[3], "DNDM_Console_BonusBoth".Translate(), "DNDM_Console_Bonus_Tip".Translate()))
-                        RunX("DNDM_Console_L_BonusBoth".Translate(o.LabelShort, val.ToString("+0;-0")), ConsoleAspect.Memories, () =>
-                        {
-                            var back = new ConsoleSnapshot(o, ConsoleAspect.Memories);
-                            ConsoleOps.SetOpinionBonus(p, o, val);
-                            ConsoleOps.SetOpinionBonus(o, p, val);
-                            return back.Restore;
-                        });
+                        ActBonusBoth(o, val);
                     string lovers = p.relations.DirectRelationExists(PawnRelationDefOf.Lover, o) || p.relations.DirectRelationExists(PawnRelationDefOf.Spouse, o) ? "DNDM_Console_AlreadyIs".Translate().ToString() : null;
                     if (Btn(l.Next(), "DNDM_Console_MakeLovers".Translate(), null, lovers))
-                        RunX("DNDM_Console_L_Lovers".Translate(o.LabelShort), ConsoleAspect.Relations, () =>
-                        {
-                            var back = new ConsoleSnapshot(o, ConsoleAspect.Relations);
-                            ConsoleOps.MakeLovers(p, o);
-                            return back.Restore;
-                        });
+                        ActLovers(o);
                 }
                 Pawn human = p.RaceProps.Humanlike ? p : o.RaceProps.Humanlike ? o : null;
                 Pawn animal = p.IsAnimal ? p : o.IsAnimal ? o : null;
@@ -68,12 +57,7 @@ namespace DNDM
                 {
                     string bonded = human.relations.DirectRelationExists(PawnRelationDefOf.Bond, animal) ? "DNDM_Console_AlreadyIs".Translate().ToString() : null;
                     if (Btn(l.Next(), "DNDM_Console_Bond".Translate(), "DNDM_Console_Bond_Tip".Translate(), bonded))
-                        RunX("DNDM_Console_L_Bond".Translate(human.LabelShort, animal.LabelShort), ConsoleAspect.Relations, () =>
-                        {
-                            var back = new ConsoleSnapshot(p == human ? animal : human, ConsoleAspect.Relations);
-                            ConsoleOps.Bond(human, animal);
-                            return back.Restore;
-                        });
+                        ActBond(human, animal);
                 }
             }
 
@@ -87,21 +71,20 @@ namespace DNDM
                 LabelMid(c[0], rel.def.GetGenderSpecificLabelCap(rel.otherPawn) + ": " + (rel.otherPawn?.LabelShortCap ?? "?"));
                 if (Widgets.ButtonImage(c[1].ContractedBy(3f), TexButton.Delete)) remove = rel;
             }
-            if (remove != null)
-            {
-                DirectPawnRelation rel = remove;
-                RunX("DNDM_Console_L_RelationOff".Translate(rel.def.label, rel.otherPawn?.LabelShort ?? "?"), ConsoleAspect.Relations, () =>
-                {
-                    var back = rel.otherPawn != null ? new ConsoleSnapshot(rel.otherPawn, ConsoleAspect.Relations) : null;
-                    p.relations.RemoveDirectRelation(rel);
-                    return back != null ? back.Restore : (Action)null;
-                });
-            }
+            if (remove != null) ActRelationOff(remove);
             EndScroll("so", l);
 
+            // colony people, colony animals, other people, wild animals; "(kind)" only where the name does not say it already
             List<Pawn> others = (p.MapHeld?.mapPawns.AllPawnsSpawned ?? new List<Pawn>())
-                .Where(x => x != p && !x.Dead && (x.RaceProps.Humanlike || x.IsAnimal)).OrderByDescending(x => x.Faction == Faction.OfPlayer).ThenBy(x => x.LabelShort).ToList();
-            if (Picker("others", right, others, x => x.LabelShortCap + " (" + x.KindLabel + ")", out Pawn picked,
+                .Where(x => x != p && !x.Dead && (x.RaceProps.Humanlike || x.IsAnimal))
+                .OrderBy(x => (x.Faction == Faction.OfPlayer ? 0 : 2) + (x.RaceProps.Humanlike ? 0 : 1)).ThenBy(x => x.LabelShort).ToList();
+            static string OtherLabel(Pawn x)
+            {
+                string kind = x.KindLabel;
+                string s = x.LabelShortCap.ToString().ToLowerInvariant() == kind.ToLowerInvariant() ? (string)x.LabelShortCap : x.LabelShortCap + " (" + kind + ")";
+                return x.Faction == null && x.IsAnimal ? s + ", " + "DNDM_Console_Wild".Translate() : s;
+            }
+            if (Picker("others", right, others, OtherLabel, out Pawn picked,
                 x => (x == other ? Good : (Color?)null, null, null), "DNDM_Console_PickOtherHead".Translate()))
             {
                 other = picked;
@@ -142,16 +125,13 @@ namespace DNDM
             List("DNDM_Console_H_Germline".Translate(), g.Endogenes);
             List("DNDM_Console_H_Xenogenes".Translate(), g.Xenogenes);
             if (remove != null)
-            {
-                Gene x = remove;
-                Run("DNDM_Console_L_GeneOff".Translate(x.LabelCap), GeneAspects, () => ConsoleOps.RemoveGene(p, x));
-            }
+                ActGeneOff(remove);
             EndScroll("ge", l);
 
             if (pick == Pick.Xenotype)
             {
                 if (Picker("xeno", right, XenoDefs, Cap, out XenotypeDef xd, x => (x == g.Xenotype ? Good : (Color?)null, x.description, null), "DNDM_Console_Xenotype".Translate()))
-                    Run("DNDM_Console_L_Xenotype".Translate(Cap(xd)), GeneAspects, () => ConsoleOps.SetXenotype(p, xd));
+                    ActXenotype(xd);
                 return;
             }
             if (Picker("genes", right, GeneDefs, Cap, out GeneDef gd, d =>
@@ -159,10 +139,7 @@ namespace DNDM
                     bool has = geneXeno ? g.HasXenogene(d) : g.HasEndogene(d);
                     return (has ? Good : (Color?)null, d.DescriptionFull, has ? "DNDM_Console_HasIt".Translate().ToString() : null);
                 }, geneXeno ? "DNDM_Console_AddXenogene".Translate() : "DNDM_Console_AddGermline".Translate()))
-            {
-                bool xeno = geneXeno;
-                Run("DNDM_Console_L_GeneOn".Translate(Cap(gd), xeno ? "DNDM_Console_AsXenogene".Translate() : "DNDM_Console_AsGermline".Translate()), GeneAspects, () => ConsoleOps.AddGene(p, gd, xeno));
-            }
+                ActGeneOn(gd, geneXeno);
         }
 
         const ConsoleAspect GeneAspects = ConsoleAspect.Genes | ConsoleAspect.Traits | ConsoleAspect.Skills | ConsoleAspect.Abilities | ConsoleAspect.Health;
@@ -181,14 +158,11 @@ namespace DNDM
             LabelMid(c[0], "DNDM_Console_Certainty".Translate(p.ideo.Certainty.ToStringPercent()));
             float pct = NumField(c[1], "cert", Mathf.Round(p.ideo.Certainty * 100f), 1f, 100f);
             if (Btn(c[2], "DNDM_Console_Set".Translate()))
-                Run("DNDM_Console_L_Certainty".Translate(pct.ToString("0") + "%"), ConsoleAspect.Ideo, () => ConsoleOps.SetCertainty(p, pct / 100f));
+                ActCertainty(pct);
             Note(l, "DNDM_Console_FaithNote".Translate());
             var ideos = Find.IdeoManager.IdeosInViewOrder.ToList();
             if (Picker("ideos", right, ideos, i => i.name, out Ideo pickedIdeo, i => (i == p.Ideo ? Good : (Color?)null, null, i == p.Ideo ? "DNDM_Console_AlreadyIs".Translate().ToString() : null), "DNDM_Console_Convert".Translate()))
-            {
-                Ideo i = pickedIdeo;
-                Run("DNDM_Console_L_Convert".Translate(i.name), ConsoleAspect.Ideo | ConsoleAspect.Memories, () => ConsoleOps.SetIdeo(p, i));
-            }
+                ActConvert(pickedIdeo);
         }
 
         // ================================================================ Royalty
@@ -215,9 +189,9 @@ namespace DNDM
             LabelMid(cc[0], "DNDM_Console_PsylinkNow".Translate(p.GetPsylinkLevel()));
             int lvl = IntField(cc[1], "psy", p.GetPsylinkLevel(), 0, max);
             if (Btn(cc[2], "DNDM_Console_Set".Translate()))
-                Run("DNDM_Console_L_Psylink".Translate(lvl), ConsoleAspect.Health | ConsoleAspect.Abilities, () => ConsoleOps.SetPsylink(p, lvl));
+                ActPsylink(lvl);
             if (Btn(l.Next(), "DNDM_Console_LearnPsycasts".Translate(), null, p.GetPsylinkLevel() == 0 ? "DNDM_Console_NoPsylink".Translate().ToString() : null))
-                Run("DNDM_Console_L_Psycasts".Translate(), ConsoleAspect.Abilities, () => ConsoleOps.LearnPsycasts(p));
+                ActPsycasts();
             Note(l, "DNDM_Console_PsylinkNote".Translate(max));
             EndScroll("ro", l);
 
@@ -229,11 +203,7 @@ namespace DNDM
                 RoyalTitleDef cur = p.royalty.GetCurrentTitle(f);
                 if (Picker("titles" + f.loadID, right, titles, t => t == null ? "DNDM_Console_NoTitle".Translate().ToString() : t.GetLabelCapFor(p), out RoyalTitleDef t2,
                     t => (t == cur ? Good : (Color?)null, null, t == cur ? "DNDM_Console_AlreadyIs".Translate().ToString() : null), f.Name))
-                {
-                    bool rewards = titleRewards;
-                    string label = t2 == null ? "DNDM_Console_NoTitle".Translate().ToString() : t2.GetLabelCapFor(p);
-                    Run("DNDM_Console_L_Title2".Translate(label, f.Name), ConsoleAspect.Titles | ConsoleAspect.Health | ConsoleAspect.Abilities, () => ConsoleOps.SetTitle(p, f, t2, rewards));
-                }
+                    ActRoyalTitle(f, t2, titleRewards);
             }
         }
 
@@ -246,17 +216,17 @@ namespace DNDM
             bool ghoul = p.IsMutant && p.mutant.Def == MutantDefOf.Ghoul;
             Rect[] c = Cols(l.Next(), 0f, 0f);
             if (Btn(c[0], "DNDM_Console_MakeGhoul".Translate(), null, p.IsMutant ? "DNDM_Console_AlreadyMutant".Translate().ToString() : null))
-                RunFinal("DNDM_Console_L_Ghoul".Translate(), "DNDM_Console_Ghoul_Warn".Translate(p.LabelShortCap), () => MutantUtility.SetPawnAsMutantInstantly(p, MutantDefOf.Ghoul));
+                ActGhoul();
             if (Btn(c[1], "DNDM_Console_RevertMutant".Translate(), null, !p.IsMutant ? "DNDM_Console_NotMutant".Translate().ToString() : null))
-                RunFinal("DNDM_Console_L_Revert".Translate(), "DNDM_Console_Revert_Warn".Translate(p.LabelShortCap), () => ConsoleOps.RevertMutant(p));
+                ActRevertMutant();
             if (Btn(l.Next(), "DNDM_Console_GhoulUpgrades".Translate(), null, ghoul ? null : "DNDM_Console_NotGhoul".Translate().ToString()))
-                Run("DNDM_Console_L_GhoulUp".Translate(), ConsoleAspect.Health, () => ConsoleOps.MaxGhoulUpgrades(p));
+                ActGhoulUpgrades();
             c = Cols(l.Next(), 0f, 0f);
             bool inh = p.Inhumanized();
             if (Btn(c[0], "DNDM_Console_Rehumanize".Translate(), null, inh ? null : "DNDM_Console_NotInhuman".Translate().ToString()))
-                Run("DNDM_Console_L_Rehumanize".Translate(), ConsoleAspect.Health, () => p.Rehumanize());
+                ActRehumanize();
             if (Btn(c[1], "DNDM_Console_Inhumanize".Translate(), null, inh ? "DNDM_Console_AlreadyIs".Translate().ToString() : p.IsMutant ? "DNDM_Console_AlreadyMutant".Translate().ToString() : null))
-                Run("DNDM_Console_L_Inhumanize".Translate(), ConsoleAspect.Health, () => p.health.AddHediff(HediffDefOf.Inhumanized));
+                ActInhumanize();
             if (p.IsCreepJoiner && p.creepjoiner != null)
             {
                 Head(l, "DNDM_Console_H_Creep".Translate());
@@ -277,11 +247,11 @@ namespace DNDM
             Head(l, "DNDM_Console_H_Animal".Translate());
             bool ours = p.Faction == Faction.OfPlayer;
             if (ConsoleModule.PageOn("Status") && Btn(l.Next(), "DNDM_Console_Tame".Translate(), null, ours ? "DNDM_Console_AlreadyColony".Translate().ToString() : null))
-                RunFinal("DNDM_Console_L_Tame".Translate(), "DNDM_Console_Tame_Warn".Translate(p.LabelShortCap), () => ConsoleOps.Recruit(p));
+                ActTame();
             if (p.training != null)
             {
                 if (Btn(l.Next(), "DNDM_Console_TrainAll".Translate(), null, ours ? null : "DNDM_Console_TameFirst".Translate().ToString()))
-                    RunFinal("DNDM_Console_L_Train".Translate(), "DNDM_Console_Train_Warn".Translate(p.LabelShortCap), () => ConsoleOps.TrainAll(p));
+                    ActTrainAll();
                 foreach (TrainableDef td in TrainableUtility.TrainableDefsInListOrder)
                 {
                     AcceptanceReport can = p.training.CanAssignToTrain(td, out bool visible);
@@ -306,11 +276,11 @@ namespace DNDM
             {
                 LabelMid(l.Next(), "DNDM_Console_Energy".Translate(e.CurLevelPercentage.ToStringPercent()));
                 if (Btn(l.Next(), "DNDM_Console_FillEnergy".Translate()))
-                    Run("DNDM_Console_L_Energy".Translate(), ConsoleAspect.Needs, () => ConsoleOps.FillNeed(e));
+                    ActEnergy(e);
             }
             bool ours = p.Faction == Faction.OfPlayer;
             if (ConsoleModule.PageOn("Status") && Btn(l.Next(), "DNDM_Console_RecruitMech".Translate(), null, ours ? "DNDM_Console_AlreadyColony".Translate().ToString() : null))
-                RunFinal("DNDM_Console_L_Recruit".Translate(), "DNDM_Console_Recruit_Warn".Translate(p.LabelShortCap), () => ConsoleOps.Recruit(p));
+                ActMechControl();
             Note(l, "DNDM_Console_MechNote".Translate());
         }
 
@@ -320,44 +290,22 @@ namespace DNDM
             Corpse c = corpse;
             Lay l = new Lay(r.x, r.y, Mathf.Min(r.width, 520f));
             Head(l, "DNDM_Console_H_Corpse".Translate(c.InnerPawn.LabelShortCap));
-            string blocked = !ConsoleModule.PageOn("Resurrect") ? "DNDM_AreaOff".Translate().ToString() : c.InnerPawn.Discarded ? "DNDM_Console_Discarded".Translate().ToString() : null;
+            string blocked = ResurrectBlocked(c);
             if (Btn(l.Next(32f), "DNDM_Console_Resurrect".Translate(), "DNDM_Console_Resurrect_Tip".Translate(), blocked))
-            {
-                Pawn inner = c.InnerPawn;
-                RunFinal("DNDM_Console_L_Resurrect".Translate(), "DNDM_Console_Resurrect_Warn".Translate(inner.LabelShortCap), () =>
-                {
-                    if (ConsoleOps.Resurrect(c)) Select(inner);
-                });
-            }
+                ActResurrect();
             Note(l, "DNDM_Console_CorpseNote".Translate());
+            Head(l, "DNDM_Console_H_Recent".Translate());
+            DrawPawnLedger(l, c.InnerPawn);
         }
 
-        // ================================================================ Log
-        void PageLog(Rect r)
+        /// <summary>Why this corpse cannot be resurrected from the console, or null.</summary>
+        internal static string ResurrectBlocked(Corpse c)
         {
-            Pawn p = pawn ?? corpse?.InnerPawn;
-            var comp = GameComponent_DNDMConsole.Get();
-            Lay l = BeginScroll("log", r);
-            Head(l, "DNDM_Console_LedgerTitle".Translate());
-            int n = 0;
-            if (comp != null && p != null)
-            {
-                Text.Font = GameFont.Tiny;
-                for (int i = comp.ledger.Count - 1; i >= 0; i--)
-                {
-                    ConsoleLedgerEntry e = comp.ledger[i];
-                    if (e.pawnId != p.thingIDNumber) continue;
-                    string line = GenDate.ToStringTicksToPeriod(Find.TickManager.TicksGame - e.tick, allowSeconds: false) + "  " + (e.final ? "DNDM_Console_FinalMark".Translate().ToString() + " " : "") + e.text;
-                    float h = Text.CalcHeight(line, l.w);
-                    if (e.final) GUI.color = Warn;
-                    Widgets.Label(l.Next(h), line);
-                    GUI.color = Color.white;
-                    n++;
-                }
-                Text.Font = GameFont.Small;
-            }
-            if (n == 0) Note(l, "DNDM_Console_LedgerEmptyPawn".Translate());
-            EndScroll("log", l);
+            if (!ConsoleModule.PageOn("Resurrect")) return "DNDM_AreaOff".Translate();
+            if (c?.InnerPawn == null || c.InnerPawn.Discarded) return "DNDM_Console_Discarded".Translate();
+            if (ModsConfig.AnomalyActive && c is UnnaturalCorpse) return "DNDM_Console_Unnatural".Translate();
+            return null;
         }
+
     }
 }

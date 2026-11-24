@@ -199,6 +199,13 @@ namespace DNDM
                 if (h.hediffSet.hediffs.Contains(x)) continue;
                 if (x.Part != null && h.hediffSet.PartIsMissing(x.Part)) continue;
                 h.AddHediff(x, x.Part);
+                // a pregnancy (or another hediff with parents) unregistered its parents from the world pawns when it was removed;
+                // vanilla registers them only in SetParents, so without this a later birth or abortion throws
+                if (x is HediffWithParents hp && h.hediffSet.hediffs.Contains(x))
+                {
+                    Find.WorldPawns.AddPreservedPawnHediff(hp.Mother, hp);
+                    Find.WorldPawns.AddPreservedPawnHediff(hp.Father, hp);
+                }
             }
         }
 
