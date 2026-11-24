@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Group_GravThruster.label>Teufels-Triebwerk</DNDM_Group_GravThruster.label>
-  <DNDM_Group_GravThruster.description>Mk. I bis III. Gravschiff-Reichweite in Zahlen, die jede Flugschule für Fiktion hält.</DNDM_Group_GravThruster.description>
+  <DNDM_Group_GravThruster.label>Teufels-Schubdüse</DNDM_Group_GravThruster.label>
+  <DNDM_Group_GravThruster.description>Mk. I bis III. Gravschiffreichweite in Zahlen, die jede Flugschule für Fiktion hält.</DNDM_Group_GravThruster.description>
   <DNDM_Group_GravFuelTank.label>Teufels-Treibstofftank</DNDM_Group_GravFuelTank.label>
-  <DNDM_Group_GravFuelTank.description>Mk. I bis III. Füllt sich selbst. Niemand schleppt je wieder Chemfuel.</DNDM_Group_GravFuelTank.description>
-  <DNDM_Group_GravFieldExtender.label>Teufels-Feldverstärker</DNDM_Group_GravFieldExtender.label>
-  <DNDM_Group_GravFieldExtender.description>Mk. I bis III. Mehr Unterbau und mehr Platz dafür. Der Gravantrieb hört auf zu zählen.</DNDM_Group_GravFieldExtender.description>
+  <DNDM_Group_GravFuelTank.description>Mk. I bis III. Füllt sich selbst. Niemand schleppt je wieder Sprit.</DNDM_Group_GravFuelTank.description>
+  <DNDM_Group_GravFieldExtender.label>Teufels-Gravfeld-Extender</DNDM_Group_GravFieldExtender.label>
+  <DNDM_Group_GravFieldExtender.description>Mk. I bis III. Mehr Unterbau und mehr Platz dafür. Das Gravtriebwerk hört auf zu zählen.</DNDM_Group_GravFieldExtender.description>
   <DNDM_Group_GravLifeSupport.label>Teufels-Lebenserhaltung</DNDM_Group_GravLifeSupport.label>
   <DNDM_Group_GravLifeSupport.description>Mk. I bis III. Luft rein, Vakuum raus, Temperatur da, wo Menschen sie mögen.</DNDM_Group_GravLifeSupport.description>
 </LanguageData>

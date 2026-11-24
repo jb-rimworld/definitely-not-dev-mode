@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Gravship_Thruster_MkI.label>Teufels-Triebwerk Mk. I</DNDM_Gravship_Thruster_MkI.label>
-  <DNDM_Gravship_Thruster_MkI.description>Ein Triebwerk, das der Gravschiff-Reichweite 50 hinzufügt. Ein kleines Vanilla-Triebwerk schafft 10. Es will trotzdem freien Raum hinter sich, denn auch der Teufel respektiert Abgase.</DNDM_Gravship_Thruster_MkI.description>
-  <DNDM_Gravship_Thruster_MkII.label>Teufels-Triebwerk Mk. II</DNDM_Gravship_Thruster_MkII.label>
-  <DNDM_Gravship_Thruster_MkII.description>Ein Triebwerk, das der Gravschiff-Reichweite 200 hinzufügt. Für den Flug ein Buch mitnehmen.</DNDM_Gravship_Thruster_MkII.description>
-  <DNDM_Gravship_Thruster_MkIII.label>Teufels-Triebwerk Mk. III</DNDM_Gravship_Thruster_MkIII.label>
-  <DNDM_Gravship_Thruster_MkIII.description>Ein Triebwerk, das der Gravschiff-Reichweite 1.000 hinzufügt. Der halbe Planet ist jetzt Nachbarschaft.</DNDM_Gravship_Thruster_MkIII.description>
+  <DNDM_Gravship_Thruster_MkI.label>Teufels-Schubdüse Mk. I</DNDM_Gravship_Thruster_MkI.label>
+  <DNDM_Gravship_Thruster_MkI.description>Eine Schubdüse, die der Gravschiffreichweite 50 hinzufügt. Eine kleine Vanilla-Schubdüse schafft 10. Sie will trotzdem freien Raum hinter sich, denn auch der Teufel respektiert Abgase.</DNDM_Gravship_Thruster_MkI.description>
+  <DNDM_Gravship_Thruster_MkII.label>Teufels-Schubdüse Mk. II</DNDM_Gravship_Thruster_MkII.label>
+  <DNDM_Gravship_Thruster_MkII.description>Eine Schubdüse, die der Gravschiffreichweite 200 hinzufügt. Für den Flug ein Buch mitnehmen.</DNDM_Gravship_Thruster_MkII.description>
+  <DNDM_Gravship_Thruster_MkIII.label>Teufels-Schubdüse Mk. III</DNDM_Gravship_Thruster_MkIII.label>
+  <DNDM_Gravship_Thruster_MkIII.description>Eine Schubdüse, die der Gravschiffreichweite 1.000 hinzufügt. Der halbe Planet ist jetzt Nachbarschaft.</DNDM_Gravship_Thruster_MkIII.description>
   <DNDM_Gravship_FuelTank_MkI.label>Teufels-Treibstofftank Mk. I</DNDM_Gravship_FuelTank_MkI.label>
-  <DNDM_Gravship_FuelTank_MkI.description>Fasst 1.000 Chemfuel für den Gravantrieb und ist wenige Sekunden nach jedem Flug wieder voll. Explodiert nicht, was der Vanilla-Tank nicht von sich sagen kann.</DNDM_Gravship_FuelTank_MkI.description>
+  <DNDM_Gravship_FuelTank_MkI.description>Fasst 1.000 Sprit für das Gravtriebwerk und ist wenige Sekunden nach jedem Flug wieder voll. Explodiert nicht, was der Vanilla-Tank nicht von sich sagen kann.</DNDM_Gravship_FuelTank_MkI.description>
   <DNDM_Gravship_FuelTank_MkII.label>Teufels-Treibstofftank Mk. II</DNDM_Gravship_FuelTank_MkII.label>
-  <DNDM_Gravship_FuelTank_MkII.description>Fasst 5.000 Chemfuel und füllt sich selbst. Der Treibstoff kommt von irgendwo. Nicht fragen, woher.</DNDM_Gravship_FuelTank_MkII.description>
+  <DNDM_Gravship_FuelTank_MkII.description>Fasst 5.000 Sprit und füllt sich selbst. Der Treibstoff kommt von irgendwo. Nicht fragen, woher.</DNDM_Gravship_FuelTank_MkII.description>
   <DNDM_Gravship_FuelTank_MkIII.label>Teufels-Treibstofftank Mk. III</DNDM_Gravship_FuelTank_MkIII.label>
-  <DNDM_Gravship_FuelTank_MkIII.description>Fasst 50.000 Chemfuel und füllt sich selbst. Reichweite ist jetzt eine Frage der Triebwerke, nie des Treibstoffs.</DNDM_Gravship_FuelTank_MkIII.description>
-  <DNDM_Gravship_FieldExtender_MkI.label>Teufels-Feldverstärker Mk. I</DNDM_Gravship_FieldExtender_MkI.label>
-  <DNDM_Gravship_FieldExtender_MkI.description>Bringt 1.000 Unterbau-Tragkraft und erlaubt Unterbau im Umkreis von 24,9 Feldern. Muss höchstens 24,9 Felder vom Gravantrieb entfernt stehen. Ein Vanilla-Verstärker bringt 250.</DNDM_Gravship_FieldExtender_MkI.description>
-  <DNDM_Gravship_FieldExtender_MkII.label>Teufels-Feldverstärker Mk. II</DNDM_Gravship_FieldExtender_MkII.label>
-  <DNDM_Gravship_FieldExtender_MkII.description>Bringt 5.000 Unterbau-Tragkraft und erlaubt Unterbau im Umkreis von 36,9 Feldern. Muss höchstens 36,9 Felder vom Gravantrieb entfernt stehen. Eine Kleinstadt hebt ab.</DNDM_Gravship_FieldExtender_MkII.description>
-  <DNDM_Gravship_FieldExtender_MkIII.label>Teufels-Feldverstärker Mk. III</DNDM_Gravship_FieldExtender_MkIII.label>
-  <DNDM_Gravship_FieldExtender_MkIII.description>Bringt 100.000 Unterbau-Tragkraft und erlaubt Unterbau im Umkreis von 56,9 Feldern. Muss höchstens 56,9 Felder vom Gravantrieb entfernt stehen. Die Grenze ist jetzt die Karte.</DNDM_Gravship_FieldExtender_MkIII.description>
+  <DNDM_Gravship_FuelTank_MkIII.description>Fasst 50.000 Sprit und füllt sich selbst. Reichweite ist jetzt eine Frage der Schubdüsen, nie des Treibstoffs.</DNDM_Gravship_FuelTank_MkIII.description>
+  <DNDM_Gravship_FieldExtender_MkI.label>Teufels-Gravfeld-Extender Mk. I</DNDM_Gravship_FieldExtender_MkI.label>
+  <DNDM_Gravship_FieldExtender_MkI.description>Bringt 1.000 Unterbaukapazität und erlaubt Unterbau im Umkreis von 24,9 Feldern. Muss höchstens 24,9 Felder vom Gravtriebwerk entfernt stehen. Ein Vanilla-Gravfeld-Extender bringt 250.</DNDM_Gravship_FieldExtender_MkI.description>
+  <DNDM_Gravship_FieldExtender_MkII.label>Teufels-Gravfeld-Extender Mk. II</DNDM_Gravship_FieldExtender_MkII.label>
+  <DNDM_Gravship_FieldExtender_MkII.description>Bringt 5.000 Unterbaukapazität und erlaubt Unterbau im Umkreis von 36,9 Feldern. Muss höchstens 36,9 Felder vom Gravtriebwerk entfernt stehen. Eine Kleinstadt hebt ab.</DNDM_Gravship_FieldExtender_MkII.description>
+  <DNDM_Gravship_FieldExtender_MkIII.label>Teufels-Gravfeld-Extender Mk. III</DNDM_Gravship_FieldExtender_MkIII.label>
+  <DNDM_Gravship_FieldExtender_MkIII.description>Bringt 100.000 Unterbaukapazität und erlaubt Unterbau im Umkreis von 56,9 Feldern. Muss höchstens 56,9 Felder vom Gravtriebwerk entfernt stehen. Die Grenze ist jetzt die Karte.</DNDM_Gravship_FieldExtender_MkIII.description>
   <DNDM_Gravship_FlightComputer.label>Teufels-Flugrechner</DNDM_Gravship_FlightComputer.label>
-  <DNDM_Gravship_FlightComputer.description>Aufs Gravschiff stellen. Der Gravantrieb hat keine Startsperre mehr, jeder Start gilt als perfekt und keine Landung geht schief, egal wer am Steuer sitzt. Inspiziert auch den Gravantrieb für dich, falls noch niemand dazu kam.</DNDM_Gravship_FlightComputer.description>
+  <DNDM_Gravship_FlightComputer.description>Aufs Gravschiff stellen. Das Gravtriebwerk hat keine Startsperre mehr, jeder Start gilt als perfekt und keine Landung geht schief, egal wer am Steuer sitzt. Inspiziert auch das Gravtriebwerk für dich, falls noch niemand dazu kam.</DNDM_Gravship_FlightComputer.description>
   <DNDM_Gravship_LifeSupport_MkI.label>Teufels-Lebenserhaltung Mk. I</DNDM_Gravship_LifeSupport_MkI.label>
   <DNDM_Gravship_LifeSupport_MkI.description>Hält den Raum, in dem sie steht, voller Luft und zwischen den Temperaturen aus den Mod-Einstellungen (standardmäßig 18 bis 24 °C). Nur dichte Räume: Ein Loch ins All gewinnt trotzdem.</DNDM_Gravship_LifeSupport_MkI.description>
   <DNDM_Gravship_LifeSupport_MkII.label>Teufels-Lebenserhaltung Mk. II</DNDM_Gravship_LifeSupport_MkII.label>

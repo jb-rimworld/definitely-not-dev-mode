@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <DNDM_Group_Royalty_Notary.label>Teufels-Notar</DNDM_Group_Royalty_Notary.label>
-  <DNDM_Group_Royalty_Notary.description>Ehre, jeder Titel jeder Fraktion, Abklingzeiten der Privilegien. Erlässt königliche Kleidungs- und Essensansprüche. Nur mit Royalty.</DNDM_Group_Royalty_Notary.description>
+  <DNDM_Group_Royalty_Notary.description>Ehre, jeder Titel jeder Fraktion, Abklingzeiten der Ermächtigungen. Erlässt königliche Kleidungs- und Essensansprüche. Nur mit Royalty.</DNDM_Group_Royalty_Notary.description>
   <DNDM_Group_Royalty_Font.label>Teufels-Psylink-Quelle</DNDM_Group_Royalty_Font.label>
-  <DNDM_Group_Royalty_Font.description>Mk. I bis III. +1 Psylink-Stufe für eine gewählte Person; Aura gegen Neurohitze, für Psyfokus. Nur mit Royalty.</DNDM_Group_Royalty_Font.description>
+  <DNDM_Group_Royalty_Font.description>Mk. I bis III. +1 Psylinkstufe für eine gewählte Person; Aura gegen Neuralhitze, für Psyfokus. Nur mit Royalty.</DNDM_Group_Royalty_Font.description>
   <DNDM_Group_Royalty_Majordomo.label>Teufels-Haushofmeister</DNDM_Group_Royalty_Majordomo.label>
-  <DNDM_Group_Royalty_Majordomo.description>Mk. I bis III. Anforderungen an Thronsaal und Schlafzimmer im Umkreis erfüllt. Nur mit Royalty.</DNDM_Group_Royalty_Majordomo.description>
+  <DNDM_Group_Royalty_Majordomo.description>Mk. I bis III. Anforderungen an Thronsaal und Schlafraum im Umkreis erfüllt. Nur mit Royalty.</DNDM_Group_Royalty_Majordomo.description>
   <DNDM_Group_Royalty_AnimaStone.label>Teufels-Animastein</DNDM_Group_Royalty_AnimaStone.label>
-  <DNDM_Group_Royalty_AnimaStone.description>Meditationsfokus jeder Art mit vollem Psyfokus; Animagras sofort. Nur mit Royalty.</DNDM_Group_Royalty_AnimaStone.description>
+  <DNDM_Group_Royalty_AnimaStone.description>Meditationsfokus jedes Typs mit vollem Psyfokus; Animagras sofort. Nur mit Royalty.</DNDM_Group_Royalty_AnimaStone.description>
 </LanguageData>

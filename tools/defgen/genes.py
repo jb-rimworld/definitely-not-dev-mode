@@ -83,15 +83,15 @@ TIERED = [
 SINGLE = [
     ("Youth", "Devil's youth", "Teufelsjugend", "ageless",
      "Ages normally until adulthood, then stops. No archites, no capsules, no questions.",
-     "Altert bis zum Erwachsenenalter normal, dann nicht mehr. Ohne Archotechs, ohne Kapseln, ohne Fragen.",
+     "Altert bis zum Erwachsenenalter normal, dann nicht mehr. Ohne Architen, ohne Kapseln, ohne Fragen.",
      "<biologicalAgeTickFactorFromAgeCurve><points><li>(13, 1)</li><li>(18.5, 0)</li></points></biologicalAgeTickFactorFromAgeCurve>"),
     ("Immortal", "Devil's deal", "Teufelspakt", "deathless",
      "Can only die when the brain is destroyed. The free version of deathless, minus the archites.",
-     "Stirbt nur, wenn das Gehirn zerstört wird. Die kostenlose Fassung von todlos, ohne die Archotechs.",
+     "Stirbt nur, wenn das Gehirn zerstört wird. Die kostenlose Fassung von „unsterblich“, ohne die Architen.",
      "<geneClass>Gene_Deathless</geneClass><customEffectDescriptions><li>Can only die from destruction of brain.</li></customEffectDescriptions>"),
     ("Disease", "Devil's immunity", "Teufelsimmunität", "plague-proof",
      "Immune to the usual illnesses, like perfect immunity, without the archite bill.",
-     "Immun gegen die üblichen Krankheiten, wie perfekte Immunität, ohne die Archotech-Rechnung.",
+     "Immun gegen die üblichen Krankheiten, wie perfekte Immunität, ohne die Architen-Rechnung.",
      "<makeImmuneTo><li>Flu</li><li>Malaria</li><li>SleepingSickness</li><li>Plague</li><li>WoundInfection</li><li>LungRot</li>"
      "<li>GutWorms</li><li>MuscleParasites</li><li>OrganDecay</li></makeImmuneTo>"),
     ("Senescence", "Devil's bones", "Teufelsknochen", "unaging",

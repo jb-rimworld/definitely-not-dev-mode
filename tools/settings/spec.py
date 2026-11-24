@@ -198,7 +198,7 @@ row("F", "prisonWillBase", "Floors_prisonWillBase", (0, 1), "Will removed per da
     "Wille weniger pro Tag, je Stufeneinheit", "Weniger Wille macht das Versklaven leichter (Standard 0,05 ergibt 0,15 / 0,5 / 5 pro Tag).", "step=0.01")
 row("F", "prisonCertBase", "Floors_prisonCertBase", (0, 0.2), "Certainty removed per day, per tier unit",
     "Ideology only: lower certainty makes conversion easier (default 0.01 gives 3 % / 10 % / 100 % per day).",
-    "Gewissheit weniger pro Tag, je Stufeneinheit", "Nur mit Ideology: Weniger Gewissheit macht das Bekehren leichter (Standard 0,01 ergibt 3 % / 10 % / 100 % pro Tag).", "step=0.005")
+    "Glauben weniger pro Tag, je Stufeneinheit", "Nur mit Ideology: Weniger Glaube macht das Bekehren leichter (Standard 0,01 ergibt 3 % / 10 % / 100 % pro Tag).", "step=0.005")
 b("prisonHeal", "Floors_prisonHeal", "Prison Floor also heals",
   "Prisoners on the Prison Floor heal like on a Healing Floor of the same tier.",
   "Gefängnisboden heilt auch", "Gefangene auf dem Gefängnisboden heilen wie auf einem Heilboden derselben Stufe.")
@@ -270,10 +270,10 @@ row("F", "bedTend", "Furniture_bedTend", (0, 5), "Tend quality bonus",
     "Bonus Behandlungsqualität", "Wird zur Behandlungsqualität im Bett addiert (Vanilla-Krankenbett: 0,1).", "step=0.05")
 row("F", "bedPsyfocusPctPerDay", "Furniture_bedPsyfocusPctPerDay", (0, 2400), "Psyfocus in bed (% per day)",
     "Psyfocus a psycaster regains per day while in the bed (Royalty).",
-    "Psyfokus im Bett (% pro Tag)", "Psyfokus, den Psycaster:innen pro Tag im Bett zurückgewinnen (Royalty).", "step=10")
+    "Psyfokus im Bett (% pro Tag)", "Psyfokus, den Psywirker pro Tag im Bett zurückgewinnen (Royalty).", "step=10")
 row("F", "bedHeatPerSecond", "Furniture_bedHeatPerSecond", (0, 50), "Neural heat removed in bed (per second)",
     "Neural heat a psycaster loses per second while in the bed (Royalty).",
-    "Neurale Hitze im Bett (pro Sekunde)", "Neurale Hitze, die Psycaster:innen pro Sekunde im Bett verlieren (Royalty).", "step=0.5")
+    "Neuralhitze im Bett (pro Sekunde)", "Neuralhitze, die Psywirker pro Sekunde im Bett verlieren (Royalty).", "step=0.5")
 group("Room furniture", "Raummöbel")
 row("F", "tableImpressiveness", "Furniture_tableImpressiveness", (0, 300), "Impressiveness per Devil's End Table",
     "Room impressiveness added by every Devil's End Table (up to the count limit below).",
@@ -291,7 +291,7 @@ b("linkToOtherBeds", "Furniture_linkToOtherBeds", "Also link to all other beds",
 group("Noble Bureau", "Adels-Büro")
 b("bureauBedroom", "Furniture_bureauBedroom", "Bureau waives royal bedroom requirements",
   "Size, floor, impressiveness, furniture and forbidden buildings all count as met when the bureau stands in the bedroom.",
-  "Büro erlässt die Anforderungen an royale Schlafzimmer", "Größe, Boden, Eindruck, Möbel und verbotene Gebäude gelten als erfüllt, wenn das Büro im Schlafzimmer steht.")
+  "Büro erlässt die Anforderungen an königliche Schlafräume", "Größe, Boden, Eindruck, Möbel und verbotene Gebäude gelten als erfüllt, wenn das Büro im Schlafraum steht.")
 b("bureauThrone", "Furniture_bureauThrone", "Bureau waives throne room requirements",
   "Put it next to an assigned throne; the throne itself is still required.",
   "Büro erlässt die Anforderungen an Thronsäle", "Neben einen zugewiesenen Thron stellen; den Thron selbst braucht es weiterhin.")
@@ -315,11 +315,11 @@ for i in range(3):
 for i in range(3):
     row("F", "emPsyfocusPctPerDay[%d]" % i, "Furniture_emPsyfocus%d" % (i + 1), (0, 2400), "Mk. %s: psyfocus (%% per day)" % R[i],
         "Psyfocus psycasters in range of the Mk. %s emanator regain per day (Royalty)." % R[i],
-        "Mk. %s: Psyfokus (%% pro Tag)" % R[i], "Psyfokus, den Psycaster:innen in Reichweite des Emanators Mk. %s pro Tag zurückgewinnen (Royalty)." % R[i], "step=10")
+        "Mk. %s: Psyfokus (%% pro Tag)" % R[i], "Psyfokus, den Psywirker in Reichweite des Emanators Mk. %s pro Tag zurückgewinnen (Royalty)." % R[i], "step=10")
 for i in range(3):
     row("F", "emHeatPerSecond[%d]" % i, "Furniture_emHeat%d" % (i + 1), (0, 50), "Mk. %s: neural heat removed (per second)" % R[i],
         "Neural heat psycasters in range of the Mk. %s emanator lose per second (Royalty)." % R[i],
-        "Mk. %s: neurale Hitze weniger (pro Sekunde)" % R[i], "Neurale Hitze, die Psycaster:innen in Reichweite des Emanators Mk. %s pro Sekunde verlieren (Royalty)." % R[i], "step=0.5")
+        "Mk. %s: neurale Hitze weniger (pro Sekunde)" % R[i], "Neuralhitze, die Psywirker in Reichweite des Emanators Mk. %s pro Sekunde verlieren (Royalty)." % R[i], "step=0.5")
 
 # =====================================================================================================================
 section("power", "PowerModule", "Power",
@@ -636,7 +636,7 @@ for i, (sub, en, de, en_d, de_d) in enumerate([
         ("Status", "Status page", "Seite Status", "Needs, mood, skills and the other status edits.", "Bedürfnisse, Stimmung, Fertigkeiten und die übrigen Status-Änderungen."),
         ("Resurrect", "Resurrection", "Wiederbelebung", "Bringing the dead back from the console.", "Tote an der Konsole zurückholen."),
         ("Genes", "Genes page (Biotech)", "Seite Gene (Biotech)", "Genes and xenotype edits.", "Gene und Xenotyp bearbeiten."),
-        ("Faith", "Faith page (Ideology)", "Seite Glaube (Ideology)", "Ideoligion and certainty edits.", "Ideoligion und Gewissheit bearbeiten."),
+        ("Faith", "Faith page (Ideology)", "Seite Glaube (Ideology)", "Ideoligion and certainty edits.", "Ideologie und Glauben bearbeiten."),
         ("Royalty", "Royalty page (Royalty)", "Seite Adel (Royalty)", "Titles, honor, psylink and psycasts.", "Titel, Ehre, Psylink und Psy-Fähigkeiten."),
         ("Anomaly", "Anomaly page (Anomaly)", "Seite Anomaly (Anomaly)", "Mutants, ghouls and the other Anomaly edits.", "Mutanten, Ghule und die übrigen Anomaly-Änderungen.")]):
     b("on[%d]" % i, "Console_on_" + sub, en, "On: the console window shows this page. " + en_d,
@@ -668,12 +668,12 @@ row("I", "ledgerMax", "Console_ledgerMax", (20, 5000), "Ledger lines per game",
 # =====================================================================================================================
 section("genes", "GenesModule", "Genes & Mechs",
         "Gene printer, gene bank, xenogerm implanter, growth vat, band node, gestator and recharger (Biotech).",
-        "Gene & Mechs", "Gendrucker, Genbank, Xenogerm-Implantierer, Wachstumstank, Bandknoten, Brüter und Ladestation (Biotech).",
+        "Gene & Mechs", "Gendrucker, Genbank, Xenokeim-Implantierer, Wachstumskapsel, Bandknoten, Mech-Gestator und Mech-Ladestation (Biotech).",
         "DNDM/Genes/Buildings/DevilGenePrinter", only="ludeon.rimworld.biotech", only_name="Biotech", legacy="Genes_enabled")
 group("Buildings", "Gebäude")
 for i, (fam, en, de) in enumerate([("GenePrinter", "Devil's Gene Printer", "Teufels-Gendrucker"), ("GeneBank", "Devil's Gene Bank", "Teufels-Genbank"),
-                                   ("Implanter", "Devil's Xenogerm Implanter", "Teufels-Xenogerm-Implantierer"), ("GrowthVat", "Devil's Growth Vat", "Teufels-Wachstumstank"),
-                                   ("BandNode", "Devil's Band Node", "Teufels-Bandknoten"), ("Gestator", "Devil's Gestator", "Teufels-Brüter"),
+                                   ("Implanter", "Devil's Xenogerm Implanter", "Teufels-Xenokeim-Implantierer"), ("GrowthVat", "Devil's Growth Vat", "Teufels-Wachstumskapsel"),
+                                   ("BandNode", "Devil's Band Node", "Teufels-Bandknoten"), ("Gestator", "Devil's Gestator", "Teufels-Mech-Gestator"),
                                    ("Recharger", "Devil's Recharger", "Teufels-Ladestation")]):
     b("on[%d]" % i, "Genes_on_" + fam, en, "Shown in the architect menu; off hides it (built ones keep working).",
       de, "Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).")
@@ -695,19 +695,19 @@ for i in range(3):
 for i in range(3):
     row("I", "bankComplexity[%d]" % i, "Genes_bankComplexity" + R[i], (0, 1000), "Complexity per bank Mk. %s" % R[i],
         "Gene complexity a linked Devil's Gene Bank Mk. %s adds to a gene assembler." % R[i],
-        "Komplexität pro Bank Mk. %s" % R[i], "Genkomplexität, die eine verbundene Teufels-Genbank Mk. %s einem Genassembler hinzufügt." % R[i], "hard=0,100000")
+        "Komplexität pro Bank Mk. %s" % R[i], "Genkomplexität, die eine verbundene Teufels-Genbank Mk. %s einem Genkombinator hinzufügt." % R[i], "hard=0,100000")
 b("bankWaiveArchite", "Genes_bankWaiveArchite", "Mk. III banks waive archite capsules",
   "Gene assemblers linked to a Mk. III bank need no archite capsules.",
-  "Bank Mk. III erlässt Archit-Kapseln", "Genassembler mit einer verbundenen Bank Mk. III brauchen keine Archit-Kapseln.")
+  "Bank Mk. III erlässt Architkapseln", "Genkombinatoren mit einer verbundenen Bank Mk. III brauchen keine Architkapseln.")
 group("Implanter and vat", "Implantierer und Tank")
 row("F", "implanterRadius", "Genes_implanterRadius", (1, 50), "Implanter aura radius (cells)",
     "Range of the implanter's aura.", "Aura-Radius des Implantierers (Felder)", "Reichweite der Aura des Implantierers.", "step=1")
 b("implanterAura", "Genes_implanterAura", "Implanter aura clears gene coma and regrowing",
   "Pawns in range lose xenogermination coma and gene regrowing at once.",
-  "Implantierer-Aura beendet Genkoma und Nachwachsen", "Personen in Reichweite verlieren Xenogermination-Koma und Gen-Nachwachsen sofort.")
+  "Implantierer-Aura beendet Genkoma und nachwachsende Gene", "Personen in Reichweite verlieren Xenokeimungskoma und nachwachsende Gene sofort.")
 b("vatNoUpkeep", "Genes_vatNoUpkeep", "Growth vat needs no power or food",
   "The Devil's Growth Vat runs without power and nutrition.",
-  "Wachstumstank braucht weder Strom noch Nahrung", "Der Teufels-Wachstumstank läuft ohne Strom und Nährstoffe.")
+  "Wachstumskapsel braucht weder Strom noch Nahrung", "Die Teufels-Wachstumskapsel läuft ohne Strom und Nährstoffe.")
 group("Mechs", "Mechs")
 for i in range(3):
     row("I", "bandBonus[%d]" % i, "Genes_bandBonus" + R[i], (0, 1000), "Bandwidth per node Mk. %s" % R[i],
@@ -717,7 +717,7 @@ b("bandUnlimitedRange", "Genes_bandUnlimitedRange", "Map-wide mech command range
   "Mech-Befehle kartenweit", "Wer einen Teufels-Bandknoten hat, kann Mechs überall auf der Karte befehligen.")
 b("gestatorAnyResearch", "Genes_gestatorAnyResearch", "Gestator makes every mech",
   "The Devil's Gestator builds every mech, researched or not.",
-  "Brüter baut jeden Mech", "Der Teufels-Brüter baut jeden Mech, erforscht oder nicht.")
+  "Mech-Gestator baut jeden Mech", "Der Teufels-Mech-Gestator baut jeden Mech, erforscht oder nicht.")
 for i in range(3):
     row("F", "rechargerRadius[%d]" % i, "Genes_rechargerRadius" + R[i], (1, 999), "Recharger radius Mk. %s (999 = map)" % R[i],
         "Mechs within this many cells of the Devil's Recharger Mk. %s are recharged." % R[i],
@@ -746,7 +746,7 @@ for i in range(3):
 for i in range(3):
     row("P", "certaintyPerDay[%d]" % i, "Ideology_certaintyPerDay_Mk" + R[i], (0, 1), "Altar Mk. %s: certainty per day" % R[i],
         "Certainty in your ideoligion the Mk. %s altar gives per day to pawns in range." % R[i],
-        "Altar Mk. %s: Gewissheit pro Tag" % R[i], "Gewissheit im eigenen Glauben, die der Altar Mk. %s Personen in Reichweite pro Tag gibt." % R[i], "step=0.01")
+        "Altar Mk. %s: Glaube pro Tag" % R[i], "Glauben an die eigene Ideologie, den der Altar Mk. %s Personen in Reichweite pro Tag gibt." % R[i], "step=0.01")
 for i in range(3):
     row("P", "ritualBonus[%d]" % i, "Ideology_ritualBonus_Mk" + R[i], (0, 1), "Lectern Mk. %s: ritual quality bonus" % R[i],
         "Quality bonus of rituals held at the Mk. %s lectern." % R[i],
@@ -792,11 +792,11 @@ for i in range(3):
 # =====================================================================================================================
 section("gravship", "GravshipModule", "Gravship",
         "Thruster, fuel tank, field extender, flight computer, life support and grav anchor (Odyssey).",
-        "Gravschiff", "Triebwerk, Treibstofftank, Feldverstärker, Flugrechner, Lebenserhaltung und Gravanker (Odyssey).",
+        "Gravschiff", "Schubdüse, Treibstofftank, Gravfeld-Extender, Flugrechner, Lebenserhaltung und Gravanker (Odyssey).",
         "DNDM/Gravship/DevilFlightComputer", only="ludeon.rimworld.odyssey", only_name="Odyssey", legacy="Gravship_enabled")
 group("Buildings", "Gebäude")
-for i, (fam, en, de) in enumerate([("Thruster", "Devil's Thruster", "Teufels-Triebwerk"), ("FuelTank", "Devil's Fuel Tank", "Teufels-Treibstofftank"),
-                                   ("FieldExtender", "Devil's Field Extender", "Teufels-Feldverstärker"), ("FlightComputer", "Devil's Flight Computer", "Teufels-Flugrechner"),
+for i, (fam, en, de) in enumerate([("Thruster", "Devil's Thruster", "Teufels-Schubdüse"), ("FuelTank", "Devil's Fuel Tank", "Teufels-Treibstofftank"),
+                                   ("FieldExtender", "Devil's Field Extender", "Teufels-Gravfeld-Extender"), ("FlightComputer", "Devil's Flight Computer", "Teufels-Flugrechner"),
                                    ("LifeSupport", "Devil's Life Support", "Teufels-Lebenserhaltung"), ("GravAnchor", "Devil's Grav Anchor", "Teufels-Gravanker")]):
     b("on[%d]" % i, "Gravship_on_" + fam, en, "Shown in the architect menu; off hides it (built ones keep working).",
       de, "Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).")
@@ -823,7 +823,7 @@ section("anomaly", "AnomalyModule", "The Unknown",
         "DNDM/Anomaly/DevilHoldingPlatform_MkIII", only="ludeon.rimworld.anomaly", only_name="Anomaly", legacy="Anomaly_enabled")
 group("Buildings", "Gebäude")
 for i, (fam, en, de) in enumerate([("HoldingPlatform", "Devil's Holding Platform", "Teufels-Halteplattform"), ("Warden", "Devil's Warden", "Teufels-Wärter"),
-                                   ("BioferriteHarvester", "Devil's Bioferrite Harvester", "Teufels-Bioferrit-Ernter"), ("Electroharvester", "Devil's Electroharvester", "Teufels-Elektroernter"),
+                                   ("BioferriteHarvester", "Devil's Bioferrite Harvester", "Teufels-Bioferritkollektor"), ("Electroharvester", "Devil's Electroharvester", "Teufels-Elektrokollektor"),
                                    ("ResearchLectern", "Devil's Research Lectern", "Teufels-Forschungspult"), ("MonolithDial", "Devil's Monolith Dial", "Teufels-Monolithregler"),
                                    ("RitualFocus", "Devil's Ritual Focus", "Teufels-Ritualfokus"), ("GhoulTrough", "Devil's Ghoul Trough", "Teufels-Ghultrog")]):
     b("on[%d]" % i, "Anomaly_on_" + fam, en, "Shown in the architect menu; off hides it (built ones keep working).",
@@ -834,7 +834,7 @@ b("mk3Absolute", "Anomaly_mk3Absolute", "Mk. III platform holds absolutely",
   "Plattform Mk. III hält absolut", "Von einer Teufels-Halteplattform Mk. III entkommt nie etwas.")
 b("noRitualCooldown", "Anomaly_noRitualCooldown", "Ritual focus clears psychic ritual cooldowns",
   "Psychic rituals at a Devil's Ritual Focus can be repeated at once.",
-  "Ritualfokus beendet Ritual-Abklingzeiten", "Psychische Rituale an einem Teufels-Ritualfokus lassen sich sofort wiederholen.")
+  "Ritualfokus beendet Ritual-Abklingzeiten", "Psyrituale an einem Teufels-Ritualfokus lassen sich sofort wiederholen.")
 row("F", "electroWattsPerBodySize", "Anomaly_electroWattsPerBodySize", (0, 2000), "Electroharvester: W per body size",
     "Power per body size of a held entity, before the tier factor.",
     "Elektroernter: W je Körpergröße", "Leistung je Körpergröße eines gehaltenen Wesens, vor dem Stufenfaktor.", "step=10", "hard=0,100000")
@@ -894,7 +894,7 @@ section("vpe", "VPEModule", "Psycasts Expanded",
         "DNDM/VPE/DevilPsycasterShrine_MkIII", only="vanillaexpanded.vpsycastse", only_name="Vanilla Psycasts Expanded", legacy="VPE_enabled")
 group("Psycaster Shrine", "Psycasterschrein")
 b("xpAura", "VPE_xpAura", "Experience aura",
-  "Psycasters near the shrine gain psycast experience every hour.", "Erfahrungsaura", "Psycaster:innen am Schrein gewinnen jede Stunde Psycast-Erfahrung.")
+  "Psycasters near the shrine gain psycast experience every hour.", "Erfahrungsaura", "Psywirker am Schrein gewinnen jede Stunde Psycast-Erfahrung.")
 b("pathsIgnoreRequirements", "VPE_pathsIgnoreRequirements", "\"Unlock paths\" ignores requirements",
   "Off (default): paths locked by their own requirements stay locked; on: every path can be unlocked.",
   "„Pfade freischalten“ ignoriert Voraussetzungen", "Aus (Standard): Pfade mit eigenen Voraussetzungen bleiben gesperrt; an: Jeder Pfad lässt sich freischalten.")

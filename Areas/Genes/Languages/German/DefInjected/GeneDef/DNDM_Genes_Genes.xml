@@ -98,12 +98,12 @@
   <DNDM_Gene_Mood_MkIII.description>Dauerhaft gute Laune, die von nichts abhängt. Nicht einmal von Gründen.</DNDM_Gene_Mood_MkIII.description>
   <DNDM_Gene_Mood_MkIII.customEffectDescriptions.0>Stimmung: +50</DNDM_Gene_Mood_MkIII.customEffectDescriptions.0>
   <DNDM_Gene_Youth.label>Teufelsjugend</DNDM_Gene_Youth.label>
-  <DNDM_Gene_Youth.description>Altert bis zum Erwachsenenalter normal, dann nicht mehr. Ohne Archotechs, ohne Kapseln, ohne Fragen.</DNDM_Gene_Youth.description>
+  <DNDM_Gene_Youth.description>Altert bis zum Erwachsenenalter normal, dann nicht mehr. Ohne Architen, ohne Kapseln, ohne Fragen.</DNDM_Gene_Youth.description>
   <DNDM_Gene_Immortal.label>Teufelspakt</DNDM_Gene_Immortal.label>
-  <DNDM_Gene_Immortal.description>Stirbt nur, wenn das Gehirn zerstört wird. Die kostenlose Fassung von todlos, ohne die Archotechs.</DNDM_Gene_Immortal.description>
+  <DNDM_Gene_Immortal.description>Stirbt nur, wenn das Gehirn zerstört wird. Die kostenlose Fassung von „unsterblich“, ohne die Architen.</DNDM_Gene_Immortal.description>
   <DNDM_Gene_Immortal.customEffectDescriptions.0>Kann nur durch Zerstörung des Gehirns sterben.</DNDM_Gene_Immortal.customEffectDescriptions.0>
   <DNDM_Gene_Disease.label>Teufelsimmunität</DNDM_Gene_Disease.label>
-  <DNDM_Gene_Disease.description>Immun gegen die üblichen Krankheiten, wie perfekte Immunität, ohne die Archotech-Rechnung.</DNDM_Gene_Disease.description>
+  <DNDM_Gene_Disease.description>Immun gegen die üblichen Krankheiten, wie perfekte Immunität, ohne die Architen-Rechnung.</DNDM_Gene_Disease.description>
   <DNDM_Gene_Senescence.label>Teufelsknochen</DNDM_Gene_Senescence.label>
   <DNDM_Gene_Senescence.description>Bekommt nie Krebs, Rückenleiden, grauen Star, Demenz oder die anderen Geschenke des Alters.</DNDM_Gene_Senescence.description>
   <DNDM_Gene_Toxic.label>Teufelslunge</DNDM_Gene_Toxic.label>

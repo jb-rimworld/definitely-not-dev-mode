@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <DNDM_Group_GenePrinter.label>Teufels-Gendrucker</DNDM_Group_GenePrinter.label>
-  <DNDM_Group_GenePrinter.description>Druckt jedes Genpaket, das du wählst. Archotech-Gene inklusive, Kapseln nicht nötig.</DNDM_Group_GenePrinter.description>
+  <DNDM_Group_GenePrinter.description>Druckt jedes Genpaket, das du wählst. Architgene inklusive, Architkapseln nicht nötig.</DNDM_Group_GenePrinter.description>
   <DNDM_Group_GeneBank.label>Teufels-Genbank</DNDM_Group_GeneBank.label>
-  <DNDM_Group_GeneBank.description>Mk. I bis III. Lagert Genpakete und gibt jedem Genassembler in Reichweite Komplexität dazu.</DNDM_Group_GeneBank.description>
-  <DNDM_Group_Implanter.label>Teufels-Xenogerm-Implantierer</DNDM_Group_Implanter.label>
-  <DNDM_Group_Implanter.description>Pflanzt ein Xenogerm auf der Stelle ein. Keine Operation, kein Koma, kein Nachwachsen.</DNDM_Group_Implanter.description>
-  <DNDM_Group_GrowthVat.label>Teufels-Wachstumstank</DNDM_Group_GrowthVat.label>
-  <DNDM_Group_GrowthVat.description>Lässt Embryonen und Kinder sehr schnell wachsen. Das Tempo Mk. I bis III stellt man am Tank ein.</DNDM_Group_GrowthVat.description>
+  <DNDM_Group_GeneBank.description>Mk. I bis III. Lagert Genpakete und gibt jedem Genkombinator in Reichweite Komplexität dazu.</DNDM_Group_GeneBank.description>
+  <DNDM_Group_Implanter.label>Teufels-Xenokeim-Implantierer</DNDM_Group_Implanter.label>
+  <DNDM_Group_Implanter.description>Pflanzt einen Xenokeim auf der Stelle ein. Keine Operation, kein Koma, keine nachwachsenden Gene.</DNDM_Group_Implanter.description>
+  <DNDM_Group_GrowthVat.label>Teufels-Wachstumskapsel</DNDM_Group_GrowthVat.label>
+  <DNDM_Group_GrowthVat.description>Lässt Embryonen und Kinder sehr schnell wachsen. Das Tempo Mk. I bis III stellt man an der Kapsel ein.</DNDM_Group_GrowthVat.description>
   <DNDM_Group_BandNode.label>Teufels-Bandknoten</DNDM_Group_BandNode.label>
   <DNDM_Group_BandNode.description>Mk. I bis III. Bandbreite für jeden Mechanitor der Kolonie, ohne Abstimmen.</DNDM_Group_BandNode.description>
-  <DNDM_Group_Gestator.label>Teufels-Brüter</DNDM_Group_Gestator.label>
+  <DNDM_Group_Gestator.label>Teufels-Mech-Gestator</DNDM_Group_Gestator.label>
   <DNDM_Group_Gestator.description>Macht den Mech, den du wählst, sofort und gratis.</DNDM_Group_Gestator.description>
-  <DNDM_Group_Recharger.label>Teufels-Ladestation</DNDM_Group_Recharger.label>
-  <DNDM_Group_Recharger.description>Mk. I bis III. Hält die Mechs der Kolonie in Reichweite voll geladen. Ohne Abfall.</DNDM_Group_Recharger.description>
+  <DNDM_Group_Recharger.label>Teufels-Mech-Ladestation</DNDM_Group_Recharger.label>
+  <DNDM_Group_Recharger.description>Mk. I bis III. Hält die Mechs der Kolonie in Reichweite voll geladen. Ohne Giftmüllsäcke.</DNDM_Group_Recharger.description>
 </LanguageData>

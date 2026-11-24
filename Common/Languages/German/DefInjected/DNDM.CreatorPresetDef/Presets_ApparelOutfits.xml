@@ -76,11 +76,11 @@
 
   <!-- Psychische Ausrüstung -->
   <DNDM_CP_AppA_EltexPsyfocusSet.label>Eltex-Psyfokus-Set</DNDM_CP_AppA_EltexPsyfocusSet.label>
-  <DNDM_CP_AppA_EltexPsyfocusSet.description>Eltex-Hemd, Weste, Robe und Schädelkäppchen für Psycaster: ultratechnisch, ultrateuer, ultrahochnäsig.</DNDM_CP_AppA_EltexPsyfocusSet.description>
+  <DNDM_CP_AppA_EltexPsyfocusSet.description>Eltex-Hemd, Weste, Robe und Schädelkäppchen für Psywirker: ultratechnisch, ultrateuer, ultrahochnäsig.</DNDM_CP_AppA_EltexPsyfocusSet.description>
   <DNDM_CP_AppA_EltexPsyfocusSet.group>Psychische Ausrüstung</DNDM_CP_AppA_EltexPsyfocusSet.group>
 
   <DNDM_CP_AppA_PsychicHelmets.label>psychische Helme</DNDM_CP_AppA_PsychicHelmets.label>
-  <DNDM_CP_AppA_PsychicHelmets.description>Anti-Psi-Folienhelm und Eltex-Helm: einer für den Psycaster, einer für alle, die Stimmen hören.</DNDM_CP_AppA_PsychicHelmets.description>
+  <DNDM_CP_AppA_PsychicHelmets.description>Anti-Psi-Folienhelm und Eltex-Helm: einer für den Psywirker, einer für alle, die Stimmen hören.</DNDM_CP_AppA_PsychicHelmets.description>
   <DNDM_CP_AppA_PsychicHelmets.group>Psychische Ausrüstung</DNDM_CP_AppA_PsychicHelmets.group>
 
   <!-- Kopfbedeckungen -->

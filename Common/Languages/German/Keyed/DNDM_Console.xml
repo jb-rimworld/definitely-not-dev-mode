@@ -217,11 +217,11 @@
   <DNDM_Console_L_Xenotype>Xenotyp gesetzt: {0}</DNDM_Console_L_Xenotype>
 
   <!-- Glaube -->
-  <DNDM_Console_H_Faith>Ideoligion</DNDM_Console_H_Faith>
+  <DNDM_Console_H_Faith>Ideologie</DNDM_Console_H_Faith>
   <DNDM_Console_IdeoNow>Glaubt an: {0}</DNDM_Console_IdeoNow>
-  <DNDM_Console_Certainty>Gewissheit (jetzt {0})</DNDM_Console_Certainty>
-  <DNDM_Console_L_Certainty>Gewissheit gesetzt: {0}</DNDM_Console_L_Certainty>
-  <DNDM_Console_FaithNote>Die Bekehrung geschieht sofort und leise. Gewissheit geht von 1 bis 100 %; null würde eine Glaubenskrise auslösen, und der Teufel bevorzugt treue Kundschaft.</DNDM_Console_FaithNote>
+  <DNDM_Console_Certainty>Glaube (jetzt {0})</DNDM_Console_Certainty>
+  <DNDM_Console_L_Certainty>Glaube gesetzt: {0}</DNDM_Console_L_Certainty>
+  <DNDM_Console_FaithNote>Die Bekehrung geschieht sofort und leise. Der Glaube geht von 1 bis 100 %; null würde eine Glaubenskrise auslösen, und der Teufel bevorzugt treue Kundschaft.</DNDM_Console_FaithNote>
   <DNDM_Console_Convert>Bekehren zu</DNDM_Console_Convert>
   <DNDM_Console_L_Convert>Bekehrt zu {0}</DNDM_Console_L_Convert>
 

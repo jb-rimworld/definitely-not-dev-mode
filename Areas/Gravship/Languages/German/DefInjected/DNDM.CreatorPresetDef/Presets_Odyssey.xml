@@ -4,13 +4,13 @@
   <DNDM_CP_Ody_GravMaterials.description>Gravkerne, Gravlite-Platten und Vakstein-Blöcke: alles, wofür eine Werft einen Mond verlangen würde.</DNDM_CP_Ody_GravMaterials.description>
 
   <DNDM_CP_Ody_GravModules.label>Gravschiff-Module (verpackt)</DNDM_CP_Ody_GravModules.label>
-  <DNDM_CP_Ody_GravModules.description>Steuerpult, Triebwerke, Treibstoffoptimierer, Signalstörer, Subpersona-Kern, Schild, Feldverstärker und Energiezelle, verpackt und einbaufertig.</DNDM_CP_Ody_GravModules.description>
+  <DNDM_CP_Ody_GravModules.description>Pilotenkonsole, Schubdüsen, Treibstoffoptimierer, Signalstörer, Subpersona-Kern, Schild, Gravfeld-Extender und Energiezelle, verpackt und einbaufertig.</DNDM_CP_Ody_GravModules.description>
 
-  <DNDM_CP_Ody_SpareEngine.label>Ein Ersatz-Gravantrieb</DNDM_CP_Ody_SpareEngine.label>
-  <DNDM_CP_Ody_SpareEngine.description>Ein Gravantrieb, verpackt. Glitzerwelt-Werften brauchen Jahre. Das hier braucht einen Auftrag.</DNDM_CP_Ody_SpareEngine.description>
+  <DNDM_CP_Ody_SpareEngine.label>Ein Ersatz-Gravtriebwerk</DNDM_CP_Ody_SpareEngine.label>
+  <DNDM_CP_Ody_SpareEngine.description>Ein Gravtriebwerk, verpackt. Glitzerwelt-Werften brauchen Jahre. Das hier braucht einen Auftrag.</DNDM_CP_Ody_SpareEngine.description>
 
   <DNDM_CP_Ody_ShuttleKit.label>Shuttle-Teile</DNDM_CP_Ody_ShuttleKit.label>
-  <DNDM_CP_Ody_ShuttleKit.description>Shuttle-Triebwerke und das Chemfuel, damit sie sich lohnen.</DNDM_CP_Ody_ShuttleKit.description>
+  <DNDM_CP_Ody_ShuttleKit.description>Shuttle-Schubdüsen und den Sprit, damit sie sich lohnen.</DNDM_CP_Ody_ShuttleKit.description>
 
   <DNDM_CP_Ody_VacuumBody.label>Vakuum-Körperteile</DNDM_CP_Ody_VacuumBody.label>
   <DNDM_CP_Ody_VacuumBody.description>Vakhaut-Drüsen, Piloten-Assistenten und Blutwärmer für Leute, die lieber keinen Anzug tragen.</DNDM_CP_Ody_VacuumBody.description>

@@ -4,13 +4,13 @@
   <DNDM_Genes_GeneBank_MkI.label>Teufels-Genbank Mk. I</DNDM_Genes_GeneBank_MkI.label>
   <DNDM_Genes_GeneBank_MkII.label>Teufels-Genbank Mk. II</DNDM_Genes_GeneBank_MkII.label>
   <DNDM_Genes_GeneBank_MkIII.label>Teufels-Genbank Mk. III</DNDM_Genes_GeneBank_MkIII.label>
-  <DNDM_Genes_Implanter.label>Teufels-Xenogerm-Implantierer</DNDM_Genes_Implanter.label>
-  <DNDM_Genes_GrowthVat.label>Teufels-Wachstumstank</DNDM_Genes_GrowthVat.label>
+  <DNDM_Genes_Implanter.label>Teufels-Xenokeim-Implantierer</DNDM_Genes_Implanter.label>
+  <DNDM_Genes_GrowthVat.label>Teufels-Wachstumskapsel</DNDM_Genes_GrowthVat.label>
   <DNDM_Mechs_BandNode_MkI.label>Teufels-Bandknoten Mk. I</DNDM_Mechs_BandNode_MkI.label>
   <DNDM_Mechs_BandNode_MkII.label>Teufels-Bandknoten Mk. II</DNDM_Mechs_BandNode_MkII.label>
   <DNDM_Mechs_BandNode_MkIII.label>Teufels-Bandknoten Mk. III</DNDM_Mechs_BandNode_MkIII.label>
-  <DNDM_Mechs_Gestator.label>Teufels-Brüter</DNDM_Mechs_Gestator.label>
-  <DNDM_Mechs_Recharger_MkI.label>Teufels-Ladestation Mk. I</DNDM_Mechs_Recharger_MkI.label>
-  <DNDM_Mechs_Recharger_MkII.label>Teufels-Ladestation Mk. II</DNDM_Mechs_Recharger_MkII.label>
-  <DNDM_Mechs_Recharger_MkIII.label>Teufels-Ladestation Mk. III</DNDM_Mechs_Recharger_MkIII.label>
+  <DNDM_Mechs_Gestator.label>Teufels-Mech-Gestator</DNDM_Mechs_Gestator.label>
+  <DNDM_Mechs_Recharger_MkI.label>Teufels-Mech-Ladestation Mk. I</DNDM_Mechs_Recharger_MkI.label>
+  <DNDM_Mechs_Recharger_MkII.label>Teufels-Mech-Ladestation Mk. II</DNDM_Mechs_Recharger_MkII.label>
+  <DNDM_Mechs_Recharger_MkIII.label>Teufels-Mech-Ladestation Mk. III</DNDM_Mechs_Recharger_MkIII.label>
 </LanguageData>

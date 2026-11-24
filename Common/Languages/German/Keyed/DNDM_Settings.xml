@@ -29,13 +29,13 @@
   <DNDM.Section.console>Konsole</DNDM.Section.console>
   <DNDM.Section.console.Desc>Die Teufels-Konsole und die Taschenkonsole: draufstellen und Personen bearbeiten (Fertigkeiten, Leidenschaften, Merkmale, Bedürfnisse, Heilung, Gene, Glaube).</DNDM.Section.console.Desc>
   <DNDM.Section.genes>Gene &amp; Mechs</DNDM.Section.genes>
-  <DNDM.Section.genes.Desc>Gendrucker, Genbank, Xenogerm-Implantierer, Wachstumstank, Bandknoten, Brüter und Ladestation (Biotech).</DNDM.Section.genes.Desc>
+  <DNDM.Section.genes.Desc>Gendrucker, Genbank, Xenokeim-Implantierer, Wachstumskapsel, Bandknoten, Mech-Gestator und Mech-Ladestation (Biotech).</DNDM.Section.genes.Desc>
   <DNDM.Section.ideology>Glaube</DNDM.Section.ideology>
   <DNDM.Section.ideology.Desc>Altar, Lesepult, Skriptorium, Reliquiar, Aufseherposten und Sanduhr (Ideology).</DNDM.Section.ideology.Desc>
   <DNDM.Section.royalty>Krone</DNDM.Section.royalty>
   <DNDM.Section.royalty.Desc>Notar, Psylink-Quelle, Haushofmeister und Animastein (Royalty).</DNDM.Section.royalty.Desc>
   <DNDM.Section.gravship>Gravschiff</DNDM.Section.gravship>
-  <DNDM.Section.gravship.Desc>Triebwerk, Treibstofftank, Feldverstärker, Flugrechner, Lebenserhaltung und Gravanker (Odyssey).</DNDM.Section.gravship.Desc>
+  <DNDM.Section.gravship.Desc>Schubdüse, Treibstofftank, Gravfeld-Extender, Flugrechner, Lebenserhaltung und Gravanker (Odyssey).</DNDM.Section.gravship.Desc>
   <DNDM.Section.anomaly>Das Unbekannte</DNDM.Section.anomaly>
   <DNDM.Section.anomaly.Desc>Halteplattform, Wärter, Bioferrit- und Elektroernter, Forschungspult, Monolithregler, Ritualfokus und Ghultrog (Anomaly).</DNDM.Section.anomaly.Desc>
   <DNDM.Section.vef>Vanilla Expanded</DNDM.Section.vef>
@@ -136,8 +136,8 @@
   <DNDM.Setting.dndm.floorsPrisonResistBase.Desc>Widerstand, der pro Tag auf dem Boden verloren geht = dieser Wert mal Stufenfaktor (Standard 2 ergibt 6 / 20 / 200).</DNDM.Setting.dndm.floorsPrisonResistBase.Desc>
   <DNDM.Setting.dndm.floorsPrisonWillBase>Wille weniger pro Tag, je Stufeneinheit</DNDM.Setting.dndm.floorsPrisonWillBase>
   <DNDM.Setting.dndm.floorsPrisonWillBase.Desc>Weniger Wille macht das Versklaven leichter (Standard 0,05 ergibt 0,15 / 0,5 / 5 pro Tag).</DNDM.Setting.dndm.floorsPrisonWillBase.Desc>
-  <DNDM.Setting.dndm.floorsPrisonCertBase>Gewissheit weniger pro Tag, je Stufeneinheit</DNDM.Setting.dndm.floorsPrisonCertBase>
-  <DNDM.Setting.dndm.floorsPrisonCertBase.Desc>Nur mit Ideology: Weniger Gewissheit macht das Bekehren leichter (Standard 0,01 ergibt 3 % / 10 % / 100 % pro Tag).</DNDM.Setting.dndm.floorsPrisonCertBase.Desc>
+  <DNDM.Setting.dndm.floorsPrisonCertBase>Glauben weniger pro Tag, je Stufeneinheit</DNDM.Setting.dndm.floorsPrisonCertBase>
+  <DNDM.Setting.dndm.floorsPrisonCertBase.Desc>Nur mit Ideology: Weniger Glaube macht das Bekehren leichter (Standard 0,01 ergibt 3 % / 10 % / 100 % pro Tag).</DNDM.Setting.dndm.floorsPrisonCertBase.Desc>
   <DNDM.Setting.dndm.floorsPrisonHeal>Gefängnisboden heilt auch</DNDM.Setting.dndm.floorsPrisonHeal>
   <DNDM.Setting.dndm.floorsPrisonHeal.Desc>Gefangene auf dem Gefängnisboden heilen wie auf einem Heilboden derselben Stufe.</DNDM.Setting.dndm.floorsPrisonHeal.Desc>
   <DNDM.Setting.dndm.wallsShowFreeWalls>Teufels-Gratiswand Mk. I bis III</DNDM.Setting.dndm.wallsShowFreeWalls>
@@ -175,9 +175,9 @@
   <DNDM.Setting.dndm.furnitureBedTend>Bonus Behandlungsqualität</DNDM.Setting.dndm.furnitureBedTend>
   <DNDM.Setting.dndm.furnitureBedTend.Desc>Wird zur Behandlungsqualität im Bett addiert (Vanilla-Krankenbett: 0,1).</DNDM.Setting.dndm.furnitureBedTend.Desc>
   <DNDM.Setting.dndm.furnitureBedPsyfocusPctPerDay>Psyfokus im Bett (% pro Tag)</DNDM.Setting.dndm.furnitureBedPsyfocusPctPerDay>
-  <DNDM.Setting.dndm.furnitureBedPsyfocusPctPerDay.Desc>Psyfokus, den Psycaster:innen pro Tag im Bett zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureBedPsyfocusPctPerDay.Desc>
-  <DNDM.Setting.dndm.furnitureBedHeatPerSecond>Neurale Hitze im Bett (pro Sekunde)</DNDM.Setting.dndm.furnitureBedHeatPerSecond>
-  <DNDM.Setting.dndm.furnitureBedHeatPerSecond.Desc>Neurale Hitze, die Psycaster:innen pro Sekunde im Bett verlieren (Royalty).</DNDM.Setting.dndm.furnitureBedHeatPerSecond.Desc>
+  <DNDM.Setting.dndm.furnitureBedPsyfocusPctPerDay.Desc>Psyfokus, den Psywirker pro Tag im Bett zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureBedPsyfocusPctPerDay.Desc>
+  <DNDM.Setting.dndm.furnitureBedHeatPerSecond>Neuralhitze im Bett (pro Sekunde)</DNDM.Setting.dndm.furnitureBedHeatPerSecond>
+  <DNDM.Setting.dndm.furnitureBedHeatPerSecond.Desc>Neuralhitze, die Psywirker pro Sekunde im Bett verlieren (Royalty).</DNDM.Setting.dndm.furnitureBedHeatPerSecond.Desc>
   <DNDM.Setting.dndm.furnitureTableImpressiveness>Eindruck je Teufels-Nachttisch</DNDM.Setting.dndm.furnitureTableImpressiveness>
   <DNDM.Setting.dndm.furnitureTableImpressiveness.Desc>Raumeindruck, den jeder Teufels-Nachttisch hinzufügt (bis zur Zählgrenze unten).</DNDM.Setting.dndm.furnitureTableImpressiveness.Desc>
   <DNDM.Setting.dndm.furnitureDresserImpressiveness>Eindruck je Teufels-Kommode</DNDM.Setting.dndm.furnitureDresserImpressiveness>
@@ -186,8 +186,8 @@
   <DNDM.Setting.dndm.furnitureMaxCountedPerRoom.Desc>So viele Nachttische und Kommoden zählen je Raum; mehr bringen nichts.</DNDM.Setting.dndm.furnitureMaxCountedPerRoom.Desc>
   <DNDM.Setting.dndm.furnitureLinkToOtherBeds>Auch mit allen anderen Betten verbinden</DNDM.Setting.dndm.furnitureLinkToOtherBeds>
   <DNDM.Setting.dndm.furnitureLinkToOtherBeds.Desc>Vanilla- und Mod-Betten, die einen Nachttisch oder eine Kommode annehmen, bekommen den Teufels-Bonus auch (Umschalten braucht einen Neustart).</DNDM.Setting.dndm.furnitureLinkToOtherBeds.Desc>
-  <DNDM.Setting.dndm.furnitureBureauBedroom>Büro erlässt die Anforderungen an royale Schlafzimmer</DNDM.Setting.dndm.furnitureBureauBedroom>
-  <DNDM.Setting.dndm.furnitureBureauBedroom.Desc>Größe, Boden, Eindruck, Möbel und verbotene Gebäude gelten als erfüllt, wenn das Büro im Schlafzimmer steht.</DNDM.Setting.dndm.furnitureBureauBedroom.Desc>
+  <DNDM.Setting.dndm.furnitureBureauBedroom>Büro erlässt die Anforderungen an königliche Schlafräume</DNDM.Setting.dndm.furnitureBureauBedroom>
+  <DNDM.Setting.dndm.furnitureBureauBedroom.Desc>Größe, Boden, Eindruck, Möbel und verbotene Gebäude gelten als erfüllt, wenn das Büro im Schlafraum steht.</DNDM.Setting.dndm.furnitureBureauBedroom.Desc>
   <DNDM.Setting.dndm.furnitureBureauThrone>Büro erlässt die Anforderungen an Thronsäle</DNDM.Setting.dndm.furnitureBureauThrone>
   <DNDM.Setting.dndm.furnitureBureauThrone.Desc>Neben einen zugewiesenen Thron stellen; den Thron selbst braucht es weiterhin.</DNDM.Setting.dndm.furnitureBureauThrone.Desc>
   <DNDM.Setting.dndm.furnitureBureauOther>Büro erlässt alle übrigen Raumanforderungen</DNDM.Setting.dndm.furnitureBureauOther>
@@ -205,17 +205,17 @@
   <DNDM.Setting.dndm.furnitureEmMood3>Mk. III: Stimmungsbonus</DNDM.Setting.dndm.furnitureEmMood3>
   <DNDM.Setting.dndm.furnitureEmMood3.Desc>Stimmungsbonus des psychischen Emanators Mk. III, skaliert mit psychischer Empfindlichkeit.</DNDM.Setting.dndm.furnitureEmMood3.Desc>
   <DNDM.Setting.dndm.furnitureEmPsyfocus1>Mk. I: Psyfokus (% pro Tag)</DNDM.Setting.dndm.furnitureEmPsyfocus1>
-  <DNDM.Setting.dndm.furnitureEmPsyfocus1.Desc>Psyfokus, den Psycaster:innen in Reichweite des Emanators Mk. I pro Tag zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureEmPsyfocus1.Desc>
+  <DNDM.Setting.dndm.furnitureEmPsyfocus1.Desc>Psyfokus, den Psywirker in Reichweite des Emanators Mk. I pro Tag zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureEmPsyfocus1.Desc>
   <DNDM.Setting.dndm.furnitureEmPsyfocus2>Mk. II: Psyfokus (% pro Tag)</DNDM.Setting.dndm.furnitureEmPsyfocus2>
-  <DNDM.Setting.dndm.furnitureEmPsyfocus2.Desc>Psyfokus, den Psycaster:innen in Reichweite des Emanators Mk. II pro Tag zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureEmPsyfocus2.Desc>
+  <DNDM.Setting.dndm.furnitureEmPsyfocus2.Desc>Psyfokus, den Psywirker in Reichweite des Emanators Mk. II pro Tag zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureEmPsyfocus2.Desc>
   <DNDM.Setting.dndm.furnitureEmPsyfocus3>Mk. III: Psyfokus (% pro Tag)</DNDM.Setting.dndm.furnitureEmPsyfocus3>
-  <DNDM.Setting.dndm.furnitureEmPsyfocus3.Desc>Psyfokus, den Psycaster:innen in Reichweite des Emanators Mk. III pro Tag zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureEmPsyfocus3.Desc>
+  <DNDM.Setting.dndm.furnitureEmPsyfocus3.Desc>Psyfokus, den Psywirker in Reichweite des Emanators Mk. III pro Tag zurückgewinnen (Royalty).</DNDM.Setting.dndm.furnitureEmPsyfocus3.Desc>
   <DNDM.Setting.dndm.furnitureEmHeat1>Mk. I: neurale Hitze weniger (pro Sekunde)</DNDM.Setting.dndm.furnitureEmHeat1>
-  <DNDM.Setting.dndm.furnitureEmHeat1.Desc>Neurale Hitze, die Psycaster:innen in Reichweite des Emanators Mk. I pro Sekunde verlieren (Royalty).</DNDM.Setting.dndm.furnitureEmHeat1.Desc>
+  <DNDM.Setting.dndm.furnitureEmHeat1.Desc>Neuralhitze, die Psywirker in Reichweite des Emanators Mk. I pro Sekunde verlieren (Royalty).</DNDM.Setting.dndm.furnitureEmHeat1.Desc>
   <DNDM.Setting.dndm.furnitureEmHeat2>Mk. II: neurale Hitze weniger (pro Sekunde)</DNDM.Setting.dndm.furnitureEmHeat2>
-  <DNDM.Setting.dndm.furnitureEmHeat2.Desc>Neurale Hitze, die Psycaster:innen in Reichweite des Emanators Mk. II pro Sekunde verlieren (Royalty).</DNDM.Setting.dndm.furnitureEmHeat2.Desc>
+  <DNDM.Setting.dndm.furnitureEmHeat2.Desc>Neuralhitze, die Psywirker in Reichweite des Emanators Mk. II pro Sekunde verlieren (Royalty).</DNDM.Setting.dndm.furnitureEmHeat2.Desc>
   <DNDM.Setting.dndm.furnitureEmHeat3>Mk. III: neurale Hitze weniger (pro Sekunde)</DNDM.Setting.dndm.furnitureEmHeat3>
-  <DNDM.Setting.dndm.furnitureEmHeat3.Desc>Neurale Hitze, die Psycaster:innen in Reichweite des Emanators Mk. III pro Sekunde verlieren (Royalty).</DNDM.Setting.dndm.furnitureEmHeat3.Desc>
+  <DNDM.Setting.dndm.furnitureEmHeat3.Desc>Neuralhitze, die Psywirker in Reichweite des Emanators Mk. III pro Sekunde verlieren (Royalty).</DNDM.Setting.dndm.furnitureEmHeat3.Desc>
   <DNDM.Setting.dndm.powerReactorW1>Reaktor Mk. I Leistung (W)</DNDM.Setting.dndm.powerReactorW1>
   <DNDM.Setting.dndm.powerReactorW1.Desc>Konstante Leistung des Teufels-Reaktors Mk. I in Watt.</DNDM.Setting.dndm.powerReactorW1.Desc>
   <DNDM.Setting.dndm.powerReactorW2>Reaktor Mk. II Leistung (W)</DNDM.Setting.dndm.powerReactorW2>
@@ -417,7 +417,7 @@
   <DNDM.Setting.dndm.consoleOnGenes>Seite Gene (Biotech)</DNDM.Setting.dndm.consoleOnGenes>
   <DNDM.Setting.dndm.consoleOnGenes.Desc>An: Das Konsolenfenster zeigt diese Seite. Gene und Xenotyp bearbeiten.</DNDM.Setting.dndm.consoleOnGenes.Desc>
   <DNDM.Setting.dndm.consoleOnFaith>Seite Glaube (Ideology)</DNDM.Setting.dndm.consoleOnFaith>
-  <DNDM.Setting.dndm.consoleOnFaith.Desc>An: Das Konsolenfenster zeigt diese Seite. Ideoligion und Gewissheit bearbeiten.</DNDM.Setting.dndm.consoleOnFaith.Desc>
+  <DNDM.Setting.dndm.consoleOnFaith.Desc>An: Das Konsolenfenster zeigt diese Seite. Ideologie und Glauben bearbeiten.</DNDM.Setting.dndm.consoleOnFaith.Desc>
   <DNDM.Setting.dndm.consoleOnRoyalty>Seite Adel (Royalty)</DNDM.Setting.dndm.consoleOnRoyalty>
   <DNDM.Setting.dndm.consoleOnRoyalty.Desc>An: Das Konsolenfenster zeigt diese Seite. Titel, Ehre, Psylink und Psy-Fähigkeiten.</DNDM.Setting.dndm.consoleOnRoyalty.Desc>
   <DNDM.Setting.dndm.consoleOnAnomaly>Seite Anomaly (Anomaly)</DNDM.Setting.dndm.consoleOnAnomaly>
@@ -442,13 +442,13 @@
   <DNDM.Setting.dndm.genesOnGenePrinter.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.genesOnGenePrinter.Desc>
   <DNDM.Setting.dndm.genesOnGeneBank>Teufels-Genbank</DNDM.Setting.dndm.genesOnGeneBank>
   <DNDM.Setting.dndm.genesOnGeneBank.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.genesOnGeneBank.Desc>
-  <DNDM.Setting.dndm.genesOnImplanter>Teufels-Xenogerm-Implantierer</DNDM.Setting.dndm.genesOnImplanter>
+  <DNDM.Setting.dndm.genesOnImplanter>Teufels-Xenokeim-Implantierer</DNDM.Setting.dndm.genesOnImplanter>
   <DNDM.Setting.dndm.genesOnImplanter.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.genesOnImplanter.Desc>
-  <DNDM.Setting.dndm.genesOnGrowthVat>Teufels-Wachstumstank</DNDM.Setting.dndm.genesOnGrowthVat>
+  <DNDM.Setting.dndm.genesOnGrowthVat>Teufels-Wachstumskapsel</DNDM.Setting.dndm.genesOnGrowthVat>
   <DNDM.Setting.dndm.genesOnGrowthVat.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.genesOnGrowthVat.Desc>
   <DNDM.Setting.dndm.genesOnBandNode>Teufels-Bandknoten</DNDM.Setting.dndm.genesOnBandNode>
   <DNDM.Setting.dndm.genesOnBandNode.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.genesOnBandNode.Desc>
-  <DNDM.Setting.dndm.genesOnGestator>Teufels-Brüter</DNDM.Setting.dndm.genesOnGestator>
+  <DNDM.Setting.dndm.genesOnGestator>Teufels-Mech-Gestator</DNDM.Setting.dndm.genesOnGestator>
   <DNDM.Setting.dndm.genesOnGestator.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.genesOnGestator.Desc>
   <DNDM.Setting.dndm.genesOnRecharger>Teufels-Ladestation</DNDM.Setting.dndm.genesOnRecharger>
   <DNDM.Setting.dndm.genesOnRecharger.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.genesOnRecharger.Desc>
@@ -467,19 +467,19 @@
   <DNDM.Setting.dndm.genesBankCapacityIII>Pakete pro Bank Mk. III</DNDM.Setting.dndm.genesBankCapacityIII>
   <DNDM.Setting.dndm.genesBankCapacityIII.Desc>Genpakete, die die Teufels-Genbank Mk. III fasst.</DNDM.Setting.dndm.genesBankCapacityIII.Desc>
   <DNDM.Setting.dndm.genesBankComplexityI>Komplexität pro Bank Mk. I</DNDM.Setting.dndm.genesBankComplexityI>
-  <DNDM.Setting.dndm.genesBankComplexityI.Desc>Genkomplexität, die eine verbundene Teufels-Genbank Mk. I einem Genassembler hinzufügt.</DNDM.Setting.dndm.genesBankComplexityI.Desc>
+  <DNDM.Setting.dndm.genesBankComplexityI.Desc>Genkomplexität, die eine verbundene Teufels-Genbank Mk. I einem Genkombinator hinzufügt.</DNDM.Setting.dndm.genesBankComplexityI.Desc>
   <DNDM.Setting.dndm.genesBankComplexityII>Komplexität pro Bank Mk. II</DNDM.Setting.dndm.genesBankComplexityII>
-  <DNDM.Setting.dndm.genesBankComplexityII.Desc>Genkomplexität, die eine verbundene Teufels-Genbank Mk. II einem Genassembler hinzufügt.</DNDM.Setting.dndm.genesBankComplexityII.Desc>
+  <DNDM.Setting.dndm.genesBankComplexityII.Desc>Genkomplexität, die eine verbundene Teufels-Genbank Mk. II einem Genkombinator hinzufügt.</DNDM.Setting.dndm.genesBankComplexityII.Desc>
   <DNDM.Setting.dndm.genesBankComplexityIII>Komplexität pro Bank Mk. III</DNDM.Setting.dndm.genesBankComplexityIII>
-  <DNDM.Setting.dndm.genesBankComplexityIII.Desc>Genkomplexität, die eine verbundene Teufels-Genbank Mk. III einem Genassembler hinzufügt.</DNDM.Setting.dndm.genesBankComplexityIII.Desc>
-  <DNDM.Setting.dndm.genesBankWaiveArchite>Bank Mk. III erlässt Archit-Kapseln</DNDM.Setting.dndm.genesBankWaiveArchite>
-  <DNDM.Setting.dndm.genesBankWaiveArchite.Desc>Genassembler mit einer verbundenen Bank Mk. III brauchen keine Archit-Kapseln.</DNDM.Setting.dndm.genesBankWaiveArchite.Desc>
+  <DNDM.Setting.dndm.genesBankComplexityIII.Desc>Genkomplexität, die eine verbundene Teufels-Genbank Mk. III einem Genkombinator hinzufügt.</DNDM.Setting.dndm.genesBankComplexityIII.Desc>
+  <DNDM.Setting.dndm.genesBankWaiveArchite>Bank Mk. III erlässt Architkapseln</DNDM.Setting.dndm.genesBankWaiveArchite>
+  <DNDM.Setting.dndm.genesBankWaiveArchite.Desc>Genkombinatoren mit einer verbundenen Bank Mk. III brauchen keine Architkapseln.</DNDM.Setting.dndm.genesBankWaiveArchite.Desc>
   <DNDM.Setting.dndm.genesImplanterRadius>Aura-Radius des Implantierers (Felder)</DNDM.Setting.dndm.genesImplanterRadius>
   <DNDM.Setting.dndm.genesImplanterRadius.Desc>Reichweite der Aura des Implantierers.</DNDM.Setting.dndm.genesImplanterRadius.Desc>
-  <DNDM.Setting.dndm.genesImplanterAura>Implantierer-Aura beendet Genkoma und Nachwachsen</DNDM.Setting.dndm.genesImplanterAura>
-  <DNDM.Setting.dndm.genesImplanterAura.Desc>Personen in Reichweite verlieren Xenogermination-Koma und Gen-Nachwachsen sofort.</DNDM.Setting.dndm.genesImplanterAura.Desc>
-  <DNDM.Setting.dndm.genesVatNoUpkeep>Wachstumstank braucht weder Strom noch Nahrung</DNDM.Setting.dndm.genesVatNoUpkeep>
-  <DNDM.Setting.dndm.genesVatNoUpkeep.Desc>Der Teufels-Wachstumstank läuft ohne Strom und Nährstoffe.</DNDM.Setting.dndm.genesVatNoUpkeep.Desc>
+  <DNDM.Setting.dndm.genesImplanterAura>Implantierer-Aura beendet Genkoma und nachwachsende Gene</DNDM.Setting.dndm.genesImplanterAura>
+  <DNDM.Setting.dndm.genesImplanterAura.Desc>Personen in Reichweite verlieren Xenokeimungskoma und nachwachsende Gene sofort.</DNDM.Setting.dndm.genesImplanterAura.Desc>
+  <DNDM.Setting.dndm.genesVatNoUpkeep>Wachstumskapsel braucht weder Strom noch Nahrung</DNDM.Setting.dndm.genesVatNoUpkeep>
+  <DNDM.Setting.dndm.genesVatNoUpkeep.Desc>Die Teufels-Wachstumskapsel läuft ohne Strom und Nährstoffe.</DNDM.Setting.dndm.genesVatNoUpkeep.Desc>
   <DNDM.Setting.dndm.genesBandBonusI>Bandbreite pro Knoten Mk. I</DNDM.Setting.dndm.genesBandBonusI>
   <DNDM.Setting.dndm.genesBandBonusI.Desc>Mech-Bandbreite, die ein Teufels-Bandknoten Mk. I hinzufügt.</DNDM.Setting.dndm.genesBandBonusI.Desc>
   <DNDM.Setting.dndm.genesBandBonusII>Bandbreite pro Knoten Mk. II</DNDM.Setting.dndm.genesBandBonusII>
@@ -488,8 +488,8 @@
   <DNDM.Setting.dndm.genesBandBonusIII.Desc>Mech-Bandbreite, die ein Teufels-Bandknoten Mk. III hinzufügt.</DNDM.Setting.dndm.genesBandBonusIII.Desc>
   <DNDM.Setting.dndm.genesBandUnlimitedRange>Mech-Befehle kartenweit</DNDM.Setting.dndm.genesBandUnlimitedRange>
   <DNDM.Setting.dndm.genesBandUnlimitedRange.Desc>Wer einen Teufels-Bandknoten hat, kann Mechs überall auf der Karte befehligen.</DNDM.Setting.dndm.genesBandUnlimitedRange.Desc>
-  <DNDM.Setting.dndm.genesGestatorAnyResearch>Brüter baut jeden Mech</DNDM.Setting.dndm.genesGestatorAnyResearch>
-  <DNDM.Setting.dndm.genesGestatorAnyResearch.Desc>Der Teufels-Brüter baut jeden Mech, erforscht oder nicht.</DNDM.Setting.dndm.genesGestatorAnyResearch.Desc>
+  <DNDM.Setting.dndm.genesGestatorAnyResearch>Mech-Gestator baut jeden Mech</DNDM.Setting.dndm.genesGestatorAnyResearch>
+  <DNDM.Setting.dndm.genesGestatorAnyResearch.Desc>Der Teufels-Mech-Gestator baut jeden Mech, erforscht oder nicht.</DNDM.Setting.dndm.genesGestatorAnyResearch.Desc>
   <DNDM.Setting.dndm.genesRechargerRadiusI>Ladestation-Radius Mk. I (999 = Karte)</DNDM.Setting.dndm.genesRechargerRadiusI>
   <DNDM.Setting.dndm.genesRechargerRadiusI.Desc>Mechs bis zu so vielen Feldern um die Teufels-Ladestation Mk. I werden geladen.</DNDM.Setting.dndm.genesRechargerRadiusI.Desc>
   <DNDM.Setting.dndm.genesRechargerRadiusII>Ladestation-Radius Mk. II (999 = Karte)</DNDM.Setting.dndm.genesRechargerRadiusII>
@@ -516,12 +516,12 @@
   <DNDM.Setting.dndm.ideologyRadiusMkII.Desc>Reichweite von Altar, Aufseherposten und Sanduhr Mk. II (0 = die ganze Karte).</DNDM.Setting.dndm.ideologyRadiusMkII.Desc>
   <DNDM.Setting.dndm.ideologyRadiusMkIII>Reichweite Mk. III (Felder, 0 = Karte)</DNDM.Setting.dndm.ideologyRadiusMkIII>
   <DNDM.Setting.dndm.ideologyRadiusMkIII.Desc>Reichweite von Altar, Aufseherposten und Sanduhr Mk. III (0 = die ganze Karte).</DNDM.Setting.dndm.ideologyRadiusMkIII.Desc>
-  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkI>Altar Mk. I: Gewissheit pro Tag</DNDM.Setting.dndm.ideologyCertaintyPerDayMkI>
-  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkI.Desc>Gewissheit im eigenen Glauben, die der Altar Mk. I Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkI.Desc>
-  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkII>Altar Mk. II: Gewissheit pro Tag</DNDM.Setting.dndm.ideologyCertaintyPerDayMkII>
-  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkII.Desc>Gewissheit im eigenen Glauben, die der Altar Mk. II Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkII.Desc>
-  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII>Altar Mk. III: Gewissheit pro Tag</DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII>
-  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII.Desc>Gewissheit im eigenen Glauben, die der Altar Mk. III Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII.Desc>
+  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkI>Altar Mk. I: Glaube pro Tag</DNDM.Setting.dndm.ideologyCertaintyPerDayMkI>
+  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkI.Desc>Glauben an die eigene Ideologie, den der Altar Mk. I Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkI.Desc>
+  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkII>Altar Mk. II: Glaube pro Tag</DNDM.Setting.dndm.ideologyCertaintyPerDayMkII>
+  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkII.Desc>Glauben an die eigene Ideologie, den der Altar Mk. II Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkII.Desc>
+  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII>Altar Mk. III: Glaube pro Tag</DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII>
+  <DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII.Desc>Glauben an die eigene Ideologie, den der Altar Mk. III Personen in Reichweite pro Tag gibt.</DNDM.Setting.dndm.ideologyCertaintyPerDayMkIII.Desc>
   <DNDM.Setting.dndm.ideologyRitualBonusMkI>Lesepult Mk. I: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkI>
   <DNDM.Setting.dndm.ideologyRitualBonusMkI.Desc>Qualitätsbonus für Rituale am Lesepult Mk. I.</DNDM.Setting.dndm.ideologyRitualBonusMkI.Desc>
   <DNDM.Setting.dndm.ideologyRitualBonusMkII>Lesepult Mk. II: Ritualqualität</DNDM.Setting.dndm.ideologyRitualBonusMkII>
@@ -562,11 +562,11 @@
   <DNDM.Setting.dndm.royaltyHonorStep2.Desc>Ehre, die ein Klick auf den Ehre-Knopf 2 des Notars gibt.</DNDM.Setting.dndm.royaltyHonorStep2.Desc>
   <DNDM.Setting.dndm.royaltyHonorStep3>Ehre-Knopf 3</DNDM.Setting.dndm.royaltyHonorStep3>
   <DNDM.Setting.dndm.royaltyHonorStep3.Desc>Ehre, die ein Klick auf den Ehre-Knopf 3 des Notars gibt.</DNDM.Setting.dndm.royaltyHonorStep3.Desc>
-  <DNDM.Setting.dndm.gravshipOnThruster>Teufels-Triebwerk</DNDM.Setting.dndm.gravshipOnThruster>
+  <DNDM.Setting.dndm.gravshipOnThruster>Teufels-Schubdüse</DNDM.Setting.dndm.gravshipOnThruster>
   <DNDM.Setting.dndm.gravshipOnThruster.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.gravshipOnThruster.Desc>
   <DNDM.Setting.dndm.gravshipOnFuelTank>Teufels-Treibstofftank</DNDM.Setting.dndm.gravshipOnFuelTank>
   <DNDM.Setting.dndm.gravshipOnFuelTank.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.gravshipOnFuelTank.Desc>
-  <DNDM.Setting.dndm.gravshipOnFieldExtender>Teufels-Feldverstärker</DNDM.Setting.dndm.gravshipOnFieldExtender>
+  <DNDM.Setting.dndm.gravshipOnFieldExtender>Teufels-Gravfeld-Extender</DNDM.Setting.dndm.gravshipOnFieldExtender>
   <DNDM.Setting.dndm.gravshipOnFieldExtender.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.gravshipOnFieldExtender.Desc>
   <DNDM.Setting.dndm.gravshipOnFlightComputer>Teufels-Flugrechner</DNDM.Setting.dndm.gravshipOnFlightComputer>
   <DNDM.Setting.dndm.gravshipOnFlightComputer.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.gravshipOnFlightComputer.Desc>
@@ -588,9 +588,9 @@
   <DNDM.Setting.dndm.anomalyOnHoldingPlatform.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.anomalyOnHoldingPlatform.Desc>
   <DNDM.Setting.dndm.anomalyOnWarden>Teufels-Wärter</DNDM.Setting.dndm.anomalyOnWarden>
   <DNDM.Setting.dndm.anomalyOnWarden.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.anomalyOnWarden.Desc>
-  <DNDM.Setting.dndm.anomalyOnBioferriteHarvester>Teufels-Bioferrit-Ernter</DNDM.Setting.dndm.anomalyOnBioferriteHarvester>
+  <DNDM.Setting.dndm.anomalyOnBioferriteHarvester>Teufels-Bioferritkollektor</DNDM.Setting.dndm.anomalyOnBioferriteHarvester>
   <DNDM.Setting.dndm.anomalyOnBioferriteHarvester.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.anomalyOnBioferriteHarvester.Desc>
-  <DNDM.Setting.dndm.anomalyOnElectroharvester>Teufels-Elektroernter</DNDM.Setting.dndm.anomalyOnElectroharvester>
+  <DNDM.Setting.dndm.anomalyOnElectroharvester>Teufels-Elektrokollektor</DNDM.Setting.dndm.anomalyOnElectroharvester>
   <DNDM.Setting.dndm.anomalyOnElectroharvester.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.anomalyOnElectroharvester.Desc>
   <DNDM.Setting.dndm.anomalyOnResearchLectern>Teufels-Forschungspult</DNDM.Setting.dndm.anomalyOnResearchLectern>
   <DNDM.Setting.dndm.anomalyOnResearchLectern.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.anomalyOnResearchLectern.Desc>
@@ -603,7 +603,7 @@
   <DNDM.Setting.dndm.anomalyMk3Absolute>Plattform Mk. III hält absolut</DNDM.Setting.dndm.anomalyMk3Absolute>
   <DNDM.Setting.dndm.anomalyMk3Absolute.Desc>Von einer Teufels-Halteplattform Mk. III entkommt nie etwas.</DNDM.Setting.dndm.anomalyMk3Absolute.Desc>
   <DNDM.Setting.dndm.anomalyNoRitualCooldown>Ritualfokus beendet Ritual-Abklingzeiten</DNDM.Setting.dndm.anomalyNoRitualCooldown>
-  <DNDM.Setting.dndm.anomalyNoRitualCooldown.Desc>Psychische Rituale an einem Teufels-Ritualfokus lassen sich sofort wiederholen.</DNDM.Setting.dndm.anomalyNoRitualCooldown.Desc>
+  <DNDM.Setting.dndm.anomalyNoRitualCooldown.Desc>Psyrituale an einem Teufels-Ritualfokus lassen sich sofort wiederholen.</DNDM.Setting.dndm.anomalyNoRitualCooldown.Desc>
   <DNDM.Setting.dndm.anomalyElectroWattsPerBodySize>Elektroernter: W je Körpergröße</DNDM.Setting.dndm.anomalyElectroWattsPerBodySize>
   <DNDM.Setting.dndm.anomalyElectroWattsPerBodySize.Desc>Leistung je Körpergröße eines gehaltenen Wesens, vor dem Stufenfaktor.</DNDM.Setting.dndm.anomalyElectroWattsPerBodySize.Desc>
   <DNDM.Setting.dndm.vEFOnTap>Teufels-Zapfhahn</DNDM.Setting.dndm.vEFOnTap>
@@ -635,7 +635,7 @@
   <DNDM.Setting.dndm.dBHAuraPrisoners>Auch Gefangene</DNDM.Setting.dndm.dBHAuraPrisoners>
   <DNDM.Setting.dndm.dBHAuraPrisoners.Desc>Gefangene in Reichweite werden auch versorgt.</DNDM.Setting.dndm.dBHAuraPrisoners.Desc>
   <DNDM.Setting.dndm.vPEXpAura>Erfahrungsaura</DNDM.Setting.dndm.vPEXpAura>
-  <DNDM.Setting.dndm.vPEXpAura.Desc>Psycaster:innen am Schrein gewinnen jede Stunde Psycast-Erfahrung.</DNDM.Setting.dndm.vPEXpAura.Desc>
+  <DNDM.Setting.dndm.vPEXpAura.Desc>Psywirker am Schrein gewinnen jede Stunde Psycast-Erfahrung.</DNDM.Setting.dndm.vPEXpAura.Desc>
   <DNDM.Setting.dndm.vPEPathsIgnoreRequirements>„Pfade freischalten“ ignoriert Voraussetzungen</DNDM.Setting.dndm.vPEPathsIgnoreRequirements>
   <DNDM.Setting.dndm.vPEPathsIgnoreRequirements.Desc>Aus (Standard): Pfade mit eigenen Voraussetzungen bleiben gesperrt; an: Jeder Pfad lässt sich freischalten.</DNDM.Setting.dndm.vPEPathsIgnoreRequirements.Desc>
   <DNDM.Setting.dndm.vPELevelLetters>Briefe bei Schrein-Stufen</DNDM.Setting.dndm.vPELevelLetters>

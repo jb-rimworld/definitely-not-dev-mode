@@ -36,7 +36,7 @@
   <DNDM_Floors_Desc_Fertile3>Erde, die die Realität hinter sich gelassen hat. Fruchtbarkeit {0} %, also säen und zurücktreten.</DNDM_Floors_Desc_Fertile3>
 
   <DNDM_Floors_PrisonHealsYes>Wunden heilen nebenbei, denn tote Rekrut:innen sind schlechte Rekrut:innen.</DNDM_Floors_PrisonHealsYes>
-  <DNDM_Floors_Desc_Prison1>Knallorange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Gewissheit.{4} Einfach altmodische Gastfreundschaft.</DNDM_Floors_Desc_Prison1>
-  <DNDM_Floors_Desc_Prison2>Noch knalligere orange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Gewissheit.{4} Die Wärterin nennt es „Resozialisierung“.</DNDM_Floors_Desc_Prison2>
-  <DNDM_Floors_Desc_Prison3>Blendend orange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Gewissheit.{4} Ethikkommission ausstehend.</DNDM_Floors_Desc_Prison3>
+  <DNDM_Floors_Desc_Prison1>Knallorange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Glauben.{4} Einfach altmodische Gastfreundschaft.</DNDM_Floors_Desc_Prison1>
+  <DNDM_Floors_Desc_Prison2>Noch knalligere orange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Glauben.{4} Die Wärterin nennt es „Resozialisierung“.</DNDM_Floors_Desc_Prison2>
+  <DNDM_Floors_Desc_Prison3>Blendend orange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Glauben.{4} Ethikkommission ausstehend.</DNDM_Floors_Desc_Prison3>
 </LanguageData>
