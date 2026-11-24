@@ -150,6 +150,8 @@ namespace DNDM
             foreach (var d in own)
             {
                 if (!d.canGenerateDefaultDesignator) continue;
+                // Singles get a one-element mirror dropdown too: the inner Designator_Build keeps its normal Visible, so the
+                // vanilla "build copy" lookup (BuildCopyCommandUtility, first match over all tabs) still works with mirrors off.
                 if (d.designatorDropdown != null)
                 {
                     if (!groups.TryGetValue(d.designatorDropdown, out var g))
@@ -160,7 +162,12 @@ namespace DNDM
                     }
                     g.Add(new Designator_Build(d));
                 }
-                else list.Add(new Designator_DNDMMirrorBuild(d) { Order = d.uiOrder });
+                else
+                {
+                    var single = new Designator_DNDMDropdown(true) { Order = d.uiOrder };
+                    single.Add(new Designator_Build(d));
+                    list.Add(single);
+                }
             }
             foreach (var g in groups.Values)
             {
@@ -262,6 +269,16 @@ namespace DNDM
 
         public override void ProcessInput(Event ev)
         {
+            var visible = Elements.Where(e => e.Visible).ToList();
+            if (visible.Count == 1)
+            {
+                // one-element entry (mirrored single): no menu, act at once
+                if (!CheckCanInteract()) return;
+                SetActiveDesignator(visible[0]);
+                if (Stuffed(visible[0])) DNDMMaterialMenu.Open((Designator_Build)visible[0]);
+                else { CurActivateSound?.PlayOneShotOnCamera(); Find.DesignatorManager.Select(visible[0]); }
+                return;
+            }
             if (!Elements.Any(Stuffed)) { base.ProcessInput(ev); return; }
             if (!CheckCanInteract()) return;
             var opts = new List<FloatMenuOption>();
@@ -292,19 +309,6 @@ namespace DNDM
             Find.WindowStack.Add(new FloatMenu(opts));
             var active = Active(this);
             if (active != null) Find.DesignatorManager.Select(active);
-        }
-    }
-
-    /// <summary>A single DNDM entry mirrored into its old vanilla tab; visible only while mirrors are switched on.</summary>
-    public class Designator_DNDMMirrorBuild : Designator_Build
-    {
-        public Designator_DNDMMirrorBuild(BuildableDef def) : base(def) { }
-        public override bool Visible => DNDMArchitect.ShowInVanillaTabs && base.Visible;
-
-        public override void ProcessInput(Event ev)
-        {
-            if (PlacingDef is ThingDef td && td.MadeFromStuff) { if (CheckCanInteract()) DNDMMaterialMenu.Open(this); }
-            else base.ProcessInput(ev);
         }
     }
 

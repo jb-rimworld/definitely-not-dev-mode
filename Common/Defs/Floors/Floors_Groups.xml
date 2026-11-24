@@ -4,31 +4,37 @@
   <DesignatorDropdownGroupDef>
     <defName>DNDM_FloorGroup_Mud</defName>
     <label>Devil's Mud Floor</label>
+    <description>Mk. I to III. Slows enemies. Your colonists walk at full speed.</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
   <DesignatorDropdownGroupDef>
     <defName>DNDM_FloorGroup_Plasteel</defName>
     <label>Devil's Plasteel Tile</label>
+    <description>Mk. I to III. Everyone walks faster, and it is pretty.</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
   <DesignatorDropdownGroupDef>
     <defName>DNDM_FloorGroup_Heal</defName>
     <label>Devil's Healing Floor</label>
+    <description>Mk. I to III. Heals friendly pawns standing on it (a setting extends it to everyone).</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
   <DesignatorDropdownGroupDef>
     <defName>DNDM_FloorGroup_Light</defName>
     <label>Devil's Light Floor</label>
+    <description>Mk. I to III. Every tile is a lamp.</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
   <DesignatorDropdownGroupDef>
     <defName>DNDM_FloorGroup_Fertile</defName>
     <label>Devil's Fertile Floor</label>
+    <description>Mk. I to III. Soil that has given up on limits.</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
   <DesignatorDropdownGroupDef>
     <defName>DNDM_FloorGroup_Prison</defName>
     <label>Devil's Prison Floor</label>
+    <description>Mk. I to III. Prisoners slow down and lose resistance, will and certainty.</description>
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
 </Defs>

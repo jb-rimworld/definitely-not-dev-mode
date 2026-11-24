@@ -6,4 +6,10 @@
   <DNDM_FloorGroup_Light.label>Teufels-Lichtboden</DNDM_FloorGroup_Light.label>
   <DNDM_FloorGroup_Fertile.label>Teufels-Fruchtbarkeitsboden</DNDM_FloorGroup_Fertile.label>
   <DNDM_FloorGroup_Prison.label>Teufels-Gefängnisboden</DNDM_FloorGroup_Prison.label>
+  <DNDM_FloorGroup_Mud.description>Mk. I bis III. Bremst Gegner. Deine Leute gehen in vollem Tempo.</DNDM_FloorGroup_Mud.description>
+  <DNDM_FloorGroup_Plasteel.description>Mk. I bis III. Alle gehen schneller, und hübsch ist es auch.</DNDM_FloorGroup_Plasteel.description>
+  <DNDM_FloorGroup_Heal.description>Mk. I bis III. Heilt freundliche Pawns, die darauf stehen (eine Einstellung dehnt es auf alle aus).</DNDM_FloorGroup_Heal.description>
+  <DNDM_FloorGroup_Light.description>Mk. I bis III. Jedes Feld ist eine Lampe.</DNDM_FloorGroup_Light.description>
+  <DNDM_FloorGroup_Fertile.description>Mk. I bis III. Boden ohne jedes Gefühl für Grenzen.</DNDM_FloorGroup_Fertile.description>
+  <DNDM_FloorGroup_Prison.description>Mk. I bis III. Gefangene werden langsamer und verlieren Widerstand, Willen und Gewissheit.</DNDM_FloorGroup_Prison.description>
 </LanguageData>
