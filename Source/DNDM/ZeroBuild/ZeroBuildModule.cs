@@ -47,7 +47,16 @@ namespace DNDM
         public static volatile bool CostActive;
         public static volatile bool ResearchedOnlyFlag;
         public static Dictionary<BuildableDef, int> CostKind = new Dictionary<BuildableDef, int>();
-        public static readonly List<ThingDefCountClass> NoCost = new List<ThingDefCountClass>();
+        // B5: one empty list per (def, material) instead of one shared list for every free building, so a caller that
+        // appends to a cost list (some mods merge lists) cannot change the cost of every other building.
+        static readonly Dictionary<(BuildableDef, ThingDef), List<ThingDefCountClass>> NoCostCache = new Dictionary<(BuildableDef, ThingDef), List<ThingDefCountClass>>();
+        public static List<ThingDefCountClass> NoCostFor(BuildableDef d, ThingDef stuff)
+        {
+            var key = (d, stuff);
+            if (!NoCostCache.TryGetValue(key, out var l)) { l = new List<ThingDefCountClass>(); NoCostCache[key] = l; }
+            else if (l.Count != 0) l.Clear(); // somebody wrote into it: repair
+            return l;
+        }
         static readonly ConditionalWeakTable<List<ThingDefCountClass>, List<ThingDefCountClass>> MinimalCache
             = new ConditionalWeakTable<List<ThingDefCountClass>, List<ThingDefCountClass>>();
         static float? origConstructMin;
@@ -233,8 +242,9 @@ namespace DNDM
             snaps.Clear();
         }
 
-        static void ResetCostCaches()
+        internal static void ResetCostCaches()
         {
+            NoCostCache.Clear();
             try { CostListCalculator.Reset(); } catch (Exception e) { DNDMLog.Warn("CostListCalculator.Reset: " + e.Message); }
             try { GenConstruct.Reset(); } catch (Exception e) { DNDMLog.Warn("GenConstruct.Reset: " + e.Message); }
         }
@@ -336,12 +346,36 @@ namespace DNDM
 
         static MethodBase TargetMethod() => Find();
 
-        static void Postfix(BuildableDef __0, ref List<ThingDefCountClass> __result)
+        static void Postfix(BuildableDef __0, ThingDef __1, ref List<ThingDefCountClass> __result)
         {
             if (!ZeroBuildModule.CostActive || __0 == null || __result == null || __result.Count == 0) return;
             if (!ZeroBuildModule.CostKind.TryGetValue(__0, out int kind)) return;
             if (ZeroBuildModule.ResearchedOnlyFlag && !__0.IsResearchFinished) return;
-            __result = kind == 0 ? ZeroBuildModule.NoCost : ZeroBuildModule.MinimalOf(__result);
+            __result = kind == 0 ? ZeroBuildModule.NoCostFor(__0, __1) : ZeroBuildModule.MinimalOf(__result);
+        }
+    }
+
+    /// <summary>
+    /// B6: with "researched only" the answer changes when a project finishes. The postfix above decides per call, but
+    /// GenConstruct caches "can get resources" per tick and blueprints placed earlier keep their material list in hand;
+    /// finishing research clears the cost caches so every reader asks again.
+    /// </summary>
+    [HarmonyPatch]
+    static class ZB_ResearchFinishedPatch
+    {
+        static MethodBase target;
+
+        static bool Prepare()
+        {
+            target = AccessTools.Method(typeof(ResearchManager), nameof(ResearchManager.FinishProject));
+            return target != null;
+        }
+
+        static MethodBase TargetMethod() => target;
+
+        static void Postfix()
+        {
+            if (ZeroBuildModule.CostActive && ZeroBuildModule.ResearchedOnlyFlag) ZeroBuildModule.ResetCostCaches();
         }
     }
 }
