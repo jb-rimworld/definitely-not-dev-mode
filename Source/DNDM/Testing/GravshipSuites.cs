@@ -272,6 +272,8 @@ namespace DNDM.Testing
             if (sm == null) { parent.Destroy(); yield break; }
             t.Check(sm.Biome.inVacuum, "an orbit map (" + sm.Biome.defName + ", vacuum " + sm.Biome.inVacuum + ")");
             var local = new List<Thing>();
+            // a map without pawns is removed by its parent at once (run dar2); a Devil's Grav Anchor keeps it (proves that rule too)
+            var keeper = GenSpawn.Spawn(GravshipModule.AnchorDef, new IntVec3(3, 0, 3), sm); keeper.SetFaction(Faction.OfPlayer); local.Add(keeper);
             try
             {
                 var ctr = sm.Center;
@@ -284,6 +286,8 @@ namespace DNDM.Testing
                     BuildRoom(sm, rc, local);
                 }
                 yield return 5;
+                t.Check(Find.Maps.Contains(sm), "the orbit map stays (kept by the Devil's Grav Anchor, no pawn on it)");
+                if (!Find.Maps.Contains(sm)) yield break;
                 Room R(int i) => rects[i].CenterCell.GetRoom(sm);
                 void Air(float v) { for (int i = 0; i < 4; i++) { var rr = R(i); if (rr != null) rr.Vacuum = v; } }
                 t.Check(Enumerable.Range(0, 4).All(i => R(i) != null && !R(i).TouchesMapEdge && !R(i).ExposedToSpace), "four sealed rooms on substructure in orbit");
@@ -314,7 +318,7 @@ namespace DNDM.Testing
             finally
             {
                 foreach (var x in local) if (!x.Destroyed) x.Destroy(DestroyMode.Vanish);
-                Current.Game.DeinitAndRemoveMap(sm, false);
+                if (Find.Maps.Contains(sm)) Current.Game.DeinitAndRemoveMap(sm, false);
                 if (!parent.Destroyed) parent.Destroy();
                 Current.Game.CurrentMap = home;
             }

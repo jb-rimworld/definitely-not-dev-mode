@@ -43,12 +43,15 @@ namespace DNDM.Testing
         /// <summary>Puts the pawn at 80 % neural heat, waits, reports how much it lost (vanilla recovery included).</summary>
         static IEnumerable<int> Cooling(Pawn p, int ticks, Action<float> result)
         {
+            // drafted: the pawn stands still (an idle colonist wandered out of the 9.9 cells in run dar_de: 2.1 instead of 4.0)
             p.jobs.StopAll();
+            if (p.drafter != null) p.drafter.Drafted = true;
             p.psychicEntropy.RemoveAllEntropy();
             p.psychicEntropy.TryAddEntropy(p.psychicEntropy.MaxEntropy * 0.8f, null, scale: false, overLimit: true);
             float a0 = p.psychicEntropy.EntropyValue;
             yield return ticks;
             result(a0 - p.psychicEntropy.EntropyValue);
+            if (p.drafter != null) p.drafter.Drafted = false;
         }
 
         IEnumerable<int> Body(TestContext t, SettingsGuard g)

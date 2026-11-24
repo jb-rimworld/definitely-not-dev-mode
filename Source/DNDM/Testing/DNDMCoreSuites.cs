@@ -312,6 +312,11 @@ namespace DNDM.Testing
                 t.Check(bp != null && !decon, "no deconstruct job for the wall");
                 var w = new Wait();
                 foreach (var y in w.Until(() => At(map, c, doorDef) != null, 9000)) yield return y;
+                if (!w.Ok)
+                {
+                    var here = c.GetThingList(map).Select(x => x.def.defName + (x is Frame f ? " (frame, work left " + f.WorkLeft.ToString("0") + ", material " + string.Join("/", f.TotalMaterialCost().Select(cc => cc.thingDef.defName + " " + f.resourceContainer.TotalStackCountOfDef(cc.thingDef) + "/" + cc.count)) + ")" : ""));
+                    t.Note("door case not built: on the cell " + string.Join(", ", here) + "; builder job " + builder?.CurJobDef?.defName + " at " + builder?.Position + ", downed " + builder?.Downed + ", mental " + builder?.MentalStateDef?.defName + ", hediffs " + string.Join("/", builder?.health?.hediffSet?.hediffs?.Select(h => h.def.defName + (h.Part != null ? "@" + h.Part.def.defName : "")) ?? new string[0]) + "; hostiles on the map " + string.Join("/", map.mapPawns.AllPawnsSpawned.Where(p => p.HostileTo(Faction.OfPlayer)).Select(p => p.def.defName + "@" + p.Position)) + "; " + doorStuff.defName + " on the map " + map.listerThings.ThingsOfDef(doorStuff).Sum(x => x.stackCount));
+                }
                 t.Check(w.Ok && !wall.Spawned, doorDef.defName + " built where " + wallDef.defName + " stood (" + w.Ticks + " ticks)");
             }
             if (builder != null && builder.Spawned) builder.Destroy();
