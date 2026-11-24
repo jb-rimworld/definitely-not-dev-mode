@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using HarmonyLib;
 using RimWorld;
@@ -24,6 +25,48 @@ namespace DNDM
             if (tier <= 0) return;
             float cap = __instance.def != null ? __instance.def.maxQuality : 1f;
             __result = Mathf.Min(cap, __result + IdeologyModule.Instance.ritualBonus[tier - 1]);
+        }
+    }
+
+    /// <summary>
+    /// Devil's Lectern in the ritual's start window: its bonus is shown as its own quality line and in the expected quality
+    /// (vanilla's preview does not run GetQuality, so without this the window would show the old odds). Only for rituals whose
+    /// outcome worker is quality based, i.e. the ones <see cref="Patch_DevilsLecternQuality"/> raises.
+    /// </summary>
+    [HarmonyPatch(typeof(Dialog_BeginRitual), "PopulateQualityFactors")]
+    public static class Patch_DevilsLecternPreview
+    {
+        static bool Prepare() => ModsConfig.IdeologyActive;
+
+        static void Postfix(Map ___map, Precept_Ritual ___ritual, RitualOutcomeEffectDef ___outcome, ref FloatRange qualityRange, List<QualityFactor> __result)
+        {
+            try
+            {
+                var m = IdeologyModule.Instance;
+                if (m == null || ___map == null || ___outcome == null || !IdeologyModule.Live(IdeologyModule.Fam.Lectern)) return;
+                if (!(___ritual?.outcomeEffect is RitualOutcomeEffectWorker_FromQuality)) return;
+                int tier = IdeologyModule.LecternTier(___map);
+                if (tier <= 0) return;
+                float bonus = m.ritualBonus[tier - 1];
+                float cap = ___outcome.maxQuality;
+                float added = Mathf.Clamp(cap - qualityRange.min, 0f, bonus);   // what the bonus really adds to the expected quality
+                qualityRange = new FloatRange(Mathf.Min(cap, qualityRange.min + bonus), Mathf.Min(cap, qualityRange.max + bonus));
+                if (__result == null) return;
+                string tip = "DNDM_Ideology_Factor_LecternTip".Translate(FaithUtil.Pct(bonus)).Resolve();
+                if (tier == 3 && m.bestOutcomeAtMkIII) tip += "\n\n" + "DNDM_Ideology_Desc_LecternBest".Translate().Resolve();
+                __result.Add(new QualityFactor
+                {
+                    label = "DNDM_Ideology_Factor_Lectern".Translate(FaithUtil.Roman[tier - 1]).Resolve(),
+                    qualityChange = "+" + added.ToStringPercent("F0"),
+                    quality = bonus,
+                    positive = true,
+                    present = true,
+                    noMiddleColumnInfo = true,
+                    priority = 4f,
+                    toolTip = tip
+                });
+            }
+            catch (Exception e) { DNDMLog.Warn("Ideology: Lectern preview failed (" + e.Message + ")."); }
         }
     }
 

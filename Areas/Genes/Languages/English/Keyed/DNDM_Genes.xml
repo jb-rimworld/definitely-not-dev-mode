@@ -10,7 +10,7 @@
   <DNDM_Genes_Desc_GeneBankArchite>Gene assemblers linked to this one need no archite capsules.</DNDM_Genes_Desc_GeneBankArchite>
   <DNDM_Genes_Desc_Implanter>Pick a xenogerm lying on this map and a colonist, prisoner or slave: done. No surgery, no coma, no regrowing. Fair warning: it replaces the old xenogenes, like any xenogerm.</DNDM_Genes_Desc_Implanter>
   <DNDM_Genes_Desc_ImplanterAura>It also ends xenogermination comas and gene regrowing of your people within {0} cells.</DNDM_Genes_Desc_ImplanterAura>
-  <DNDM_Genes_Desc_GrowthVat>A growth vat in a hurry: children grow and embryos gestate at x{0}, x{1} or x{2} the vanilla vat speed (Mk. I, II, III, set on the vat). Vat learning keeps its own pace, so fast-grown children learn less.</DNDM_Genes_Desc_GrowthVat>
+  <DNDM_Genes_Desc_GrowthVat>A growth vat in a hurry: children grow and embryos gestate at x{0}, x{1} or x{2} the vanilla vat speed (Mk. I, II, III, set on the vat). Vat learning keeps up, so a fast-grown child learns as much as one grown in a vanilla vat.</DNDM_Genes_Desc_GrowthVat>
   <DNDM_Genes_Desc_GrowthVatFree>Needs no power and no food.</DNDM_Genes_Desc_GrowthVatFree>
   <DNDM_Genes_Desc_BandNode>Adds {0} bandwidth to every mechanitor of the colony, wherever they are. No tuning.</DNDM_Genes_Desc_BandNode>
   <DNDM_Genes_Desc_BandNodeRange>Mechanitors with Devil's band command their mechs anywhere on the map.</DNDM_Genes_Desc_BandNodeRange>

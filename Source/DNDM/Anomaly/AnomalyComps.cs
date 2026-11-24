@@ -198,9 +198,9 @@ namespace DNDM
             };
             if (mono == null) adv.Disable("DNDM_Anomaly_DialNoMonolith".Translate());
             else if (next == null) adv.Disable("DNDM_Anomaly_DialNoNext".Translate());
-            yield return adv;
+            yield return DNDMAreas.Gate(adv, parent);
 
-            yield return new Command_Toggle
+            yield return DNDMAreas.Gate(new Command_Toggle
             {
                 defaultLabel = "DNDM_Anomaly_DialHold".Translate(),
                 defaultDesc = "DNDM_Anomaly_DialHoldDesc".Translate(),
@@ -211,7 +211,7 @@ namespace DNDM
                     if (hold) { hold = false; return; }
                     Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation("DNDM_Anomaly_DialHoldConfirm".Translate(), () => hold = true, destructive: true));
                 }
-            };
+            }, parent);
         }
 
         public override string CompInspectStringExtra()

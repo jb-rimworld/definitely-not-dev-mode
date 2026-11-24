@@ -35,11 +35,11 @@ namespace DNDM
         public static bool Waived(Building_GeneAssembler a)
         {
             var m = GenesModule.Instance;
-            if (m == null || !m.bankWaiveArchite || a == null || m.banks[2] == null) return false;
+            if (m == null || !m.bankWaiveArchite || a == null || m.banks[2] == null || !GenesModule.FamWorks(GenesModule.Fam.GeneBank)) return false;
             var linked = a.ConnectedFacilities;
             if (linked == null) return false;
             for (int i = 0; i < linked.Count; i++)
-                if (linked[i].def == m.banks[2]) return true;
+                if (linked[i].def == m.banks[2] && linked[i].Spawned && !linked[i].Destroyed) return true;
             return false;
         }
     }
@@ -65,6 +65,28 @@ namespace DNDM
         {
             if (__result || GenesModule.Instance == null) return;
             if (DNDMGenesArchite.Waived(___geneAssembler)) __result = true;
+        }
+    }
+
+    /// <summary>
+    /// Devil's Immortality gene: vanilla asks for the Deathless gene by def (<c>HasActiveGene(GeneDefOf.Deathless)</c>: death check,
+    /// regeneration coma, executions, surgery, alerts), so a gene that only shares its class would die like anyone else. This
+    /// postfix answers "yes" for Deathless when the pawn has an active Devil's Immortality gene. Cheap: one reference compare first.
+    /// Found by the in-game suite dndm.genes (a destroyed heart killed the pawn).
+    /// </summary>
+    [HarmonyPatch(typeof(Pawn_GeneTracker), nameof(Pawn_GeneTracker.HasActiveGene))]
+    public static class Patch_DNDMGenes_ImmortalIsDeathless
+    {
+        static GeneDef immortal;
+        static bool tried;
+
+        static bool Prepare() => ModsConfig.BiotechActive;
+
+        static void Postfix(Pawn_GeneTracker __instance, GeneDef geneDef, ref bool __result)
+        {
+            if (__result || geneDef == null || geneDef != GeneDefOf.Deathless) return;
+            if (!tried) { tried = true; immortal = DefDatabase<GeneDef>.GetNamedSilentFail("DNDM_Gene_Immortal"); }
+            if (immortal != null && __instance.HasActiveGene(immortal)) __result = true;
         }
     }
 

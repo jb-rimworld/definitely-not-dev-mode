@@ -1,5 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using System.Reflection.Emit;
 using HarmonyLib;
 using RimWorld;
 using RimWorld.Planet;
@@ -65,6 +68,63 @@ namespace DNDM
         }
     }
 
+    /// <summary>
+    /// Grav Anchor: landing back on the takeoff tile is allowed, as vanilla allows it with its own anchor. The tile check is a
+    /// lambda inside CompPilotConsole.StartChoosingDestination (<c>parent.Map.listerThings.AnyThingWithDef(ThingDefOf.GravAnchor)</c>);
+    /// this transpiler swaps exactly that call for <see cref="DNDMAnchorCheck.Any"/> in every CompPilotConsole method (closures
+    /// included) that loads ThingDefOf.GravAnchor. Nothing else is touched; if vanilla changes the shape, no method matches and the
+    /// old behaviour (same tile refused) simply stays.
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_DNDMAnchorSameTile
+    {
+        static readonly FieldInfo anchorField = AccessTools.Field(typeof(ThingDefOf), nameof(ThingDefOf.GravAnchor));
+        static readonly MethodInfo anyWithDef = AccessTools.Method(typeof(ListerThings), nameof(ListerThings.AnyThingWithDef), new[] { typeof(ThingDef) });
+        static readonly MethodInfo ours = AccessTools.Method(typeof(DNDMAnchorCheck), nameof(DNDMAnchorCheck.Any));
+
+        static bool Prepare() => ModsConfig.OdysseyActive && anchorField != null && anyWithDef != null && TargetMethods().Any();
+
+        static IEnumerable<MethodBase> TargetMethods()
+        {
+            var types = new List<Type> { typeof(CompPilotConsole) };
+            types.AddRange(typeof(CompPilotConsole).GetNestedTypes(AccessTools.all));
+            foreach (var t in types)
+                foreach (var m in t.GetMethods(AccessTools.all | BindingFlags.DeclaredOnly))
+                {
+                    if (m.IsAbstract || m.ContainsGenericParameters) continue;
+                    bool hit = false;
+                    try { hit = PatchProcessor.ReadMethodBody(m).Any(p => Equals(p.Value, anchorField)); } catch { }
+                    if (hit) yield return m;
+                }
+        }
+
+        static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+        {
+            var list = instructions.ToList();
+            for (int i = 0; i < list.Count; i++)
+            {
+                if (i > 0 && list[i - 1].LoadsField(anchorField) && list[i].Calls(anyWithDef))
+                {
+                    list[i].opcode = OpCodes.Call;
+                    list[i].operand = ours;
+                }
+            }
+            return list;
+        }
+    }
+
+    /// <summary>"Is there a grav anchor on this map": the vanilla one, or a working Devil's Grav Anchor (only asked by the patched tile check).</summary>
+    public static class DNDMAnchorCheck
+    {
+        public static bool Any(ListerThings lister, ThingDef def)
+        {
+            if (lister == null) return false;
+            if (lister.AnyThingWithDef(def)) return true;
+            var a = GravshipModule.AnchorDef;
+            return a != null && def == ThingDefOf.GravAnchor && GravshipModule.FamWorks("GravAnchor") && lister.AnyThingWithDef(a);
+        }
+    }
+
     /// <summary>Grav Anchor: a map with one is never removed (same rule as the vanilla anchor and the grav engine).</summary>
     [HarmonyPatch(typeof(Map), nameof(Map.AnyBuildingBlockingMapRemoval), MethodType.Getter)]
     public static class Patch_DNDMAnchorKeepsMap
@@ -105,6 +165,18 @@ namespace DNDM
             if (!GravshipModule.FamWorks("LifeSupport")) return;
             if (BreachProofRooms.Has(__instance) && !__instance.TouchesMapEdge) __result = 0f;
         }
+    }
+
+    /// <summary>
+    /// Devil's buildings that carry a CompBreakdownable only because vanilla code needs one (the Devil's Thruster: CompGravshipThruster
+    /// reads it in CanBeActive and in its inspect string) never break down. Found by the in-game suite dndm.gravship: without the comp the
+    /// thruster never linked to the engine and its inspect pane threw a NullReferenceException.
+    /// </summary>
+    [HarmonyPatch(typeof(CompBreakdownable), nameof(CompBreakdownable.CheckForBreakdown))]
+    public static class Patch_DNDMNeverBreaksDown
+    {
+        static bool Prepare() => ModsConfig.OdysseyActive;
+        static bool Prefix(CompBreakdownable __instance) => __instance?.parent?.def?.GetModExtension<DNDMDefExtension>() == null;
     }
 
     /// <summary>Clears the breach-proof marks when a game is loaded or started (rooms of the old game are gone).</summary>

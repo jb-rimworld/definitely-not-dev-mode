@@ -46,8 +46,16 @@ namespace DNDM
                 var opts = RoyalHelp.Nobles(map).Select(p => new FloatMenuOption(p.LabelShortCap, () => pawn = p)).ToList();
                 if (opts.Count > 0) Find.WindowStack.Add(new FloatMenu(opts));
             }
-            if (pawn != null && Widgets.ButtonText(new Rect(inRect.xMax - 220f, y, 220f, 28f), "DNDM_Royalty_Notary_ResetPermits".Translate()))
-                Messages.Message("DNDM_Royalty_Msg_Permits".Translate(RoyalHelp.ResetPermits(pawn)), MessageTypeDefOf.PositiveEvent, false);
+            if (pawn != null)
+            {
+                // the button takes the room right of the pawn picker; a long translation drops to the small font instead of being cut
+                string reset = "DNDM_Royalty_Notary_ResetPermits".Translate();
+                float bw = Mathf.Min(inRect.width - 365f, Mathf.Max(220f, Text.CalcSize(reset).x + 20f));
+                if (Text.CalcSize(reset).x + 12f > bw) Text.Font = GameFont.Tiny;
+                bool click = Widgets.ButtonText(new Rect(inRect.xMax - bw, y, bw, 28f), reset);
+                Text.Font = GameFont.Small;
+                if (click) Messages.Message("DNDM_Royalty_Msg_Permits".Translate(RoyalHelp.ResetPermits(pawn)), MessageTypeDefOf.PositiveEvent, false);
+            }
             y += 36f;
 
             Widgets.Label(new Rect(inRect.x, y + 4f, 110f, 26f), "DNDM_Royalty_Notary_Search".Translate());

@@ -84,6 +84,8 @@ namespace DNDM
         public static bool WholeMap(float r) => r >= 999f;
 
         public bool FamOn(Fam f) => DNDMAreas.On("Genes/" + FamName[(int)f]);
+        /// <summary>Standing buildings of the family act (on, or off with standing ones kept working: the global switch-off rule).</summary>
+        public static bool FamWorks(Fam f) => DNDMAreas.Works("Genes/" + FamName[(int)f]);
 
         public static int TierOf(Def d) => d?.GetModExtension<DNDMDefExtension>()?.tier ?? 0;
         public static bool IsDevilsGene(GeneDef g) => g?.GetModExtension<DNDMDefExtension>()?.category == "Genes";

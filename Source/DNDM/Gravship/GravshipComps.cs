@@ -68,7 +68,7 @@ namespace DNDM
                 action = () => engine?.Inspect()
             };
             if (engine == null) cmd.Disable("DNDM_Gravship_NoEngine".Translate());
-            yield return cmd;
+            yield return DNDMAreas.Gate(cmd, parent);
         }
 
         public override string CompInspectStringExtra()

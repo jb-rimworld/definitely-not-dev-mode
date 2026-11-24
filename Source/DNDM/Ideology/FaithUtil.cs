@@ -109,6 +109,28 @@ namespace DNDM
 
         public static string Pct(float f) => (f * 100f).ToString("0.#") + " %";
 
+        // ------------------------------------------------------------------ neural heat (private field, written directly)
+        static AccessTools.FieldRef<Pawn_PsychicEntropyTracker, float> entropy;
+        static bool entropyTried;
+
+        /// <summary>
+        /// Lowers neural heat by <paramref name="amount"/> without TryAddEntropy: a negative TryAddEntropy would tell every hediff
+        /// "entropy gained" with a negative value (vanilla never does that; the psychic link hediff would pass it on and spawn a mote).
+        /// Falls back to TryAddEntropy when the field is missing.
+        /// </summary>
+        public static void CoolNeuralHeat(Pawn_PsychicEntropyTracker pe, float amount, Thing source)
+        {
+            if (pe == null || amount <= 0f || pe.EntropyValue <= 0f) return;
+            if (!entropyTried)
+            {
+                entropyTried = true;
+                try { if (AccessTools.Field(typeof(Pawn_PsychicEntropyTracker), "currentEntropy") != null) entropy = AccessTools.FieldRefAccess<Pawn_PsychicEntropyTracker, float>("currentEntropy"); }
+                catch (Exception e) { DNDMLog.Warn("Royalty: neural heat field not found (" + e.Message + ")."); }
+            }
+            if (entropy != null) entropy(pe) = Mathf.Max(0f, pe.EntropyValue - amount);
+            else pe.TryAddEntropy(-amount, source, scale: false);
+        }
+
         /// <summary>A Command_Action with the building's own icon.</summary>
         public static Command_Action Cmd(Thing parent, string key, Action act, int count = -1)
         {
@@ -119,7 +141,7 @@ namespace DNDM
                 icon = parent.def.uiIcon,
                 action = act
             };
-            return c;
+            return DNDMAreas.Gate(c, parent);
         }
     }
 }

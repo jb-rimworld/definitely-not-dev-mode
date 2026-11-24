@@ -121,6 +121,16 @@ namespace DNDM
             return a == null || Works(a);
         }
 
+        /// <summary>
+        /// Gizmo gate of a standing Devil's building: while its area is off and "switched-off areas also stop what already stands"
+        /// is on, its own commands are disabled with the reason (the inspect pane says the same). Returns the command.
+        /// </summary>
+        public static T Gate<T>(T command, Thing parent) where T : Command
+        {
+            if (command != null && parent?.def != null && !DefWorks(parent.def)) command.Disable("DNDM_AreaOffStopped".Translate());
+            return command;
+        }
+
         /// <summary>Area id of a DNDM def ("Extras/InstantDoor"), null for foreign defs.</summary>
         public static string AreaOf(Def d)
         {

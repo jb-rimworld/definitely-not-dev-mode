@@ -69,7 +69,7 @@ namespace DNDM
         {
             var m = GenesModule.Instance;
             int sum = 0;
-            if (m != null)
+            if (m != null && GenesModule.FamWorks(GenesModule.Fam.BandNode))
             {
                 List<Map> maps = Find.Maps;
                 for (int i = 0; i < maps.Count; i++)
@@ -103,13 +103,13 @@ namespace DNDM
         {
             foreach (Gizmo g in base.GetGizmos()) yield return g;
             if (Faction != Faction.OfPlayer) yield break;
-            yield return new Command_Action
+            yield return DNDMAreas.Gate(new Command_Action
             {
                 defaultLabel = "DNDM_Genes_MakeMech".Translate(),
                 defaultDesc = "DNDM_Genes_MakeMech_Desc".Translate(),
                 icon = def.uiIcon,
                 action = ChooseMechanitor
-            };
+            }, this);
         }
 
         void ChooseMechanitor()
@@ -150,7 +150,7 @@ namespace DNDM
 
         void Make(Pawn mechanitor, ThingDef race)
         {
-            if (!Spawned || mechanitor?.mechanitor == null || mechanitor.Dead) return;
+            if (!Spawned || mechanitor?.mechanitor == null || mechanitor.Dead || !GenesModule.FamWorks(GenesModule.Fam.Gestator)) return;
             int cost = Mathf.RoundToInt(race.GetStatValueAbstract(StatDefOf.BandwidthCost));
             var mt = mechanitor.mechanitor;
             int free = mt.TotalBandwidth - mt.UsedBandwidth;

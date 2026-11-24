@@ -69,13 +69,13 @@ namespace DNDM
         {
             foreach (Gizmo g in base.GetGizmos()) yield return g;
             if (Faction != Faction.OfPlayer) yield break;
-            yield return new Command_Action
+            yield return DNDMAreas.Gate(new Command_Action
             {
                 defaultLabel = "DNDM_Genes_Print".Translate(),
                 defaultDesc = "DNDM_Genes_Print_Desc".Translate(),
                 icon = def.uiIcon,
                 action = () => Find.WindowStack.Add(new Dialog_DNDMPick("DNDM_Genes_PickGene".Translate(), GeneOptions(), keepOpen: true))
-            };
+            }, this);
         }
 
         List<Dialog_DNDMPick.Option> GeneOptions()
@@ -106,7 +106,7 @@ namespace DNDM
 
         void Print(GeneDef gene)
         {
-            if (!Spawned) return;
+            if (!Spawned || !GenesModule.FamWorks(GenesModule.Fam.GenePrinter)) return;
             var pack = (Genepack)ThingMaker.MakeThing(ThingDefOf.Genepack);
             pack.Initialize(new List<GeneDef> { gene });
             var m = GenesModule.Instance;
@@ -134,13 +134,13 @@ namespace DNDM
         {
             foreach (Gizmo g in base.GetGizmos()) yield return g;
             if (Faction != Faction.OfPlayer) yield break;
-            yield return new Command_Action
+            yield return DNDMAreas.Gate(new Command_Action
             {
                 defaultLabel = "DNDM_Genes_Implant".Translate(),
                 defaultDesc = "DNDM_Genes_Implant_Desc".Translate(),
                 icon = def.uiIcon,
                 action = ChooseXenogerm
-            };
+            }, this);
         }
 
         static bool Receiver(Pawn p) => p.RaceProps.Humanlike && p.genes != null && !p.Dead
@@ -187,7 +187,7 @@ namespace DNDM
         {
             base.TickRare();
             var m = GenesModule.Instance;
-            if (m == null || !m.implanterAura || !Spawned || Faction != Faction.OfPlayer) return;
+            if (m == null || !m.implanterAura || !Spawned || Faction != Faction.OfPlayer || !GenesModule.FamWorks(GenesModule.Fam.Implanter)) return;
             float r2 = m.implanterRadius * m.implanterRadius;
             var pawns = Map.mapPawns.AllPawnsSpawned;
             for (int i = pawns.Count - 1; i >= 0; i--)
@@ -203,7 +203,9 @@ namespace DNDM
     /// Vanilla growth vat with extra speed: every 250 ticks the occupant gets (factor - 1) x the vanilla age gain on top
     /// (vanilla: 20 age ticks per tick x GrowthVatOccupantSpeed), an embryo's birth tick moves closer by the same factor.
     /// Speed tier is per vat (gizmo), so changing it never touches the occupant. With "no upkeep" the vat keeps its own
-    /// power on (CompDNDMFreePower) and its nutrition topped up.
+    /// power on (CompDNDMFreePower) and its nutrition topped up. Vat learning keeps up with the speed: the VatLearning hediff
+    /// gets (factor - 1) x its vanilla growth on top, so a child grown at x10 learns as much per year of age as in a vanilla vat.
+    /// With "switched-off areas also stop" the extra speed stops; the upkeep stays (a stopped vat must never starve its occupant).
     /// </summary>
     public class Building_DNDMGrowthVat : Building_GrowthVat
     {
@@ -218,7 +220,7 @@ namespace DNDM
                 if (Nutrition(this) < 5f) Nutrition(this) = 10f;
             }
             base.Tick();
-            if (!Spawned || !Working || !this.IsHashIntervalTick(250)) return;
+            if (!Spawned || !Working || !this.IsHashIntervalTick(250) || !GenesModule.FamWorks(GenesModule.Fam.GrowthVat)) return;
             float extra = GenesModule.VatFactor(speedTier) - 1f;
             if (extra <= 0f) return;
             Pawn p = SelectedPawn;
@@ -227,7 +229,9 @@ namespace DNDM
                 float left = (18f - p.ageTracker.AgeBiologicalYearsFloat) * GenDate.TicksPerYear;
                 if (left <= 0f) return;
                 float ticks = 20f * p.GetStatValue(StatDefOf.GrowthVatOccupantSpeed) * extra * 250f;
-                p.ageTracker.Notify_TickedInGrowthVat(Mathf.Max(1, Mathf.RoundToInt(Mathf.Min(ticks, left + 1f))));
+                float given = Mathf.Min(ticks, left + 1f);
+                p.ageTracker.Notify_TickedInGrowthVat(Mathf.Max(1, Mathf.RoundToInt(given)));
+                LearnFaster(p, extra * (ticks > 0f ? given / ticks : 1f));
             }
             else if (selectedEmbryo != null)
             {
@@ -246,6 +250,23 @@ namespace DNDM
                 icon = def.uiIcon,
                 action = () => speedTier = speedTier % 3 + 1
             };
+        }
+
+        /// <summary>Extra vat learning for <paramref name="extra"/> x 250 vanilla ticks (vanilla: severity per day, a skill lesson at max severity).</summary>
+        static void LearnFaster(Pawn p, float extra)
+        {
+            if (extra <= 0f || HediffDefOf.VatLearning == null) return;
+            if (!(p.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.VatLearning) is Hediff_VatLearning h)) return;
+            float perDay = h.def.CompProps<HediffCompProperties_SeverityPerDay>()?.severityPerDay ?? 0f;
+            if (perDay <= 0f) return;
+            float add = perDay * 250f / GenDate.TicksPerDay * extra;
+            for (int guard = 0; add > 0f && guard < 50; guard++)
+            {
+                float room = h.def.maxSeverity - h.Severity;
+                if (add < room) { h.Severity += add; break; }
+                add -= Mathf.Max(0f, room);
+                h.Learn();   // vanilla: one skill lesson, severity back to the start
+            }
         }
 
         public override string GetInspectString()

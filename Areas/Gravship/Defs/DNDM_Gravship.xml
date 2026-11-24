@@ -58,6 +58,9 @@
       <isInert>true</isInert>
     </building>
     <comps>
+      <!-- vanilla thruster code reads CompBreakdownable unconditionally (CanBeActive, inspect string); without it the thruster never
+           links and its inspect pane throws. Patch_DNDMNeverBreaksDown keeps it from ever breaking down. -->
+      <li Class="CompProperties_Breakdownable"/>
       <li Class="CompProperties_GravshipThruster">
         <statOffsets>
           <GravshipRange>50</GravshipRange>
@@ -128,6 +131,9 @@
       <isInert>true</isInert>
     </building>
     <comps>
+      <!-- vanilla thruster code reads CompBreakdownable unconditionally (CanBeActive, inspect string); without it the thruster never
+           links and its inspect pane throws. Patch_DNDMNeverBreaksDown keeps it from ever breaking down. -->
+      <li Class="CompProperties_Breakdownable"/>
       <li Class="CompProperties_GravshipThruster">
         <statOffsets>
           <GravshipRange>200</GravshipRange>
@@ -198,6 +204,9 @@
       <isInert>true</isInert>
     </building>
     <comps>
+      <!-- vanilla thruster code reads CompBreakdownable unconditionally (CanBeActive, inspect string); without it the thruster never
+           links and its inspect pane throws. Patch_DNDMNeverBreaksDown keeps it from ever breaking down. -->
+      <li Class="CompProperties_Breakdownable"/>
       <li Class="CompProperties_GravshipThruster">
         <statOffsets>
           <GravshipRange>1000</GravshipRange>

@@ -65,7 +65,7 @@ namespace DNDM
             {
                 var pe = p.psychicEntropy;
                 if (pe == null || !p.HasPsylink || !FaithUtil.InRange(parent, p.Position, r)) continue;
-                if (pe.EntropyValue > 0f) pe.TryAddEntropy(-Mathf.Max(pe.MaxEntropy, 1f) * share, parent, scale: false);
+                FaithUtil.CoolNeuralHeat(pe, Mathf.Max(pe.MaxEntropy, 1f) * share, parent);
                 pe.OffsetPsyfocusDirectly(share);
             }
         }
