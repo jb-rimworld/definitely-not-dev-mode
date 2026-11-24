@@ -141,6 +141,8 @@ namespace DNDM
     }
 
     /// <summary>Delivers the settings changes made while the window was open, once it is closed (one cheap check per frame).</summary>
+    // FW-REQUEST: a "settings window closed" hook (KitModBase.OnSettingsWindowClosed or change key "window:closed") would replace this
+    // patch; see _Planung_Upgrade_2026-11-24/handoff/FW_requests/DefinitelyNotDevMode.md #5.
     [HarmonyPatch(typeof(Root), nameof(Root.Update))]
     static class Patch_DNDMSettingsFlush
     {

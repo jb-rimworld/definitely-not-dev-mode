@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using JBFramework;
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace DNDM
@@ -45,6 +46,7 @@ namespace DNDM
                 s.WhenSwitched(on => DNDMMod.K?.Log.Info(mm.Id, "area switched " + (on ? "on" : "off")));
                 s.WithDiagnosis(() => AreaLines(mm));
                 s.WithRemoval(rep => KitRemoval.RemoveThings(d => d.GetModExtension<DNDMDefExtension>()?.category == mm.Id, rep));
+                s.WithRemoval(rep => RemoveFloors(mm, rep));
             }
             DNDMSettingsTable.Settings(r);
             DNDMSettingsTable.Presets(r);
@@ -56,7 +58,24 @@ namespace DNDM
             // shared functions of the framework (replace DNDM's own material menu and tier change)
             KitMaterialMenu.AfterDropdownPick(k, d => d.GetModExtension<DNDMDefExtension>() != null && d.MadeFromStuff, true);
             // an occupied holding platform would eject its entity on a swap (DeSpawn ejects): no tier gizmo while occupied
-            KitTiers.Families(k, TierFamily, TierOfDef, t => !(t is Building_HoldingPlatform hp && hp.Occupied), null);
+            KitTiers.Families(k, TierFamily, TierOfDef, t => !(t is Building_HoldingPlatform hp && hp.Occupied), AfterTierSwap);
+        }
+
+        /// <summary>"Prepare for removal": Devil's floors of the area go back to what lies under them (a save without the mod then has no unknown terrain).</summary>
+        static void RemoveFloors(DNDMModule m, List<string> report)
+        {
+            if (Find.Maps == null) return;
+            int n = 0;
+            foreach (var map in Find.Maps)
+                foreach (var c in map.AllCells)
+                {
+                    var t = map.terrainGrid.TerrainAt(c);
+                    if (t?.GetModExtension<DNDMDefExtension>()?.category != m.Id) continue;
+                    map.terrainGrid.RemoveTopLayer(c, false);
+                    if (map.terrainGrid.TerrainAt(c)?.GetModExtension<DNDMDefExtension>() != null) map.terrainGrid.SetTerrain(c, TerrainDefOf.Soil);
+                    n++;
+                }
+            if (n > 0) report.Add(m.Id + ": " + n + " Devil's floor tiles removed");
         }
 
         /// <summary>Tier family of a DNDM building: its architect family (dropdown group) and, for walls, the wall kind.</summary>
@@ -69,6 +88,17 @@ namespace DNDM
         }
 
         static int TierOfDef(ThingDef d) => d.GetModExtension<DNDMDefExtension>()?.tier ?? 0;
+
+        /// <summary>
+        /// After a tier change: a battery keeps its charge as a share of its capacity (handoff test 16: half full stays half full; the
+        /// framework keeps the absolute energy, capped).
+        /// </summary>
+        static void AfterTierSwap(Thing old, Thing neu)
+        {
+            var ob = old.TryGetComp<CompPowerBattery>();
+            var nb = neu.TryGetComp<CompPowerBattery>();
+            if (ob != null && nb != null && ob.Props.storedEnergyMax > 0f) nb.SetStoredEnergyPct(Mathf.Clamp01(ob.StoredEnergy / ob.Props.storedEnergyMax));
+        }
 
         static IEnumerable<string> AreaLines(DNDMModule m)
         {

@@ -138,7 +138,8 @@ W("")
 W("        internal static void Pages(KitRegistry r)")
 W("        {")
 for pg in S.PAGES:
-    W("            r.Page(%s, %s, %s).WithOrder(%d).InSection(%s);" % (cs(pg["id"]), cs(pg["en"]), pg["draw"], pg["order"], cs(pg["section"])))
+    W("            r.Page(%s, %s, %s).WithOrder(%d).InSection(%s)%s;" % (cs(pg["id"]), cs(pg["en"]), pg["draw"], pg["order"], cs(pg["section"]),
+                                                              ".WithIcon(%s)" % cs(pg["icon"]) if pg.get("icon") else ""))
 W("        }")
 W("    }")
 W("}")
@@ -155,6 +156,7 @@ def keyed(lang):
     for sec in S.SECTIONS:
         add(P + ".Section." + sec["id"], sec["en"], sec["de"])
         add(P + ".Section." + sec["id"] + ".Desc", sec["en_desc"], sec["de_desc"])
+        if sec.get("requires"): add(P + ".Section." + sec["id"] + ".Requires", sec["requires"][0], sec["requires"][1])
     for r in S.ROWS:
         k = key_of(r)
         add(P + ".Setting." + k, r["en"], r["de"])

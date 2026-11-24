@@ -605,6 +605,7 @@ section("hospitality", "HospitalityModule", "Hospitality",
         "Gastlichkeit", "Teufels-Concierge, -Geldautomat, -Croupier und -Kritiker für Hearth & Harbor.",
         "Things/DNDM/Hospitality/DevilConcierge_MkIII_south", only="juliusberger00.hearthharbor", only_name="Hearth & Harbor",
         legacy="Hospitality_enabled")
+SECTIONS[-1]["requires"] = ("Needs Hearth & Harbor.", "Braucht Hearth & Harbor.")
 group("Buildings", "Gebäude")
 for i, (fam, en, de) in enumerate([("Concierge", "Devil's Concierge", "Teufels-Concierge"), ("Atm", "Devil's ATM", "Teufels-Geldautomat"),
                                    ("Croupier", "Devil's Croupier", "Teufels-Croupier"), ("Critic", "Devil's Critic", "Teufels-Kritiker")]):
@@ -987,9 +988,12 @@ COMPAT = [
 ]
 
 PAGES = [
-    dict(id="creatormods", en="Creator: mods", de="Schöpfer: Mods", draw="DNDMPages.DrawCreatorMods", section="replicator", order=200),
-    dict(id="productionmods", en="Production: mods", de="Produktion: Mods", draw="DNDMPages.DrawProductionMods", section="production", order=210),
-    dict(id="zerobuildmods", en="Zero Build: mods", de="Zero Build: Mods", draw="DNDMPages.DrawZeroBuildMods", section="zerobuild", order=220),
+    dict(id="creatormods", en="Creator: mods", de="Schöpfer: Mods", draw="DNDMPages.DrawCreatorMods", section="replicator", order=200,
+         icon="Things/DNDM/Production/DevilCreator_MkIII_south"),
+    dict(id="productionmods", en="Production: mods", de="Produktion: Mods", draw="DNDMPages.DrawProductionMods", section="production", order=210,
+         icon="Things/DNDM/Production/DevilCreator_MkI_south"),
+    dict(id="zerobuildmods", en="Zero Build: mods", de="Zero Build: Mods", draw="DNDMPages.DrawZeroBuildMods", section="zerobuild", order=220,
+         icon="Things/DNDM/Walls/Icons/DevilEverlastingWall_MenuIcon"),
 ]
 
 ENUMS = {

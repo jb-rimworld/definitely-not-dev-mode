@@ -398,9 +398,9 @@ namespace DNDM
 
         internal static void Pages(KitRegistry r)
         {
-            r.Page("creatormods", "Creator: mods", DNDMPages.DrawCreatorMods).WithOrder(200).InSection("replicator");
-            r.Page("productionmods", "Production: mods", DNDMPages.DrawProductionMods).WithOrder(210).InSection("production");
-            r.Page("zerobuildmods", "Zero Build: mods", DNDMPages.DrawZeroBuildMods).WithOrder(220).InSection("zerobuild");
+            r.Page("creatormods", "Creator: mods", DNDMPages.DrawCreatorMods).WithOrder(200).InSection("replicator").WithIcon("Things/DNDM/Production/DevilCreator_MkIII_south");
+            r.Page("productionmods", "Production: mods", DNDMPages.DrawProductionMods).WithOrder(210).InSection("production").WithIcon("Things/DNDM/Production/DevilCreator_MkI_south");
+            r.Page("zerobuildmods", "Zero Build: mods", DNDMPages.DrawZeroBuildMods).WithOrder(220).InSection("zerobuild").WithIcon("Things/DNDM/Walls/Icons/DevilEverlastingWall_MenuIcon");
         }
     }
 }

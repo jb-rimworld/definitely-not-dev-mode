@@ -258,6 +258,37 @@ namespace DNDM
 
         public override bool Visible => (!mirror || DNDMArchitect.ShowInVanillaTabs) && base.Visible;
 
+        static AccessTools.FieldRef<Designator_Dropdown, bool> chosenRef;
+        static bool chosenTried;
+
+        /// <summary>
+        /// Until a tier was picked the entry shows the family's name ("Devil's Wall...") instead of vanilla's "first element + ...",
+        /// which for a stuffed first element read "Devil's Wall Mk. I......". After a pick: the picked tier, as vanilla does.
+        /// </summary>
+        public override string Label
+        {
+            get
+            {
+                if (Elements.Count > 1 && (Elements[0] as Designator_Place)?.PlacingDef?.designatorDropdown is DesignatorDropdownGroupDef g && !g.label.NullOrEmpty() && !Chosen)
+                    return g.LabelCap + "...";
+                return base.Label;
+            }
+        }
+
+        bool Chosen
+        {
+            get
+            {
+                if (!chosenTried)
+                {
+                    chosenTried = true;
+                    try { if (AccessTools.Field(typeof(Designator_Dropdown), "activeDesignatorSet") != null) chosenRef = AccessTools.FieldRefAccess<Designator_Dropdown, bool>("activeDesignatorSet"); }
+                    catch { chosenRef = null; }
+                }
+                return chosenRef != null && chosenRef(this);
+            }
+        }
+
         public override void ProcessInput(Event ev)
         {
             var visible = Elements.Where(e => e.Visible).ToList();

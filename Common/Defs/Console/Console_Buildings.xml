@@ -92,6 +92,7 @@
        30000 days means it does not fade in any colony that lives to see it. One per other pawn. -->
   <ThoughtDef>
     <defName>DNDM_Console_DevilsWord</defName>
+    <label>the Devil's word</label>
     <thoughtClass>Thought_MemorySocial</thoughtClass>
     <durationDays>30000</durationDays>
     <stackLimit>300</stackLimit>

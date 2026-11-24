@@ -6,4 +6,12 @@
   <DNDM_Extras_MoodAuraThought.stages.1.description>Ich fühle mich bemerkenswert gut mit allem. Verdächtig gut. Immer noch gut.</DNDM_Extras_MoodAuraThought.stages.1.description>
   <DNDM_Extras_MoodAuraThought.stages.2.label>Teufels-Nirwana</DNDM_Extras_MoodAuraThought.stages.2.label>
   <DNDM_Extras_MoodAuraThought.stages.2.description>Nichts spielt eine Rolle und es ist wundervoll. Der Überfall kann warten.</DNDM_Extras_MoodAuraThought.stages.2.description>
+  <DNDM_Extras_MoodAuraThought.label>Teufels-Glühen</DNDM_Extras_MoodAuraThought.label>
+  <DNDM_DevishEmanatorSoothe.label>psychische Teufels-Beruhigung</DNDM_DevishEmanatorSoothe.label>
+  <DNDM_DevishEmanatorSoothe.stages.0.label>psychische Teufels-Beruhigung (Mk. I)</DNDM_DevishEmanatorSoothe.stages.0.label>
+  <DNDM_DevishEmanatorSoothe.stages.0.description>Irgendwas summt in meinem Hinterkopf. Ist bestimmt nichts. Mir geht es großartig.</DNDM_DevishEmanatorSoothe.stages.0.description>
+  <DNDM_DevishEmanatorSoothe.stages.1.label>psychische Teufels-Beruhigung (Mk. II)</DNDM_DevishEmanatorSoothe.stages.1.label>
+  <DNDM_DevishEmanatorSoothe.stages.1.description>Das Summen ist lauter geworden, meine gute Laune auch. Fragen stellen fühlt sich optional an.</DNDM_DevishEmanatorSoothe.stages.1.description>
+  <DNDM_DevishEmanatorSoothe.stages.2.label>psychische Teufels-Beruhigung (Mk. III)</DNDM_DevishEmanatorSoothe.stages.2.label>
+  <DNDM_DevishEmanatorSoothe.stages.2.description>Alles ist wunderbar. Alles war schon immer wunderbar. Definitiv kein Dev Mode.</DNDM_DevishEmanatorSoothe.stages.2.description>
 </LanguageData>

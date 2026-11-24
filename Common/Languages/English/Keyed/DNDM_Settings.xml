@@ -25,6 +25,7 @@
   <DNDM.Section.zerobuild.Desc>Sledgehammer for every building of the game: no materials, no skill, almost no work. Off by default.</DNDM.Section.zerobuild.Desc>
   <DNDM.Section.hospitality>Hospitality</DNDM.Section.hospitality>
   <DNDM.Section.hospitality.Desc>Devil's Concierge, ATM, Croupier and Critic for Hearth &amp; Harbor.</DNDM.Section.hospitality.Desc>
+  <DNDM.Section.hospitality.Requires>Needs Hearth &amp; Harbor.</DNDM.Section.hospitality.Requires>
   <DNDM.Section.console>Console</DNDM.Section.console>
   <DNDM.Section.console.Desc>The Devil's Console and Pocket Console: stand on it and edit pawns (skills, passions, traits, needs, healing, genes, faith).</DNDM.Section.console.Desc>
   <DNDM.Section.genes>Genes &amp; Mechs</DNDM.Section.genes>

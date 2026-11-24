@@ -6,6 +6,7 @@
        DNDM.DNDMExtrasMapComponent every 250 ticks: ONE memory (this thought) per pawn, stage = strongest aura in range, so auras never stack. -->
   <ThoughtDef>
     <defName>DNDM_Extras_MoodAuraThought</defName>
+    <label>devil's glow</label>
     <durationDays>0.05</durationDays>
     <stackLimit>1</stackLimit>
     <showBubble>false</showBubble>

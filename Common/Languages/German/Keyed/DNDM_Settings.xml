@@ -25,6 +25,7 @@
   <DNDM.Section.zerobuild.Desc>Vorschlaghammer für jedes Gebäude des Spiels: kein Material, kein Können, fast keine Arbeit. Standardmäßig aus.</DNDM.Section.zerobuild.Desc>
   <DNDM.Section.hospitality>Gastlichkeit</DNDM.Section.hospitality>
   <DNDM.Section.hospitality.Desc>Teufels-Concierge, -Geldautomat, -Croupier und -Kritiker für Hearth &amp; Harbor.</DNDM.Section.hospitality.Desc>
+  <DNDM.Section.hospitality.Requires>Braucht Hearth &amp; Harbor.</DNDM.Section.hospitality.Requires>
   <DNDM.Section.console>Konsole</DNDM.Section.console>
   <DNDM.Section.console.Desc>Die Teufels-Konsole und die Taschenkonsole: draufstellen und Personen bearbeiten (Fertigkeiten, Leidenschaften, Merkmale, Bedürfnisse, Heilung, Gene, Glaube).</DNDM.Section.console.Desc>
   <DNDM.Section.genes>Gene &amp; Mechs</DNDM.Section.genes>

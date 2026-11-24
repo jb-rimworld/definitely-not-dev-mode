@@ -102,6 +102,7 @@
 
   <ThoughtDef>
     <defName>DNDM_DevishEmanatorSoothe</defName>
+    <label>devil's psychic soothe</label>
     <workerClass>DNDM.ThoughtWorker_FurnEmanator</workerClass>
     <effectMultiplyingStat>PsychicSensitivity</effectMultiplyingStat>
     <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>

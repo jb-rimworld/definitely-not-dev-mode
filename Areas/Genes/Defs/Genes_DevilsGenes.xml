@@ -696,6 +696,7 @@
   <!-- Devil's grin: stage = tier of the best active mood gene (ThoughtWorker_DNDMGeneMood). -->
   <ThoughtDef>
     <defName>DNDM_Genes_DevilsGrin</defName>
+    <label>Devil's grin</label>
     <workerClass>DNDM.ThoughtWorker_DNDMGeneMood</workerClass>
     <validWhileDespawned>true</validWhileDespawned>
     <stages>
