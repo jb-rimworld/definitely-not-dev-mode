@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_CP_Ano_DarkMaterials.label>Dunkle Materialien</DNDM_CP_Ano_DarkMaterials.label>
+  <DNDM_CP_Ano_DarkMaterials.description>Bioferrit, Splitter, verdrehtes Fleisch und Grauensleder. Von nichts geerntet, das geschrien hat.</DNDM_CP_Ano_DarkMaterials.description>
+
+  <DNDM_CP_Ano_Shards.label>Ein Haufen Splitter</DNDM_CP_Ano_Shards.label>
+  <DNDM_CP_Ano_Shards.description>Splitter, eine ganze Menge. Der dunkle Archotech hätte sie gern zurück.</DNDM_CP_Ano_Shards.description>
+
+  <DNDM_CP_Ano_Serums.label>Serumschrank</DNDM_CP_Ano_Serums.label>
+  <DNDM_CP_Ano_Serums.description>Juggernaut-, Metallblut-, Gedankentaub-, Leerensicht- und Ghul-Wiederbelebungsserum. Nebenwirkungen im Kleingedruckten, und das steht in der Leere.</DNDM_CP_Ano_Serums.description>
+
+  <DNDM_CP_Ano_GhoulParts.label>Ghul-Aufrüstung</DNDM_CP_Ano_GhoulParts.label>
+  <DNDM_CP_Ano_GhoulParts.description>Adrenalin- und Ätzherzen, Metallblutherzen, Widerhaken und Panzerung. Dein Ghul, nur mehr davon.</DNDM_CP_Ano_GhoulParts.description>
+
+  <DNDM_CP_Ano_Containment.label>Eindämmungs-Set (verpackt)</DNDM_CP_Ano_Containment.label>
+  <DNDM_CP_Ano_Containment.description>Halteplattform, Hemmer, Ernter, Annäherungsmelder und Schlafunterdrücker, verpackt. Die Vanilla-Versionen, für alle, die richtig leiden wollen.</DNDM_CP_Ano_Containment.description>
+
+  <DNDM_CP_Ano_ShardTools.label>Splitter-Werkzeug</DNDM_CP_Ano_ShardTools.label>
+  <DNDM_CP_Ano_ShardTools.description>Psychoschock- und Wahnsinnslanzen, Biomutationslanze und -pulser, Tierpulser, Störfackel-Pack. Werkzeug für Probleme, die du eingeladen hast.</DNDM_CP_Ano_ShardTools.description>
+
+  <DNDM_CP_Ano_Weapons.label>Anomalie-Arsenal</DNDM_CP_Ano_Weapons.label>
+  <DNDM_CP_Ano_Weapons.description>Hellcat-Gewehre, Verbrenner, Nervenstachler, Rucksack-Geschütze und Totleben-Granaten.</DNDM_CP_Ano_Weapons.description>
+
+  <DNDM_CP_Ano_Cultist.label>Kultisten-Garderobe</DNDM_CP_Ano_Cultist.label>
+  <DNDM_CP_Ano_Cultist.description>Laborkittel und Kultistenmasken für jede Person der Kolonie. Natürlich nur für die Forschung.</DNDM_CP_Ano_Cultist.description>
+
+  <DNDM_CP_Ano_Curios.label>Verstörende Kuriositäten</DNDM_CP_Ano_Curios.label>
+  <DNDM_CP_Ano_Curios.description>Folianten, Wiedergänger-Wirbel und -Rückgrat, graues Fleisch, ein Nervenklumpen, Vorboten-Samen und ein Monolith-Bruchstück. Untersuche sie. Oder nicht. Sie untersuchen dich so oder so.</DNDM_CP_Ano_Curios.description>
+
+  <DNDM_CP_Ano_GoldenCube.label>Der goldene Würfel</DNDM_CP_Ano_GoldenCube.label>
+  <DNDM_CP_Ano_GoldenCube.description>Ein goldener Würfel. Wer ihn ansieht, will weiter hinsehen. Genau das ist das Problem.</DNDM_CP_Ano_GoldenCube.description>
+</LanguageData>

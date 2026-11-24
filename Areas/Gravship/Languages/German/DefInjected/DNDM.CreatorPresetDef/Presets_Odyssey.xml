@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_CP_Ody_GravMaterials.label>Gravschiff-Material</DNDM_CP_Ody_GravMaterials.label>
+  <DNDM_CP_Ody_GravMaterials.description>Gravkerne, Gravlite-Platten und Vakstein-Blöcke: alles, wofür eine Werft einen Mond verlangen würde.</DNDM_CP_Ody_GravMaterials.description>
+
+  <DNDM_CP_Ody_GravModules.label>Gravschiff-Module (verpackt)</DNDM_CP_Ody_GravModules.label>
+  <DNDM_CP_Ody_GravModules.description>Steuerpult, Triebwerke, Treibstoffoptimierer, Signalstörer, Subpersona-Kern, Schild, Feldverstärker und Energiezelle, verpackt und einbaufertig.</DNDM_CP_Ody_GravModules.description>
+
+  <DNDM_CP_Ody_SpareEngine.label>Ein Ersatz-Gravantrieb</DNDM_CP_Ody_SpareEngine.label>
+  <DNDM_CP_Ody_SpareEngine.description>Ein Gravantrieb, verpackt. Glitzerwelt-Werften brauchen Jahre. Das hier braucht einen Auftrag.</DNDM_CP_Ody_SpareEngine.description>
+
+  <DNDM_CP_Ody_ShuttleKit.label>Shuttle-Teile</DNDM_CP_Ody_ShuttleKit.label>
+  <DNDM_CP_Ody_ShuttleKit.description>Shuttle-Triebwerke und das Chemfuel, damit sie sich lohnen.</DNDM_CP_Ody_ShuttleKit.description>
+
+  <DNDM_CP_Ody_VacsuitSet.label>Vakuumanzug-Set</DNDM_CP_Ody_VacsuitSet.label>
+  <DNDM_CP_Ody_VacsuitSet.description>Ein Vakuumanzug mit Helm für jede Person der Kolonie. Das All ist kalt und verhandelt nicht.</DNDM_CP_Ody_VacsuitSet.description>
+
+  <DNDM_CP_Ody_VacuumBody.label>Vakuum-Körperteile</DNDM_CP_Ody_VacuumBody.label>
+  <DNDM_CP_Ody_VacuumBody.description>Vakhaut-Drüsen, Piloten-Assistenten und Blutwärmer für Leute, die lieber keinen Anzug tragen.</DNDM_CP_Ody_VacuumBody.description>
+
+  <DNDM_CP_Ody_UniqueGuns.label>Einzigartige Waffen</DNDM_CP_Ody_UniqueGuns.label>
+  <DNDM_CP_Ody_UniqueGuns.description>Eine von jeder einzigartigen Odyssey-Waffe. Jede hat einen Namen und eine Vergangenheit. Du kannst ihr eine Zukunft geben.</DNDM_CP_Ody_UniqueGuns.description>
+
+  <DNDM_CP_Ody_BeamKit.label>Strahlwiederholer</DNDM_CP_Ody_BeamKit.label>
+  <DNDM_CP_Ody_BeamKit.description>Strahlwiederholer, Jägerpacks und Cerebrex-Knoten. Die Zukunft der Gewalt, in Großpackung.</DNDM_CP_Ody_BeamKit.description>
+
+  <DNDM_CP_Ody_Wildlife.label>Wildwaren</DNDM_CP_Ody_Wildlife.label>
+  <DNDM_CP_Ody_Wildlife.description>Mastodon-Stoßzähne, Alpha-Thrumbo-Horn, seltene Leder und Wolle. Niemand wurde zertrampelt. Vermutlich.</DNDM_CP_Ody_Wildlife.description>
+
+  <DNDM_CP_Ody_Curios.label>Entdecker-Kuriositäten</DNDM_CP_Ody_Curios.label>
+  <DNDM_CP_Ody_Curios.description>Archäische Samen, Obsidian, Bewusstseins-Katalysatoren, Psilocaps und eine Karte. Ein Souvenirladen für die andere Seite der Welt.</DNDM_CP_Ody_Curios.description>
+</LanguageData>

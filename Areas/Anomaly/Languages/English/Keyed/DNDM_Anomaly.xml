@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Anomaly>Containment</DNDM_Tab_Anomaly>
+  <DNDM_Creator_Tab_Anomaly>Anomaly: dark things</DNDM_Creator_Tab_Anomaly>
+  <DNDM_Anomaly_PlatformAbsolute>Containment: absolute. Nothing held here escapes.</DNDM_Anomaly_PlatformAbsolute>
+  <DNDM_Anomaly_WardenOff>Switched off in the mod settings: entities here can escape again.</DNDM_Anomaly_WardenOff>
+  <DNDM_Anomaly_WardenInspect>Entities held on this map: {0}. None of them leaves.</DNDM_Anomaly_WardenInspect>
+  <DNDM_Anomaly_BioferriteInspect>Bioferrite a day: {0} (x{1}). Collected: {2}.</DNDM_Anomaly_BioferriteInspect>
+  <DNDM_Anomaly_LecternInspect>Anomaly knowledge from study on this map: x{0}.</DNDM_Anomaly_LecternInspect>
+  <DNDM_Anomaly_DialAdvance>Advance the monolith</DNDM_Anomaly_DialAdvance>
+  <DNDM_Anomaly_DialAdvanceDesc>Activates the void monolith one level now, without the discoveries it would normally want. A colonist on the monolith's map is named as the one who did it.</DNDM_Anomaly_DialAdvanceDesc>
+  <DNDM_Anomaly_DialAdvanceConfirm>Advance the monolith to "{0}"? Everything that level brings starts now, and there is no way back down.</DNDM_Anomaly_DialAdvanceConfirm>
+  <DNDM_Anomaly_DialNoColonist>Nobody free on the monolith's map to stand next to it.</DNDM_Anomaly_DialNoColonist>
+  <DNDM_Anomaly_DialNoMonolith>There is no void monolith in this world.</DNDM_Anomaly_DialNoMonolith>
+  <DNDM_Anomaly_DialNoNext>The monolith cannot be pushed further from here.</DNDM_Anomaly_DialNoNext>
+  <DNDM_Anomaly_DialHold>Hold the monolith</DNDM_Anomaly_DialHold>
+  <DNDM_Anomaly_DialHoldDesc>While on, the void monolith never activates by itself. Quests that wait for the next level wait as long as you hold it.</DNDM_Anomaly_DialHoldDesc>
+  <DNDM_Anomaly_DialHoldConfirm>Hold the monolith? The story stops at this level until you let go. Quests waiting for the next level wait too.</DNDM_Anomaly_DialHoldConfirm>
+  <DNDM_Anomaly_DialInspect>Monolith level: {0}.</DNDM_Anomaly_DialInspect>
+  <DNDM_Anomaly_DialHeld>Held: it will not activate by itself.</DNDM_Anomaly_DialHeld>
+  <DNDM_Anomaly_FocusInspect>Psychic rituals have no cooldown.</DNDM_Anomaly_FocusInspect>
+  <DNDM_Anomaly_TroughInspect>Ghouls fed on this map: {0}.</DNDM_Anomaly_TroughInspect>
+  <DNDM_Anomaly_EscapeNever>Devil's containment: never</DNDM_Anomaly_EscapeNever>
+  <DNDM_Anomaly_SwapOccupied>Empty the holding platform before you change its tier. The occupant would take the opportunity.</DNDM_Anomaly_SwapOccupied>
+</LanguageData>

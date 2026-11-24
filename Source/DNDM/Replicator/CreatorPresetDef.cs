@@ -48,7 +48,8 @@ namespace DNDM
         [Unsaved] int cachedCount;
         [Unsaved] string cachedHaystack;
 
-        public static readonly string[] Tabs = { "RawResources", "RawFood", "Meals", "Manufactured", "Medical", "Apparel", "Weapons", "Implants", "Items", "Buildings", "Kits" };
+        public static readonly string[] Tabs = { "RawResources", "RawFood", "Meals", "Manufactured", "Medical", "Apparel", "Weapons", "Implants", "Items", "Buildings", "Kits",
+            /* [area Gravship/Anomaly] DLC tabs; their presets and tab labels live in Areas/<AreaId> */ "Odyssey", "Anomaly" };
 
         public bool HasQualityThings => Resolve(null, 1, false, false).Any(l => l.hasQuality);
 

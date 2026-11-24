@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AnoPlatform</defName>
+    <label>Devil's Holding Platform</label>
+    <description>Mk. I to III. Chains with opinions. Mk. III lets nothing go.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AnoBioferrite</defName>
+    <label>Devil's Bioferrite Harvester</label>
+    <description>Mk. I to III. Bioferrite from every held entity on the map, without touching any of them.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AnoElectro</defName>
+    <label>Devil's Electroharvester</label>
+    <description>Mk. I to III. Electricity from every held entity on the map. The entities are not consulted.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AnoLectern</defName>
+    <label>Devil's Research Lectern</label>
+    <description>Mk. I to III. More Anomaly knowledge from every study on the map.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AnoFocus</defName>
+    <label>Devil's Ritual Focus</label>
+    <description>Mk. I to III. Psychic rituals at better quality, and no waiting between them.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+</Defs>

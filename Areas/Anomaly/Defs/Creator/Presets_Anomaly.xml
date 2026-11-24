@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_DarkMaterials</defName>
+    <label>dark materials</label>
+    <description>Bioferrite, shards, twisted meat and dread leather. Harvested from nothing that screamed.</description>
+    <tab>Anomaly</tab>
+    <group>Materials</group>
+    <order>10</order>
+    <items>
+      <li><thing>Bioferrite</thing><stacks>4</stacks></li>
+      <li><thing>Shard</thing><stacks>2</stacks></li>
+      <li><thing>Meat_Twisted</thing><stacks>2</stacks></li>
+      <li><thing>Leather_Dread</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_Shards</defName>
+    <label>a pile of shards</label>
+    <description>Shards, lots of them. The dark archotech would like them back.</description>
+    <tab>Anomaly</tab>
+    <group>Materials</group>
+    <order>20</order>
+    <items>
+      <li><thing>Shard</thing><stacks>6</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_Serums</defName>
+    <label>serum cabinet</label>
+    <description>Juggernaut, metalblood, mind-numb, voidsight and ghoul resurrection serum. Side effects in the small print, which is in the void.</description>
+    <tab>Anomaly</tab>
+    <order>10</order>
+    <items>
+      <li><thing>JuggernautSerum</thing></li>
+      <li><thing>MetalbloodSerum</thing></li>
+      <li><thing>MindNumbSerum</thing></li>
+      <li><thing>VoidsightSerum</thing></li>
+      <li><thing>GhoulResurrectionSerum</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_GhoulParts</defName>
+    <label>ghoul upgrades</label>
+    <description>Adrenal and corrosive hearts, metalblood hearts, barbs and plating. Your ghoul, but more so.</description>
+    <tab>Anomaly</tab>
+    <order>20</order>
+    <items>
+      <li><thing>AdrenalHeart</thing><count>2</count></li>
+      <li><thing>CorrosiveHeart</thing><count>2</count></li>
+      <li><thing>MetalbloodHeart</thing><count>2</count></li>
+      <li><thing>GhoulBarbs</thing><count>2</count></li>
+      <li><thing>GhoulPlating</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_Containment</defName>
+    <label>containment kit (packed)</label>
+    <description>Holding platform, inhibitors, harvesters, proximity detector and sleep suppressor, packed. The vanilla ones, for people who like to suffer properly.</description>
+    <tab>Anomaly</tab>
+    <group>Containment</group>
+    <order>10</order>
+    <items>
+      <li><thing>HoldingPlatform</thing><count>2</count></li>
+      <li><thing>ElectricInhibitor</thing><count>2</count></li>
+      <li><thing>ShardInhibitor</thing><count>2</count></li>
+      <li><thing>Electroharvester</thing></li>
+      <li><thing>BioferriteHarvester</thing></li>
+      <li><thing>ProximityDetector</thing><count>2</count></li>
+      <li><thing>SleepSuppressor</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_ShardTools</defName>
+    <label>shard tools</label>
+    <description>Psychic shock and insanity lances, biomutation lance and pulser, animal pulser, disruptor flare pack. Tools for problems you invited.</description>
+    <tab>Anomaly</tab>
+    <group>Containment</group>
+    <order>20</order>
+    <items>
+      <li><thing>Apparel_ShardPsychicShockLance</thing></li>
+      <li><thing>Apparel_ShardPsychicInsanityLance</thing></li>
+      <li><thing>Apparel_BiomutationLance</thing></li>
+      <li><thing>BiomutationPulser</thing></li>
+      <li><thing>ShardAnimalPulser</thing></li>
+      <li><thing>Apparel_DisruptorFlarePack</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_Weapons</defName>
+    <label>anomaly arsenal</label>
+    <description>Hellcat rifles, incinerators, nerve spikers, pack turrets and deadlife shells.</description>
+    <tab>Anomaly</tab>
+    <group>Weapons</group>
+    <order>10</order>
+    <quality>Excellent</quality>
+    <items>
+      <li><thing>Gun_HellcatRifle</thing><count>2</count></li>
+      <li><thing>Gun_Incinerator</thing><count>2</count></li>
+      <li><thing>NerveSpiker</thing><count>2</count></li>
+      <li><thing>Apparel_PackTurret</thing><count>2</count></li>
+      <li><thing>Shell_Deadlife</thing><stacks>2</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_Cultist</defName>
+    <label>cultist wardrobe</label>
+    <description>Lab coats and cultist masks for every colonist. For research, obviously.</description>
+    <tab>Anomaly</tab>
+    <group>Weapons</group>
+    <order>20</order>
+    <perColonist>true</perColonist>
+    <quality>Good</quality>
+    <items>
+      <li><thing>Apparel_LabCoat</thing></li>
+      <li><thing>Apparel_CultistMask</thing></li>
+      <li><thing>Apparel_CeremonialCultistMask</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_Curios</defName>
+    <label>unsettling curios</label>
+    <description>Tomes, revenant spine and vertebrae, gray flesh, a neural lump, harbinger seeds and a monolith fragment. Study them. Or don't. They will study you either way.</description>
+    <tab>Anomaly</tab>
+    <order>30</order>
+    <items>
+      <li><thing>Tome</thing><count>3</count></li>
+      <li><thing>RevenantSpine</thing></li>
+      <li><thing>RevenantVertebrae</thing></li>
+      <li><thing>GrayFleshSample</thing></li>
+      <li><thing>FleshmassNeuralLump</thing></li>
+      <li><thing>HarbingerSeed</thing></li>
+      <li><thing>MonolithFragment</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ano_GoldenCube</defName>
+    <label>the golden cube</label>
+    <description>One golden cube. Whoever looks at it will want to keep looking. That is the problem.</description>
+    <tab>Anomaly</tab>
+    <order>40</order>
+    <items>
+      <li><thing>GoldenCube</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+</Defs>

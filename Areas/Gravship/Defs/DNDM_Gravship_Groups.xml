@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GravThruster</defName>
+    <label>Devil's Thruster</label>
+    <description>Mk. I to III. Gravship range in numbers the flight school would call fiction.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GravFuelTank</defName>
+    <label>Devil's Fuel Tank</label>
+    <description>Mk. I to III. Fills itself. Nobody hauls chemfuel ever again.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GravFieldExtender</defName>
+    <label>Devil's Field Extender</label>
+    <description>Mk. I to III. More substructure and more room to put it. The grav engine stops counting.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_GravLifeSupport</defName>
+    <label>Devil's Life Support</label>
+    <description>Mk. I to III. Air in, vacuum out, temperature where people like it.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+</Defs>

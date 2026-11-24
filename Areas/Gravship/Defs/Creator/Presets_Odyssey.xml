@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_GravMaterials</defName>
+    <label>gravship materials</label>
+    <description>Gravcores, gravlite panels and vacstone blocks: everything a shipyard would charge you a moon for.</description>
+    <tab>Odyssey</tab>
+    <group>Gravship</group>
+    <order>10</order>
+    <items>
+      <li><thing>Gravcore</thing><stacks>2</stacks></li>
+      <li><thing>GravlitePanel</thing><stacks>3</stacks></li>
+      <li><thing>BlocksVacstone</thing><stacks>3</stacks></li>
+      <li><thing>Steel</thing><stacks>3</stacks></li>
+      <li><thing>Plasteel</thing><stacks>2</stacks></li>
+      <li><thing>ComponentIndustrial</thing><stacks>2</stacks></li>
+      <li><thing>ComponentSpacer</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_GravModules</defName>
+    <label>gravship modules (packed)</label>
+    <description>Pilot console, thrusters, fuel optimizer, signal jammer, subpersona core, shield, field extender and power cell, packed and ready to install.</description>
+    <tab>Odyssey</tab>
+    <group>Gravship</group>
+    <order>20</order>
+    <items>
+      <li><thing>PilotConsole</thing></li>
+      <li><thing>SmallThruster</thing><count>2</count></li>
+      <li><thing>LargeThruster</thing><count>2</count></li>
+      <li><thing>FuelOptimizer</thing></li>
+      <li><thing>SignalJammer</thing></li>
+      <li><thing>PilotSubpersonaCore</thing></li>
+      <li><thing>GravshipShieldGenerator</thing></li>
+      <li><thing>GravFieldExtender</thing><count>2</count></li>
+      <li><thing>GravcorePowerCell</thing></li>
+      <li><thing>OxygenPump</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_SpareEngine</defName>
+    <label>a spare grav engine</label>
+    <description>One grav engine, packed. Glitterworld shipyards take years. This takes a bill.</description>
+    <tab>Odyssey</tab>
+    <group>Gravship</group>
+    <order>30</order>
+    <items>
+      <li><thing>GravEngine</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_ShuttleKit</defName>
+    <label>shuttle parts</label>
+    <description>Shuttle engines and the chemfuel to make them worth it.</description>
+    <tab>Odyssey</tab>
+    <group>Gravship</group>
+    <order>40</order>
+    <items>
+      <li><thing>ShuttleEngine</thing><stacks>1</stacks></li>
+      <li><thing>Chemfuel</thing><stacks>4</stacks></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_VacsuitSet</defName>
+    <label>vacsuit set</label>
+    <description>A vacsuit and helmet for every colonist. Space is cold and does not negotiate.</description>
+    <tab>Odyssey</tab>
+    <group>Vacuum</group>
+    <order>10</order>
+    <perColonist>true</perColonist>
+    <quality>Good</quality>
+    <items>
+      <li><thing>Apparel_Vacsuit</thing></li>
+      <li><thing>Apparel_VacsuitHelmet</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_VacuumBody</defName>
+    <label>vacuum body parts</label>
+    <description>Vacskin glands, pilot assistants and blood warmers for people who would rather not wear a suit.</description>
+    <tab>Odyssey</tab>
+    <group>Vacuum</group>
+    <order>20</order>
+    <items>
+      <li><thing>VacskinGland</thing><count>2</count></li>
+      <li><thing>PilotAssistant</thing><count>2</count></li>
+      <li><thing>BloodWarmer</thing><count>2</count></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_UniqueGuns</defName>
+    <label>unique guns</label>
+    <description>One of every unique Odyssey gun. Each has a name and a past. You can give them a future.</description>
+    <tab>Odyssey</tab>
+    <group>Weapons</group>
+    <order>10</order>
+    <items>
+      <li><thing>Gun_AssaultRifle_Unique</thing></li>
+      <li><thing>Gun_BeamRepeater_Unique</thing></li>
+      <li><thing>Gun_BoltActionRifle_Unique</thing></li>
+      <li><thing>Gun_ChainShotgun_Unique</thing></li>
+      <li><thing>Gun_ChargeLance_Unique</thing></li>
+      <li><thing>Gun_ChargeRifle_Unique</thing></li>
+      <li><thing>Gun_HeavySMG_Unique</thing></li>
+      <li><thing>Gun_HellcatRifle_Unique</thing></li>
+      <li><thing>Gun_LMG_Unique</thing></li>
+      <li><thing>Gun_Minigun_Unique</thing></li>
+      <li><thing>Gun_Revolver_Unique</thing></li>
+      <li><thing>Gun_SniperRifle_Unique</thing></li>
+      <li><thing>Bow_Great_Unique</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_BeamKit</defName>
+    <label>beam repeaters</label>
+    <description>Beam repeaters, hunter packs and cerebrex nodes. The future of violence, in bulk.</description>
+    <tab>Odyssey</tab>
+    <group>Weapons</group>
+    <order>20</order>
+    <items>
+      <li><thing>Gun_BeamRepeater</thing><count>2</count></li>
+      <li><thing>Apparel_PackHunter</thing><count>2</count></li>
+      <li><thing>Apparel_CerebrexNode</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_Wildlife</defName>
+    <label>wild goods</label>
+    <description>Mastodon tusks, alpha thrumbo horn, rare leathers and wool. Nobody was trampled. Probably.</description>
+    <tab>Odyssey</tab>
+    <order>10</order>
+    <items>
+      <li><thing>MastodonTusk</thing></li>
+      <li><thing>AlphaThrumboHorn</thing></li>
+      <li><thing>Leather_AlphaThrumbo</thing></li>
+      <li><thing>Leather_Mastodon</thing></li>
+      <li><thing>Leather_Mink</thing></li>
+      <li><thing>Leather_Sealskin</thing></li>
+      <li><thing>Leather_Hippo</thing></li>
+      <li><thing>Leather_Armadillo</thing></li>
+      <li><thing>WoolMastodon</thing></li>
+      <li><thing>WoolMuskox</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+
+  <DNDM.CreatorPresetDef>
+    <defName>DNDM_CP_Ody_Curios</defName>
+    <label>explorer's curios</label>
+    <description>Archean seeds, obsidian, sentience catalysts, psilocaps and a map. A gift shop for the far side of the world.</description>
+    <tab>Odyssey</tab>
+    <order>20</order>
+    <items>
+      <li><thing>ArcheanSeed</thing></li>
+      <li><thing>Obsidian</thing><stacks>2</stacks></li>
+      <li><thing>SentienceCatalyst</thing></li>
+      <li><thing>Drug_Psilocap</thing></li>
+      <li><thing>Map</thing></li>
+    </items>
+  </DNDM.CreatorPresetDef>
+</Defs>

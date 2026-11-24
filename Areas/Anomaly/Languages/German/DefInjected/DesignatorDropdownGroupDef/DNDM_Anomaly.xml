@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_AnoPlatform.label>Teufels-Halteplattform</DNDM_Group_AnoPlatform.label>
+  <DNDM_Group_AnoPlatform.description>Mk. I bis III. Ketten mit Meinung. Mk. III lässt nichts mehr los.</DNDM_Group_AnoPlatform.description>
+  <DNDM_Group_AnoBioferrite.label>Teufels-Bioferrit-Ernter</DNDM_Group_AnoBioferrite.label>
+  <DNDM_Group_AnoBioferrite.description>Mk. I bis III. Bioferrit von jeder gehaltenen Entität auf der Karte, ohne eine davon anzufassen.</DNDM_Group_AnoBioferrite.description>
+  <DNDM_Group_AnoElectro.label>Teufels-Elektroernter</DNDM_Group_AnoElectro.label>
+  <DNDM_Group_AnoElectro.description>Mk. I bis III. Strom von jeder gehaltenen Entität auf der Karte. Die Entitäten werden nicht gefragt.</DNDM_Group_AnoElectro.description>
+  <DNDM_Group_AnoLectern.label>Teufels-Forschungspult</DNDM_Group_AnoLectern.label>
+  <DNDM_Group_AnoLectern.description>Mk. I bis III. Mehr Anomalie-Wissen aus jeder Untersuchung auf der Karte.</DNDM_Group_AnoLectern.description>
+  <DNDM_Group_AnoFocus.label>Teufels-Ritualfokus</DNDM_Group_AnoFocus.label>
+  <DNDM_Group_AnoFocus.description>Mk. I bis III. Psychische Rituale in besserer Qualität und ohne Wartezeit dazwischen.</DNDM_Group_AnoFocus.description>
+</LanguageData>

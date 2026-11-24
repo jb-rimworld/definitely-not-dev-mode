@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ===== Devil's Containment (only loaded with Anomaly: Areas/Anomaly, LoadFolders IfModActive Ludeon.RimWorld.Anomaly) =====
+       Free, no research, no monolith level needed. Strengths are def data; the descriptions quote them.
+       Never tradeable, no trade tags: nothing here reaches traders, quests, raids or NPC bases. -->
+  <ThingDef Name="DNDM_AnomalyBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>Anomaly</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>20</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="HoldingPlatformBase">
+    <defName>DNDM_Anomaly_HoldingPlatform_MkI</defName>
+    <designatorDropdown>DNDM_Group_AnoPlatform</designatorDropdown>
+    <label>Devil's Holding Platform Mk. I</label>
+    <description>A holding platform with 50 extra containment strength on top of the room's. The entity is still allowed to have hopes.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilHoldingPlatform_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <uiOrder>3221</uiOrder>
+    <minMonolithLevel>0</minMonolithLevel>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Mass>30</Mass>
+      <Flammability>0</Flammability>
+      <ContainmentStrength>50</ContainmentStrength>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_EntityHolderPlatform">
+        <untetheredGraphicTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainsUntethered</untetheredGraphicTexPath>
+        <tilingChainTexPath>Things/Building/HoldingPlatform/HoldingPlatform_EntityChain_StrongOutline</tilingChainTexPath>
+        <baseChainFastenerTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainFastener</baseChainFastenerTexPath>
+        <targetChainFastenerTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainFastener_StrongOutline</targetChainFastenerTexPath>
+        <entityLungeSoundHi>EntityChainHigh</entityLungeSoundHi>
+        <entityLungeSoundLow>EntityChainLow</entityLungeSoundLow>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsPlatform">
+        <absolute>false</absolute>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="HoldingPlatformBase">
+    <defName>DNDM_Anomaly_HoldingPlatform_MkII</defName>
+    <designatorDropdown>DNDM_Group_AnoPlatform</designatorDropdown>
+    <label>Devil's Holding Platform Mk. II</label>
+    <description>A holding platform with 150 extra containment strength on top of the room's. Escapes become a rumour.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilHoldingPlatform_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <uiOrder>3221</uiOrder>
+    <minMonolithLevel>0</minMonolithLevel>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Mass>30</Mass>
+      <Flammability>0</Flammability>
+      <ContainmentStrength>150</ContainmentStrength>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_EntityHolderPlatform">
+        <untetheredGraphicTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainsUntethered</untetheredGraphicTexPath>
+        <tilingChainTexPath>Things/Building/HoldingPlatform/HoldingPlatform_EntityChain_StrongOutline</tilingChainTexPath>
+        <baseChainFastenerTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainFastener</baseChainFastenerTexPath>
+        <targetChainFastenerTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainFastener_StrongOutline</targetChainFastenerTexPath>
+        <entityLungeSoundHi>EntityChainHigh</entityLungeSoundHi>
+        <entityLungeSoundLow>EntityChainLow</entityLungeSoundLow>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsPlatform">
+        <absolute>false</absolute>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="HoldingPlatformBase">
+    <defName>DNDM_Anomaly_HoldingPlatform_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AnoPlatform</designatorDropdown>
+    <label>Devil's Holding Platform Mk. III</label>
+    <description>A holding platform with 1,000 extra containment strength. Absolute: nothing held here ever tries to escape, and its activity stays at zero (switchable in the mod settings). Releasing it is still your call.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilHoldingPlatform_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <uiOrder>3221</uiOrder>
+    <minMonolithLevel>0</minMonolithLevel>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Mass>30</Mass>
+      <Flammability>0</Flammability>
+      <ContainmentStrength>1000</ContainmentStrength>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_EntityHolderPlatform">
+        <untetheredGraphicTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainsUntethered</untetheredGraphicTexPath>
+        <tilingChainTexPath>Things/Building/HoldingPlatform/HoldingPlatform_EntityChain_StrongOutline</tilingChainTexPath>
+        <baseChainFastenerTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainFastener</baseChainFastenerTexPath>
+        <targetChainFastenerTexPath>Things/Building/HoldingPlatform/HoldingPlatform_ChainFastener_StrongOutline</targetChainFastenerTexPath>
+        <entityLungeSoundHi>EntityChainHigh</entityLungeSoundHi>
+        <entityLungeSoundLow>EntityChainLow</entityLungeSoundLow>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsPlatform">
+        <absolute>true</absolute>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_Warden</defName>
+    <label>Devil's Warden</label>
+    <description>While it stands on a map, nothing held on any holding platform there tries to escape and no held entity's activity rises (switchable in the mod settings). Contained things that never get out never get to attack anyone. Unfair to the entities. Fine.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilWarden</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3222</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsWarden" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_BioferriteHarvester_MkI</defName>
+    <designatorDropdown>DNDM_Group_AnoBioferrite</designatorDropdown>
+    <label>Devil's Bioferrite Harvester Mk. I</label>
+    <description>Collects x3 the vanilla bioferrite rate of every entity held on this map and drops it next to itself. No cables, no needles, no consent forms.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilBioferriteHarvester_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3223</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsBioferrite">
+        <factor>3</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_BioferriteHarvester_MkII</defName>
+    <designatorDropdown>DNDM_Group_AnoBioferrite</designatorDropdown>
+    <label>Devil's Bioferrite Harvester Mk. II</label>
+    <description>Collects x10 the vanilla bioferrite rate of every entity held on this map and drops it next to itself. No cables, no needles, no consent forms.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilBioferriteHarvester_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3223</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsBioferrite">
+        <factor>10</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_BioferriteHarvester_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AnoBioferrite</designatorDropdown>
+    <label>Devil's Bioferrite Harvester Mk. III</label>
+    <description>Collects x100 the vanilla bioferrite rate of every entity held on this map and drops it next to itself. No cables, no needles, no consent forms.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilBioferriteHarvester_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3223</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsBioferrite">
+        <factor>100</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_Electroharvester_MkI</defName>
+    <designatorDropdown>DNDM_Group_AnoElectro</designatorDropdown>
+    <label>Devil's Electroharvester Mk. I</label>
+    <description>Produces x3 the vanilla electroharvester rate (200 W per unit of body size, changeable in the mod settings) for every entity held on this map, without the vanilla cap and without burning anyone. Connect it to a conduit.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilElectroharvester_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3224</uiOrder>
+    <tickerType>Normal</tickerType>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsElectro">
+        <basePowerConsumption>-1</basePowerConsumption>
+        <factor>3</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_Electroharvester_MkII</defName>
+    <designatorDropdown>DNDM_Group_AnoElectro</designatorDropdown>
+    <label>Devil's Electroharvester Mk. II</label>
+    <description>Produces x10 the vanilla electroharvester rate (200 W per unit of body size, changeable in the mod settings) for every entity held on this map, without the vanilla cap and without burning anyone. Connect it to a conduit.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilElectroharvester_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3224</uiOrder>
+    <tickerType>Normal</tickerType>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsElectro">
+        <basePowerConsumption>-1</basePowerConsumption>
+        <factor>10</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_Electroharvester_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AnoElectro</designatorDropdown>
+    <label>Devil's Electroharvester Mk. III</label>
+    <description>Produces x100 the vanilla electroharvester rate (200 W per unit of body size, changeable in the mod settings) for every entity held on this map, without the vanilla cap and without burning anyone. Connect it to a conduit.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilElectroharvester_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3224</uiOrder>
+    <tickerType>Normal</tickerType>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsElectro">
+        <basePowerConsumption>-1</basePowerConsumption>
+        <factor>100</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_ResearchLectern_MkI</defName>
+    <designatorDropdown>DNDM_Group_AnoLectern</designatorDropdown>
+    <label>Devil's Research Lectern Mk. I</label>
+    <description>Every study on this map gives x3 Anomaly knowledge. Only the strongest lectern on the map counts. The notes are suspiciously legible.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilResearchLectern_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3225</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsLectern">
+        <factor>3</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_ResearchLectern_MkII</defName>
+    <designatorDropdown>DNDM_Group_AnoLectern</designatorDropdown>
+    <label>Devil's Research Lectern Mk. II</label>
+    <description>Every study on this map gives x10 Anomaly knowledge. Only the strongest lectern on the map counts. The notes are suspiciously legible.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilResearchLectern_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3225</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsLectern">
+        <factor>10</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_ResearchLectern_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AnoLectern</designatorDropdown>
+    <label>Devil's Research Lectern Mk. III</label>
+    <description>Every study on this map gives x100 Anomaly knowledge. Only the strongest lectern on the map counts. The notes are suspiciously legible.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilResearchLectern_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3225</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsLectern">
+        <factor>100</factor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_MonolithDial</defName>
+    <label>Devil's Monolith Dial</label>
+    <description>Two buttons for the void monolith. Advance: the monolith goes up one level now, discoveries or not; there is no way back down. Hold: the monolith never wakes up by itself; quests waiting for the next level will wait with it. Both ask first.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilMonolithDial</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3226</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsMonolithDial" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_RitualFocus_MkI</defName>
+    <designatorDropdown>DNDM_Group_AnoFocus</designatorDropdown>
+    <label>Devil's Ritual Focus Mk. I</label>
+    <description>Adds 25% psychic ritual quality to a ritual spot within 10 cells (up to four count). While one stands anywhere, psychic rituals have no cooldown (switchable in the mod settings).</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilRitualFocus_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3227</uiOrder>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <PsychicRitualQuality>0.25</PsychicRitualQuality>
+        </statOffsets>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>4</maxSimultaneous>
+        <maxDistance>10</maxDistance>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsRitualFocus" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_RitualFocus_MkII</defName>
+    <designatorDropdown>DNDM_Group_AnoFocus</designatorDropdown>
+    <label>Devil's Ritual Focus Mk. II</label>
+    <description>Adds 50% psychic ritual quality to a ritual spot within 10 cells (up to four count). While one stands anywhere, psychic rituals have no cooldown (switchable in the mod settings).</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilRitualFocus_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3227</uiOrder>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <PsychicRitualQuality>0.5</PsychicRitualQuality>
+        </statOffsets>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>4</maxSimultaneous>
+        <maxDistance>10</maxDistance>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsRitualFocus" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_RitualFocus_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AnoFocus</designatorDropdown>
+    <label>Devil's Ritual Focus Mk. III</label>
+    <description>Adds 100% psychic ritual quality to a ritual spot within 10 cells (up to four count). While one stands anywhere, psychic rituals have no cooldown (switchable in the mod settings). One is enough for full quality.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilRitualFocus_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3227</uiOrder>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <PsychicRitualQuality>1</PsychicRitualQuality>
+        </statOffsets>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>4</maxSimultaneous>
+        <maxDistance>10</maxDistance>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsRitualFocus" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AnomalyBase">
+    <defName>DNDM_Anomaly_GhoulTrough</defName>
+    <label>Devil's Ghoul Trough</label>
+    <description>Every ghoul of yours on this map is always fed. The trough is empty. It has always been empty.</description>
+    <graphicData>
+      <texPath>DNDM/Anomaly/DevilGhoulTrough</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <uiOrder>3228</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DevilsGhoulTrough" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Anomaly</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Gravship>Gravschiff</DNDM_Tab_Gravship>
+  <DNDM_Creator_Tab_Odyssey>Odyssey: All und Gravschiff</DNDM_Creator_Tab_Odyssey>
+  <DNDM_Gravship_TankInspect>Füllt sich nach jedem Flug selbst.</DNDM_Gravship_TankInspect>
+  <DNDM_Gravship_InspectNow>Gravantrieb jetzt inspizieren</DNDM_Gravship_InspectNow>
+  <DNDM_Gravship_InspectNowDesc>Markiert den Gravantrieb auf dieser Karte als inspiziert, genau als wäre jemand hingegangen: Er gehört dir, die Gravtech-Forschung öffnet sich und seine Quest beginnt.</DNDM_Gravship_InspectNowDesc>
+  <DNDM_Gravship_NoEngine>Auf dieser Karte steht kein Gravantrieb.</DNDM_Gravship_NoEngine>
+  <DNDM_Gravship_ComputerInspect>Keine Startsperre: {0}. Perfekter Start und perfekte Landung: {1}.</DNDM_Gravship_ComputerInspect>
+  <DNDM_Gravship_On>an</DNDM_Gravship_On>
+  <DNDM_Gravship_Off>aus (Mod-Einstellungen)</DNDM_Gravship_Off>
+  <DNDM_Gravship_LifeInspect>Atembar gehaltene Räume: {0}. Temperatur gehalten zwischen {1} und {2}.</DNDM_Gravship_LifeInspect>
+  <DNDM_Gravship_AnchorInspect>Diese Karte bleibt, wenn das Gravschiff abhebt.</DNDM_Gravship_AnchorInspect>
+  <DNDM_Gravship_AnchorOff>In den Mod-Einstellungen abgeschaltet: Diese Karte wird beim Abflug aufgegeben.</DNDM_Gravship_AnchorOff>
+</LanguageData>

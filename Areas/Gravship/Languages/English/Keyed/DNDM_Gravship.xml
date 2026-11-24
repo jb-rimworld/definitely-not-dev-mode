@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Gravship>Gravship</DNDM_Tab_Gravship>
+  <DNDM_Creator_Tab_Odyssey>Odyssey: space and gravship</DNDM_Creator_Tab_Odyssey>
+  <DNDM_Gravship_TankInspect>Refills itself after every flight.</DNDM_Gravship_TankInspect>
+  <DNDM_Gravship_InspectNow>Inspect the grav engine now</DNDM_Gravship_InspectNow>
+  <DNDM_Gravship_InspectNowDesc>Marks the grav engine on this map as inspected, exactly as if a colonist had walked up to it: it becomes yours, the gravtech research opens and its quest starts.</DNDM_Gravship_InspectNowDesc>
+  <DNDM_Gravship_NoEngine>There is no grav engine on this map.</DNDM_Gravship_NoEngine>
+  <DNDM_Gravship_ComputerInspect>No launch cooldown: {0}. Perfect launch and landing: {1}.</DNDM_Gravship_ComputerInspect>
+  <DNDM_Gravship_On>on</DNDM_Gravship_On>
+  <DNDM_Gravship_Off>off (mod settings)</DNDM_Gravship_Off>
+  <DNDM_Gravship_LifeInspect>Rooms kept breathable: {0}. Temperature kept between {1} and {2}.</DNDM_Gravship_LifeInspect>
+  <DNDM_Gravship_AnchorInspect>This map stays when the gravship leaves.</DNDM_Gravship_AnchorInspect>
+  <DNDM_Gravship_AnchorOff>Switched off in the mod settings: this map is abandoned when the gravship leaves.</DNDM_Gravship_AnchorOff>
+</LanguageData>
