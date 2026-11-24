@@ -55,7 +55,7 @@ def keyed(lang):
 en, de = keyed("English"), keyed("German")
 for k in en.keys() - de.keys(): bad.append(f"Keyed {k} missing in German")
 for k in de.keys() - en.keys(): bad.append(f"Keyed {k} missing in English")
-src = "\n".join(p.read_text() for p in (R / "Source").rglob("*.cs") if "/obj/" not in str(p))
+src = "\n".join(p.read_text() for p in (R / "Source").rglob("*.cs") if "/obj/" not in str(p) and "/Testing/" not in str(p))  # test code (JB_TESTS) never ships
 used = set(re.findall(r'"(DNDM_[A-Za-z0-9_]+)"\.(?:Translate|CanTranslate)', src))
 used |= set(re.findall(r'(?:Check|Slider|ProdUi\.T|ProdUi\.Hint|TierSliders)\([^"]*"(DNDM_[A-Za-z0-9_]+)"', src))
 for k in re.findall(r'FaithUtil\.Cmd\([^"]*"(DNDM_[A-Za-z0-9_]+)"', src):  # faith wave: gizmo keys get _Label/_Desc

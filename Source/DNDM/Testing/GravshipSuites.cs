@@ -1,0 +1,244 @@
+#if JB_TESTS
+// dndm.gravship: area Gravship (Odyssey), merged handoff DNDM_Areas_merged.md tests 36-45 (46, save/load mid-flight, see the handoff),
+// plus the unverified grav anchor points of DNDM_Gravship.md (same-tile landing, abandon confirmation, map kept).
+//   JBFramework/tools/jbmod DefinitelyNotDevMode test dndm.gravship <label>
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using HarmonyLib;
+using JBFramework;
+using JBFramework.Testing;
+using RimWorld;
+using RimWorld.Planet;
+using UnityEngine;
+using Verse;
+using Verse.AI.Group;
+using static DNDM.Testing.DNDMTestKit;
+using static DNDM.Testing.AreaKit;
+
+namespace DNDM.Testing
+{
+    sealed class GravshipSuite : KitTestSuite
+    {
+        public override string Name => "dndm.gravship";
+        public override int MaxTicks => 20000;
+
+        readonly List<Thing> made = new List<Thing>();
+        readonly List<(IntVec3 c, TerrainDef t)> terrain = new List<(IntVec3, TerrainDef)>();
+        Thing Keep(Thing x) { if (x != null) made.Add(x); return x; }
+        static ThingDef T2(string fam, int tier = 0) => T("DNDM_Gravship_" + fam + (tier > 0 ? "_Mk" + KitTiers.Roman(tier) : ""));
+
+        public override IEnumerable<int> Run(TestContext t)
+        {
+            if (!ModsConfig.OdysseyActive) { t.Check(GravshipModule.Instance == null || !GravshipModule.Instance.Available, "without Odyssey the area is absent"); yield break; }
+            var g = new SettingsGuard();
+            bool inspected = Find.ResearchManager.gravEngineInspected;
+            try { foreach (var y in Body(t, g)) yield return y; }
+            finally
+            {
+                g.Restore();
+                foreach (var x in Enumerable.Reverse(made)) Gone(x);
+                made.Clear();
+                foreach (var (c, tr) in terrain) { var tg = t.Map.terrainGrid; if (tg.FoundationAt(c) != null) tg.RemoveFoundation(c, false); if (tr != null && !tr.isFoundation && tg.TerrainAt(c) != tr) tg.SetTerrain(c, tr); }
+                terrain.Clear();
+            }
+        }
+
+        IEnumerable<int> Body(TestContext t, SettingsGuard g)
+        {
+            var m = GravshipModule.Instance;
+            var map = t.Map;
+            t.Check(m != null, "Gravship module registered");
+            if (m == null) yield break;
+            if (!Field(map, 18, 14, out var r)) { t.Check(false, "a free 18x14 area"); yield break; }
+            Clear(map, r);
+            foreach (var c in r) { terrain.Add((c, map.terrainGrid.TerrainAt(c))); Substructure(map, c); }
+            var engine = Keep(Put(map, ThingDefOf.GravEngine, r.CenterCell)) as Building_GravEngine;
+            yield return 30;
+            t.Check(engine != null && engine.Spawned, "a grav engine on substructure");
+            if (engine == null) yield break;
+
+            // 36. thruster ---------------------------------------------------------------------------------------------------------
+            float range0 = engine.GetStatValue(StatDefOf.GravshipRange);
+            var thCell = new IntVec3(r.minX, 0, r.CenterCell.z);
+            foreach (var c in CellRect.FromLimits(r.minX - 6, thCell.z - 1, r.minX - 1, thCell.z + 2).ClipInsideMap(map))   // exhaust zone (west of the ship) free
+                foreach (var x in c.GetThingList(map).ToList()) if (!(x is Pawn) && x.def.destroyable) x.Destroy(DestroyMode.Vanish);
+            var th = Keep(Put(map, T2("Thruster", 1), thCell, Rot4.East));   // rot East = exhaust to the west, away from the engine
+            yield return 30;
+            float range1 = engine.GetStatValue(StatDefOf.GravshipRange);
+            var thF = th.TryGetComp<CompGravshipFacility>();
+            t.Note("engine faction " + engine.Faction + ", valid substructure " + engine.ValidSubstructure.Count + ", thruster on it " + engine.OnValidSubstructure(th) + ", can be active " + thF?.CanBeActive + ", links " + thF?.LinkedBuildings?.Count);
+            t.Check(Mathf.Abs(range1 - range0 - 50f) < 0.5f, "Thruster Mk. I: GravshipRange " + range0 + " → " + range1 + " (+50)");
+            var th3 = KitTiers.Swap(th, KitTiers.SiblingAt(th.def, 3)); made.Remove(th); Keep(th3);
+            yield return 30;
+            float range3 = engine.GetStatValue(StatDefOf.GravshipRange);
+            t.Check(th3 != null && th3.Rotation == Rot4.East, "tier change keeps the rotation (" + th3?.Rotation + ")");
+            if (th3 == null) yield break;
+            t.Check(Mathf.Abs(range3 - range0 - 1000f) < 0.5f, "Thruster Mk. III: +" + (range3 - range0) + " (+1000)");
+            var thC = th3.TryGetComp<CompGravshipThruster>();
+            var block = Keep(Put(map, ThingDefOf.Wall, th3.Position + new IntVec3(-2, 0, 0)));
+            yield return 300;
+            t.Check(thC != null && thC.Blocked, "a blocked exhaust is detected by vanilla (" + th3.GetInspectString().Split('\n').FirstOrDefault(l => l.ToLower().Contains("block")) + ")");
+            Gone(block);
+
+            // 37/38. fuel tanks -------------------------------------------------------------------------------------------------------
+            var tank1 = Keep(Put(map, T2("FuelTank", 1), r.CenterCell + new IntVec3(4, 0, 0)));
+            var tank1b = Keep(Put(map, T2("FuelTank", 1), r.CenterCell + new IntVec3(4, 0, 3)));
+            var vtank = Keep(Put(map, ThingDefOf.ChemfuelTank, r.CenterCell + new IntVec3(4, 0, -3)));
+            yield return 30;
+            var f1 = tank1.TryGetComp<CompRefuelable>(); var f1b = tank1b.TryGetComp<CompRefuelable>(); var fv = vtank.TryGetComp<CompRefuelable>();
+            fv.Refuel(fv.Props.fuelCapacity);
+            t.Check(f1.Fuel >= 999f && f1.Props.fuelCapacity == 1000f, "Devil's Fuel Tank Mk. I: 1000 chemfuel, full (" + f1.Fuel + ")");
+            t.Check(engine.TotalFuel >= 2000f + fv.Fuel - 1f, "the engine counts it: total fuel " + engine.TotalFuel);
+            t.Check(!f1.ShouldAutoRefuelNow && f1.Props.autoRefuelPercent <= 0f, "no refuel jobs (auto refuel off)");
+            t.Check(tank1.def.GetCompProperties<CompProperties_Explosive>() == null, "no explosive comp: a destroyed tank does not explode");
+            float tot = engine.TotalFuel, vBefore = fv.Fuel;
+            float burn = tot * 0.3f;
+            // what Building_GravEngine.ConsumeFuel(tile) does after the path cost: every active fuel provider loses the same share
+            foreach (var gc in engine.GravshipComponents) if (gc.CanBeActive && gc.Props.providesFuel) { var rf = gc.parent.GetComp<CompRefuelable>(); rf?.ConsumeFuel(rf.Fuel * burn / tot); }
+            t.Check(f1.Fuel < 999f && fv.Fuel < vBefore, "a launch drains all tanks proportionally (Devil's " + f1.Fuel.ToString("0") + ", vanilla " + fv.Fuel.ToString("0") + ")");
+            float vAfter = fv.Fuel;
+            yield return 260;
+            t.Check(f1.Fuel >= 999f && f1b.Fuel >= 999f && Mathf.Abs(fv.Fuel - vAfter) < 0.01f, "after 250 ticks the Devil's tanks are full again, the vanilla one is not");
+            // 45. tank tier change half full → Mk. III refills
+            f1.ConsumeFuel(500f);
+            var tank3 = KitTiers.Swap(tank1, KitTiers.SiblingAt(tank1.def, 3)); made.Remove(tank1); Keep(tank3);
+            yield return 260;
+            t.Check(tank3?.TryGetComp<CompRefuelable>()?.Fuel >= 49999f, "tank Mk. I half full → Mk. III: " + tank3?.TryGetComp<CompRefuelable>()?.Fuel + " (50,000)");
+            // 44. area off: standing tanks keep working; offStopsStanding: they stop
+            g.Set("dndm.gravshipOnFuelTank", false); Apply();
+            t.Check(EntryOf(T2("FuelTank", 1))?.Visible != true, "Fuel Tank family off: hidden");
+            f1b.ConsumeFuel(500f);
+            yield return 260;
+            t.Check(f1b.Fuel >= 999f, "family off: the standing tank still refills");
+            g.Set("dndm.offStopsStanding", true); Apply();
+            f1b.ConsumeFuel(500f);
+            yield return 260;
+            t.Check(f1b.Fuel < 600f, "with \"switched-off areas also stop\": no refill (" + f1b.Fuel + ")");
+            g.Set("dndm.offStopsStanding", false); g.Set("dndm.gravshipOnFuelTank", true); Apply();
+
+            // 39. field extender ------------------------------------------------------------------------------------------------------
+            float sup0 = engine.GetStatValue(StatDefOf.SubstructureSupport);
+            var fe = Keep(Put(map, T2("FieldExtender", 3), r.CenterCell + new IntVec3(-3, 0, 3)));
+            yield return 30;
+            float sup3 = engine.GetStatValue(StatDefOf.SubstructureSupport);
+            t.Check(sup3 - sup0 >= 99999f, "Field Extender Mk. III: substructure support " + sup0 + " → " + sup3 + " (+100,000)");
+            float radius = fe.def.GetCompProperties<CompProperties_SubstructureFootprint>()?.radius ?? 0f;
+            t.Check(Mathf.Abs(radius - 56.9f) < 0.05f, "footprint radius 56.9 (" + radius + ")");
+            var pw = fe.def.PlaceWorkers?.OfType<PlaceWorker_InRangeOfGravEngine>().FirstOrDefault();
+            var farCell = CellFinder.RandomClosewalkCellNear((engine.Position + new IntVec3(80, 0, 80)).ClampInsideMap(map), map, 5);
+            bool farOk = pw != null && pw.AllowsPlacing(fe.def, farCell, Rot4.North, map).Accepted;
+            t.Check(pw != null && (!farOk || farCell.DistanceTo(engine.Position) < 56.9f), "placement outside the range is refused (" + farCell.DistanceTo(engine.Position).ToString("0") + " cells)");
+
+            // 40. flight computer: cooldown, launch quality, landing -------------------------------------------------------------------
+            var comp = Keep(Put(map, GravshipModule.ComputerDef, r.CenterCell + new IntVec3(-3, 0, -3)));
+            yield return 30;
+            t.Check(GravshipModule.HasComputer(engine), "the flight computer counts for this engine");
+            engine.cooldownCompleteTick = Find.TickManager.TicksGame + 60000;
+            yield return 260;
+            t.Check(engine.cooldownCompleteTick == -1, "cooldown cleared within 250 ticks");
+            var console = Keep(Put(map, ThingDef.Named("PilotConsole"), r.CenterCell + new IntVec3(0, 0, -3), Rot4.South));
+            yield return 30;
+            var pc = console.TryGetComp<CompPilotConsole>();
+            t.Check(pc?.engine == engine, "a pilot console linked to the engine");
+            engine.launchInfo = new LaunchInfo { quality = 0.05f, doNegativeOutcome = true };
+            var job = new LordJob_Ritual();
+            AreaKit.SetField(job, "selectedTarget", new TargetInfo(console));
+            AccessTools.Method(typeof(Patch_DNDMPerfectLaunch), "Postfix").Invoke(null, new object[] { 1f, job });
+            t.Check(engine.launchInfo.quality == 1f && !engine.launchInfo.doNegativeOutcome, "a 0-skill launch (quality 5 %) becomes quality 100 %, no bad landing");
+            t.Check(Patched(typeof(RitualOutcomeEffectWorker_GravshipLaunch), "Apply") && Patched(typeof(WorldComponent_GravshipController), "LandingEnded"), "launch and landing patches applied");
+            int bad = 0;
+            var ctl = Find.GravshipController;
+            var gravField = AccessTools.Field(typeof(WorldComponent_GravshipController), "gravship");
+            var ship = (Gravship)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(Gravship));
+            var engField = AccessTools.GetDeclaredFields(typeof(Gravship)).FirstOrDefault(f => f.FieldType == typeof(Building_GravEngine));
+            engField?.SetValue(ship, engine);
+            object oldShip = gravField.GetValue(ctl);
+            gravField.SetValue(ctl, ship);
+            try
+            {
+                for (int i = 0; i < 20; i++)
+                {
+                    engine.launchInfo = new LaunchInfo { quality = 0.05f, doNegativeOutcome = true };   // as after an aborted landing (x2 chance)
+                    AccessTools.Method(typeof(Patch_DNDMNoBadLanding), "Prefix").Invoke(null, new object[] { ctl });
+                    if (engine.launchInfo.doNegativeOutcome) bad++;
+                }
+            }
+            finally { gravField.SetValue(ctl, oldShip); }
+            t.Check(engField != null && bad == 0, "20 landings that rolled a bad outcome (also after an abort): " + bad + " bad");
+
+            // 41. inspect gizmo ----------------------------------------------------------------------------------------------------------
+            if (!Find.ResearchManager.gravEngineInspected)
+            {
+                var ins = Gizmo(comp, "DNDM_Gravship_InspectNow".Translate()) as Command_Action;
+                t.Check(ins != null && !ins.Disabled, "\"Inspect the grav engine now\" shown on an uninspected engine");
+                int quests = Find.QuestManager.QuestsListForReading.Count;
+                ins?.action();
+                t.Check(Find.ResearchManager.gravEngineInspected && engine.Faction == Faction.OfPlayer, "inspected: the engine is the player's, gravtech is unlocked");
+                var basic = DefDatabase<ResearchProjectDef>.GetNamedSilentFail("BasicGravtech");
+                t.Check(basic == null || basic.CanStartNow || basic.IsFinished || basic.PrerequisitesCompleted, "BasicGravtech is researchable");
+                t.Note("quests " + quests + " → " + Find.QuestManager.QuestsListForReading.Count);
+                t.Check(Gizmo(comp, "DNDM_Gravship_InspectNow".Translate()) == null, "the gizmo is gone afterwards");
+            }
+            else t.Note("the grav engine was already inspected in this game: inspect gizmo not checked");
+
+            // 42. life support (temperature; vacuum needs a space map, see note) -----------------------------------------------------------
+            var inner = new CellRect(r.maxX - 5, r.minZ + 1, 3, 3);
+            Clear(map, inner.ExpandedBy(1));
+            var walls = new List<Thing>();
+            var room = BuildRoom(map, inner, walls);
+            foreach (var w in walls) Keep(w);
+            var ls = Keep(Put(map, T2("LifeSupport", 1), inner.CenterCell));
+            room = inner.CenterCell.GetRoom(map);
+            room.Temperature = 45f;
+            yield return 260;
+            room = inner.CenterCell.GetRoom(map);
+            t.Check(room.Temperature <= m.tempMax + 0.5f && room.Temperature >= m.tempMin - 0.5f, "Life Support Mk. I: a sealed room at 45 °C is in 18-24 °C within 250 ticks (" + room.Temperature.ToString("0.0") + ")");
+            room.Temperature = -20f;
+            yield return 260;
+            t.Check(inner.CenterCell.GetRoom(map).Temperature >= m.tempMin - 0.5f, "and from -20 °C (" + inner.CenterCell.GetRoom(map).Temperature.ToString("0.0") + ")");
+            t.Note("vacuum (Mk. I-III, breach proof) needs an orbit map: not generated here (" + (map.Biome.inVacuum ? "vacuum map" : "planet map") + ")");
+            t.Check(Patched(typeof(Room), "get_Vacuum") || Patched(AccessTools.PropertyGetter(typeof(Room), "Vacuum")), "the Room.Vacuum getter is patched (breach proof)");
+            Gone(ls);
+            foreach (var w in walls) Gone(w);
+            Unroof(map, inner);
+
+            // 43. grav anchor ---------------------------------------------------------------------------------------------------------------
+            var anchorDef = GravshipModule.AnchorDef;
+            var onSub = r.Min + new IntVec3(2, 0, 2);
+            bool subOk = GenConstruct.CanPlaceBlueprintAt(anchorDef, onSub, Rot4.North, map).Accepted;
+            t.Check(!subOk, "the anchor is refused on substructure (" + GenConstruct.CanPlaceBlueprintAt(anchorDef, onSub, Rot4.North, map).Reason + ")");
+            var offCell = CellFinder.RandomClosewalkCellNear((r.Max + new IntVec3(6, 0, 6)).ClampInsideMap(map), map, 6, c => map.terrainGrid.TerrainAt(c) != TerrainDefOf.Substructure && GenConstruct.CanPlaceBlueprintAt(anchorDef, c, Rot4.North, map).Accepted);
+            int launched = 0;
+            Action launch = () => launched++;
+            int boxes0 = Find.WindowStack.Windows.Count(w => w is Dialog_MessageBox);
+            var _ = engine.ValidSubstructure;   // settle the substructure cache first (the walls above dirtied it; vanilla's pawn loop must not rebuild it)
+            try { GravshipUtility.PreLaunchConfirmation(engine, launch); }
+            catch (Exception e) { t.Note("vanilla PreLaunchConfirmation without an anchor threw on the test map: " + e.Message); }
+            int boxes1 = Find.WindowStack.Windows.Count(w => w is Dialog_MessageBox);
+            foreach (var b in Find.WindowStack.Windows.OfType<Dialog_MessageBox>().ToList()) b.Close(false);
+            t.Note("without an anchor: launch " + launched + ", confirmation windows " + boxes0 + " → " + boxes1);
+            var anchor = Keep(Put(map, anchorDef, offCell));
+            launched = 0;
+            var __ = engine.ValidSubstructure;
+            GravshipUtility.PreLaunchConfirmation(engine, launch);
+            int boxes2 = Find.WindowStack.Windows.Count(w => w is Dialog_MessageBox);
+            foreach (var b in Find.WindowStack.Windows.OfType<Dialog_MessageBox>().ToList()) b.Close(false);
+            t.Check(launched == 1 && boxes2 == 0, "with a Devil's anchor: launching asks no abandon confirmation (launch " + launched + ", windows " + boxes2 + ")");
+            Gone(engine);
+            yield return 2;
+            bool keeps = map.AnyBuildingBlockingMapRemoval;
+            t.Check(keeps, "a map with only a Devil's anchor (no engine) is never removed");
+            t.Check(DNDMAnchorCheck.Any(map.listerThings, ThingDefOf.GravAnchor), "the same-tile landing check sees the Devil's anchor");
+            bool transpiled = typeof(CompPilotConsole).GetNestedTypes(AccessTools.all).Concat(new[] { typeof(CompPilotConsole) })
+                .SelectMany(ty => ty.GetMethods(AccessTools.all | System.Reflection.BindingFlags.DeclaredOnly))
+                .Any(mi => Harmony.GetPatchInfo(mi)?.Transpilers.Any(p => p.owner.StartsWith(HarmonyId)) == true);
+            t.Check(transpiled, "the pilot console's same-tile check is transpiled (landing back on the takeoff tile is allowed with a Devil's anchor)");
+            Gone(anchor);
+            yield return 2;
+            t.Check(!DNDMAnchorCheck.Any(map.listerThings, ThingDefOf.GravAnchor), "anchor deconstructed: vanilla again (same tile refused)");
+            t.Check(!map.AnyBuildingBlockingMapRemoval || map.listerThings.AnyThingWithDef(ThingDefOf.GravEngine) || map.listerThings.AnyThingWithDef(ThingDefOf.GravAnchor), "without anchor and engine the map is no longer kept by a building");
+        }
+    }
+}
+#endif
