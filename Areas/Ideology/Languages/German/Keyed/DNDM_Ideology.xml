@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Ideology>Ideology</DNDM_Tab_Ideology>
+
+  <DNDM_Ideology_Label_Altar>Teufels-Altar</DNDM_Ideology_Label_Altar>
+  <DNDM_Ideology_Label_Lectern>Teufels-Lesepult</DNDM_Ideology_Label_Lectern>
+  <DNDM_Ideology_Label_Scriptorium>Teufels-Skriptorium</DNDM_Ideology_Label_Scriptorium>
+  <DNDM_Ideology_Label_Reliquary>Teufels-Reliquiar</DNDM_Ideology_Label_Reliquary>
+  <DNDM_Ideology_Label_Overseer>Teufels-Aufseherposten</DNDM_Ideology_Label_Overseer>
+  <DNDM_Ideology_Label_Hourglass>Teufels-Sanduhr</DNDM_Ideology_Label_Hourglass>
+
+  <DNDM_Ideology_Desc_Altar>Ein Altar, der die Predigt überspringt. Gläubige des Kolonie-Ideoligions {1} gewinnen {0} Gewissheit am Tag. Zwei Knöpfe erledigen den Rest: Gewissheit auf 100 % für alle Gläubigen auf der Karte und Bekehrung jeder Person aus Kolonie, Sklaven oder Gefangenen auf der Stelle, mit 100 % Gewissheit.\n\nWer bekehrt wird, bekommt, was das neue Ideoligion über Ehepartner, Bett und gebundenes Tier denkt. Eheberatung macht der Altar nicht.</DNDM_Ideology_Desc_Altar>
+  <DNDM_Ideology_Desc_Lectern>Ein Lesepult für einen Prediger, der nie kommt. Jedes qualitätsbasierte Ritual auf dieser Karte bekommt +{0} Qualität, bis zum Höchstwert des Rituals. Es zählt das stärkste Lesepult der Karte. Zwei Knöpfe setzen die Abklingzeiten aller Rituale (samt Wiederholungsmalus) und aller Rollenfähigkeiten deiner Leute auf der Karte zurück.\n\nDas Ritualfenster zeigt weiter die alten Chancen. Das Lesepult rechnet seinen Bonus am Ende des Rituals dazu.</DNDM_Ideology_Desc_Lectern>
+  <DNDM_Ideology_Desc_LecternBest>Mk. III spart sich außerdem das Würfeln: Jedes Ritual auf der Karte endet mit dem besten Ergebnis, das es zulässt. Geburten und Prozesse würfeln weiter, mit Bonus.</DNDM_Ideology_Desc_LecternBest>
+  <DNDM_Ideology_Desc_Scriptorium>Ein Schreibpult, das Entwicklungspunkte direkt in dein fließendes Ideoligion schreibt, bis zur nächsten Reform. Ein zweiter Knopf setzt die Reformkosten auf die der ersten Reform zurück. Ein dritter macht ein festes Ideoligion fließend, einmal, mit Warnung.</DNDM_Ideology_Desc_Scriptorium>
+  <DNDM_Ideology_Desc_ScriptoriumNoLimit>Solange ein Skriptorium auf einer deiner Heimatkarten steht, darf eine Reform Struktur, Meme und Stile gleichzeitig ändern. Der Knopf „Änderungen zurücksetzen“ im Reformfenster fehlt so lange.</DNDM_Ideology_Desc_ScriptoriumNoLimit>
+  <DNDM_Ideology_Desc_Reliquary>Ein Schrank mit hervorragenden Lieferwegen. Jede Reliquie des Kolonie-Ideoligions, die nicht in deinen Händen ist, erscheint daneben, legendär, wo Reliquien Qualität haben. Die alte Ausgabe, wo immer sie ist, ist ab dann nicht mehr heilig. Reliquien-Aufträge dafür laufen weiter und führen jetzt zu einem gewöhnlichen Gegenstand.</DNDM_Ideology_Desc_Reliquary>
+  <DNDM_Ideology_Desc_Overseer>Ein Posten, der jeden Sklaven der Kolonie {0} bei 100 % Unterdrückung hält. Niemand muss daran stehen, darum geht es ja.</DNDM_Ideology_Desc_Overseer>
+  <DNDM_Ideology_Desc_Hourglass>Eine Sanduhr, die die Zeit aufgegeben hat. Jeder laufende Biosculpter-Zyklus {0} endet beim nächsten Tick der Kapsel mit Strom, und jeder neurale Superlader dort ist wieder geladen. Strom brauchen beide weiterhin.</DNDM_Ideology_Desc_Hourglass>
+
+  <DNDM_Ideology_Cmd_Certainty_Label>Gewissheit 100 % ({0})</DNDM_Ideology_Cmd_Certainty_Label>
+  <DNDM_Ideology_Cmd_Certainty_Desc>Setzt die Gewissheit aller Gläubigen des Kolonie-Ideoligions auf dieser Karte (Kolonie und Sklaven) auf 100 %.</DNDM_Ideology_Cmd_Certainty_Desc>
+  <DNDM_Ideology_Cmd_Convert_Label>Bekehren …</DNDM_Ideology_Cmd_Convert_Label>
+  <DNDM_Ideology_Cmd_Convert_Desc>Wähle eine Person aus Kolonie, Sklaven oder Gefangenen mit anderem Ideoligion auf dieser Karte. Sie tritt sofort dem Kolonie-Ideoligion bei, mit 100 % Gewissheit.</DNDM_Ideology_Cmd_Convert_Desc>
+  <DNDM_Ideology_Opt_Convert>{0} ({1})</DNDM_Ideology_Opt_Convert>
+  <DNDM_Ideology_Opt_ConvertAll>Alle aufgeführten ({0})</DNDM_Ideology_Opt_ConvertAll>
+  <DNDM_Ideology_Msg_Certainty>{0} Gläubige sind jetzt vollkommen gewiss.</DNDM_Ideology_Msg_Certainty>
+  <DNDM_Ideology_Msg_Converted>{0} glaubt jetzt an {1}. Vollkommen.</DNDM_Ideology_Msg_Converted>
+  <DNDM_Ideology_Msg_ConvertedAll>{0} Personen glauben jetzt an {1}. Vollkommen.</DNDM_Ideology_Msg_ConvertedAll>
+
+  <DNDM_Ideology_Cmd_ResetRituals_Label>Ritual-Abklingzeiten zurücksetzen</DNDM_Ideology_Cmd_ResetRituals_Label>
+  <DNDM_Ideology_Cmd_ResetRituals_Desc>Jedes Ritual des Kolonie-Ideoligions vergisst, wann es zuletzt stattfand: kein Wiederholungsmalus, keine Fähigkeits-Abklingzeit.</DNDM_Ideology_Cmd_ResetRituals_Desc>
+  <DNDM_Ideology_Msg_ResetRituals>{0} Rituale haben ihre letzte Aufführung vergessen.</DNDM_Ideology_Msg_ResetRituals>
+  <DNDM_Ideology_Cmd_ResetRoles_Label>Rollenfähigkeiten zurücksetzen</DNDM_Ideology_Cmd_ResetRoles_Label>
+  <DNDM_Ideology_Cmd_ResetRoles_Desc>Jede Fähigkeit, die deine Leute auf dieser Karte aus einer Ideoligion-Rolle haben, ist wieder bereit.</DNDM_Ideology_Cmd_ResetRoles_Desc>
+  <DNDM_Ideology_Msg_ResetRoles>{0} Rollenfähigkeiten sind wieder bereit.</DNDM_Ideology_Msg_ResetRoles>
+
+  <DNDM_Ideology_Cmd_FillPoints_Label>Entwicklungspunkte bis zur nächsten Reform</DNDM_Ideology_Cmd_FillPoints_Label>
+  <DNDM_Ideology_Cmd_FillPoints_Desc>Füllt die Entwicklungspunkte des fließenden Kolonie-Ideoligions bis zur nächsten Reform auf. Reformiert wird im Ideoligion-Reiter.</DNDM_Ideology_Cmd_FillPoints_Desc>
+  <DNDM_Ideology_Msg_FillPoints>{0} hat {1} Entwicklungspunkte. Eine Reform ist bereit.</DNDM_Ideology_Msg_FillPoints>
+  <DNDM_Ideology_Cmd_ResetReformCost_Label>Reformkosten auf Anfang</DNDM_Ideology_Cmd_ResetReformCost_Label>
+  <DNDM_Ideology_Cmd_ResetReformCost_Desc>Das Ideoligion vergisst, wie oft es reformiert wurde. Die nächste Reform kostet so viel wie die erste.</DNDM_Ideology_Cmd_ResetReformCost_Desc>
+  <DNDM_Ideology_Msg_ResetReformCost>Die nächste Reform kostet wieder {0} Entwicklungspunkte.</DNDM_Ideology_Msg_ResetReformCost>
+  <DNDM_Ideology_Cmd_MakeFluid_Label>Ideoligion fließend machen</DNDM_Ideology_Cmd_MakeFluid_Label>
+  <DNDM_Ideology_Cmd_MakeFluid_Desc>Macht das feste Kolonie-Ideoligion fließend: Es sammelt Entwicklungspunkte und lässt sich reformieren.</DNDM_Ideology_Cmd_MakeFluid_Desc>
+  <DNDM_Ideology_Confirm_MakeFluid>{0} fließend machen? Einen Knopf zurück zu fest gibt es nicht. Vorher speichern, wenn es dir so gefällt.</DNDM_Ideology_Confirm_MakeFluid>
+  <DNDM_Ideology_Msg_MadeFluid>{0} ist jetzt fließend.</DNDM_Ideology_Msg_MadeFluid>
+  <DNDM_Ideology_Inspect_Scriptorium>Entwicklungspunkte: {0} / {1} (bisherige Reformen: {2})</DNDM_Ideology_Inspect_Scriptorium>
+
+  <DNDM_Ideology_Cmd_Relic_Label>Reliquie liefern ({0})</DNDM_Ideology_Cmd_Relic_Label>
+  <DNDM_Ideology_Cmd_Relic_Desc>Wähle eine Reliquie des Kolonie-Ideoligions, die nicht in deinen Händen ist. Sie erscheint neben dem Reliquiar.</DNDM_Ideology_Cmd_Relic_Desc>
+  <DNDM_Ideology_Opt_Relic>{0} ({1})</DNDM_Ideology_Opt_Relic>
+  <DNDM_Ideology_Opt_RelicAll>Alle fehlenden Reliquien ({0})</DNDM_Ideology_Opt_RelicAll>
+  <DNDM_Ideology_Msg_Relic>{0} wurde geliefert. Bitte hier unterschreiben.</DNDM_Ideology_Msg_Relic>
+
+  <DNDM_Ideology_Inspect_Altar>Gewissheit: +{0} am Tag {1}</DNDM_Ideology_Inspect_Altar>
+  <DNDM_Ideology_Inspect_Lectern>Ritualqualität auf dieser Karte: +{0}</DNDM_Ideology_Inspect_Lectern>
+  <DNDM_Ideology_Inspect_LecternOutranked>Auf dieser Karte zählt stattdessen ein Lesepult Mk. {0}.</DNDM_Ideology_Inspect_LecternOutranked>
+  <DNDM_Ideology_Inspect_Range>Wirkt {0}</DNDM_Ideology_Inspect_Range>
+
+  <DNDM_Ideology_Off_Classic>Der klassische Modus kennt weder Gewissheit noch Bekehrung.</DNDM_Ideology_Off_Classic>
+  <DNDM_Ideology_Off_NoBelievers>Niemand auf dieser Karte glaubt an das Kolonie-Ideoligion.</DNDM_Ideology_Off_NoBelievers>
+  <DNDM_Ideology_Off_NobodyToConvert>Alle auf dieser Karte glauben schon an das Kolonie-Ideoligion.</DNDM_Ideology_Off_NobodyToConvert>
+  <DNDM_Ideology_Off_NoIdeo>Die Kolonie hat kein Ideoligion.</DNDM_Ideology_Off_NoIdeo>
+  <DNDM_Ideology_Off_NotFluid>Das Kolonie-Ideoligion ist fest. Erst fließend machen.</DNDM_Ideology_Off_NotFluid>
+  <DNDM_Ideology_Off_AlreadyFull>Eine Reform ist schon bereit.</DNDM_Ideology_Off_AlreadyFull>
+  <DNDM_Ideology_Off_CostLowest>Die nächste Reform kostet schon am wenigsten.</DNDM_Ideology_Off_CostLowest>
+  <DNDM_Ideology_Off_NoRelicMissing>Alle Reliquien des Kolonie-Ideoligions sind schon in deinen Händen.</DNDM_Ideology_Off_NoRelicMissing>
+</LanguageData>

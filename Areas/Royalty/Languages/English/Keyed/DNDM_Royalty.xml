@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Royalty>Royalty</DNDM_Tab_Royalty>
+
+  <DNDM_Royalty_Label_Notary>Devil's Notary</DNDM_Royalty_Label_Notary>
+  <DNDM_Royalty_Label_Font>Devil's Psylink Font</DNDM_Royalty_Label_Font>
+  <DNDM_Royalty_Label_Majordomo>Devil's Majordomo</DNDM_Royalty_Label_Majordomo>
+  <DNDM_Royalty_Label_AnimaStone>Devil's Anima Stone</DNDM_Royalty_Label_AnimaStone>
+
+  <DNDM_Royalty_Desc_Notary>A notary who certifies things without asking the empire first. Pick a colonist, then hand out honor in steps of {0}, {1} or {2} for any faction with titles, or set any of their titles directly, with the usual rewards and letters. A second button resets the permit and title ability cooldowns of everyone on the map.\n\nHonor is real honor: a higher title means higher demands on rooms, apparel and food, and the bestowing ceremony still happens if you let honor pile up.</DNDM_Royalty_Desc_Notary>
+  <DNDM_Royalty_Desc_NotaryWaive>While a Notary stands on one of your home maps, royal apparel and food demands never upset anyone. The titles keep their demands on paper.</DNDM_Royalty_Desc_NotaryWaive>
+  <DNDM_Royalty_Desc_Font>A font with a direct line to the psychic field. One button gives a chosen colonist one psylink level, no neuroformer and no anima tree, up to the vanilla maximum. Psycasters {1} lose {0} of their maximum neural heat and gain {0} psyfocus every hour.</DNDM_Royalty_Desc_Font>
+  <DNDM_Royalty_Desc_Majordomo>A butler stand with a clipboard and no standards. Every throne room and bedroom requirement of a room {0} counts as met, as if a precept had waived it. The room still has to be a throne room or a bedroom.</DNDM_Royalty_Desc_Majordomo>
+  <DNDM_Royalty_Desc_AnimaStone>A stone every meditation type accepts, natural or not, at any focus strength. Whoever meditates on it has full psyfocus within a few seconds. One button grows the anima grass of every anima tree on the map up to the highest linking ritual's need, where the tree has room for it.</DNDM_Royalty_Desc_AnimaStone>
+
+  <DNDM_Royalty_Cmd_Notary_Label>Open the notary's desk</DNDM_Royalty_Cmd_Notary_Label>
+  <DNDM_Royalty_Cmd_Notary_Desc>Honor and titles for one colonist, every faction with royal titles, searchable.</DNDM_Royalty_Cmd_Notary_Desc>
+  <DNDM_Royalty_Cmd_Permits_Label>Reset permit cooldowns</DNDM_Royalty_Cmd_Permits_Label>
+  <DNDM_Royalty_Cmd_Permits_Desc>Every royal permit and title ability of your colonists on this map is ready again.</DNDM_Royalty_Cmd_Permits_Desc>
+  <DNDM_Royalty_Msg_Permits>{0} permits and title abilities are ready again.</DNDM_Royalty_Msg_Permits>
+  <DNDM_Royalty_Msg_Honor>{0} received {1} honor from {2}. Notarised.</DNDM_Royalty_Msg_Honor>
+
+  <DNDM_Royalty_Notary_Title>Devil's Notary</DNDM_Royalty_Notary_Title>
+  <DNDM_Royalty_Notary_Pawn>Colonist</DNDM_Royalty_Notary_Pawn>
+  <DNDM_Royalty_Notary_Search>Search</DNDM_Royalty_Notary_Search>
+  <DNDM_Royalty_Notary_ResetPermits>Reset this colonist's permits</DNDM_Royalty_Notary_ResetPermits>
+  <DNDM_Royalty_Notary_Warn>A title brings its demands (rooms, apparel, food) and can bring a letter from the faction. Rewards of the title are handed out as in a bestowing ceremony.</DNDM_Royalty_Notary_Warn>
+  <DNDM_Royalty_Notary_Faction>{0}: {1}, honor {2}</DNDM_Royalty_Notary_Faction>
+  <DNDM_Royalty_Notary_NoTitle>no title</DNDM_Royalty_Notary_NoTitle>
+  <DNDM_Royalty_Notary_RemoveTitle>Remove the title</DNDM_Royalty_Notary_RemoveTitle>
+  <DNDM_Royalty_Notary_TitleRow>{0} (seniority {1})</DNDM_Royalty_Notary_TitleRow>
+  <DNDM_Royalty_Notary_Grant>Grant</DNDM_Royalty_Notary_Grant>
+
+  <DNDM_Royalty_Cmd_Psylink_Label>+1 psylink level...</DNDM_Royalty_Cmd_Psylink_Label>
+  <DNDM_Royalty_Cmd_Psylink_Desc>Pick a colonist or slave on this map. They get one psylink level at once, or their first psylink if they have none.</DNDM_Royalty_Cmd_Psylink_Desc>
+  <DNDM_Royalty_Opt_Psylink>{0} (level {1} of {2})</DNDM_Royalty_Opt_Psylink>
+  <DNDM_Royalty_Off_MaxPsylink>already at the maximum</DNDM_Royalty_Off_MaxPsylink>
+  <DNDM_Royalty_Inspect_Font>Neural heat -{0}, psyfocus +{0} an hour, {1}</DNDM_Royalty_Inspect_Font>
+  <DNDM_Royalty_Inspect_Majordomo>Room requirements met {0}</DNDM_Royalty_Inspect_Majordomo>
+
+  <DNDM_Royalty_Cmd_Grass_Label>Grow anima grass ({0})</DNDM_Royalty_Cmd_Grass_Label>
+  <DNDM_Royalty_Cmd_Grass_Desc>Every anima tree on this map grows anima grass up to what its highest linking ritual needs.</DNDM_Royalty_Cmd_Grass_Desc>
+  <DNDM_Royalty_Msg_Grass>{0} blades of anima grass grew at {1} trees.</DNDM_Royalty_Msg_Grass>
+
+  <DNDM_Royalty_Off_NoColonist>No colonist on this map.</DNDM_Royalty_Off_NoColonist>
+  <DNDM_Royalty_Off_NoTitleFaction>No faction in this world hands out royal titles.</DNDM_Royalty_Off_NoTitleFaction>
+  <DNDM_Royalty_Off_NoAnimaTree>No anima tree on this map.</DNDM_Royalty_Off_NoAnimaTree>
+</LanguageData>

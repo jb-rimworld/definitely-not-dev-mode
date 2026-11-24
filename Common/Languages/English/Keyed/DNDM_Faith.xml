@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- shared by the Ideology and Royalty areas (DNDM.FaithUtil) -->
+  <DNDM_Faith_WholeMap>on the whole map</DNDM_Faith_WholeMap>
+  <DNDM_Faith_Radius>within {0} cells</DNDM_Faith_Radius>
+</LanguageData>

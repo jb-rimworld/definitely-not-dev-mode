@@ -6,9 +6,10 @@ from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 TX = R / "Common" / "Textures"
 miss = []
-for f in (R / "Common" / "Defs").rglob("*.xml"):
+DEFS = list((R / "Common" / "Defs").rglob("*.xml")) + list(R.glob("Areas/*/Defs/**/*.xml"))  # faith wave: + Areas
+for f in DEFS:
     t = f.read_text()
-    for m in re.finditer(r"<(texPath|uiIconPath|iconPath|texturePath)>((?:Things|Terrain)/DNDM/[^<]+)</\1>", t):
+    for m in re.finditer(r"<(texPath|uiIconPath|iconPath|texturePath)>((?:Things/|Terrain/)?DNDM/[^<]+)</\1>", t):
         p = m.group(2)
         blk = t[max(0, t.rfind("<graphicData>", 0, m.start())):m.start() + 400]
         if (TX / (p + ".png")).exists():
@@ -20,6 +21,6 @@ for f in (R / "Common" / "Defs").rglob("*.xml"):
         miss.append((f.name, p))
 for f, p in miss:
     print("MISSING", f, p)
-used = set(re.findall(r"(?:Things|Terrain)/DNDM/[^<]+", "".join(x.read_text() for x in (R / "Common" / "Defs").rglob("*.xml"))))
+used = set(re.findall(r"(?:Things/|Terrain/)?DNDM/[^<]+", "".join(x.read_text() for x in DEFS)))
 print(len(miss), "missing;", len(used), "paths referenced")
 sys.exit(1 if miss else 0)

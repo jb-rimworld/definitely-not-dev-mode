@@ -13,9 +13,12 @@ import re, sys, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 DECOMP = R.parent / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"
+for _up in R.parents:  # faith wave: worktrees sit one level deeper (DNDM_wt/<name>)
+    if not DECOMP.exists() and (_up / "_Planung_Hospitality_2026-11-22").exists(): DECOMP = _up / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"
 bad = []
 
 xmls = list((R / "Common").rglob("*.xml")) + list((R / "About").rglob("*.xml")) + [R / "LoadFolders.xml"]
+xmls += list((R / "Areas").rglob("*.xml")) if (R / "Areas").exists() else []  # faith wave: conditional area folders
 trees = {}
 for f in xmls:
     try: trees[f] = ET.parse(f).getroot()
@@ -40,7 +43,7 @@ for (t, n), d in defs.items():
 
 def keyed(lang):
     k = {}
-    for f in (R / "Common/Languages" / lang / "Keyed").glob("*.xml"):
+    for f in list((R / "Common/Languages" / lang / "Keyed").glob("*.xml")) + list(R.glob("Areas/*/Languages/" + lang + "/Keyed/*.xml")):  # faith wave: + Areas
         r = trees.get(f)
         if r is None: continue
         for e in r: k[e.tag] = f.name
@@ -51,10 +54,16 @@ for k in de.keys() - en.keys(): bad.append(f"Keyed {k} missing in English")
 src = "\n".join(p.read_text() for p in (R / "Source").rglob("*.cs") if "/obj/" not in str(p))
 used = set(re.findall(r'"(DNDM_[A-Za-z0-9_]+)"\.(?:Translate|CanTranslate)', src))
 used |= set(re.findall(r'(?:Check|Slider|ProdUi\.T|ProdUi\.Hint|TierSliders)\([^"]*"(DNDM_[A-Za-z0-9_]+)"', src))
+for k in re.findall(r'FaithUtil\.Cmd\([^"]*"(DNDM_[A-Za-z0-9_]+)"', src):  # faith wave: gizmo keys get _Label/_Desc
+    used |= {k + "_Label", k + "_Desc"}
+for area in ("Ideology", "Royalty"):  # faith wave: Label_<family>
+    mf = R / "Source/DNDM" / area / (area + "Module.cs")
+    for names in re.findall(r'FamName = \{([^}]*)\}', mf.read_text() if mf.exists() else ""):
+        used |= {"DNDM_%s_Label_%s" % (area, n.strip().strip('"')) for n in names.split(",")}
 for k in sorted(used):
     if k not in en: bad.append(f"Keyed {k} used in code, missing in English")
 
-for f in (R / "Common/Languages/German/DefInjected").rglob("*.xml"):
+for f in list((R / "Common/Languages/German/DefInjected").rglob("*.xml")) + list(R.glob("Areas/*/Languages/German/DefInjected/**/*.xml")):  # faith wave: + Areas
     r = trees.get(f)
     if r is None: continue
     typ = f.parent.name
@@ -88,6 +97,25 @@ members = [  # file, regex that must match (signature as patched / reflected)
     ("RimWorld/BillStack.cs", r"public void AddBill\(Bill bill\)"),
     ("Verse/Gizmo.cs", r"public virtual void ProcessGroupInput\(Event ev, List<Gizmo> group\)"),
     ("Verse/WipeMode.cs", r"VanishOrMoveAside"),
+    # faith wave (Ideology + Royalty areas): patched / reflected members
+    ("RimWorld/RitualOutcomeEffectWorker_FromQuality.cs", r"protected float GetQuality\(LordJob_Ritual jobRitual, float progress\)"),
+    ("RimWorld/RitualOutcomeEffectWorker_FromQuality.cs", r"public virtual RitualOutcomePossibility GetOutcome\(float quality, LordJob_Ritual ritual\)"),
+    ("RimWorld/RitualOutcomeEffectWorker_FromQuality.cs", r"protected virtual bool OutcomePossible\(RitualOutcomePossibility chance, LordJob_Ritual ritual\)"),
+    ("RimWorld/Dialog_ReformIdeo.cs", r"public bool AnyChooseOneChanges"),
+    ("RimWorld/Pawn_IdeoTracker.cs", r"private float certaintyInt;"),
+    ("RimWorld/CompBiosculpterPod.cs", r"private float currentCycleTicksRemaining;"),
+    ("RimWorld/CompRechargeable.cs", r"private int ticksUntilCharged;"),
+    ("RimWorld/RoomRequirement.cs", r"public virtual bool Disabled\(Room room, Pawn p = null\)"),
+    ("RimWorld/FoodUtility.cs", r"public static bool InappropriateForTitle\(ThingDef food, Pawn p, bool allowIfStarving\)"),
+    ("RimWorld/ThoughtWorker_RoyalTitleApparelRequirementNotMet.cs", r"protected override ThoughtState CurrentStateInternal\(Pawn p\)"),
+    ("RimWorld/ThoughtWorker_RoyalTitleApparelMinQualityNotMet.cs", r"protected override ThoughtState CurrentStateInternal\(Pawn p\)"),
+    ("RimWorld/IdeoDevelopmentTracker.cs", r"public int reformCount;"),
+    ("RimWorld/Precept_Relic.cs", r"public Thing GenerateRelic\(\)"),
+    ("RimWorld/CompSpawnSubplant.cs", r"public void AddProgress\(float progressPerTick, bool ignoreMultiplier = false\)"),
+    ("RimWorld/PawnUtility.cs", r"public static void ChangePsylinkLevel\(this Pawn pawn, int levelOffset, bool sendLetter = true\)"),
+    ("RimWorld/Pawn_RoyaltyTracker.cs", r"public void SetTitle\(Faction faction, RoyalTitleDef title, bool grantRewards, bool rewardsOnlyForNewestTitle = false, bool sendLetter = true\)"),
+    ("RimWorld/FactionPermit.cs", r"public void ResetCooldown\(\)"),
+    ("RimWorld/Ability.cs", r"public void ResetCooldown\(\)"),
 ]
 if DECOMP.exists():
     for rel, rx in members:
