@@ -4,9 +4,9 @@
 import re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
-TX = R / "Textures"
+TX = R / "Common" / "Textures"
 miss = []
-for f in (R / "Defs").rglob("*.xml"):
+for f in (R / "Common" / "Defs").rglob("*.xml"):
     t = f.read_text()
     for m in re.finditer(r"<(texPath|uiIconPath|iconPath|texturePath)>((?:Things|Terrain)/DNDM/[^<]+)</\1>", t):
         p = m.group(2)
@@ -20,6 +20,6 @@ for f in (R / "Defs").rglob("*.xml"):
         miss.append((f.name, p))
 for f, p in miss:
     print("MISSING", f, p)
-used = set(re.findall(r"(?:Things|Terrain)/DNDM/[^<]+", "".join(x.read_text() for x in (R / "Defs").rglob("*.xml"))))
+used = set(re.findall(r"(?:Things|Terrain)/DNDM/[^<]+", "".join(x.read_text() for x in (R / "Common" / "Defs").rglob("*.xml"))))
 print(len(miss), "missing;", len(used), "paths referenced")
 sys.exit(1 if miss else 0)

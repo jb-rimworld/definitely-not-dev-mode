@@ -6,7 +6,7 @@ defNames and all saved fields stay unchanged; only graphicData / uiIcon fields a
 import re
 from pathlib import Path
 
-DEFS = Path(__file__).resolve().parents[2] / "Defs"
+DEFS = Path(__file__).resolve().parents[2] / "Common" / "Defs"
 T = "Things/DNDM/"
 
 

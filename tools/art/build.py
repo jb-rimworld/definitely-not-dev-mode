@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render every Devil's texture of Definitely Not Dev Mode into Textures/Things/DNDM/... and build the contact sheet.
+"""Render every Devil's texture of Definitely Not Dev Mode into Common/Textures/Things/DNDM/... and build the contact sheet.
 
   uv run --with resvg-py --with pillow --with numpy python3 tools/art/build.py            # everything
   uv run --with resvg-py --with pillow --with numpy python3 tools/art/build.py Turret     # only paths containing "Turret"
@@ -20,7 +20,7 @@ from dndmart.reg import REG
 import dndmart.all  # noqa: F401
 
 ROOT = HERE.parents[1]
-TEX = ROOT / "Textures"
+TEX = ROOT / "Common" / "Textures"
 OUT = HERE / "out"
 
 
