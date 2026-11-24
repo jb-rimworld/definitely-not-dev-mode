@@ -35,7 +35,7 @@
     <tradeability>None</tradeability>
     <designationCategory>Misc</designationCategory>
     <altitudeLayer>Building</altitudeLayer>
-    <passability>Impassable</passability>
+    <passability>PassThroughOnly</passability>
     <fillPercent>0.6</fillPercent>
     <pathCost>0</pathCost>
     <canOverlapZones>false</canOverlapZones>

@@ -231,6 +231,12 @@ for f, r in files.items():
         if cat is not None and cat.text == "Building":
             tr = inherited(d, "tradeability")
             if tr is None or tr.text != "None": fail(f"{s}: building {n} is tradeable ({tr.text if tr is not None else 'default All'})")
+        # vanilla config error (ThingDef.ConfigErrors): impassable player buildings must fill their cell completely
+        pa = inherited(d, "passability")
+        if pa is not None and pa.text == "Impassable" and d.findtext("designationCategory") is not None or (pa is not None and pa.text == "Impassable" and inherited(d, "designationCategory") is not None):
+            fp = inherited(d, "fillPercent")
+            if (fp is None or float(fp.text) < 1.0) and "Door" not in (inherited(d, "thingClass").text if inherited(d, "thingClass") is not None else ""):
+                fail(f"{s}: {n} is impassable but can be shot over (fillPercent {fp.text if fp is not None else 'default'}): vanilla config error")
         for tag in ("tradeTags", "thingSetMakerTags"):
             e = inherited(d, tag)
             if e is not None and len(e): fail(f"{s}: {n} has {tag} {[x.text for x in e]}")
