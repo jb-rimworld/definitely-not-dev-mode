@@ -26,94 +26,68 @@
   </loadAfter>
   <description>Call it Dev Mode and feel bad about it. Call it Definitely Not Dev Mode and feel great.
 
-You wanted the console. You did not want the guilt, the little voice, or the achievement police living in your head. So here are 59 buildings and 16 floors that do roughly what Dev Mode would do, except they sit in the architect menu and a colonist has to build them. That makes them honest, hard-working furniture. Completely different thing. We checked.
+You wanted the console. You did not want the guilt. So here are 66 buildings and 19 floors that do roughly what Dev Mode would do, except they sit in the architect menu and a colonist has to build them. That makes them honest, hard-working furniture. Completely different thing. We checked.
 
-- Everything is labelled Devil's and comes in Mk. I / II / III where that makes sense. One set of tier factors: x3 / x10 / x100 by default.
-- Build cost 0, research 0, build work tiny.
-- Market value 0 by default, so your monument to cleverness does not summon bigger raids. There is a switch if you miss the pressure.
-- Every category can be switched off on its own, and every number is a slider that applies live. No restart. Descriptions update with the numbers.
+== HOW IT IS ORGANISED ==
+- Everything sits in its own architect tab, "Devil's": 26 entries, one per family, sorted into structure, floors, furniture, light, climate, power, defense, production and extras. A setting also lists them in the vanilla tabs they came from (off by default). Another one turns the Devil's tab off.
+- Families with tiers come in Mk. I / II / III: pick the entry, then the tier. One set of tier factors, x3 / x10 / x100 by default.
+- Built the wrong Mk.? Select it and press "Change tier". Free, instant, on the spot. Material, hit points ratio, paint, storage settings, stored items, Creator bills and battery charge stay.
+- One building rule: Devil's things cost nothing. Devil's Walls Mk. I to III and Instant Doors take exactly 1 unit of any material, so they look like it. The material menu opens right after the tier and also offers materials you do not have yet.
+- Research 0, build work tiny. Market value 0 by default, so your monument to cleverness does not summon bigger raids. There is a switch if you miss the pressure.
+- Every area can be switched off on its own. Switched off means hidden from the architect menu; what already stands keeps working. Every number is a slider that applies live, and descriptions update with the numbers.
 
 == LIGHT ==
 - Torch, Wall Torch, Standing Lamp, Wall Lamp, Floodlight, Sun Lamp Mk. I and Mk. II. No power, no fuel, no excuses.
-- Radius and brightness x1.5 over vanilla (slider, up to the game's 40-cell cap).
-- Colour picker on the lamps, without the Coloured Lights research.
-- Sun lamps do not switch off at night unless you tell them to. Mk. II fully lights plants within 24 cells.
+- Radius and brightness x1.5 over vanilla (slider, up to the game's 40-cell cap). Colour picker without the research.
 
 == FLOORS ==
-- Mud Floor: slows enemies x3 / x10 / x100. Your colonists walk across at full speed. One switch for "everybody suffers".
-- Plasteel Tile: everyone 2x / 4x / 6x faster, beauty 9 / 30 / 300.
-- Reality-Breaking Floor: 10x speed, beauty 1000, cleanliness 100. Physics filed a complaint.
-- Healing Floor: 0.75 / 2.5 / 25 HP per wound every 2 seconds, fights illness too. Not a hospital. Definitely not a hospital.
-- Fertile Floor: 300% / 1000% / 10000% fertility.
-- Light Floor: every tile is its own lamp. Your frame rate has noticed.
+- Mud Floor: slows enemies x3 / x10 / x100. Your colonists walk across at full speed.
+- Plasteel Tile: everyone 2x / 4x / 6x faster. Reality-Breaking Floor: 10x speed, beauty 1000. Physics filed a complaint.
+- Healing Floor, Fertile Floor, Light Floor (every tile is a lamp).
+- Prison Floor Mk. I / II / III: prisoners slow down and lose resistance, will and certainty every day.
+
+== WALLS AND DOORS ==
+- Devil's Wall Mk. I / II / III: 1 unit of any material, looks like it. Everlasting Wall: free, takes no damage.
+- Instant Door Mk. I / II / III: opens 3x / 10x / 100x faster than vanilla, 1 unit of any material. A door placed on a Devil's wall replaces it directly, no demolition crew needed.
+- Devil's Free Wall Mk. I / II / III (made of nothing) still exists for those who want it: switch it on in the Walls settings.
 
 == FURNITURE ==
-- Bed and Double Bed: instant sleep, every wound closes at 300 HP per hour, diseases, infections, scars and chronic conditions give up, missing limbs and organs grow back. A badly shot colonist is fully healed in under a day. Immunity x50, surgery success x10, tend quality +2, hunger at 25%. Bionics stay, sterilisation is respected. The double bed counts as a royal bed, because who would check.
-- End Table (+50 impressiveness) and Dresser (+80), up to 3 each per room, pampering every bed within 8 cells, vanilla and modded beds included.
-- Noble Bureau: royal bedroom and throne room requirements count as met, and the room counts as at least 250 impressive (slider). You still need the throne. We are not monsters.
-- Psychic Emanator Mk. I / II / III: 45 cells / 150 cells / whole map, mood +15 / +30 / +60, psyfocus +50% / +200% / +1000% a day. Colonists, slaves and prisoners only. Raiders can buy their own.
+- Bed and Double Bed: instant sleep, wounds, diseases, scars and chronic conditions give up, missing limbs grow back. The double bed counts as a royal bed, because who would check.
+- End Table, Dresser and Noble Bureau: royal room requirements met, room at least 250 impressive (slider). You still need the throne.
+- Psychic Emanator Mk. I / II / III: 45 cells / 150 cells / whole map. Colonists, slaves and prisoners only.
 
 == POWER ==
-- Reactor Mk. I / II / III: a constant 5 kW / 500 kW / 5 MW. No fuel. Nobody asks where it comes from.
-- Wind Turbine and Solar Panel: vanilla mechanics, 10x output. The panel still sleeps at night, physics was not on the menu.
-- Battery Mk. I / II / III: 1,800 / 6,000 / 60,000 Wd, 100% efficiency, never explodes.
-- Short circuits fizzle on any grid with Devil's power gear.
+- Reactor Mk. I / II / III: 5 kW / 500 kW / 5 MW, no fuel. Wind Turbine and Solar Panel at 10x.
+- Battery Mk. I / II / III: never explodes. Short circuits fizzle on grids with Devil's power gear.
 
 == TEMPERATURE ==
-These do not heat or cool. They declare. The room is held exactly at the target, room size irrelevant, enclosed rooms only, no power needed.
-- Campfire 23 °C, Cooler Mk. I / II / III 18 / 6 / -18 °C.
-- Hellfire 1000 °C, Space Freezer -273 °C.
-- Ultimate Temperature Unit: any value from -273 to 1000 °C, set per building.
-Warning, and we mean it: Hellfire sets anything flammable in the room on fire, wooden walls included. Build it in a wooden room and you have built a bonfire. Nobody survives Hellfire or the Space Freezer. The inspect pane warns you. This description warns you. That is two warnings more than Dev Mode gives you.
+Campfire, Cooler Mk. I / II / III, Hellfire, Space Freezer, Ultimate Temperature Unit. They do not heat or cool. They declare. Enclosed rooms only, no power.
+Warning, and we mean it: Hellfire sets anything flammable in the room on fire, wooden walls included. Nobody survives Hellfire or the Space Freezer. The inspect pane warns you too.
 
 == DEFENSE ==
-- Turret Mk. I / II / III: no ammo, no power, no friendly fire. 45 / 62 / 79 tiles, 36 / 120 / 1200 damage per shot, a burst every 1.6 / 0.48 / 0.25 s, 50% / 80% / 100% of misses politely corrected.
-- Spike Trap Mk. I / II / III: 300 / 1,000 / 10,000 damage per spring, enemies only, re-arms itself.
-- Sandbags and Barricade: allies behind them are missed 95% of the time. Enemies hiding behind your cover get vanilla cover and nothing else.
-- No Combat Extended required. With CE the turrets still need no ammo.
+- Turret Mk. I / II / III: no ammo, no power, no friendly fire, up to 1200 damage a shot.
+- Spike Trap Mk. I / II / III: up to 10,000 damage, enemies only, re-arms itself.
+- Sandbags and Barricade: allies behind them are missed 95% of the time.
 
 == PRODUCTION AND THE CREATOR ==
-Devil's Creator Mk. I / II / III: press "Create something..." and pick a mode.
-- Free choice: everything a pawn could carry, about 815 things in a vanilla game plus whatever your mods add. Search by name, mod or category, pick material and quality, set an amount from 1 to 10,000 per run and choose "Do until you have X" (default), "Do X times" or "Do forever" right there.
-- Presets: 387 one-click sets in a tree like your shelves (raw resources, food, meals, manufactured, medicine, apparel and armor, weapons, implants, items, packed buildings, kits for every crisis). One bill per thing, one stack per run, "do until you have one stack" (your stack size). Quality, repeat mode, amount x1 to x10 and "per colonist" can be changed first.
-- Combat Extended: weapon presets bring matching ammo, and "ammo for every gun we own" restocks the whole armory.
-- Up to 100 bills per Creator (slider up to 250), plus "Delete all".
-Instant, no power. Furniture arrives packed. "Would be worth X, if anyone asked. Nobody will."
+Devil's Creator Mk. I / II / III: free choice of about 815 things in a vanilla game (plus your mods), or 387 one-click presets. Combat Extended ammo included when CE is there. Instant, no power.
+Two sledgehammers, off by default because they touch other mods' content: Production (ordinary recipes need one unit of one ingredient) and Zero Build (every building in the game costs nothing; research still required).
 
-Two sledgehammers, off by default because they touch other mods' stuff:
-- Production: every ordinary crafting recipe, modded benches included, needs one unit of one ingredient, no skill, half the work, double output. Surgery, butchering, smelting and mechs are left alone.
-- Zero Build: every building and floor in the game costs nothing, anyone can build it, construction never fails. Research is still required, because we have some standards.
-
-== EXTRAS / QUALITY OF LIFE ==
-- Infinite Shelf: 9 / 30 / 300 stacks per cell, nothing deteriorates, takes everything (chunks and packed buildings included).
-- Research Bank: x3 / x10 / x100 research speed, counts as hi-tech bench and multi-analyzer.
-- Growth Lamp: plants within 5 / 8 / 12 tiles grow x3 / x10 / x100, all night too.
-- Mood Aura: +4.5 / +15 / +100 mood within 6 / 10 / 16 tiles, walls or not.
-- Healing Station: 30 / 100 / 1000 wound HP a day within 4 / 7 / 12 tiles, scars and chronic conditions from Mk. II.
-- Instant Door: opens 3x / 10x / 100x faster than vanilla (never below 1 tick), no power.
+== EXTRAS ==
+Infinite Shelf, Research Bank, Growth Lamp, Mood Aura, Healing Station, each Mk. I / II / III, each with its own switch.
 
 == DEVIL'S HOSPITALITY (only with Hearth &amp; Harbor) ==
-Appears in the settings and the architect menu only when Hearth &amp; Harbor is running. Free, no research, no power.
-- Concierge Mk. I / II / III: sends 3 / 10 / 30 guests to your inn every day (x3 / x10 / x100, capped by a slider because every guest is a real person). They arrive through the inn's own arrival, so door policy and guest beds still apply.
-- ATM Mk. I / II / III: books 300 / 1,000 / 10,000 silver into your Silverline account every day. No account, no money, it waits.
-- Croupier: one switch on the building. House always wins, house always loses, or honest odds. Slots, roulette and blackjack.
-- Critic: every departure report gets five stars. The guests' real mood and your real renown are untouched.
-
-== SETTINGS ==
-- One tab per category, each with its own off switch. Switched off means hidden from the architect menu; what already stands keeps working.
-- Most families can be switched off individually (turrets, traps, cover, every Extras gadget).
-- Tier factors Mk. I / II / III: x3 / x10 / x100, all sliders.
-- Wealth: "our things count for wealth and raid points", off by default.
-- English and German.
+Concierge Mk. I / II / III, ATM Mk. I / II / III, Croupier, Critic. Appears only when Hearth &amp; Harbor is running.
 
 == COMPATIBILITY ==
-- RimWorld 1.7 only. Requires Harmony. Nothing else. DLCs optional.
-- Save compatibility: adding the mod mid-game is fine. Before removing it, tear down the Devil's buildings and floors, or your save will have opinions.
+- RimWorld 1.7 only. Requires Harmony. DLCs optional. English and German.
+- Adding the mod mid-game is fine. Before removing it, tear down the Devil's buildings and floors, or your save will have opinions.
+- Multiplayer: not supported, not tested.
 
 Go on. Nobody is watching. And if they are, it is not Dev Mode.
 
 == KEYWORDS ==
-cheat, god mode, sandbox, overpowered, creative mode, easy mode, unlimited, debug, spawner, endgame
+cheat, cheat buildings, god mode, dev mode, sandbox, creative mode, overpowered, easy mode, unlimited, spawner, item spawner, free walls
 
 == TRANSPARENCY ==
 This mod was built with the help of Claude Code, which is exactly the kind of help a mod called Definitely Not Dev Mode deserves. Copyright belongs to Julius Berger. The code is free for anyone to use: take it, change it, do whatever you want with it. Credit and a mention are welcome, but not needed. Nobody here is in a position to lecture you about shortcuts.</description>
