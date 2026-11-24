@@ -92,8 +92,10 @@ namespace DNDM
         }
     }
 
-    // Save compatibility: before this update the instant doors had no material. Give doors loaded from such a save the
-    // default material quietly (vanilla would do the same, but with a red error per door).
+    // Save compatibility: before 14.10.2026 the instant doors had no material. Vanilla's Thing.ExposeData (PostLoadInit)
+    // would log a red error per such door and then pick the default material itself. This prefix runs first and sets the
+    // default quietly. It patches Building_Door.ExposeData only (doors, not every thing in the game; B7), and only acts in
+    // PostLoadInit on a DNDM door without stuff.
     [HarmonyPatch]
     static class Patch_InstantDoorLoadStuff
     {
@@ -101,13 +103,18 @@ namespace DNDM
 
         static bool Prepare()
         {
-            target = AccessTools.Method(typeof(Thing), nameof(Thing.ExposeData));
-            return target != null;
+            target = AccessTools.Method(typeof(Building_Door), nameof(Building_Door.ExposeData));
+            if (target == null || target.DeclaringType != typeof(Building_Door))
+            {
+                DNDMLog.Warn("Extras: Building_Door.ExposeData not found; instant doors from saves before 14.10.2026 log one error each when loaded.");
+                return false;
+            }
+            return true;
         }
 
         static MethodBase TargetMethod() => target;
 
-        static void Prefix(Thing __instance)
+        static void Prefix(Building_Door __instance)
         {
             if (Scribe.mode != LoadSaveMode.PostLoadInit || __instance.Stuff != null) return;
             ExtrasModule m = ExtrasModule.Instance;
