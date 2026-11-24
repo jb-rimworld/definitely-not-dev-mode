@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Area "MiscRobots": Devil's things for Misc. Robots =====
+       Loaded only when Misc. Robots is active (LoadFolders IfModActive="Haplo.Miscellaneous.Robots"; Misc. Robots++ depends on it).
+       Verified against Misc. Robots 1.7 (Workshop 724602224, updated 2026-10-19; local 1.7/Assemblies/AIRobot.dll of 2026-10-23):
+       the bot pawn class is AIRobot.X2_AIRobot, its battery is needs.rest (it self-destructs at rest <= 0.01 and goes to
+       recharge when low), and X2_AIRobot.RemoveUnwantedHediffs only removes alcohol/hangover/addiction/heart attack/
+       pregnancy/psychic love/psylink hediff classes, so a HediffWithComps stays. -->
+
+  <HediffDef>
+    <defName>DNDM_MiscRobots_Warranty</defName>
+    <label>devil's warranty</label>
+    <description>Covered by a Devil's Robot Station. The battery does not drain and nothing hurts. Terms and conditions apply to someone else.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.94, 0.48, 0.16)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <restFallFactor>0</restFallFactor>
+        <statFactors>
+          <IncomingDamageFactor>0</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_MiscRobots_Station</defName>
+    <label>Devil's Robot Station</label>
+    <description>Every one of your robots on this map stops needing a charge and stops taking damage. Wounds they already have close on their own. They will still complain about the work, robots always do.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/MiscRobots/DevilRobotStation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.5, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3321</uiOrder>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_MiscRobots_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_MiscRobots_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DNDMHediffAura">
+        <compClass>DNDM.CompDevilsRobotStation</compClass>
+        <hediff>DNDM_MiscRobots_Warranty</hediff>
+        <radius>-1</radius>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>MiscRobots</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_VEF>Vanilla Expanded</DNDM_Tab_VEF>
+  <DNDM_VEF_Needs>Braucht Vanilla Expanded Framework.</DNDM_VEF_Needs>
+  <DNDM_VEF_On_Tap>Teufels-Zapfhahn: baubar</DNDM_VEF_On_Tap>
+  <DNDM_VEF_On_Totem>Teufels-Kriegstotem: baubar</DNDM_VEF_On_Totem>
+  <DNDM_VEF_TapSurplus>Teufels-Zapfhahn: zusätzliche Einheiten am Tag über dem Bedarf des Netzes</DNDM_VEF_TapSurplus>
+  <DNDM_VEF_TapSurplus_Tip>Damit frisch gebaute Verbraucher und Verarbeiter anspringen. 0 = genau der Bedarf des Netzes, kein Tropfen mehr.</DNDM_VEF_TapSurplus_Tip>
+  <DNDM_VEF_TapConverters>Teufels-Zapfhahn füllt auch Gebäude, die den Stoff wieder in Gegenstände verwandeln</DNDM_VEF_TapConverters>
+  <DNDM_VEF_TapConverters_Tip>An = endlos Gegenstände aus diesen Gebäuden. Genau darum geht es, dein Lager sieht das vielleicht anders.</DNDM_VEF_TapConverters_Tip>
+  <DNDM_VEF_Toggle>Ein/aus</DNDM_VEF_Toggle>
+  <DNDM_VEF_Toggle_Desc>Schaltet dieses Teufelsding ein oder aus. Ein Kolonist muss hingehen, der Teufel macht keine Hausarbeit.</DNDM_VEF_Toggle_Desc>
+  <DNDM_VEF_TapNoBridge>Kommt nicht an die Rohrnetze (siehe Log). Vermutlich ein Update von Vanilla Expanded.</DNDM_VEF_TapNoBridge>
+  <DNDM_VEF_TapNoNet>Kein Rohr darunter oder daneben.</DNDM_VEF_TapNoNet>
+  <DNDM_VEF_TapFeeding>Speist: {0} (letzter Takt: {1} am Tag)</DNDM_VEF_TapFeeding>
+</LanguageData>

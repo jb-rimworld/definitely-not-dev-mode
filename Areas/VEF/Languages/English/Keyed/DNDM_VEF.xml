@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_VEF>Vanilla Expanded</DNDM_Tab_VEF>
+  <DNDM_VEF_Needs>Needs Vanilla Expanded Framework.</DNDM_VEF_Needs>
+  <DNDM_VEF_On_Tap>Devil's Tap: buildable</DNDM_VEF_On_Tap>
+  <DNDM_VEF_On_Totem>Devil's War Totem: buildable</DNDM_VEF_On_Totem>
+  <DNDM_VEF_TapSurplus>Devil's Tap: extra units a day on top of what the network needs</DNDM_VEF_TapSurplus>
+  <DNDM_VEF_TapSurplus_Tip>Lets freshly built consumers and processors start. 0 = exactly what the network needs, not a drop more.</DNDM_VEF_TapSurplus_Tip>
+  <DNDM_VEF_TapConverters>Devil's Tap also fills buildings that turn the resource into items</DNDM_VEF_TapConverters>
+  <DNDM_VEF_TapConverters_Tip>On = endless items from those buildings. That is the point, but your storage may disagree.</DNDM_VEF_TapConverters_Tip>
+  <DNDM_VEF_Toggle>Switch on/off</DNDM_VEF_Toggle>
+  <DNDM_VEF_Toggle_Desc>Switch this Devil's thing on or off. A colonist has to walk over and do it, the devil does not do chores.</DNDM_VEF_Toggle_Desc>
+  <DNDM_VEF_TapNoBridge>Cannot reach the pipe networks (see the log). Probably a Vanilla Expanded update.</DNDM_VEF_TapNoBridge>
+  <DNDM_VEF_TapNoNet>No pipe on or next to it.</DNDM_VEF_TapNoNet>
+  <DNDM_VEF_TapFeeding>Feeding: {0} (last cycle: {1} a day)</DNDM_VEF_TapFeeding>
+</LanguageData>

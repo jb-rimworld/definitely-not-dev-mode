@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Area "VEF": Devil's things for Vanilla Expanded Framework =====
+       This folder is loaded only when VEF is active (LoadFolders IfModActive="OskarPotocki.VanillaFactionsExpanded.Core"),
+       so the VEF stat defs below may be referenced directly. Verified against VEF 1.7 (Workshop 2023507013, updated 2026-11-20;
+       local copy: 1.7/Defs/StatDefs/Stats_Pawns.xml, PipeSystem.dll 2026-11-21).
+       Families: Tap (DNDM.CompDevilsTap, reaches PipeSystem by guarded reflection) and Totem (plain hediff with VEF stats). -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_VEF_Totem</defName>
+    <label>Devil's War Totem</label>
+    <description>Mk. I to III. Colonists nearby dodge bullets, hit harder and get over things faster. Only with Vanilla Expanded Framework.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ===== Devil's Tap ===== -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_VEF_Tap</defName>
+    <label>Devil's Tap</label>
+    <description>Put it on or next to a Vanilla Expanded pipe and that network gets whatever it carries: chemfuel, gas, nutrient paste, anything that flows. Exactly as much as it can use, every few seconds, forever. Next to a building that turns the resource back into items it prints items until you run out of floor.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/VEF/DevilTap</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.4, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Normal</tickerType>
+    <uiOrder>3301</uiOrder>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>10</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_VEF_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_VEF_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsTap" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>VEF</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ===== Devil's War Totem Mk. I / II / III =====
+       One hediff, severity = tier (stages at 0 / 1.5 / 2.5), refreshed every 250 ticks by DNDM.CompDNDMHediffAura,
+       wears off 600 ticks after the colonist leaves the radius. Strongest totem in range wins, nothing stacks. -->
+  <HediffDef>
+    <defName>DNDM_VEF_TotemHediff</defName>
+    <label>devil's edge</label>
+    <description>A Devil's War Totem is nearby. Bullets miss more, blows land harder, bad memories fade faster.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.94, 0.48, 0.16)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>Mk. I</label>
+        <statOffsets>
+          <VEF_RangedDodgeChance>0.25</VEF_RangedDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <VEF_MeleeAttackDamageFactor>1.25</VEF_MeleeAttackDamageFactor>
+          <VEF_RangeAttackDamageFactor>1.25</VEF_RangeAttackDamageFactor>
+          <VEF_NegativeThoughtDurationFactor>0.75</VEF_NegativeThoughtDurationFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>Mk. II</label>
+        <statOffsets>
+          <VEF_RangedDodgeChance>0.5</VEF_RangedDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <VEF_MeleeAttackDamageFactor>1.5</VEF_MeleeAttackDamageFactor>
+          <VEF_RangeAttackDamageFactor>1.5</VEF_RangeAttackDamageFactor>
+          <VEF_NegativeThoughtDurationFactor>0.5</VEF_NegativeThoughtDurationFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>Mk. III</label>
+        <statOffsets>
+          <VEF_RangedDodgeChance>0.99</VEF_RangedDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <VEF_MeleeAttackDamageFactor>1.99</VEF_MeleeAttackDamageFactor>
+          <VEF_RangeAttackDamageFactor>1.99</VEF_RangeAttackDamageFactor>
+          <VEF_NegativeThoughtDurationFactor>0.01</VEF_NegativeThoughtDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef Name="DNDM_VEF_TotemBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <designatorDropdown>DNDM_Group_VEF_Totem</designatorDropdown>
+    <description>Colonists in the ring dodge bullets, hit harder and forget bad moments sooner. The exact numbers are on the info card of the effect, the totem itself only looks smug.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>10</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_VEF_TotemBase">
+    <defName>DNDM_VEF_Totem_MkI</defName>
+    <label>Devil's War Totem Mk. I</label>
+    <graphicData>
+      <texPath>DNDM/VEF/DevilWarTotem_MkI</texPath>
+    </graphicData>
+    <specialDisplayRadius>6</specialDisplayRadius>
+    <uiOrder>3311</uiOrder>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_VEF_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_VEF_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DNDMHediffAura">
+        <hediff>DNDM_VEF_TotemHediff</hediff>
+        <radius>6</radius>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>VEF</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_VEF_TotemBase">
+    <defName>DNDM_VEF_Totem_MkII</defName>
+    <label>Devil's War Totem Mk. II</label>
+    <graphicData>
+      <texPath>DNDM/VEF/DevilWarTotem_MkII</texPath>
+    </graphicData>
+    <specialDisplayRadius>10</specialDisplayRadius>
+    <uiOrder>3312</uiOrder>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_VEF_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_VEF_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DNDMHediffAura">
+        <hediff>DNDM_VEF_TotemHediff</hediff>
+        <radius>10</radius>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>VEF</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_VEF_TotemBase">
+    <defName>DNDM_VEF_Totem_MkIII</defName>
+    <label>Devil's War Totem Mk. III</label>
+    <graphicData>
+      <texPath>DNDM/VEF/DevilWarTotem_MkIII</texPath>
+    </graphicData>
+    <specialDisplayRadius>16</specialDisplayRadius>
+    <uiOrder>3313</uiOrder>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_VEF_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_VEF_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DNDMHediffAura">
+        <hediff>DNDM_VEF_TotemHediff</hediff>
+        <radius>16</radius>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>VEF</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_MiscRobots>Misc. Robots</DNDM_Tab_MiscRobots>
+  <DNDM_MiscRobots_Needs>Needs Misc. Robots.</DNDM_MiscRobots_Needs>
+  <DNDM_MiscRobots_TopUp>Devil's Robot Station fills the battery to 100%</DNDM_MiscRobots_TopUp>
+  <DNDM_MiscRobots_TopUp_Tip>The warranty already stops the drain; this also tops up bots that arrive half empty.</DNDM_MiscRobots_TopUp_Tip>
+  <DNDM_MiscRobots_Heal>Devil's Robot Station: wound severity healed per bot every 250 ticks</DNDM_MiscRobots_Heal>
+  <DNDM_MiscRobots_Heal_Tip>0 = old wounds stay (new ones still do not happen).</DNDM_MiscRobots_Heal_Tip>
+  <DNDM_MiscRobots_Toggle>Switch on/off</DNDM_MiscRobots_Toggle>
+  <DNDM_MiscRobots_Toggle_Desc>Switch the station on or off. Off, the warranty runs out within a few seconds of game time.</DNDM_MiscRobots_Toggle_Desc>
+  <DNDM_MiscRobots_NoClass>Cannot recognise robots (see the log). Probably a Misc. Robots update.</DNDM_MiscRobots_NoClass>
+  <DNDM_MiscRobots_Covered>Robots covered on this map: {0}</DNDM_MiscRobots_Covered>
+</LanguageData>

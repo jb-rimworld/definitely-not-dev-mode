@@ -181,6 +181,10 @@ for f, r in trees.items():
                 if d.findtext(k) != v: bad.append(f"DNDM_GeneBase: {k} must be {v}")
         elif d.get("ParentName") != "DNDM_GeneBase" or any(d.find(k) is not None for k in ("biostatCpx", "biostatMet", "biostatArc", "selectionWeight", "canGenerateInGeneSet")):
             bad.append(f"GeneDef {d.findtext('defName')}: must inherit DNDM_GeneBase and not override its flags")
+# --- Other mods areas (VEF, MiscRobots): own checks, see tools/check/othermods_check.py ---
+p = subprocess.run([sys.executable, "-I", str(R / "tools/check/othermods_check.py")], capture_output=True, text=True)
+if p.returncode != 0: bad += [l for l in p.stdout.splitlines() if l.startswith("FAIL")] or ["othermods_check failed: " + p.stderr.strip()[-200:]]
+# --- end Other mods areas ---
 if DECOMP.exists():
     for rel, rx in members:
         f = DECOMP / rel

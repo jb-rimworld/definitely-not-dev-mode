@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_MiscRobots>Misc. Robots</DNDM_Tab_MiscRobots>
+  <DNDM_MiscRobots_Needs>Braucht Misc. Robots.</DNDM_MiscRobots_Needs>
+  <DNDM_MiscRobots_TopUp>Teufels-Roboterstation lädt den Akku auf 100 %</DNDM_MiscRobots_TopUp>
+  <DNDM_MiscRobots_TopUp_Tip>Die Garantie stoppt das Entladen schon; das hier füllt auch Bots auf, die halb leer ankommen.</DNDM_MiscRobots_TopUp_Tip>
+  <DNDM_MiscRobots_Heal>Teufels-Roboterstation: geheilte Wundschwere je Bot alle 250 Ticks</DNDM_MiscRobots_Heal>
+  <DNDM_MiscRobots_Heal_Tip>0 = alte Wunden bleiben (neue entstehen trotzdem nicht).</DNDM_MiscRobots_Heal_Tip>
+  <DNDM_MiscRobots_Toggle>Ein/aus</DNDM_MiscRobots_Toggle>
+  <DNDM_MiscRobots_Toggle_Desc>Schaltet die Station ein oder aus. Aus läuft die Garantie nach wenigen Sekunden Spielzeit ab.</DNDM_MiscRobots_Toggle_Desc>
+  <DNDM_MiscRobots_NoClass>Erkennt keine Roboter (siehe Log). Vermutlich ein Update von Misc. Robots.</DNDM_MiscRobots_NoClass>
+  <DNDM_MiscRobots_Covered>Abgedeckte Roboter auf dieser Karte: {0}</DNDM_MiscRobots_Covered>
+</LanguageData>
