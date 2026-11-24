@@ -13,6 +13,7 @@ import re, sys, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 DECOMP = R.parent / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"
+if not DECOMP.exists(): DECOMP = R.parent.parent / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7"  # [Console] worktrees live one level deeper
 bad = []
 
 xmls = list((R / "Common").rglob("*.xml")) + list((R / "About").rglob("*.xml")) + [R / "LoadFolders.xml"]
@@ -88,6 +89,14 @@ members = [  # file, regex that must match (signature as patched / reflected)
     ("RimWorld/BillStack.cs", r"public void AddBill\(Bill bill\)"),
     ("Verse/Gizmo.cs", r"public virtual void ProcessGroupInput\(Event ev, List<Gizmo> group\)"),
     ("Verse/WipeMode.cs", r"VanishOrMoveAside"),
+    # [Console] patched getters and the debug-action calls the console window reuses
+    ("Verse/Pawn.cs", r"public WorkTags CombinedDisabledWorkTags"), ("Verse/Pawn.cs", r"public List<WorkTypeDef> GetDisabledWorkTypes\(bool permanentOnly = false\)"),
+    ("Verse/Pawn_AgeTracker.cs", r"public void DebugSetAge\(long finalAgeTicks\)"), ("RimWorld/Pawn_IdeoTracker.cs", r"public void Debug_ReduceCertainty\(float amt\)"),
+    ("RimWorld/InteractionWorker_RecruitAttempt.cs", r"public static void DoRecruit\(Pawn recruiter, Pawn recruitee, bool useAudiovisualEffects = true\)"),
+    ("RimWorld/ResurrectionUtility.cs", r"public static bool TryResurrect\(Pawn pawn, ResurrectionParams parms = null\)"),
+    ("RimWorld/Pawn_RoyaltyTracker.cs", r"public void SetTitle\(Faction faction, RoyalTitleDef title, bool grantRewards, bool rewardsOnlyForNewestTitle = false, bool sendLetter = true\)"),
+    ("Verse/Hediff_Psylink.cs", r"public void ChangeLevel\(int levelOffset, bool sendLetter\)"), ("RimWorld/Pawn_GeneTracker.cs", r"public void SetXenotypeDirect\(XenotypeDef xenotype\)"),
+    ("RimWorld/MutantUtility.cs", r"public static void SetPawnAsMutantInstantly\(Pawn pawn, MutantDef mutant"), ("RimWorld/Thought_MemorySocial.cs", r"public float opinionOffset;"),
 ]
 if DECOMP.exists():
     for rel, rx in members:

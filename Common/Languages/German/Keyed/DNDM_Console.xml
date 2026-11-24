@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Console>Konsole</DNDM_Tab_Console>
+
+  <!-- Einstellungen (Beschriftungen für das gemeinsame Einstellungsfenster) -->
+  <DNDM_Console_Set_Radius>Teufels-Konsole: Reichweite in Feldern (0 = nur wer darauf steht)</DNDM_Console_Set_Radius>
+  <DNDM_Console_Set_PocketRadius>Taschen-Konsole: Reichweite in Feldern</DNDM_Console_Set_PocketRadius>
+  <DNDM_Console_Set_MapWide>Alle Figuren der Karte zeigen, nicht nur die in Reichweite</DNDM_Console_Set_MapWide>
+  <DNDM_Console_Set_Strangers>Auch Besucher, Händler, Angreifer und wilde Tiere bearbeiten</DNDM_Console_Set_Strangers>
+  <DNDM_Console_Set_Pause>Spiel pausieren, solange das Konsolenfenster offen ist</DNDM_Console_Set_Pause>
+  <DNDM_Console_Set_Confirm>Vor Schritten nachfragen, die sich nicht rückgängig machen lassen</DNDM_Console_Set_Confirm>
+  <DNDM_Console_Set_UndoDepth>Rückgängig-Schritte, solange das Fenster offen ist</DNDM_Console_Set_UndoDepth>
+  <DNDM_Console_Set_LedgerMax>Zeilen im Kassenbuch je Spiel</DNDM_Console_Set_LedgerMax>
+  <DNDM_Console_Sub_Status>Teil der Seite: Fraktion, Gefangene, Sklaven, Anwerben</DNDM_Console_Sub_Status>
+  <DNDM_Console_Sub_Resurrect>Leichen auf der Konsole wiederbeleben</DNDM_Console_Sub_Resurrect>
+  <DNDM_Console_Sub_Genes>Seite Gene (Biotech)</DNDM_Console_Sub_Genes>
+  <DNDM_Console_Sub_Faith>Seite Glaube (Ideology)</DNDM_Console_Sub_Faith>
+  <DNDM_Console_Sub_Royalty>Seite Adel (Royalty)</DNDM_Console_Sub_Royalty>
+  <DNDM_Console_Sub_Anomaly>Seite Anomalie (Anomaly)</DNDM_Console_Sub_Anomaly>
+
+  <!-- Gebäude -->
+  <DNDM_Console_Open>Teufels-Konsole öffnen</DNDM_Console_Open>
+  <DNDM_Console_Open_Desc>Bearbeitet, wer auf der Konsole steht oder in Reichweite ist. Rückgängig ist gleich daneben. Der Teufel führt Buch.</DNDM_Console_Open_Desc>
+  <DNDM_Console_Inspect_Range>Reichweite: {0} Felder um die Konsole.</DNDM_Console_Inspect_Range>
+  <DNDM_Console_Inspect_Map>Reichweite: die ganze Karte.</DNDM_Console_Inspect_Map>
+  <DNDM_Console_LedgerTab>Kassenbuch</DNDM_Console_LedgerTab>
+  <DNDM_Console_LedgerTitle>Was der Teufel getan hat</DNDM_Console_LedgerTitle>
+  <DNDM_Console_LedgerOnlyHere>Nur diese Konsole</DNDM_Console_LedgerOnlyHere>
+  <DNDM_Console_LedgerEmpty>Noch nichts. Eine weiße Weste, vorerst.</DNDM_Console_LedgerEmpty>
+  <DNDM_Console_LedgerEmptyPawn>Mit dieser Figur ist noch nichts passiert.</DNDM_Console_LedgerEmptyPawn>
+
+  <!-- Fensterrahmen -->
+  <DNDM_Console_OnConsole>Auf der Konsole</DNDM_Console_OnConsole>
+  <DNDM_Console_CorpsesOn>Leichen auf der Konsole</DNDM_Console_CorpsesOn>
+  <DNDM_Console_InRange>In Reichweite ({0} Felder)</DNDM_Console_InRange>
+  <DNDM_Console_OnMap>Auf der Karte</DNDM_Console_OnMap>
+  <DNDM_Console_NobodyHere>Niemand in Reichweite. Stell jemanden auf die Konsole oder trag eine Leiche drauf.</DNDM_Console_NobodyHere>
+  <DNDM_Console_NoTarget>Links jemanden auswählen.</DNDM_Console_NoTarget>
+  <DNDM_Console_Dead>tot</DNDM_Console_Dead>
+  <DNDM_Console_S_Prisoner>Gefangene:r</DNDM_Console_S_Prisoner>
+  <DNDM_Console_S_Slave>Sklave/Sklavin</DNDM_Console_S_Slave>
+  <DNDM_Console_S_NoFaction>keine Fraktion</DNDM_Console_S_NoFaction>
+  <DNDM_Console_Undo>Rückgängig ({0})</DNDM_Console_Undo>
+  <DNDM_Console_Undo_Tip>Nimmt zurück: {0} ({1}).</DNDM_Console_Undo_Tip>
+  <DNDM_Console_UndoNone>Nichts rückgängig zu machen</DNDM_Console_UndoNone>
+  <DNDM_Console_Undone>Rückgängig: {0}</DNDM_Console_Undone>
+  <DNDM_Console_Failed>Der Teufel lehnt „{0}“ ab: {1}</DNDM_Console_Failed>
+  <DNDM_Console_NoUndo>Das lässt sich nicht rückgängig machen. Nicht einmal vom Teufel.</DNDM_Console_NoUndo>
+  <DNDM_Console_FinalMark>[endgültig]</DNDM_Console_FinalMark>
+  <DNDM_Console_Footer>Jede Änderung ist ein Schritt. Rückgängig nimmt den letzten zurück, solange dieses Fenster offen ist.</DNDM_Console_Footer>
+  <DNDM_Console_NoMatch>Kein Treffer.</DNDM_Console_NoMatch>
+  <DNDM_Console_Set>Setzen</DNDM_Console_Set>
+  <DNDM_Console_Same>Schon dieser Wert.</DNDM_Console_Same>
+  <DNDM_Console_HasIt>Schon vorhanden.</DNDM_Console_HasIt>
+  <DNDM_Console_AlreadyIs>Ist bereits so.</DNDM_Console_AlreadyIs>
+  <DNDM_Console_Reason>die Teufels-Konsole</DNDM_Console_Reason>
+
+  <!-- Seiten -->
+  <DNDM_Console_P_Overview>Übersicht</DNDM_Console_P_Overview>
+  <DNDM_Console_P_Skills>Fähigkeiten</DNDM_Console_P_Skills>
+  <DNDM_Console_P_Traits>Merkmale</DNDM_Console_P_Traits>
+  <DNDM_Console_P_Health>Gesundheit</DNDM_Console_P_Health>
+  <DNDM_Console_P_Needs>Bedürfnisse und Stimmung</DNDM_Console_P_Needs>
+  <DNDM_Console_P_Social>Soziales</DNDM_Console_P_Social>
+  <DNDM_Console_P_Genes>Gene</DNDM_Console_P_Genes>
+  <DNDM_Console_P_Faith>Glaube</DNDM_Console_P_Faith>
+  <DNDM_Console_P_Royalty>Adel</DNDM_Console_P_Royalty>
+  <DNDM_Console_P_Anomaly>Anomalie</DNDM_Console_P_Anomaly>
+  <DNDM_Console_P_Animal>Tier</DNDM_Console_P_Animal>
+  <DNDM_Console_P_Mech>Mech</DNDM_Console_P_Mech>
+  <DNDM_Console_P_Corpse>Leiche</DNDM_Console_P_Corpse>
+  <DNDM_Console_P_Log>Kassenbuch</DNDM_Console_P_Log>
+
+  <!-- Übersicht -->
+  <DNDM_Console_H_Quick>Die üblichen Wünsche</DNDM_Console_H_Quick>
+  <DNDM_Console_DevilsDeal>Teufelspakt</DNDM_Console_DevilsDeal>
+  <DNDM_Console_DevilsDeal_Tip>Alle Fähigkeiten auf 20 mit brennender Leidenschaft, alles geheilt, alle Bedürfnisse voll, jede schlechte Erinnerung vergessen. Ein Schritt, ein Rückgängig.</DNDM_Console_DevilsDeal_Tip>
+  <DNDM_Console_L_Deal>Teufelspakt (Fähigkeiten 20, brennende Leidenschaften, geheilt, Bedürfnisse voll, schlechte Erinnerungen weg)</DNDM_Console_L_Deal>
+  <DNDM_Console_HealAll>Alles heilen</DNDM_Console_HealAll>
+  <DNDM_Console_HealAll_Tip>Entfernt jeden schlechten Zustand (Wunden, Narben, Krankheiten, Süchte, Altersleiden) und stellt fehlende Körperteile wieder her. Implantate, künstliche Teile und Mutanten- oder Unmenschlichkeitszustände bleiben.</DNDM_Console_HealAll_Tip>
+  <DNDM_Console_L_HealAll>Alles geheilt</DNDM_Console_L_HealAll>
+  <DNDM_Console_FillAll>Alle Bedürfnisse füllen</DNDM_Console_FillAll>
+  <DNDM_Console_L_FillAll>Alle Bedürfnisse gefüllt</DNDM_Console_L_FillAll>
+  <DNDM_Console_ClearBad>Schlechte Erinnerungen vergessen</DNDM_Console_ClearBad>
+  <DNDM_Console_L_ClearBad>Jede schlechte Erinnerung vergessen</DNDM_Console_L_ClearBad>
+  <DNDM_Console_H_Identity>Identität</DNDM_Console_H_Identity>
+  <DNDM_Console_First>Vorname</DNDM_Console_First>
+  <DNDM_Console_Nick>Spitzname</DNDM_Console_Nick>
+  <DNDM_Console_Last>Nachname</DNDM_Console_Last>
+  <DNDM_Console_Rename>Umbenennen</DNDM_Console_Rename>
+  <DNDM_Console_L_Name>Umbenannt in {0}</DNDM_Console_L_Name>
+  <DNDM_Console_Title>Titel</DNDM_Console_Title>
+  <DNDM_Console_L_Title>Titel gesetzt: {0}</DNDM_Console_L_Title>
+  <DNDM_Console_Childhood>Kindheit</DNDM_Console_Childhood>
+  <DNDM_Console_Adulthood>Erwachsenenalter</DNDM_Console_Adulthood>
+  <DNDM_Console_L_Backstory>Hintergrund gesetzt: {0}</DNDM_Console_L_Backstory>
+  <DNDM_Console_H_Age>Alter</DNDM_Console_H_Age>
+  <DNDM_Console_AgeBio>Biologisch (Jahre)</DNDM_Console_AgeBio>
+  <DNDM_Console_AgeChrono>Chronologisch (Jahre)</DNDM_Console_AgeChrono>
+  <DNDM_Console_AgeNow>jetzt {0} / {1}</DNDM_Console_AgeNow>
+  <DNDM_Console_L_AgeBio>Biologisches Alter gesetzt: {0}</DNDM_Console_L_AgeBio>
+  <DNDM_Console_L_AgeChrono>Chronologisches Alter gesetzt: {0}</DNDM_Console_L_AgeChrono>
+  <DNDM_Console_AgeNote>Älter funktioniert wie das Entwicklerwerkzeug: jeder Geburtstag auf dem Weg findet statt, Altersleiden inklusive. Jünger dreht nur die Uhr zurück; schon erworbene Leiden bleiben (heilen). Kinder, die vorspulen, verpassen ihre Wachstumsmomente.</DNDM_Console_AgeNote>
+  <DNDM_Console_H_Mind>Geist und Arbeit</DNDM_Console_H_Mind>
+  <DNDM_Console_Inspiration>Inspiration</DNDM_Console_Inspiration>
+  <DNDM_Console_Grant>Eine gewähren...</DNDM_Console_Grant>
+  <DNDM_Console_CannotOccur>Für diese Figur gerade nicht möglich.</DNDM_Console_CannotOccur>
+  <DNDM_Console_L_Inspiration>Inspiriert: {0}</DNDM_Console_L_Inspiration>
+  <DNDM_Console_Freed>Von allen Arbeitsunfähigkeiten befreien</DNDM_Console_Freed>
+  <DNDM_Console_L_Freed>Von Arbeitsunfähigkeiten befreit</DNDM_Console_L_Freed>
+  <DNDM_Console_L_Unfreed>Arbeitsunfähigkeiten zurück</DNDM_Console_L_Unfreed>
+  <DNDM_Console_FreedNote>Hintergrund, Merkmale, Gene, Titel und Rollen sperren keine Arbeit mehr. Nichts wird umgeschrieben: Haken weg, und die alten Ausreden sind zurück. Abschalten des Bereichs Konsole wirkt genauso, bis er wieder an ist.</DNDM_Console_FreedNote>
+  <DNDM_Console_H_Status>Status</DNDM_Console_H_Status>
+  <DNDM_Console_StatusNow>Jetzt: {0}</DNDM_Console_StatusNow>
+  <DNDM_Console_Recruit>In die Kolonie aufnehmen</DNDM_Console_Recruit>
+  <DNDM_Console_Recruit_Tip>Die Vanilla-Anwerbung, ohne das Gerede. Wirkt auf Besucher, Gefangene, Sklaven, Angreifer, Tiere und Mechs.</DNDM_Console_Recruit_Tip>
+  <DNDM_Console_Recruit_Warn>{0} tritt sofort deiner Kolonie bei. Die alte Fraktion könnte dazu eine Meinung haben.</DNDM_Console_Recruit_Warn>
+  <DNDM_Console_L_Recruit>In die Kolonie aufgenommen</DNDM_Console_L_Recruit>
+  <DNDM_Console_AlreadyColony>Gehört schon dir.</DNDM_Console_AlreadyColony>
+  <DNDM_Console_Release>Freilassen</DNDM_Console_Release>
+  <DNDM_Console_Release_Warn>{0} wird freigelassen und geht (oder bleibt, falls hier das Zuhause war).</DNDM_Console_Release_Warn>
+  <DNDM_Console_L_Release>Freigelassen</DNDM_Console_L_Release>
+  <DNDM_Console_NotCaptive>Weder Gefangene:r noch Sklave/Sklavin der Kolonie.</DNDM_Console_NotCaptive>
+  <DNDM_Console_MakePrisoner>Gefangen nehmen</DNDM_Console_MakePrisoner>
+  <DNDM_Console_Prisoner_Warn>{0} ist ab sofort deine Gefangene oder dein Gefangener. Ein Bett wäre nett. Die Fraktion wird es merken.</DNDM_Console_Prisoner_Warn>
+  <DNDM_Console_L_Prisoner>Gefangen genommen</DNDM_Console_L_Prisoner>
+  <DNDM_Console_OwnPeople>Deine eigenen Leute. Lieber aufnehmen oder freilassen.</DNDM_Console_OwnPeople>
+  <DNDM_Console_MakeSlave>Versklaven</DNDM_Console_MakeSlave>
+  <DNDM_Console_Slave_Warn>{0} wird Sklave oder Sklavin der Kolonie. Der Papierkram ist sofort erledigt, das schlechte Gewissen ist freiwillig.</DNDM_Console_Slave_Warn>
+  <DNDM_Console_L_Slave>Versklavt</DNDM_Console_L_Slave>
+  <DNDM_Console_NeedsIdeology>Braucht Ideology.</DNDM_Console_NeedsIdeology>
+  <DNDM_Console_SetFaction>Fraktion: {0} (ändern...)</DNDM_Console_SetFaction>
+  <DNDM_Console_H_Faction>Zu Fraktion wechseln</DNDM_Console_H_Faction>
+  <DNDM_Console_Faction_Warn>{0} wechselt zu {1}. Wer die Kolonie so verlässt, folgt der Logik der neuen Fraktion; wer feindlich auf deiner Karte steht, fängt an zu kämpfen. Pläne überleben das nicht immer.</DNDM_Console_Faction_Warn>
+  <DNDM_Console_L_Faction>Zu Fraktion {0} gewechselt</DNDM_Console_L_Faction>
+  <DNDM_Console_H_Recent>Letzter Papierkram</DNDM_Console_H_Recent>
+
+  <!-- Fähigkeiten -->
+  <DNDM_Console_AllTo>Alle Fähigkeiten auf</DNDM_Console_AllTo>
+  <DNDM_Console_AllMajor>Alle brennend</DNDM_Console_AllMajor>
+  <DNDM_Console_AllMinor>Alle interessiert</DNDM_Console_AllMinor>
+  <DNDM_Console_AllNone>Keine Leidenschaft</DNDM_Console_AllNone>
+  <DNDM_Console_L_AllSkills>Alle Fähigkeiten auf {0} gesetzt</DNDM_Console_L_AllSkills>
+  <DNDM_Console_L_AllMajor>Alle Leidenschaften brennend</DNDM_Console_L_AllMajor>
+  <DNDM_Console_L_AllMinor>Alle Leidenschaften interessiert</DNDM_Console_L_AllMinor>
+  <DNDM_Console_L_AllNone>Alle Leidenschaften entfernt</DNDM_Console_L_AllNone>
+  <DNDM_Console_L_Skill>{0} auf {1} gesetzt</DNDM_Console_L_Skill>
+  <DNDM_Console_L_Passion>{0}: {1}</DNDM_Console_L_Passion>
+  <DNDM_Console_PassionNone>keine Leidenschaft</DNDM_Console_PassionNone>
+  <DNDM_Console_PassionMinor>interessiert</DNDM_Console_PassionMinor>
+  <DNDM_Console_PassionMajor>brennend</DNDM_Console_PassionMajor>
+  <DNDM_Console_SkillDisabled>unfähig</DNDM_Console_SkillDisabled>
+  <DNDM_Console_SkillDisabledNote>Graue Fähigkeiten sind durch Arbeitsunfähigkeiten gesperrt. Der Wert wird trotzdem gespeichert; auf der Übersicht befreien, um ihn zu nutzen.</DNDM_Console_SkillDisabledNote>
+
+  <!-- Merkmale -->
+  <DNDM_Console_H_Traits>Merkmale ({0})</DNDM_Console_H_Traits>
+  <DNDM_Console_FromGene>vom Gen {0}</DNDM_Console_FromGene>
+  <DNDM_Console_Suppressed>unterdrückt</DNDM_Console_Suppressed>
+  <DNDM_Console_NoTraits>Keine Merkmale. Ein unbeschriebenes Blatt.</DNDM_Console_NoTraits>
+  <DNDM_Console_TraitNote>Graue Merkmale stammen von Genen: dann lieber das Gen auf der Seite Gene entfernen. Ein Merkmal mit Konflikt entfernt zuerst die störenden (orange markiert).</DNDM_Console_TraitNote>
+  <DNDM_Console_AddTrait>Merkmal hinzufügen</DNDM_Console_AddTrait>
+  <DNDM_Console_GeneBlocks>Ein Gen-Merkmal steht im Weg: {0}.</DNDM_Console_GeneBlocks>
+  <DNDM_Console_Replaces>Ersetzt: {0}.</DNDM_Console_Replaces>
+  <DNDM_Console_L_TraitOn>Merkmal hinzugefügt: {0}</DNDM_Console_L_TraitOn>
+  <DNDM_Console_L_TraitOff>Merkmal entfernt: {0}</DNDM_Console_L_TraitOff>
+
+  <!-- Gesundheit -->
+  <DNDM_Console_RestoreAll>Alle Teile wiederherstellen</DNDM_Console_RestoreAll>
+  <DNDM_Console_NothingMissing>Es fehlt nichts.</DNDM_Console_NothingMissing>
+  <DNDM_Console_L_RestoreAll>Alle fehlenden Teile wiederhergestellt</DNDM_Console_L_RestoreAll>
+  <DNDM_Console_H_Hediffs>Zustände ({0})</DNDM_Console_H_Hediffs>
+  <DNDM_Console_RestorePart>Dieses Teil wiederherstellen</DNDM_Console_RestorePart>
+  <DNDM_Console_RemoveHediff>Entfernen</DNDM_Console_RemoveHediff>
+  <DNDM_Console_L_Restore>Wiederhergestellt: {0}</DNDM_Console_L_Restore>
+  <DNDM_Console_L_HediffOff>Entfernt: {0}</DNDM_Console_L_HediffOff>
+  <DNDM_Console_Part>Teil: {0}</DNDM_Console_Part>
+  <DNDM_Console_PartAuto>automatisch</DNDM_Console_PartAuto>
+  <DNDM_Console_WholeBody>ganzer Körper</DNDM_Console_WholeBody>
+  <DNDM_Console_Part_Tip>Automatisch: Implantate kommen dorthin, wo ihre Operation sie hinsetzt, Verletzungen an ein äußeres Teil, alles andere an den ganzen Körper.</DNDM_Console_Part_Tip>
+  <DNDM_Console_Severity>Schwere</DNDM_Console_Severity>
+  <DNDM_Console_Severity_Tip>0 = die eigene Anfangsschwere des Zustands.</DNDM_Console_Severity_Tip>
+  <DNDM_Console_AddHediff>Zustand, Implantat oder Teil hinzufügen</DNDM_Console_AddHediff>
+  <DNDM_Console_L_HediffOn>Hinzugefügt: {0}</DNDM_Console_L_HediffOn>
+
+  <!-- Bedürfnisse -->
+  <DNDM_Console_Fill>Füllen</DNDM_Console_Fill>
+  <DNDM_Console_L_Fill>{0} gefüllt</DNDM_Console_L_Fill>
+  <DNDM_Console_Freeze>voll halten</DNDM_Console_Freeze>
+  <DNDM_Console_FreezeAll>Alle voll halten</DNDM_Console_FreezeAll>
+  <DNDM_Console_Freeze_Tip>Ab jetzt wird jedes Bedürfnis einmal pro Sekunde (Spielzeit) aufgefüllt, egal wo die Figur ist: Karte, Karawane oder Shuttle.</DNDM_Console_Freeze_Tip>
+  <DNDM_Console_L_Freeze>{0} wird voll gehalten</DNDM_Console_L_Freeze>
+  <DNDM_Console_L_Unfreeze>{0} wieder der Natur überlassen</DNDM_Console_L_Unfreeze>
+  <DNDM_Console_L_FreezeAll>Alle Bedürfnisse werden voll gehalten</DNDM_Console_L_FreezeAll>
+  <DNDM_Console_FreezeNote>„Voll halten“ wird mit dem Spielstand gespeichert und ruht, solange der Bereich Konsole abgeschaltet ist.</DNDM_Console_FreezeNote>
+  <DNDM_Console_H_Memories>Erinnerungen ({0})</DNDM_Console_H_Memories>
+  <DNDM_Console_L_MemoryOff>Vergessen: {0}</DNDM_Console_L_MemoryOff>
+
+  <!-- Soziales -->
+  <DNDM_Console_ClearRivals>Rivalitäten löschen</DNDM_Console_ClearRivals>
+  <DNDM_Console_ClearRivals_Tip>Entfernt jede negative soziale Erinnerung zwischen dieser Figur und allen auf der Karte, in beide Richtungen. Meinungen über Aussehen, Glauben oder Schönheit bleiben: das sind keine Erinnerungen, das ist Geschmack.</DNDM_Console_ClearRivals_Tip>
+  <DNDM_Console_L_ClearRivals>Rivalitäten gelöscht</DNDM_Console_L_ClearRivals>
+  <DNDM_Console_H_With>Mit: {0}</DNDM_Console_H_With>
+  <DNDM_Console_PickOther>Rechts jemanden auswählen.</DNDM_Console_PickOther>
+  <DNDM_Console_PickOtherHead>Jemand anderes auf der Karte</DNDM_Console_PickOtherHead>
+  <DNDM_Console_Opinions>{0} hält {1} von der anderen Figur, {2} hält {3} zurück.</DNDM_Console_Opinions>
+  <DNDM_Console_Bonus>Wort des Teufels (Meinung)</DNDM_Console_Bonus>
+  <DNDM_Console_Bonus_Tip>Eine dauerhafte Meinungserinnerung von -100 bis +100 zusätzlich zu allem anderen. 0 entfernt sie.</DNDM_Console_Bonus_Tip>
+  <DNDM_Console_BonusOne>Nur {0}</DNDM_Console_BonusOne>
+  <DNDM_Console_BonusBoth>Beide Richtungen</DNDM_Console_BonusBoth>
+  <DNDM_Console_L_Bonus>Meinung über {0}: {1}</DNDM_Console_L_Bonus>
+  <DNDM_Console_L_BonusBoth>Meinung mit {0}, beide Richtungen: {1}</DNDM_Console_L_BonusBoth>
+  <DNDM_Console_MakeLovers>Zum Liebespaar machen</DNDM_Console_MakeLovers>
+  <DNDM_Console_L_Lovers>Jetzt ein Paar mit {0}</DNDM_Console_L_Lovers>
+  <DNDM_Console_Bond>Binden</DNDM_Console_Bond>
+  <DNDM_Console_Bond_Tip>Die Vanilla-Tierbindung, mit sicherer Chance. Manche Tiere können sich gar nicht binden.</DNDM_Console_Bond_Tip>
+  <DNDM_Console_L_Bond>{0} und {1} gebunden</DNDM_Console_L_Bond>
+  <DNDM_Console_H_Relations>Beziehungen ({0})</DNDM_Console_H_Relations>
+  <DNDM_Console_L_RelationOff>Beziehung entfernt: {0} {1}</DNDM_Console_L_RelationOff>
+
+  <!-- Gene -->
+  <DNDM_Console_Xenotype>Xenotyp</DNDM_Console_Xenotype>
+  <DNDM_Console_AsGermline>Keimbahn</DNDM_Console_AsGermline>
+  <DNDM_Console_AsXenogene>Xenogen</DNDM_Console_AsXenogene>
+  <DNDM_Console_GeneNote>Keimbahn-Gene erben Kinder; Xenogene sterben mit der Figur. Ein neuer Xenotyp ersetzt die Xenogene, wie ein eingesetzter Xenokeim.</DNDM_Console_GeneNote>
+  <DNDM_Console_H_Germline>Keimbahn ({0})</DNDM_Console_H_Germline>
+  <DNDM_Console_H_Xenogenes>Xenogene ({0})</DNDM_Console_H_Xenogenes>
+  <DNDM_Console_Overridden>überlagert</DNDM_Console_Overridden>
+  <DNDM_Console_AddGermline>Keimbahn-Gen hinzufügen</DNDM_Console_AddGermline>
+  <DNDM_Console_AddXenogene>Xenogen hinzufügen</DNDM_Console_AddXenogene>
+  <DNDM_Console_L_GeneOn>Gen hinzugefügt: {0} ({1})</DNDM_Console_L_GeneOn>
+  <DNDM_Console_L_GeneOff>Gen entfernt: {0}</DNDM_Console_L_GeneOff>
+  <DNDM_Console_L_Xenotype>Xenotyp gesetzt: {0}</DNDM_Console_L_Xenotype>
+
+  <!-- Glaube -->
+  <DNDM_Console_H_Faith>Ideoligion</DNDM_Console_H_Faith>
+  <DNDM_Console_IdeoNow>Glaubt an: {0}</DNDM_Console_IdeoNow>
+  <DNDM_Console_Certainty>Gewissheit (jetzt {0})</DNDM_Console_Certainty>
+  <DNDM_Console_L_Certainty>Gewissheit gesetzt: {0}</DNDM_Console_L_Certainty>
+  <DNDM_Console_FaithNote>Die Bekehrung geschieht sofort und leise. Gewissheit geht von 1 bis 100 %; null würde eine Glaubenskrise auslösen, und der Teufel bevorzugt treue Kundschaft.</DNDM_Console_FaithNote>
+  <DNDM_Console_Convert>Bekehren zu</DNDM_Console_Convert>
+  <DNDM_Console_L_Convert>Bekehrt zu {0}</DNDM_Console_L_Convert>
+
+  <!-- Adel -->
+  <DNDM_Console_H_Titles>Adelstitel</DNDM_Console_H_Titles>
+  <DNDM_Console_TitleRewards>Mitgeben, was der Titel bringt (Psylink-Stufen, Befugnisse)</DNDM_Console_TitleRewards>
+  <DNDM_Console_TitleRewards_Tip>Rückgängig setzt den alten Titel, die Psylink-Stufe und die Fähigkeiten zurück. Was die Belohnung sonst noch verteilt hat, kann bleiben.</DNDM_Console_TitleRewards_Tip>
+  <DNDM_Console_NoTitle>kein Titel</DNDM_Console_NoTitle>
+  <DNDM_Console_L_Title2>Titel {0} von {1}</DNDM_Console_L_Title2>
+  <DNDM_Console_H_Psylink>Psylink</DNDM_Console_H_Psylink>
+  <DNDM_Console_PsylinkNow>Stufe (jetzt {0})</DNDM_Console_PsylinkNow>
+  <DNDM_Console_L_Psylink>Psylink auf Stufe {0} gesetzt</DNDM_Console_L_Psylink>
+  <DNDM_Console_LearnPsycasts>Jeden Psycast bis zur Psylink-Stufe lernen</DNDM_Console_LearnPsycasts>
+  <DNDM_Console_NoPsylink>Noch kein Psylink.</DNDM_Console_NoPsylink>
+  <DNDM_Console_L_Psycasts>Jeden erreichbaren Psycast gelernt</DNDM_Console_L_Psycasts>
+  <DNDM_Console_PsylinkNote>Psylink geht von 0 (entfernt) bis {0}. Jede neue Stufe bringt einen zufälligen Psycast dieser Stufe, wie in Vanilla.</DNDM_Console_PsylinkNote>
+
+  <!-- Anomalie -->
+  <DNDM_Console_H_Anomaly>Das Unnatürliche</DNDM_Console_H_Anomaly>
+  <DNDM_Console_MakeGhoul>Zum Ghul machen</DNDM_Console_MakeGhoul>
+  <DNDM_Console_Ghoul_Warn>{0} wird zum Ghul. Persönlichkeit, Fähigkeiten und der Großteil der Unterhaltung gehen mit.</DNDM_Console_Ghoul_Warn>
+  <DNDM_Console_L_Ghoul>Zum Ghul gemacht</DNDM_Console_L_Ghoul>
+  <DNDM_Console_RevertMutant>Mutation rückgängig</DNDM_Console_RevertMutant>
+  <DNDM_Console_Revert_Warn>{0} ist kein Mutant mehr. Was die Mutation kaputt gemacht hat, bleibt kaputt; danach heilen.</DNDM_Console_Revert_Warn>
+  <DNDM_Console_L_Revert>Mutation zurückgenommen</DNDM_Console_L_Revert>
+  <DNDM_Console_AlreadyMutant>Schon ein Mutant.</DNDM_Console_AlreadyMutant>
+  <DNDM_Console_NotMutant>Kein Mutant.</DNDM_Console_NotMutant>
+  <DNDM_Console_GhoulUpgrades>Alle Ghul-Aufrüstungen (Stacheln, Panzerung, Adrenalinherz)</DNDM_Console_GhoulUpgrades>
+  <DNDM_Console_NotGhoul>Kein Ghul.</DNDM_Console_NotGhoul>
+  <DNDM_Console_L_GhoulUp>Ghul-Aufrüstungen eingebaut</DNDM_Console_L_GhoulUp>
+  <DNDM_Console_Rehumanize>Wieder menschlich machen</DNDM_Console_Rehumanize>
+  <DNDM_Console_NotInhuman>Nicht entmenschlicht.</DNDM_Console_NotInhuman>
+  <DNDM_Console_L_Rehumanize>Wieder menschlich</DNDM_Console_L_Rehumanize>
+  <DNDM_Console_Inhumanize>Entmenschlichen</DNDM_Console_Inhumanize>
+  <DNDM_Console_L_Inhumanize>Entmenschlicht</DNDM_Console_L_Inhumanize>
+  <DNDM_Console_H_Creep>Unheimlicher Zugang</DNDM_Console_H_Creep>
+  <DNDM_Console_CreepInfo>Form: {0}. Vorteil: {1}. Nachteil: {2}.</DNDM_Console_CreepInfo>
+  <DNDM_Console_AnomalyNote>Nur die sicheren Teile: Ghul an und aus, Ghul-Aufrüstungen, Unmenschlichkeit. Der Nachteil eines unheimlichen Zugangs wird gezeigt, nicht bearbeitet: Vanilla hat keinen sauberen Weg zurück, und der Teufel auch nicht.</DNDM_Console_AnomalyNote>
+
+  <!-- Tier und Mech -->
+  <DNDM_Console_H_Animal>Tier</DNDM_Console_H_Animal>
+  <DNDM_Console_Tame>Zähmen</DNDM_Console_Tame>
+  <DNDM_Console_Tame_Warn>{0} gehört ab jetzt zur Kolonie. Füttern nicht vergessen.</DNDM_Console_Tame_Warn>
+  <DNDM_Console_L_Tame>Gezähmt</DNDM_Console_L_Tame>
+  <DNDM_Console_TrainAll>Alles beibringen, was es lernen kann</DNDM_Console_TrainAll>
+  <DNDM_Console_Train_Warn>{0} lernt jeden Trick, den es lernen kann. Hier lässt sich nichts verlernen (Vanilla hat keinen öffentlichen Weg zurück), aber es verblasst weiterhin, wenn niemand übt.</DNDM_Console_Train_Warn>
+  <DNDM_Console_L_Train>In allem trainiert</DNDM_Console_L_Train>
+  <DNDM_Console_TameFirst>Erst zähmen.</DNDM_Console_TameFirst>
+  <DNDM_Console_Learned>gelernt</DNDM_Console_Learned>
+  <DNDM_Console_NotLearned>noch nicht</DNDM_Console_NotLearned>
+  <DNDM_Console_AnimalNote>Bindungen stehen auf der Seite Soziales. Gesundheit, Bedürfnisse und Alter funktionieren wie bei allen anderen.</DNDM_Console_AnimalNote>
+  <DNDM_Console_H_Mech>Mechanoid</DNDM_Console_H_Mech>
+  <DNDM_Console_Energy>Energie: {0}</DNDM_Console_Energy>
+  <DNDM_Console_FillEnergy>Energie füllen</DNDM_Console_FillEnergy>
+  <DNDM_Console_L_Energy>Energie gefüllt</DNDM_Console_L_Energy>
+  <DNDM_Console_RecruitMech>Kontrolle übernehmen</DNDM_Console_RecruitMech>
+  <DNDM_Console_MechNote>„Voll halten“ auf der Seite Bedürfnisse hält die Energie oben. Reparaturen stehen auf der Seite Gesundheit („Alles heilen“). Ein übernommener Mech braucht trotzdem einen Mechanitor, der ihn herumkommandiert.</DNDM_Console_MechNote>
+
+  <!-- Leiche -->
+  <DNDM_Console_H_Corpse>{0}, verstorben</DNDM_Console_H_Corpse>
+  <DNDM_Console_Resurrect>Wiederbeleben</DNDM_Console_Resurrect>
+  <DNDM_Console_Resurrect_Tip>Die saubere Wiederbelebung (kein Hirnschaden, keine Blindheit), die auch das Entwicklerwerkzeug benutzt.</DNDM_Console_Resurrect_Tip>
+  <DNDM_Console_Resurrect_Warn>{0} steht wieder auf. Hierfür gibt der Teufel weder Rückerstattung noch Rückgängig.</DNDM_Console_Resurrect_Warn>
+  <DNDM_Console_L_Resurrect>Wiederbelebt</DNDM_Console_L_Resurrect>
+  <DNDM_Console_Discarded>Dieser Körper ist nicht mehr zu retten.</DNDM_Console_Discarded>
+  <DNDM_Console_CorpseNote>Die Leiche auf die Konsole tragen. Unnatürliche Leichen weigern sich, wie in Vanilla.</DNDM_Console_CorpseNote>
+</LanguageData>
