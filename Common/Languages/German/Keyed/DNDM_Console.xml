@@ -45,7 +45,7 @@
   <DNDM_Console_P_Skills>Fähigkeiten</DNDM_Console_P_Skills>
   <DNDM_Console_P_Traits>Merkmale</DNDM_Console_P_Traits>
   <DNDM_Console_P_Health>Gesundheit</DNDM_Console_P_Health>
-  <DNDM_Console_P_Needs>Bedürfnisse und Stimmung</DNDM_Console_P_Needs>
+  <DNDM_Console_P_Needs>Bedürfnisse</DNDM_Console_P_Needs>
   <DNDM_Console_P_Social>Soziales</DNDM_Console_P_Social>
   <DNDM_Console_P_Genes>Gene</DNDM_Console_P_Genes>
   <DNDM_Console_P_Faith>Glaube</DNDM_Console_P_Faith>
@@ -66,7 +66,7 @@
   <DNDM_Console_L_HealAll>Alles geheilt</DNDM_Console_L_HealAll>
   <DNDM_Console_FillAll>Alle Bedürfnisse füllen</DNDM_Console_FillAll>
   <DNDM_Console_L_FillAll>Alle Bedürfnisse gefüllt</DNDM_Console_L_FillAll>
-  <DNDM_Console_ClearBad>Schlechte Erinnerungen vergessen</DNDM_Console_ClearBad>
+  <DNDM_Console_ClearBad>Schlechtes vergessen</DNDM_Console_ClearBad>
   <DNDM_Console_L_ClearBad>Jede schlechte Erinnerung vergessen</DNDM_Console_L_ClearBad>
   <DNDM_Console_H_Identity>Identität</DNDM_Console_H_Identity>
   <DNDM_Console_First>Vorname</DNDM_Console_First>
@@ -176,7 +176,7 @@
   <DNDM_Console_L_Freeze>{0} wird voll gehalten</DNDM_Console_L_Freeze>
   <DNDM_Console_L_Unfreeze>{0} wieder der Natur überlassen</DNDM_Console_L_Unfreeze>
   <DNDM_Console_L_FreezeAll>Alle Bedürfnisse werden voll gehalten</DNDM_Console_L_FreezeAll>
-  <DNDM_Console_FreezeNote>„Voll halten“ wird mit dem Spielstand gespeichert und ruht, solange der Bereich Konsole abgeschaltet ist.</DNDM_Console_FreezeNote>
+  <DNDM_Console_FreezeNote>„Voll halten“ wird mit dem Spielstand gespeichert. Es ruht nur, solange der Bereich Konsole ausgeschaltet und „Ausgeschaltete Bereiche stoppen auch, was schon steht“ an ist.</DNDM_Console_FreezeNote>
   <DNDM_Console_H_Memories>Erinnerungen ({0})</DNDM_Console_H_Memories>
   <DNDM_Console_L_MemoryOff>Vergessen: {0}</DNDM_Console_L_MemoryOff>
 

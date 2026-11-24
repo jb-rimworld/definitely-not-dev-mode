@@ -386,7 +386,7 @@ namespace DNDM.Testing
             dlg.Undo();
             t.Check(Mathf.Abs(p.relations.OpinionOf(o) - po) <= 1 && Mathf.Abs(o.relations.OpinionOf(p) - op) <= 1, "65: undo removes it both ways");
             dlg.ActBonusOne(o, -40f);
-            t.Check(p.relations.OpinionOf(o) <= po - 39 && Mathf.Abs(o.relations.OpinionOf(p) - op) <= 1, "65: one way only changes one side");
+            t.Check(p.relations.OpinionOf(o) <= Mathf.Max(-100, po - 39) && Mathf.Abs(o.relations.OpinionOf(p) - op) <= 1, "65: one way only changes one side (" + po + " -> " + p.relations.OpinionOf(o) + ", other side " + op + " -> " + o.relations.OpinionOf(p) + ")");
             dlg.Undo();
             dlg.ActLovers(o);
             t.Check(p.relations.DirectRelationExists(PawnRelationDefOf.Lover, o) && o.relations.DirectRelationExists(PawnRelationDefOf.Lover, p), "65: lovers both ways");

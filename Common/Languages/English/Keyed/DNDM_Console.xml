@@ -176,7 +176,7 @@
   <DNDM_Console_L_Freeze>{0} kept full</DNDM_Console_L_Freeze>
   <DNDM_Console_L_Unfreeze>{0} left to nature</DNDM_Console_L_Unfreeze>
   <DNDM_Console_L_FreezeAll>All needs kept full</DNDM_Console_L_FreezeAll>
-  <DNDM_Console_FreezeNote>"Keep full" is saved with the game and pauses while the Console area is switched off.</DNDM_Console_FreezeNote>
+  <DNDM_Console_FreezeNote>"Keep full" is saved with the game. It pauses only while the Console area is switched off and "Switched-off areas also stop what already stands" is on.</DNDM_Console_FreezeNote>
   <DNDM_Console_H_Memories>Memories ({0})</DNDM_Console_H_Memories>
   <DNDM_Console_L_MemoryOff>Forgot: {0}</DNDM_Console_L_MemoryOff>
 

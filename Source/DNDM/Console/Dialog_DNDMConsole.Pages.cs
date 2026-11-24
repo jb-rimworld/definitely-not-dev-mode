@@ -69,7 +69,7 @@ namespace DNDM
                 Head(l, "DNDM_Console_H_Identity".Translate());
                 if (p.Name is NameTriple nt)
                 {
-                    Rect[] c = Cols(l.Next(), 0f, 0f, 0f, 80f);
+                    Rect[] c = Cols(l.Next(), 0f, 0f, 0f, 100f);
                     string f = TextField(c[0], "first", nt.First);
                     string n = TextField(c[1], "nick", nt.Nick);
                     string la = TextField(c[2], "last", nt.Last);
@@ -81,22 +81,22 @@ namespace DNDM
                 }
                 else
                 {
-                    Rect[] c = Cols(l.Next(), 0f, 80f);
+                    Rect[] c = Cols(l.Next(), 0f, 100f);
                     string n = TextField(c[0], "single", p.Name.ToStringShort);
                     if (Btn(c[1], "DNDM_Console_Rename".Translate()))
                         ActName(n, n, null);
                 }
                 if (p.story != null)
                 {
-                    Rect[] c = Cols(l.Next(), 90f, 0f, 80f);
+                    Rect[] c = Cols(l.Next(), 110f, 0f, 80f);
                     LabelMid(c[0], "DNDM_Console_Title".Translate());
                     string t = TextField(c[1], "title", p.story.Title);
                     if (Btn(c[2], "DNDM_Console_Set".Translate()))
                         ActTitle(t);
-                    c = Cols(l.Next(), 90f, 0f);
+                    c = Cols(l.Next(), 110f, 0f);
                     LabelMid(c[0], "DNDM_Console_Childhood".Translate());
                     if (Btn(c[1], p.story.Childhood?.TitleCapFor(p.gender) ?? "-")) pick = Pick.Childhood;
-                    c = Cols(l.Next(), 90f, 0f);
+                    c = Cols(l.Next(), 110f, 0f);
                     LabelMid(c[0], "DNDM_Console_Adulthood".Translate());
                     if (Btn(c[1], p.story.Adulthood?.TitleCapFor(p.gender) ?? "-")) pick = Pick.Adulthood;
                 }
@@ -415,10 +415,23 @@ namespace DNDM
             if (comp != null && Btn(top[1], "DNDM_Console_FreezeAll".Translate(), "DNDM_Console_Freeze_Tip".Translate()))
                 ActFreezeAll();
             l.Skip(4f);
+            // one row per need: name, bar, percent, Fill, and the "keep full" box in its own column
+            if (comp != null)
+            {
+                Rect[] h = Cols(l.Next(18f), 110f, 0f, 44f, 70f, 70f);
+                Text.Font = GameFont.Tiny;
+                Text.Anchor = TextAnchor.MiddleCenter;
+                GUI.color = Color.gray;
+                Widgets.Label(h[4], "DNDM_Console_Freeze".Translate());
+                GUI.color = Color.white;
+                Text.Anchor = TextAnchor.UpperLeft;
+                Text.Font = GameFont.Small;
+            }
             foreach (Need n in p.needs.AllNeeds.ToList())
             {
                 Rect row = l.Next();
-                Rect[] c = Cols(row, 110f, 0f, 50f, 80f);
+                Widgets.DrawHighlightIfMouseover(row);
+                Rect[] c = Cols(row, 110f, 0f, 44f, 70f, 70f);
                 LabelMid(c[0], n.LabelCap);
                 Widgets.FillableBar(c[1].ContractedBy(0f, 6f), n.CurLevelPercentage);
                 Text.Font = GameFont.Tiny;
@@ -430,7 +443,8 @@ namespace DNDM
                 if (comp != null)
                 {
                     bool fr = comp.IsFrozen(p, n.def), was = fr;
-                    Widgets.CheckboxLabeled(l.Next(22f), "    " + "DNDM_Console_Freeze".Translate(), ref fr);
+                    Widgets.Checkbox(new Vector2(c[4].center.x - 12f, c[4].y + 1f), ref fr);
+                    TooltipHandler.TipRegion(c[4], "DNDM_Console_Freeze_Tip".Translate());
                     if (fr != was) ActFreeze(local, fr);
                 }
             }
