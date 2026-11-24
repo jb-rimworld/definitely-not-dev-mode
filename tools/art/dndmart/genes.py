@@ -137,24 +137,37 @@ def growth_vat(view, cells, masked):
 
 
 def band(tier):
+    # Art pass 24.11. (screenshot suite dndm.shots): the old node was a slim mast on a small plinth and read as a 1x1 thing on a
+    # 2x2 footprint. Now a wide base with two relay boxes fills the footprint; mast and rings are bigger.
     def fn(view, cells, masked):
         c = Canvas(2, 2)
         W = c.W
         cx, cy = W / 2, W / 2 + 10
-        plinth(c, cx, cy + 30, 70, D["bas"], apron=16)
+        plinth(c, cx, cy + 30, 104, D["bas"], apron=20)
+        # relay boxes left and right, cabled to the mast
+        for s in (-1, 1):
+            bx = cx + s * 72
+            c.line(bx, cy + 18, cx + s * 16, cy + 18, OUT, w=8)
+            c.line(bx, cy + 18, cx + s * 16, cy + 18, D["violet_l"], w=3.4)
+            c.rect(bx - 22, cy - 4, 44, 50, D["obs"], r=8, sw=3)
+            c.rect(bx - 14, cy + 4, 28, 14, D["obs_d"], r=4, sw=2, hl=False)
+            glowdot(c, bx, cy + 11, 5, D["violet_l"] if s < 0 else D["ember"])
+            for k in range(3):
+                c.dot(bx - 9 + k * 9, cy + 32, 2.6, D["brass"])
         # mast
-        c.rect(cx - 12, 46, 24, cy - 10, D["obs"], r=6, sw=3)
+        c.rect(cx - 16, 40, 32, cy, D["obs"], r=7, sw=3.2)
+        c.rect(cx - 8, 52, 16, cy - 24, D["obs_d"], r=4, sw=2, hl=False)
         # signal rings
         for k in range(tier + 1):
-            r = 34 + k * 20
+            r = 42 + k * 24
             c.raw('<path d="M%.1f %.1f A%.1f %.1f 0 0 1 %.1f %.1f" fill="none" stroke="%s" stroke-width="%.1f" stroke-linecap="round"/>'
-                  % (cx - r * 0.8, 58 - r * 0.15, r, r, cx + r * 0.8, 58 - r * 0.15, OUT, 7))
+                  % (cx - r * 0.82, 54 - r * 0.12, r, r, cx + r * 0.82, 54 - r * 0.12, OUT, 9))
             c.raw('<path d="M%.1f %.1f A%.1f %.1f 0 0 1 %.1f %.1f" fill="none" stroke="%s" stroke-width="%.1f" stroke-linecap="round"/>'
-                  % (cx - r * 0.8, 58 - r * 0.15, r, r, cx + r * 0.8, 58 - r * 0.15, D["ember"] if k % 2 == 0 else D["violet_l"], 3.6))
-        glowdot(c, cx, 52, 11, D["ember"])
-        horns(c, cx, 44, 22, 10, tier)
-        sigil(c, cx, cy + 30, 16, D["ember"], D["obs_d"])
-        plate(c, cx, W - 20, tier)
+                  % (cx - r * 0.82, 54 - r * 0.12, r, r, cx + r * 0.82, 54 - r * 0.12, D["ember"] if k % 2 == 0 else D["violet_l"], 4.6))
+        glowdot(c, cx, 46, 14, D["ember"])
+        horns(c, cx, 38, 26, 12, tier)
+        sigil(c, cx, cy + 34, 18, D["ember"], D["obs_d"])
+        plate(c, cx, W - 18, tier)
         return c
     return fn
 
@@ -193,16 +206,20 @@ def gestator(view, cells, masked):
 
 
 def recharger(tier):
+    # Art pass 24.11.: the charger body was 0.38 of the cell wide and read as a speck at game zoom; now a broad charging post on a pad.
     def fn(view, cells, masked):
         c = Canvas(1, 1)
-        c.ellipse(64, 106, 38, 13, D["bas_d"], sw=3)
-        c.rect(40, 30, 48, 72, D["obs"], r=10, sw=3)
-        c.rect(48, 40, 32, 46, D["obs_d"], r=6, sw=2.2, hl=False)
-        bolt = [(68, 44), (54, 66), (63, 66), (58, 84), (74, 60), (65, 60), (70, 44)]
-        c.glow(64, 64, 34, D["sun"], 0.4)
-        c.poly(bolt, D["sun"], sw=2.2)
-        horns(c, 64, 32, 18, 12, tier)
-        plate(c, 64, 112, tier)
+        c.ellipse(64, 106, 54, 16, D["bas_d"], sw=3)
+        c.ellipse(64, 101, 46, 12, D["bas"], sw=2.4)
+        c.rect(26, 26, 76, 78, D["obs"], r=12, sw=3.2)
+        c.rect(36, 36, 56, 52, D["obs_d"], r=8, sw=2.4, hl=False)
+        for s in (-1, 1):
+            c.rect(64 + s * 44 - 5, 48, 10, 30, D["brass"], r=3, sw=2.2)
+        bolt = [(72, 38), (50, 68), (63, 68), (56, 92), (80, 58), (67, 58), (75, 38)]
+        c.glow(64, 62, 44, D["sun"], 0.45)
+        c.poly(bolt, D["sun"], sw=2.6)
+        horns(c, 64, 28, 22, 14, tier)
+        plate(c, 64, 114, tier)
         return c
     return fn
 
