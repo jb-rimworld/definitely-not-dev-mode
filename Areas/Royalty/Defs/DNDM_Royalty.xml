@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Royalty area (needs the Royalty DLC; this folder is only loaded with it, see LoadFolders). Free, no research, no power.
+       Labels and descriptions are rewritten at startup from Keyed DNDM_Royalty_Label_* / _Desc_* with the numbers from the settings (RoyaltyModule.Apply). -->
+
+  <ThingDef Name="DNDM_RoyaltyBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <tradeability>None</tradeability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_Notary</defName>
+    <designatorDropdown>DNDM_Group_Royalty_Notary</designatorDropdown>
+    <label>Devil's Notary</label>
+    <description>A notary who certifies honor, titles and permits without asking the empire first.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilNotary</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3211</uiOrder>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsNotary</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_Font_MkI</defName>
+    <designatorDropdown>DNDM_Group_Royalty_Font</designatorDropdown>
+    <label>Devil's Psylink Font Mk. I</label>
+    <description>A font that raises psylink levels without a neuroformer or an anima tree, and cools neural heat in range.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilFont_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3212</uiOrder>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsFont</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_Font_MkII</defName>
+    <designatorDropdown>DNDM_Group_Royalty_Font</designatorDropdown>
+    <label>Devil's Psylink Font Mk. II</label>
+    <description>A font that raises psylink levels without a neuroformer or an anima tree, and cools neural heat in range.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilFont_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3212</uiOrder>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsFont</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_Font_MkIII</defName>
+    <designatorDropdown>DNDM_Group_Royalty_Font</designatorDropdown>
+    <label>Devil's Psylink Font Mk. III</label>
+    <description>A font that raises psylink levels without a neuroformer or an anima tree, and cools neural heat in range.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilFont_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3212</uiOrder>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsFont</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_Majordomo_MkI</defName>
+    <designatorDropdown>DNDM_Group_Royalty_Majordomo</designatorDropdown>
+    <label>Devil's Majordomo Mk. I</label>
+    <description>A butler stand that declares every throne room and bedroom in range up to standard.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilMajordomo_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3213</uiOrder>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsMajordomo</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_Majordomo_MkII</defName>
+    <designatorDropdown>DNDM_Group_Royalty_Majordomo</designatorDropdown>
+    <label>Devil's Majordomo Mk. II</label>
+    <description>A butler stand that declares every throne room and bedroom in range up to standard.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilMajordomo_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3213</uiOrder>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsMajordomo</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_Majordomo_MkIII</defName>
+    <designatorDropdown>DNDM_Group_Royalty_Majordomo</designatorDropdown>
+    <label>Devil's Majordomo Mk. III</label>
+    <description>A butler stand that declares every throne room and bedroom in range up to standard.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilMajordomo_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <uiOrder>3213</uiOrder>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsMajordomo</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_RoyaltyBase">
+    <defName>DNDM_Royalty_AnimaStone</defName>
+    <designatorDropdown>DNDM_Group_Royalty_AnimaStone</designatorDropdown>
+    <label>Devil's Anima Stone</label>
+    <description>A stone anyone can meditate to. Psyfocus fills to the top. Anima grass grows on request.</description>
+    <graphicData>
+      <texPath>DNDM/Royalty/DevilAnimaStone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <uiOrder>3214</uiOrder>
+    <statBases>
+      <MeditationFocusStrength>0.3</MeditationFocusStrength>
+    </statBases>
+    <comps>
+      <li>
+        <compClass>DNDM.CompDevilsAnimaStone</compClass>
+      </li>
+      <li Class="CompProperties_MeditationFocus">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes>
+          <li>Natural</li>
+        </focusTypes>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Royalty</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- one architect entry per family -->
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Royalty_Notary</defName>
+    <label>Devil's Notary</label>
+    <description>Honor, any title of any faction, permit cooldowns. Waives royal apparel and food demands. Only with Royalty.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Royalty_Font</defName>
+    <label>Devil's Psylink Font</label>
+    <description>Mk. I to III. +1 psylink level for a chosen colonist; neural heat and psyfocus aura. Only with Royalty.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Royalty_Majordomo</defName>
+    <label>Devil's Majordomo</label>
+    <description>Mk. I to III. Throne room and bedroom requirements met in range. Only with Royalty.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Royalty_AnimaStone</defName>
+    <label>Devil's Anima Stone</label>
+    <description>Meditation focus of every type with full psyfocus; instant anima grass. Only with Royalty.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+</Defs>

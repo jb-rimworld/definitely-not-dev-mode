@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 from dndmart.reg import REG
 import dndmart.all  # noqa: F401
 import dndmart.genes  # noqa: F401  [Genes] area Genes (Biotech)
+import dndmart.ideology, dndmart.royalty  # noqa: F401,E401  (faith wave: Ideology + Royalty areas)
 
 ROOT = HERE.parents[1]
 TEX = ROOT / "Common" / "Textures"
@@ -205,9 +206,10 @@ def main(argv):
     sheet([e for e in REG if e["kind"] in ("single", "multi")], 128, "contact_sheet.png")
     sheet([e for e in REG if e["kind"] == "terrain"], 64, "contact_sheet_floors.png")
     walls_sheet(REG)
-    mods = sorted({e["path"].split("/")[2] for e in REG if e["kind"] in ("single", "multi")})
+    mod = lambda p: p.split("/")[2] if p.startswith(("Things/", "Terrain/")) else p.split("/")[1]  # faith wave: DNDM/<Area>/... paths
+    mods = sorted({mod(e["path"]) for e in REG if e["kind"] in ("single", "multi")})
     for m in mods:
-        sheet([e for e in REG if e["kind"] in ("single", "multi") and e["path"].split("/")[2] == m], 128, "module_%s.png" % m, width=1800)
+        sheet([e for e in REG if e["kind"] in ("single", "multi") and mod(e["path"]) == m], 128, "module_%s.png" % m, width=1800)
     print("sheets in", OUT)
 
 

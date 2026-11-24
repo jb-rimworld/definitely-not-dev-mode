@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Royalty>Royalty</DNDM_Tab_Royalty>
+
+  <DNDM_Royalty_Label_Notary>Teufels-Notar</DNDM_Royalty_Label_Notary>
+  <DNDM_Royalty_Label_Font>Teufels-Psylink-Quelle</DNDM_Royalty_Label_Font>
+  <DNDM_Royalty_Label_Majordomo>Teufels-Haushofmeister</DNDM_Royalty_Label_Majordomo>
+  <DNDM_Royalty_Label_AnimaStone>Teufels-Animastein</DNDM_Royalty_Label_AnimaStone>
+
+  <DNDM_Royalty_Desc_Notary>Ein Notar, der beglaubigt, ohne das Imperium zu fragen. Wähle eine Person der Kolonie, dann gibt es Ehre in Schritten von {0}, {1} oder {2} für jede Fraktion mit Titeln, oder jeden ihrer Titel direkt, mit den üblichen Belohnungen und Briefen. Ein zweiter Knopf setzt die Abklingzeiten der Privilegien und Titelfähigkeiten aller auf der Karte zurück.\n\nEhre ist echte Ehre: Ein höherer Titel stellt höhere Ansprüche an Räume, Kleidung und Essen, und die Verleihungszeremonie kommt trotzdem, wenn sich Ehre ansammelt.</DNDM_Royalty_Desc_Notary>
+  <DNDM_Royalty_Desc_NotaryWaive>Solange ein Notar auf einer deiner Heimatkarten steht, ärgern königliche Kleidungs- und Essensansprüche niemanden. Auf dem Papier behalten die Titel ihre Ansprüche.</DNDM_Royalty_Desc_NotaryWaive>
+  <DNDM_Royalty_Desc_Font>Eine Quelle mit Direktleitung ins Psychofeld. Ein Knopf gibt einer gewählten Person eine Psylink-Stufe, ohne Neuroformer und ohne Animabaum, bis zum Höchstwert des Spiels. Psycaster {1} verlieren jede Stunde {0} ihrer höchsten Neuralhitze und gewinnen {0} Psyfokus.</DNDM_Royalty_Desc_Font>
+  <DNDM_Royalty_Desc_Majordomo>Ein Butlerpult mit Klemmbrett und ohne Ansprüche. Jede Anforderung an Thronsaal und Schlafzimmer gilt für Räume {0} als erfüllt, als hätte ein Gebot sie erlassen. Ein Thronsaal oder Schlafzimmer muss der Raum trotzdem sein.</DNDM_Royalty_Desc_Majordomo>
+  <DNDM_Royalty_Desc_AnimaStone>Ein Stein, den jede Meditationsart annimmt, natürlich oder nicht, bei jeder Fokusstärke. Wer darauf meditiert, hat binnen Sekunden vollen Psyfokus. Ein Knopf lässt das Animagras jedes Animabaums der Karte bis zum Bedarf des höchsten Verbindungsrituals wachsen, soweit der Baum Platz hat.</DNDM_Royalty_Desc_AnimaStone>
+
+  <DNDM_Royalty_Cmd_Notary_Label>Notariat öffnen</DNDM_Royalty_Cmd_Notary_Label>
+  <DNDM_Royalty_Cmd_Notary_Desc>Ehre und Titel für eine Person der Kolonie, jede Fraktion mit Adelstiteln, durchsuchbar.</DNDM_Royalty_Cmd_Notary_Desc>
+  <DNDM_Royalty_Cmd_Permits_Label>Privilegien-Abklingzeiten zurücksetzen</DNDM_Royalty_Cmd_Permits_Label>
+  <DNDM_Royalty_Cmd_Permits_Desc>Jedes königliche Privileg und jede Titelfähigkeit deiner Leute auf dieser Karte ist wieder bereit.</DNDM_Royalty_Cmd_Permits_Desc>
+  <DNDM_Royalty_Msg_Permits>{0} Privilegien und Titelfähigkeiten sind wieder bereit.</DNDM_Royalty_Msg_Permits>
+  <DNDM_Royalty_Msg_Honor>{0} hat {1} Ehre von {2} erhalten. Beglaubigt.</DNDM_Royalty_Msg_Honor>
+
+  <DNDM_Royalty_Notary_Title>Teufels-Notar</DNDM_Royalty_Notary_Title>
+  <DNDM_Royalty_Notary_Pawn>Person</DNDM_Royalty_Notary_Pawn>
+  <DNDM_Royalty_Notary_Search>Suche</DNDM_Royalty_Notary_Search>
+  <DNDM_Royalty_Notary_ResetPermits>Privilegien dieser Person zurücksetzen</DNDM_Royalty_Notary_ResetPermits>
+  <DNDM_Royalty_Notary_Warn>Ein Titel bringt seine Ansprüche mit (Räume, Kleidung, Essen) und manchmal einen Brief der Fraktion. Belohnungen des Titels gibt es wie bei einer Verleihungszeremonie.</DNDM_Royalty_Notary_Warn>
+  <DNDM_Royalty_Notary_Faction>{0}: {1}, Ehre {2}</DNDM_Royalty_Notary_Faction>
+  <DNDM_Royalty_Notary_NoTitle>kein Titel</DNDM_Royalty_Notary_NoTitle>
+  <DNDM_Royalty_Notary_RemoveTitle>Titel entfernen</DNDM_Royalty_Notary_RemoveTitle>
+  <DNDM_Royalty_Notary_TitleRow>{0} (Rang {1})</DNDM_Royalty_Notary_TitleRow>
+  <DNDM_Royalty_Notary_Grant>Verleihen</DNDM_Royalty_Notary_Grant>
+
+  <DNDM_Royalty_Cmd_Psylink_Label>+1 Psylink-Stufe …</DNDM_Royalty_Cmd_Psylink_Label>
+  <DNDM_Royalty_Cmd_Psylink_Desc>Wähle eine Person der Kolonie oder einen Sklaven auf dieser Karte. Sie bekommt sofort eine Psylink-Stufe, oder ihren ersten Psylink, falls sie keinen hat.</DNDM_Royalty_Cmd_Psylink_Desc>
+  <DNDM_Royalty_Opt_Psylink>{0} (Stufe {1} von {2})</DNDM_Royalty_Opt_Psylink>
+  <DNDM_Royalty_Off_MaxPsylink>schon am Höchstwert</DNDM_Royalty_Off_MaxPsylink>
+  <DNDM_Royalty_Inspect_Font>Neuralhitze -{0}, Psyfokus +{0} pro Stunde, {1}</DNDM_Royalty_Inspect_Font>
+  <DNDM_Royalty_Inspect_Majordomo>Raumanforderungen erfüllt {0}</DNDM_Royalty_Inspect_Majordomo>
+
+  <DNDM_Royalty_Cmd_Grass_Label>Animagras wachsen lassen ({0})</DNDM_Royalty_Cmd_Grass_Label>
+  <DNDM_Royalty_Cmd_Grass_Desc>Jeder Animabaum auf dieser Karte lässt Animagras wachsen, bis es für sein höchstes Verbindungsritual reicht.</DNDM_Royalty_Cmd_Grass_Desc>
+  <DNDM_Royalty_Msg_Grass>{0} Halme Animagras sind an {1} Bäumen gewachsen.</DNDM_Royalty_Msg_Grass>
+
+  <DNDM_Royalty_Off_NoColonist>Keine Person der Kolonie auf dieser Karte.</DNDM_Royalty_Off_NoColonist>
+  <DNDM_Royalty_Off_NoTitleFaction>Keine Fraktion dieser Welt vergibt Adelstitel.</DNDM_Royalty_Off_NoTitleFaction>
+  <DNDM_Royalty_Off_NoAnimaTree>Kein Animabaum auf dieser Karte.</DNDM_Royalty_Off_NoAnimaTree>
+</LanguageData>
