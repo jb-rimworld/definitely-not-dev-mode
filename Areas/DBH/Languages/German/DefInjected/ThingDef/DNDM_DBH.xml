@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_DBH_Tower.label>Teufels-Wasserturm</DNDM_DBH_Tower.label>
+  <DNDM_DBH_Tower.description>An ein Rohrnetz von Dubs Bad Hygiene anschließen. Er fasst 100.000 Einheiten Wasser und füllt sich jede Sekunde selbst auf, das Netz läuft also nie trocken: kein Brunnen, keine Pumpe, kein Strom. Außerdem zählt er für das ganze Netz als Wasseraufbereitung, schluckt bis zu 1.000.000 Einheiten Abwasser, klärt 100.000.000 am Tag und hält jeden Warmwasserspeicher am Netz auf voller Hitze (er ist selbst einer). Installateure hassen diesen Trick.</DNDM_DBH_Tower.description>
+  <DNDM_DBH_Aura_MkI.label>Teufels-Hygieneaura Mk. I</DNDM_DBH_Aura_MkI.label>
+  <DNDM_DBH_Aura_MkI.description>Kolonisten, Sklaven und Gefangene im Umkreis von 9,9 Feldern bekommen jede Stunde 25 % ihrer Hygiene, Blase und ihres Dursts zurück. Keiner muss sich waschen, keiner muss aufs Klo, keiner bekommt Durst. Die Toiletten werden einsam.</DNDM_DBH_Aura_MkI.description>
+  <DNDM_DBH_Aura_MkII.label>Teufels-Hygieneaura Mk. II</DNDM_DBH_Aura_MkII.label>
+  <DNDM_DBH_Aura_MkII.description>Kolonisten, Sklaven und Gefangene im Umkreis von 19,9 Feldern bekommen jede Stunde 100 % ihrer Hygiene, Blase und ihres Dursts zurück. Keiner muss sich waschen, keiner muss aufs Klo, keiner bekommt Durst. Die Toiletten werden einsam.</DNDM_DBH_Aura_MkII.description>
+  <DNDM_DBH_Aura_MkIII.label>Teufels-Hygieneaura Mk. III</DNDM_DBH_Aura_MkIII.label>
+  <DNDM_DBH_Aura_MkIII.description>Kolonisten, Sklaven und Gefangene auf der ganzen Karte bleiben bei 100 % Hygiene, Blase und Durst, aufgefüllt alle 250 Ticks. Keiner muss sich waschen, keiner muss aufs Klo, keiner bekommt Durst. Die Toiletten werden einsam.</DNDM_DBH_Aura_MkIII.description>
+</LanguageData>

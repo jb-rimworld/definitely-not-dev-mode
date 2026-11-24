@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Rimatomics_Warden.label>Teufels-Reaktorwächter</DNDM_Rimatomics_Warden.label>
+  <DNDM_Rimatomics_Warden.description>Wacht über jeden deiner Reaktorkerne auf dieser Karte. Der Kern wird nie heißer als seine Betriebstemperatur (315 °C, Brüter 375 °C), das ist volle Leistung und weit weg von einer Kernschmelze, egal wie deine Kühlung aussieht. Alle 250 Ticks werden die Kerne repariert und jeder Brennstab ist wieder bei 100 % und ohne Riss. Der Knopf schließt die ganze Rimatomics-Forschung ab, ohne Datensammeln. Tschernobyl war ein Skill-Problem.</DNDM_Rimatomics_Warden.description>
+</LanguageData>

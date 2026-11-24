@@ -11,5 +11,11 @@
     <li IfModActive="Ludeon.RimWorld.Odyssey">Areas/Gravship</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Areas/VEF</li>
     <li IfModActive="Haplo.Miscellaneous.Robots">Areas/MiscRobots</li>
+    <li IfModActive="Dubwise.DubsBadHygiene">Areas/DBH</li>
+    <li IfModActive="VanillaExpanded.VPsycastsE">Areas/VPE</li>
+    <li IfModActive="Dubwise.Rimefeller">Areas/Rimefeller</li>
+    <li IfModActive="Dubwise.Rimatomics">Areas/Rimatomics</li>
+    <li IfModActive="SmashPhil.VehicleFramework">Areas/Vehicles</li>
+    <li IfModActive="vanillaracesexpanded.android">Areas/Androids</li>
   </v1.7>
 </loadFolders>

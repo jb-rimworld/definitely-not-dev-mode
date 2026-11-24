@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_VPE>Vanilla Psycasts Expanded</DNDM_Tab_VPE>
+  <DNDM_VPE_Needs>Braucht Vanilla Psycasts Expanded.</DNDM_VPE_Needs>
+  <DNDM_VPE_XpAura>Teufels-Psycasterschrein gibt in der Nähe Psycaster-Erfahrung</DNDM_VPE_XpAura>
+  <DNDM_VPE_PathsIgnore>„Pfade freischalten“ ignoriert die Voraussetzungen der Pfade</DNDM_VPE_PathsIgnore>
+  <DNDM_VPE_PathsIgnore_Tip>Aus = nur Pfade, die der Kolonist ohnehin lernen könnte (Mem, Gen, Hintergrund, Fokus, Mechanitor). An = alle; VPE zeigt dann eventuell Zauber, die er nicht nutzen kann.</DNDM_VPE_PathsIgnore_Tip>
+  <DNDM_VPE_Letters>Briefe für Stufen vom Schrein</DNDM_VPE_Letters>
+  <DNDM_VPE_Toggle>Ein/aus</DNDM_VPE_Toggle>
+  <DNDM_VPE_Toggle_Desc>Die Erfahrungsaura des Schreins ein- oder ausschalten. Die Knöpfe gehen so oder so.</DNDM_VPE_Toggle_Desc>
+  <DNDM_VPE_Cmd_Levels_Label>+{0} Psycaster-Stufen</DNDM_VPE_Cmd_Levels_Label>
+  <DNDM_VPE_Cmd_Levels_Desc>Einen Kolonisten wählen. Er bekommt Psycaster-Stufen samt Fähigkeitspunkten, bis zur Höchststufe von VPE. Noch kein Psylink? Dann bekommt er einen.</DNDM_VPE_Cmd_Levels_Desc>
+  <DNDM_VPE_Cmd_Points_Label>+{0} Fähigkeitspunkte</DNDM_VPE_Cmd_Points_Label>
+  <DNDM_VPE_Cmd_Points_Desc>Einen Psycaster wählen. Er bekommt Fähigkeitspunkte zum Ausgeben im Psycaster-Fenster.</DNDM_VPE_Cmd_Points_Desc>
+  <DNDM_VPE_Cmd_Paths_Label>Pfade freischalten</DNDM_VPE_Cmd_Paths_Label>
+  <DNDM_VPE_Cmd_Paths_Desc>Einen Psycaster wählen. Jeder Psycaster-Pfad, den er lernen darf, wird freigeschaltet, ganz ohne Psytrainer.</DNDM_VPE_Cmd_Paths_Desc>
+  <DNDM_VPE_Opt_Level>{0}: Stufe {1} auf {2}</DNDM_VPE_Opt_Level>
+  <DNDM_VPE_Opt_Points>{0} (offene Punkte: {1})</DNDM_VPE_Opt_Points>
+  <DNDM_VPE_Opt_Paths>{0}: {1} Pfade freizuschalten</DNDM_VPE_Opt_Paths>
+  <DNDM_VPE_Off_Max>schon auf Stufe {0}</DNDM_VPE_Off_Max>
+  <DNDM_VPE_Off_NoColonist>Kein Kolonist auf dieser Karte.</DNDM_VPE_Off_NoColonist>
+  <DNDM_VPE_Off_NoCaster>Kein Psycaster auf dieser Karte. Erst jemandem eine Stufe geben.</DNDM_VPE_Off_NoCaster>
+  <DNDM_VPE_Msg_Levels>{0} ist jetzt Psycaster der Stufe {1}.</DNDM_VPE_Msg_Levels>
+  <DNDM_VPE_Msg_Paths>{0} hat freigeschaltet: {1}</DNDM_VPE_Msg_Paths>
+  <DNDM_VPE_NoBridge>Kommt nicht an Vanilla Psycasts Expanded (siehe Log). Vermutlich ein Update von VPE.</DNDM_VPE_NoBridge>
+  <DNDM_VPE_AuraOff>Erfahrungsaura in den Einstellungen ausgeschaltet.</DNDM_VPE_AuraOff>
+  <DNDM_VPE_Status>{0} Psycaster-Erfahrung pro Stunde {1}. Versorgte Psycaster: {2}</DNDM_VPE_Status>
+</LanguageData>

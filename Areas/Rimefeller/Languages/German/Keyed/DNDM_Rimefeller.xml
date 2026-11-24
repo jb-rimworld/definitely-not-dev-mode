@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Rimefeller>Rimefeller</DNDM_Tab_Rimefeller>
+  <DNDM_Rimefeller_Needs>Braucht Rimefeller.</DNDM_Rimefeller_Needs>
+  <DNDM_Rimefeller_RefillTicks>Teufels-Ölbohrinsel: auffüllen alle ... Ticks</DNDM_Rimefeller_RefillTicks>
+  <DNDM_Rimefeller_RefillTicks_Tip>1 bis 2500. Die Tanks fassen 100.000 Einheiten, selbst 2500 reicht also locker.</DNDM_Rimefeller_RefillTicks_Tip>
+  <DNDM_Rimefeller_Toggle>Ein/aus</DNDM_Rimefeller_Toggle>
+  <DNDM_Rimefeller_Toggle_Desc>Aus hört der Tank auf, sich aufzufüllen, und leert sich wie jeder andere.</DNDM_Rimefeller_Toggle_Desc>
+  <DNDM_Rimefeller_NoBridge>Kommt nicht an den Tank von Rimefeller (siehe Log). Er arbeitet als gewöhnlicher leerer Tank. Vermutlich ein Update von Rimefeller.</DNDM_Rimefeller_NoBridge>
+  <DNDM_Rimefeller_Status>Bodenlos: alle {1} Ticks wieder auf {0}.</DNDM_Rimefeller_Status>
+</LanguageData>

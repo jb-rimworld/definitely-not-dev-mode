@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Static checks for the "Other mods" areas of Definitely Not Dev Mode (Areas/VEF, Areas/MiscRobots). Called by static_check.py.
+"""Static checks for the "Other mods" areas of Definitely Not Dev Mode (Areas/VEF, MiscRobots, DBH, VPE, Rimefeller, Rimatomics, Vehicles, Androids). Called by static_check.py.
 1. every def of these areas lives in Areas/<AreaId>/Defs and carries DNDMDefExtension.category = AreaId (buildables)
 2. buildables: label "Devil's ...", German label "Teufels-...", tradeability None, no cost list, every texPath exists
 3. German DefInjected label + description for every ThingDef / HediffDef / DesignatorDropdownGroupDef of the areas
 4. stat defs used in the hediffs exist (VEF 1.7 stat defs in the local Workshop copy, vanilla stats in the game data)
-5. the other mods' members reached by reflection exist in their 1.7 DLLs (metadata name search), vanilla members in the decompile
+5. the other mods' members reached by reflection (and comp classes / fields named in our defs) exist in their 1.7 DLLs (metadata
+   name search), def names we look up by string exist in their defs, vanilla members in the decompile
 Prints "FAIL ..." lines; exit code 0 = all fine. A missing other-mod copy is reported as SKIP, not as a failure."""
 import re, sys, xml.etree.ElementTree as ET
 from pathlib import Path
 
 R = Path(__file__).resolve().parents[2]
 WS = Path.home() / "Library/Application Support/Steam/steamapps/workshop/content/294100"
+CACHE = Path.home() / "Library/Caches/RimlingModCompat/dl/steamapps/workshop/content/294100"  # steamcmd copies, refreshed 2026-11-24
 GAME = Path.home() / "Library/Application Support/Steam/steamapps/common/RimWorld/Data"
 DECOMP = next((q / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7" for q in R.parents if (q / "_Planung_Hospitality_2026-11-22").exists()), R.parent / "_Planung_Hospitality_2026-11-22/research/_decomp/_vanilla_1.7")  # works in worktrees too
 AREAS = {
@@ -22,7 +24,39 @@ AREAS = {
                 stats="1.7/Defs/StatDefs"),
     "MiscRobots": dict(pkg="Haplo.Miscellaneous.Robots", ws="724602224",
                        dll={"1.7/Assemblies/AIRobot.dll": ["AIRobot", "X2_AIRobot"]}, stats=None),
+    # ---- wave 2 (24.11.2026): checked against the steamcmd copies in CACHE ----
+    "DBH": dict(pkg="Dubwise.DubsBadHygiene", ws="836308268", root=CACHE, stats=None,
+                dll={"1.7/Assemblies/BadHygiene.dll": ["CompPipe", "PlumbingNet", "CompWaterStorage", "ContaminationLevel", "Treated",
+                                                         "pipeNet", "HotWaterTanks", "WaterTowers", "WaterQuality",
+                                                         "CompProperties_Pipe", "mode", "Sewage", "CompProperties_WaterStorage", "WaterStorageCap",
+                                                         "Auto", "AutoGenRate", "Tickrate", "CompProperties_WaterFiltration",
+                                                         "CompProperties_SepticTank", "TreatedPerDay", "capacity", "priority", "CompHeatStore"],
+                     "1.7/Assemblies/0DubCore.dll": ["HeatStore", "HeaterTemp", "CompProperties_HeatStore", "StoreCapacity", "RiseRate",
+                                                      "FallRate", "ForRunningWater"]},
+                defs={"1.7/Defs": ["Hygiene", "Bladder", "DBHThirst"]}),
+    "VPE": dict(pkg="VanillaExpanded.VPsycastsE", ws="2842502659", root=CACHE, stats=None,
+                dll={"1.7/Assemblies/VanillaPsycastsExpanded.dll": ["Hediff_PsycastAbilities", "PsycasterPathDef", "PsycastsMod", "PsycastSettings",
+                                                                     "points", "unlockedPaths", "GainExperience", "CanPawnUnlock", "Settings",
+                                                                     "maxLevel", "Hediff_Psylink_ChangeLevel"]},
+                defs={"1.7/Defs": ["VPE_PsycastAbilityImplant"]}),
+    "Rimefeller": dict(pkg="Dubwise.Rimefeller", ws="1321849735", root=CACHE, stats=None,
+                       dll={"1.7/Assemblies/Rimefeller.dll": ["CompStorageTank", "CompProperties_StorageTank", "Storage", "StorageCap",
+                                                               "Contents", "TankClass", "Oil", "Fuel", "CompProperties_Pipe"]}),
+    "Rimatomics": dict(pkg="Dubwise.Rimatomics", ws="1127530465", root=CACHE, stats=None,
+                       dll={"1.7/Assemblies/Rimatomics.dll": ["reactorCore", "Item_NuclearFuel", "RealTemp", "RealTempVelocity", "overheating",
+                                                               "overheatingVelocity", "postReturnTemp", "FuelGrid", "StandardTemp", "FuelLevel",
+                                                               "cracked", "RimatomicsResearch", "GameComp_RimatomicsResearch", "RimatomicResearchDef",
+                                                               "ResearchStepDef", "_instance", "Purchased", "StepProgress", "Complete", "Steps",
+                                                               "activate", "PointCost", "CompleteAction"]}),
+    "Vehicles": dict(pkg="SmashPhil.VehicleFramework", ws="3014915404", root=CACHE, stats=None,
+                     dll={"1.7/Assemblies/Vehicles.dll": ["VehiclePawn", "VehicleStatHandler", "VehicleComponent", "CompFueledTravel",
+                                                          "statHandler", "components", "MarkAllDirty", "Health", "MaxHealth", "SetHealth",
+                                                          "Fuel", "FuelCapacity", "Refuel"]}),
+    "Androids": dict(pkg="vanillaracesexpanded.android", ws="2975771801", root=CACHE, stats=None,
+                     dll={"1.6/Assemblies/VREAndroids.dll": ["Need_ReactorPower", "Need_MemorySpace"]},
+                     defs={"1.6/Defs": ["VREA_ReactorPower", "VREA_MemorySpace", "VREA_NeutroLoss"]}),
 }
+# Android: its LoadFolders.xml <v1.7> loads "/" and "1.6" (no 1.7 folder), so 1.6/Assemblies is what runs on 1.7.
 VANILLA = [
     ("Verse/HediffComp_Disappears.cs", r"public void ResetElapsedTicks\(\)"),
     ("Verse/HediffComp_Disappears.cs", r"public int ticksToDisappear;"),
@@ -39,6 +73,14 @@ VANILLA = [
     ("Verse/Pawn_HealthTracker.cs", r"public void AddHediff\(Hediff hediff, BodyPartRecord part = null"),
     ("Verse/DamageWorker_AddInjury.cs", r"StatDefOf\.IncomingDamageFactor"),
     ("RimWorld/Need_Rest.cs", r"hediffSet\.RestFallFactor"),
+    # wave 2 (DBH, VPE, Rimatomics, Vehicles, Androids)
+    ("RimWorld/PawnUtility.cs", r"public static void ChangePsylinkLevel\(this Pawn pawn, int levelOffset, bool sendLetter = true\)"),
+    ("RimWorld/PawnUtility.cs", r"public static int GetPsylinkLevel\(this Pawn pawn\)"),
+    ("RimWorld/Pawn_NeedsTracker.cs", r"public Need TryGetNeed\(NeedDef def\)"),
+    ("RimWorld/Need.cs", r"public virtual float CurLevel"),
+    ("Verse/ListerBuildings.cs", r"public readonly List<Building> allBuildingsColonist"),
+    ("Verse/MapPawns.cs", r"public List<Pawn> PrisonersOfColonySpawned"),
+    ("RimWorld/ResearchManager.cs", r"public void FinishProject\(ResearchProjectDef proj, bool doCompletionDialog = false, Pawn researcher = null, bool doCompletionLetter = true\)"),
 ]
 bad, notes = [], []
 
@@ -101,8 +143,9 @@ for area, info in AREAS.items():
                     if s.tag.startswith(("VEF_", "VFE_")) and (s.tag in vef_stats or not vef_stats): continue
                     fail(f"{area}: stat {s.tag} in {n} not found")
     # reflection targets
+    root = info.get("root", WS)
     for rel, names in info["dll"].items():
-        dll = WS / info["ws"] / rel
+        dll = root / info["ws"] / rel
         if not dll.exists():
             notes.append(f"SKIP {area}: no local {dll}")
             continue
@@ -110,6 +153,14 @@ for area, info in AREAS.items():
         for nm in names:
             # the #Strings heap may share suffixes ("NextTick" inside "get_NextTick"), so only the end is anchored
             if nm.encode() + b"\x00" not in blob: fail(f"{area}: {nm} not in {dll.name}")
+    for rel, names in info.get("defs", {}).items():
+        dd = root / info["ws"] / rel
+        if not dd.exists():
+            notes.append(f"SKIP {area}: no local {dd}")
+            continue
+        blob = "\n".join(f.read_text(errors="ignore") for f in dd.rglob("*.xml"))
+        for nm in names:
+            if f"<defName>{nm}</defName>" not in blob: fail(f"{area}: def {nm} not in {info['ws']}/{rel}")
     notes.append(f'{area}: LoadFolders needs <li IfModActive="{info["pkg"]}">Areas/{area}</li> inside <v1.7>')
 
 if DECOMP.exists():

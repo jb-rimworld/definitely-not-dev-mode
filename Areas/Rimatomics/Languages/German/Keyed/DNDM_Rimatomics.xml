@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Rimatomics>Rimatomics</DNDM_Tab_Rimatomics>
+  <DNDM_Rimatomics_Needs>Braucht Rimatomics.</DNDM_Rimatomics_Needs>
+  <DNDM_Rimatomics_CapTemp>Teufels-Reaktorwächter hält Kerne auf Betriebstemperatur</DNDM_Rimatomics_CapTemp>
+  <DNDM_Rimatomics_EndlessFuel>Teufels-Reaktorwächter hält Brennstäbe auf 100 % und ohne Riss</DNDM_Rimatomics_EndlessFuel>
+  <DNDM_Rimatomics_Repair>Teufels-Reaktorwächter repariert Reaktorkerne</DNDM_Rimatomics_Repair>
+  <DNDM_Rimatomics_Toggle>Ein/aus</DNDM_Rimatomics_Toggle>
+  <DNDM_Rimatomics_Toggle_Desc>Aus sind deine Reaktoren wieder auf sich allein gestellt. Viel Glück.</DNDM_Rimatomics_Toggle_Desc>
+  <DNDM_Rimatomics_Cmd_Research_Label>Rimatomics-Forschung abschließen</DNDM_Rimatomics_Cmd_Research_Label>
+  <DNDM_Rimatomics_Cmd_Research_Desc>Jedes Rimatomics-Projekt und jeder Schritt wird sofort abgeschlossen, samt der Vanilla-Forschung, die es zum Start braucht.</DNDM_Rimatomics_Cmd_Research_Desc>
+  <DNDM_Rimatomics_ResearchConfirm>Die ganze Rimatomics-Forschung jetzt abschließen? Das lässt sich nicht rückgängig machen.</DNDM_Rimatomics_ResearchConfirm>
+  <DNDM_Rimatomics_Msg_Research>Rimatomics-Forschung abgeschlossen ({0} Projekte).</DNDM_Rimatomics_Msg_Research>
+  <DNDM_Rimatomics_NoBridge>Kommt nicht an Rimatomics (siehe Log). Vermutlich ein Update von Rimatomics.</DNDM_Rimatomics_NoBridge>
+  <DNDM_Rimatomics_Status>Bewachte Reaktorkerne: {0}. Volle Brennstäbe: {1}. {2}</DNDM_Rimatomics_Status>
+  <DNDM_Rimatomics_Cooling>Hält gerade die Temperatur unten.</DNDM_Rimatomics_Cooling>
+</LanguageData>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Area "VPE": Devil's things for Vanilla Psycasts Expanded =====
+       Loaded only when Vanilla Psycasts Expanded is active (LoadFolders IfModActive, see DNDMAreas.All). Verified against Vanilla Psycasts Expanded 1.7
+       (Workshop 2842502659, updated 2026-10-15; downloaded 2026-11-24 into ~/Library/Caches/RimlingModCompat, DLL decompiled).
+       Levels via vanilla PawnUtility.ChangePsylinkLevel (VPE prefixes Hediff_Psylink.ChangeLevel into Hediff_PsycastAbilities.ChangeLevel, which also adds a point); experience/points/paths by guarded reflection (VPEBridge). -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_VPE_Shrine</defName>
+    <label>Devil's Psycaster Shrine</label>
+    <description>Mk. I to III. Psycaster experience, levels, ability points and paths, no psytrainers needed. Not the Psylink Font: that one handles heat and psyfocus. Only with Vanilla Psycasts Expanded.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_VPE_Shrine_MkI</defName>
+    <label>Devil's Psycaster Shrine Mk. I</label>
+    <designatorDropdown>DNDM_Group_VPE_Shrine</designatorDropdown>
+    <description>Your psycasters within 9.9 cells gain 250 psycaster experience an hour. Buttons: +1 psycaster level for a colonist of your choice (one without psylink gets one), +1 ability point, and every psycaster path that colonist may learn, unlocked without a psytrainer. Enlightenment, now with a drive-through.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/VPE/DevilPsycasterShrine_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.5, 0.40)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3351</uiOrder>
+    <specialDisplayRadius>9.9</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_VPE_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_VPE_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsPsycasterShrine">
+        <radius>9.9</radius>
+        <xpPerHour>250</xpPerHour>
+        <levels>1</levels>
+        <points>1</points>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>VPE</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_VPE_Shrine_MkII</defName>
+    <label>Devil's Psycaster Shrine Mk. II</label>
+    <designatorDropdown>DNDM_Group_VPE_Shrine</designatorDropdown>
+    <description>Your psycasters within 19.9 cells gain 2,500 psycaster experience an hour. Buttons: +5 psycaster levels for a colonist of your choice (one without psylink gets one), +5 ability points, and every psycaster path that colonist may learn, unlocked without a psytrainer. Enlightenment, now with a drive-through.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/VPE/DevilPsycasterShrine_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.5, 0.40)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3352</uiOrder>
+    <specialDisplayRadius>19.9</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_VPE_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_VPE_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsPsycasterShrine">
+        <radius>19.9</radius>
+        <xpPerHour>2500</xpPerHour>
+        <levels>5</levels>
+        <points>5</points>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>VPE</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_VPE_Shrine_MkIII</defName>
+    <label>Devil's Psycaster Shrine Mk. III</label>
+    <designatorDropdown>DNDM_Group_VPE_Shrine</designatorDropdown>
+    <description>Your psycasters on the whole map gain 25,000 psycaster experience an hour. Buttons: +30 psycaster levels (stops at VPE's max level, 30 unless you changed it) for a colonist of your choice (one without psylink gets one), +25 ability points, and every psycaster path that colonist may learn, unlocked without a psytrainer. Enlightenment, now with a drive-through.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/VPE/DevilPsycasterShrine_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.5, 0.40)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3353</uiOrder>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_VPE_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_VPE_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsPsycasterShrine">
+        <radius>0</radius>
+        <xpPerHour>25000</xpPerHour>
+        <levels>30</levels>
+        <points>25</points>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>VPE</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -23,6 +23,7 @@ import dndmart.ideology, dndmart.royalty  # noqa: F401,E401  (faith wave: Ideolo
 import dndmart.gravship, dndmart.anomaly  # noqa: F401  [areas Gravship/Anomaly]
 import dndmart.console  # noqa: F401  (area Console)
 import dndmart.vef, dndmart.miscrobots  # noqa: F401,E401  (Other mods areas: VEF, MiscRobots)
+import dndmart.dbh, dndmart.vpe, dndmart.rimefeller, dndmart.rimatomics, dndmart.vehicles, dndmart.androids  # noqa: F401,E401  (Other mods areas, wave 2)
 
 ROOT = HERE.parents[1]
 TEX = ROOT / "Common" / "Textures"

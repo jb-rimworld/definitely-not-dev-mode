@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Area "Rimefeller": Devil's things for Rimefeller =====
+       Loaded only when Rimefeller is active (LoadFolders IfModActive, see DNDMAreas.All). Verified against Rimefeller 1.7
+       (Workshop 1321849735, updated 2026-10-22; downloaded 2026-11-24 into ~/Library/Caches/RimlingModCompat, DLL decompiled).
+       Both tanks are Rimefeller's CompProperties_StorageTank (a CompProperties_Pipe, mode Oil) in our def, like its OilStorage / FuelStorage (1.7/Defs/ThingDefs_Buildings/BuildingsB_Oil.xml); no CompExplosiveTank, so they never blow up. -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Rimefeller_Rig</defName>
+    <label>Devil's Oil Rig</label>
+    <description>A bottomless crude oil tank and a bottomless chemfuel tank for Rimefeller pipe networks. Only with Rimefeller.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_Rimefeller_Wellhead</defName>
+    <label>Devil's Wellhead</label>
+    <designatorDropdown>DNDM_Group_Rimefeller_Rig</designatorDropdown>
+    <description>A crude oil tank for a Rimefeller pipe network that holds 100,000 units and is full again every 30 ticks. Crackers and refineries on the net draw from it like from any tank, forever. No oil field, no drilling, no earthquake. It does not explode either, it is far too pleased with itself.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/Rimefeller/DevilWellhead</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <shadowData>
+        <volume>(0.90, 0.5, 0.80)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>0.6</fillPercent>
+    <pathCost>0</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Normal</tickerType>
+    <uiOrder>3361</uiOrder>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>40</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_Rimefeller_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_Rimefeller_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="Rimefeller.CompProperties_StorageTank">
+        <StorageCap>100000</StorageCap>
+        <Contents>Oil</Contents>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsBottomlessTank" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Rimefeller</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_Rimefeller_FuelTank</defName>
+    <label>Devil's Fuel Tank</label>
+    <designatorDropdown>DNDM_Group_Rimefeller_Rig</designatorDropdown>
+    <description>A chemfuel tank for a Rimefeller pipe network that holds 100,000 units and is full again every 30 ticks. Fuel power plants, hoppers, siphons and the napalm refinery on the net draw from it like from any tank, forever. Skip the crude, skip the cracker. Never explodes.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/Rimefeller/DevilFuelTank</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <shadowData>
+        <volume>(0.90, 0.5, 0.80)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>0.6</fillPercent>
+    <pathCost>0</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Normal</tickerType>
+    <uiOrder>3362</uiOrder>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>40</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_Rimefeller_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_Rimefeller_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="Rimefeller.CompProperties_StorageTank">
+        <StorageCap>100000</StorageCap>
+        <Contents>Fuel</Contents>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsBottomlessTank" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Rimefeller</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

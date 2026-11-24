@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_VPE>Vanilla Psycasts Expanded</DNDM_Tab_VPE>
+  <DNDM_VPE_Needs>Needs Vanilla Psycasts Expanded.</DNDM_VPE_Needs>
+  <DNDM_VPE_XpAura>Devil's Psycaster Shrine gives psycaster experience nearby</DNDM_VPE_XpAura>
+  <DNDM_VPE_PathsIgnore>"Unlock paths" ignores path requirements</DNDM_VPE_PathsIgnore>
+  <DNDM_VPE_PathsIgnore_Tip>Off = only paths the colonist could learn anyway (meme, gene, backstory, focus, mechanitor). On = all of them; VPE may then show casts the colonist cannot use.</DNDM_VPE_PathsIgnore_Tip>
+  <DNDM_VPE_Letters>Letters for levels from the shrine</DNDM_VPE_Letters>
+  <DNDM_VPE_Toggle>Switch on/off</DNDM_VPE_Toggle>
+  <DNDM_VPE_Toggle_Desc>Switch the shrine's experience aura on or off. The buttons work either way.</DNDM_VPE_Toggle_Desc>
+  <DNDM_VPE_Cmd_Levels_Label>+{0} psycaster levels</DNDM_VPE_Cmd_Levels_Label>
+  <DNDM_VPE_Cmd_Levels_Desc>Pick a colonist. They get psycaster levels with their ability points, up to VPE's max level. No psylink yet? They get one.</DNDM_VPE_Cmd_Levels_Desc>
+  <DNDM_VPE_Cmd_Points_Label>+{0} ability points</DNDM_VPE_Cmd_Points_Label>
+  <DNDM_VPE_Cmd_Points_Desc>Pick a psycaster. They get ability points to spend in the psycasts window.</DNDM_VPE_Cmd_Points_Desc>
+  <DNDM_VPE_Cmd_Paths_Label>Unlock paths</DNDM_VPE_Cmd_Paths_Label>
+  <DNDM_VPE_Cmd_Paths_Desc>Pick a psycaster. Every psycaster path they may learn is unlocked, no psytrainer needed.</DNDM_VPE_Cmd_Paths_Desc>
+  <DNDM_VPE_Opt_Level>{0}: level {1} to {2}</DNDM_VPE_Opt_Level>
+  <DNDM_VPE_Opt_Points>{0} (unspent points: {1})</DNDM_VPE_Opt_Points>
+  <DNDM_VPE_Opt_Paths>{0}: {1} paths to unlock</DNDM_VPE_Opt_Paths>
+  <DNDM_VPE_Off_Max>already at level {0}</DNDM_VPE_Off_Max>
+  <DNDM_VPE_Off_NoColonist>No colonist on this map.</DNDM_VPE_Off_NoColonist>
+  <DNDM_VPE_Off_NoCaster>No psycaster on this map. Give someone a level first.</DNDM_VPE_Off_NoCaster>
+  <DNDM_VPE_Msg_Levels>{0} is now a level {1} psycaster.</DNDM_VPE_Msg_Levels>
+  <DNDM_VPE_Msg_Paths>{0} unlocked: {1}</DNDM_VPE_Msg_Paths>
+  <DNDM_VPE_NoBridge>Cannot reach Vanilla Psycasts Expanded (see the log). Probably a VPE update.</DNDM_VPE_NoBridge>
+  <DNDM_VPE_AuraOff>Experience aura switched off in the settings.</DNDM_VPE_AuraOff>
+  <DNDM_VPE_Status>{0} psycaster experience an hour {1}. Psycasters covered: {2}</DNDM_VPE_Status>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Rimefeller_Wellhead.label>Teufels-Bohrkopf</DNDM_Rimefeller_Wellhead.label>
+  <DNDM_Rimefeller_Wellhead.description>Ein Rohöltank für ein Rohrnetz von Rimefeller, der 100.000 Einheiten fasst und alle 30 Ticks wieder voll ist. Cracker und Raffinerien am Netz ziehen daraus wie aus jedem Tank, für immer. Kein Ölfeld, kein Bohren, kein Erdbeben. Explodieren tut er auch nicht, dafür ist er viel zu zufrieden mit sich.</DNDM_Rimefeller_Wellhead.description>
+  <DNDM_Rimefeller_FuelTank.label>Teufels-Treibstofftank</DNDM_Rimefeller_FuelTank.label>
+  <DNDM_Rimefeller_FuelTank.description>Ein Chemfueltank für ein Rohrnetz von Rimefeller, der 100.000 Einheiten fasst und alle 30 Ticks wieder voll ist. Treibstoffkraftwerke, Trichter, Siphons und die Napalm-Raffinerie am Netz ziehen daraus wie aus jedem Tank, für immer. Rohöl und Cracker kannst du dir sparen. Explodiert nie.</DNDM_Rimefeller_FuelTank.description>
+</LanguageData>

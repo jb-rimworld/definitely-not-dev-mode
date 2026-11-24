@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Androids>VRE Android</DNDM_Tab_Androids>
+  <DNDM_Androids_Needs>Braucht Vanilla Races Expanded - Android.</DNDM_Androids_Needs>
+  <DNDM_Androids_FillMemory>Teufels-Androidenbucht füllt den Speicherplatz</DNDM_Androids_FillMemory>
+  <DNDM_Androids_CureNeutroloss>Teufels-Androidenbucht entfernt Neutroverlust</DNDM_Androids_CureNeutroloss>
+  <DNDM_Androids_Heal>Teufels-Androidenbucht: geheilte Wundschwere je Android alle 250 Ticks</DNDM_Androids_Heal>
+  <DNDM_Androids_Heal_Tip>0 = keine Heilung.</DNDM_Androids_Heal_Tip>
+  <DNDM_Androids_Toggle>Ein/aus</DNDM_Androids_Toggle>
+  <DNDM_Androids_Toggle_Desc>Aus kümmern sich deine Androiden wieder selbst um sich.</DNDM_Androids_Toggle_Desc>
+  <DNDM_Androids_Status>Versorgte Androiden auf dieser Karte: {0}</DNDM_Androids_Status>
+</LanguageData>

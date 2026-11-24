@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_DBH>Dubs Bad Hygiene</DNDM_Tab_DBH>
+  <DNDM_DBH_Needs>Braucht Dubs Bad Hygiene.</DNDM_DBH_Needs>
+  <DNDM_DBH_On_Tower>Teufels-Wasserturm: baubar</DNDM_DBH_On_Tower>
+  <DNDM_DBH_On_Aura>Teufels-Hygieneaura: baubar</DNDM_DBH_On_Aura>
+  <DNDM_DBH_TowerHotWater>Teufels-Wasserturm hält jeden Warmwasserspeicher seines Netzes auf voller Hitze</DNDM_DBH_TowerHotWater>
+  <DNDM_DBH_TowerHotWater_Tip>Aus = warmes Wasser kommt wie gewohnt aus deinen Boilern (der eigene Speicher des Turms bleibt dann kalt).</DNDM_DBH_TowerHotWater_Tip>
+  <DNDM_DBH_TowerCleanNet>Teufels-Wasserturm markiert jeden Wasserturm seines Netzes als aufbereitet</DNDM_DBH_TowerCleanNet>
+  <DNDM_DBH_TowerCleanNet_Tip>Der Turm ist ohnehin ein Wasserfilter für das Netz; das hier beseitigt Verunreinigung sofort statt erst bei der nächsten Prüfung von DBH.</DNDM_DBH_TowerCleanNet_Tip>
+  <DNDM_DBH_AuraHygiene>Teufels-Hygieneaura füllt Hygiene</DNDM_DBH_AuraHygiene>
+  <DNDM_DBH_AuraBladder>Teufels-Hygieneaura füllt das Blasen-Bedürfnis</DNDM_DBH_AuraBladder>
+  <DNDM_DBH_AuraThirst>Teufels-Hygieneaura füllt Durst (wenn Durst in DBH an ist)</DNDM_DBH_AuraThirst>
+  <DNDM_DBH_AuraPrisoners>Teufels-Hygieneaura gilt auch für Gefangene</DNDM_DBH_AuraPrisoners>
+  <DNDM_DBH_Toggle>Ein/aus</DNDM_DBH_Toggle>
+  <DNDM_DBH_Toggle_Desc>Dieses Teufelsding ein- oder ausschalten. Ein Kolonist muss hingehen, der Teufel macht keine Hausarbeit.</DNDM_DBH_Toggle_Desc>
+  <DNDM_DBH_NoBridge>Kommt nicht an das Rohrnetz (siehe Log). Wasser und Abwasser gehen trotzdem, warmes Wasser nicht. Vermutlich ein Update von Dubs Bad Hygiene.</DNDM_DBH_NoBridge>
+  <DNDM_DBH_TowerStatus>Wasser: endlos. Warm gehaltene Speicher: {0}. Sauber gehaltene Wassertürme: {1}.</DNDM_DBH_TowerStatus>
+  <DNDM_DBH_AuraRate>{0} pro Stunde</DNDM_DBH_AuraRate>
+  <DNDM_DBH_AuraInstant>immer voll</DNDM_DBH_AuraInstant>
+  <DNDM_DBH_AuraStatus>Hygiene, Blase, Durst: {0}, {1}. Versorgte Leute: {2}</DNDM_DBH_AuraStatus>
+</LanguageData>

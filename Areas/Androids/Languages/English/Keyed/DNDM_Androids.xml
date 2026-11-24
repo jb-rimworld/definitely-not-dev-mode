@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Androids>VRE Android</DNDM_Tab_Androids>
+  <DNDM_Androids_Needs>Needs Vanilla Races Expanded - Android.</DNDM_Androids_Needs>
+  <DNDM_Androids_FillMemory>Devil's Android Bay fills memory space</DNDM_Androids_FillMemory>
+  <DNDM_Androids_CureNeutroloss>Devil's Android Bay removes neutroloss</DNDM_Androids_CureNeutroloss>
+  <DNDM_Androids_Heal>Devil's Android Bay: wound severity healed per android every 250 ticks</DNDM_Androids_Heal>
+  <DNDM_Androids_Heal_Tip>0 = no healing.</DNDM_Androids_Heal_Tip>
+  <DNDM_Androids_Toggle>Switch on/off</DNDM_Androids_Toggle>
+  <DNDM_Androids_Toggle_Desc>Off, your androids look after themselves again.</DNDM_Androids_Toggle_Desc>
+  <DNDM_Androids_Status>Androids covered on this map: {0}</DNDM_Androids_Status>
+</LanguageData>

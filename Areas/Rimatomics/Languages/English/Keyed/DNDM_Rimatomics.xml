@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Rimatomics>Rimatomics</DNDM_Tab_Rimatomics>
+  <DNDM_Rimatomics_Needs>Needs Rimatomics.</DNDM_Rimatomics_Needs>
+  <DNDM_Rimatomics_CapTemp>Devil's Reactor Warden holds cores at working temperature</DNDM_Rimatomics_CapTemp>
+  <DNDM_Rimatomics_EndlessFuel>Devil's Reactor Warden keeps fuel rods at 100 % and uncracked</DNDM_Rimatomics_EndlessFuel>
+  <DNDM_Rimatomics_Repair>Devil's Reactor Warden repairs reactor cores</DNDM_Rimatomics_Repair>
+  <DNDM_Rimatomics_Toggle>Switch on/off</DNDM_Rimatomics_Toggle>
+  <DNDM_Rimatomics_Toggle_Desc>Off, your reactors are on their own again. Good luck.</DNDM_Rimatomics_Toggle_Desc>
+  <DNDM_Rimatomics_Cmd_Research_Label>Finish Rimatomics research</DNDM_Rimatomics_Cmd_Research_Label>
+  <DNDM_Rimatomics_Cmd_Research_Desc>Every Rimatomics project and step is finished at once, including the vanilla research it needs to start.</DNDM_Rimatomics_Cmd_Research_Desc>
+  <DNDM_Rimatomics_ResearchConfirm>Finish all Rimatomics research now? This cannot be undone.</DNDM_Rimatomics_ResearchConfirm>
+  <DNDM_Rimatomics_Msg_Research>Rimatomics research finished ({0} projects).</DNDM_Rimatomics_Msg_Research>
+  <DNDM_Rimatomics_NoBridge>Cannot reach Rimatomics (see the log). Probably a Rimatomics update.</DNDM_Rimatomics_NoBridge>
+  <DNDM_Rimatomics_Status>Reactor cores watched: {0}. Fuel rods kept full: {1}. {2}</DNDM_Rimatomics_Status>
+  <DNDM_Rimatomics_Cooling>Holding the temperature down right now.</DNDM_Rimatomics_Cooling>
+</LanguageData>

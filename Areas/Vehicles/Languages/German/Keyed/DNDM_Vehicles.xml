@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_Vehicles>Vehicle Framework</DNDM_Tab_Vehicles>
+  <DNDM_Vehicles_Needs>Braucht Vehicle Framework.</DNDM_Vehicles_Needs>
+  <DNDM_Vehicles_Refuel>Teufels-Fuhrpark füllt die Tanks</DNDM_Vehicles_Refuel>
+  <DNDM_Vehicles_Repair>Teufels-Fuhrpark repariert jedes Teil</DNDM_Vehicles_Repair>
+  <DNDM_Vehicles_Toggle>Ein/aus</DNDM_Vehicles_Toggle>
+  <DNDM_Vehicles_Toggle_Desc>Aus brauchen deine Fahrzeuge wieder Treibstoff und Reparaturen.</DNDM_Vehicles_Toggle_Desc>
+  <DNDM_Vehicles_NoBridge>Kommt nicht an Vehicle Framework (siehe Log). Vermutlich ein Update von Vehicle Framework.</DNDM_Vehicles_NoBridge>
+  <DNDM_Vehicles_Status>Versorgte Fahrzeuge auf dieser Karte: {0}</DNDM_Vehicles_Status>
+</LanguageData>

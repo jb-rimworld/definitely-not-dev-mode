@@ -35,6 +35,12 @@ namespace DNDM
             ("Gravship", "Ludeon.RimWorld.Odyssey"),
             ("VEF", "OskarPotocki.VanillaFactionsExpanded.Core"),
             ("MiscRobots", "Haplo.Miscellaneous.Robots"),
+            ("DBH", "Dubwise.DubsBadHygiene"),
+            ("VPE", "VanillaExpanded.VPsycastsE"),
+            ("Rimefeller", "Dubwise.Rimefeller"),
+            ("Rimatomics", "Dubwise.Rimatomics"),
+            ("Vehicles", "SmashPhil.VehicleFramework"),
+            ("Androids", "vanillaracesexpanded.android"),
         };
 
         /// <summary>True when the area's DLC/mod is present (its module is registered and <see cref="DNDMModule.Available"/>).</summary>

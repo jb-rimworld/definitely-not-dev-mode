@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_VPE_Shrine_MkI.label>Teufels-Psycasterschrein Mk. I</DNDM_VPE_Shrine_MkI.label>
+  <DNDM_VPE_Shrine_MkI.description>Deine Psycaster im Umkreis von 9,9 Feldern bekommen 250 Psycaster-Erfahrung pro Stunde. Knöpfe: +1 Psycaster-Stufe für einen Kolonisten deiner Wahl (wer keinen Psylink hat, bekommt einen), +1 Fähigkeitspunkt und jeder Psycaster-Pfad, den dieser Kolonist lernen darf, freigeschaltet ohne Psytrainer. Erleuchtung, jetzt mit Durchreiche.</DNDM_VPE_Shrine_MkI.description>
+  <DNDM_VPE_Shrine_MkII.label>Teufels-Psycasterschrein Mk. II</DNDM_VPE_Shrine_MkII.label>
+  <DNDM_VPE_Shrine_MkII.description>Deine Psycaster im Umkreis von 19,9 Feldern bekommen 2.500 Psycaster-Erfahrung pro Stunde. Knöpfe: +5 Psycaster-Stufen für einen Kolonisten deiner Wahl (wer keinen Psylink hat, bekommt einen), +5 Fähigkeitspunkte und jeder Psycaster-Pfad, den dieser Kolonist lernen darf, freigeschaltet ohne Psytrainer. Erleuchtung, jetzt mit Durchreiche.</DNDM_VPE_Shrine_MkII.description>
+  <DNDM_VPE_Shrine_MkIII.label>Teufels-Psycasterschrein Mk. III</DNDM_VPE_Shrine_MkIII.label>
+  <DNDM_VPE_Shrine_MkIII.description>Deine Psycaster auf der ganzen Karte bekommen 25.000 Psycaster-Erfahrung pro Stunde. Knöpfe: +30 Psycaster-Stufen (Schluss ist bei der Höchststufe von VPE, 30, wenn du sie nicht geändert hast) für einen Kolonisten deiner Wahl (wer keinen Psylink hat, bekommt einen), +25 Fähigkeitspunkte und jeder Psycaster-Pfad, den dieser Kolonist lernen darf, freigeschaltet ohne Psytrainer. Erleuchtung, jetzt mit Durchreiche.</DNDM_VPE_Shrine_MkIII.description>
+</LanguageData>

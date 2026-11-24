@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Tab_DBH>Dubs Bad Hygiene</DNDM_Tab_DBH>
+  <DNDM_DBH_Needs>Needs Dubs Bad Hygiene.</DNDM_DBH_Needs>
+  <DNDM_DBH_On_Tower>Devil's Water Tower: buildable</DNDM_DBH_On_Tower>
+  <DNDM_DBH_On_Aura>Devil's Hygiene Aura: buildable</DNDM_DBH_On_Aura>
+  <DNDM_DBH_TowerHotWater>Devil's Water Tower keeps every hot water tank of its net at full heat</DNDM_DBH_TowerHotWater>
+  <DNDM_DBH_TowerHotWater_Tip>Off = hot water comes from your boilers as usual (the tower's own tank then stays cold).</DNDM_DBH_TowerHotWater_Tip>
+  <DNDM_DBH_TowerCleanNet>Devil's Water Tower marks every water tower of its net as treated</DNDM_DBH_TowerCleanNet>
+  <DNDM_DBH_TowerCleanNet_Tip>The tower is a water filter for the net anyway; this also clears contamination right away instead of at DBH's next check.</DNDM_DBH_TowerCleanNet_Tip>
+  <DNDM_DBH_AuraHygiene>Devil's Hygiene Aura fills hygiene</DNDM_DBH_AuraHygiene>
+  <DNDM_DBH_AuraBladder>Devil's Hygiene Aura fills the bladder need</DNDM_DBH_AuraBladder>
+  <DNDM_DBH_AuraThirst>Devil's Hygiene Aura fills thirst (when DBH's thirst is on)</DNDM_DBH_AuraThirst>
+  <DNDM_DBH_AuraPrisoners>Devil's Hygiene Aura also covers prisoners</DNDM_DBH_AuraPrisoners>
+  <DNDM_DBH_Toggle>Switch on/off</DNDM_DBH_Toggle>
+  <DNDM_DBH_Toggle_Desc>Switch this Devil's thing on or off. A colonist has to walk over and do it, the devil does not do chores.</DNDM_DBH_Toggle_Desc>
+  <DNDM_DBH_NoBridge>Cannot reach the plumbing net (see the log). Water and sewage still work, hot water does not. Probably a Dubs Bad Hygiene update.</DNDM_DBH_NoBridge>
+  <DNDM_DBH_TowerStatus>Water: endless. Hot water tanks kept hot: {0}. Water towers kept clean: {1}.</DNDM_DBH_TowerStatus>
+  <DNDM_DBH_AuraRate>{0} an hour</DNDM_DBH_AuraRate>
+  <DNDM_DBH_AuraInstant>always full</DNDM_DBH_AuraInstant>
+  <DNDM_DBH_AuraStatus>Hygiene, bladder, thirst: {0}, {1}. People covered: {2}</DNDM_DBH_AuraStatus>
+</LanguageData>

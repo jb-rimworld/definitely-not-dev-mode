@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Area "Androids": Devil's things for Vanilla Races Expanded - Android =====
+       Loaded only when Vanilla Races Expanded - Android is active (LoadFolders IfModActive, see DNDMAreas.All). Verified against Vanilla Races Expanded - Android 1.7
+       (Workshop 2975771801, updated 2026-10-14; downloaded 2026-11-24 into ~/Library/Caches/RimlingModCompat, DLL decompiled).
+       Only VRE Android's NeedDefs VREA_ReactorPower / VREA_MemorySpace and HediffDef VREA_NeutroLoss (1.6/Defs, loaded on 1.7), looked up by name. -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_Androids_Bay</defName>
+    <label>Devil's Android Bay</label>
+    <description>Every android of yours on this map has its reactor at 100 % and its memory space at 100 %, loses any neutroloss and gets 5 wound severity healed, every 250 ticks. No reactor swaps, no defragmenting, no neutroamine drip. They will call it a spa.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/Androids/DevilAndroidBay</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.5, 0.40)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3391</uiOrder>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_Androids_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_Androids_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsAndroidBay" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Androids</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

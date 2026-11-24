@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Area "DBH": Devil's things for Dubs Bad Hygiene =====
+       Loaded only when Dubs Bad Hygiene is active (LoadFolders IfModActive, see DNDMAreas.All). Verified against Dubs Bad Hygiene 1.7
+       (Workshop 836308268, updated 2026-10-26; downloaded 2026-11-24 into ~/Library/Caches/RimlingModCompat, DLL decompiled).
+       DBH's own comps are used in the tower def (CompProperties_Pipe mode Sewage, CompProperties_WaterStorage with Auto/AutoGenRate, CompProperties_WaterFiltration, CompProperties_SepticTank, DubCore.CompProperties_HeatStore with compClass CompHeatStore), verified against BadHygiene.dll / 0DubCore.dll and 1.7/Defs/ThingDefs_Buildings/BuildingsD_WaterManagement.xml + BuildingsE_Heating.xml. CompHeatStore.CompTick reads its CompFlickable without a null check, so the tower has one. -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_DBH_Aura</defName>
+    <label>Devil's Hygiene Aura</label>
+    <description>Mk. I to III. Hygiene, bladder and thirst of your people nearby fill up on their own. Only with Dubs Bad Hygiene.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_DBH_Tower</defName>
+    <label>Devil's Water Tower</label>
+    <description>Connect it to a Dubs Bad Hygiene plumbing net. It holds 100,000 units of water and refills itself every second, so the net never runs dry: no well, no pump, no power. It also counts as a water treatment plant for the whole net, swallows up to 1,000,000 units of sewage and treats 100,000,000 a day, and keeps every hot water tank on the net at full heat (it is one itself). Plumbers hate this one trick.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/DBH/DevilWaterTower</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <shadowData>
+        <volume>(0.90, 0.5, 0.80)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>0.6</fillPercent>
+    <pathCost>0</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Normal</tickerType>
+    <uiOrder>3331</uiOrder>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>40</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_DBH_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_DBH_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DubsBadHygiene.CompProperties_Pipe">
+        <mode>Sewage</mode>
+      </li>
+      <li Class="DubsBadHygiene.CompProperties_WaterStorage">
+        <WaterStorageCap>100000</WaterStorageCap>
+        <Auto>true</Auto>
+        <AutoGenRate>100000</AutoGenRate>
+        <Tickrate>60</Tickrate>
+      </li>
+      <li Class="DubsBadHygiene.CompProperties_WaterFiltration" />
+      <li Class="DubsBadHygiene.CompProperties_SepticTank">
+        <capacity>1000000</capacity>
+        <TreatedPerDay>100000000</TreatedPerDay>
+        <priority>99</priority>
+      </li>
+      <li Class="DubCore.CompProperties_HeatStore">
+        <compClass>DubsBadHygiene.CompHeatStore</compClass>
+        <StoreCapacity>0</StoreCapacity>
+        <RiseRate>1</RiseRate>
+        <FallRate>0</FallRate>
+        <ForRunningWater>true</ForRunningWater>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsWaterTower" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>DBH</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_DBH_Aura_MkI</defName>
+    <label>Devil's Hygiene Aura Mk. I</label>
+    <designatorDropdown>DNDM_Group_DBH_Aura</designatorDropdown>
+    <description>Colonists, slaves and prisoners within 9.9 cells get 25 % of their hygiene, bladder and thirst back every hour. Nobody has to wash, nobody has to go, nobody gets thirsty. The toilets get lonely.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/DBH/DevilHygieneAura_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.5, 0.40)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3341</uiOrder>
+    <specialDisplayRadius>9.9</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_DBH_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_DBH_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsHygieneAura">
+        <radius>9.9</radius>
+        <perHour>0.25</perHour>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>DBH</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_DBH_Aura_MkII</defName>
+    <label>Devil's Hygiene Aura Mk. II</label>
+    <designatorDropdown>DNDM_Group_DBH_Aura</designatorDropdown>
+    <description>Colonists, slaves and prisoners within 19.9 cells get 100 % of their hygiene, bladder and thirst back every hour. Nobody has to wash, nobody has to go, nobody gets thirsty. The toilets get lonely.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/DBH/DevilHygieneAura_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.5, 0.40)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3342</uiOrder>
+    <specialDisplayRadius>19.9</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_DBH_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_DBH_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsHygieneAura">
+        <radius>19.9</radius>
+        <perHour>1.0</perHour>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>DBH</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DNDM_DBH_Aura_MkIII</defName>
+    <label>Devil's Hygiene Aura Mk. III</label>
+    <designatorDropdown>DNDM_Group_DBH_Aura</designatorDropdown>
+    <description>Colonists, slaves and prisoners on the whole map stay at 100 % hygiene, bladder and thirst, topped up every 250 ticks. Nobody has to wash, nobody has to go, nobody gets thirsty. The toilets get lonely.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>DNDM/DBH/DevilHygieneAura_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.5, 0.40)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <designationCategory>Misc</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <tickerType>Rare</tickerType>
+    <uiOrder>3343</uiOrder>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandLabelKey>DNDM_DBH_Toggle</commandLabelKey>
+        <commandDescKey>DNDM_DBH_Toggle_Desc</commandDescKey>
+      </li>
+      <li Class="DNDM.CompProperties_DevilsHygieneAura">
+        <radius>0</radius>
+        <perHour>99</perHour>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>DBH</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>
