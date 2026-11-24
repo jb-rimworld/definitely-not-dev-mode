@@ -568,10 +568,29 @@ namespace DNDM.Testing
         public override bool ExplicitOnly => true;
         public override bool KeepsLoadedGame => true;
 
-        static string ListFile => Path.Combine(GenFilePaths.SaveDataFolderPath, "dndm_saveload_things.txt");
+        static string ListFile => Path.Combine(Path.GetTempPath(), "dndm_saveload_things.txt");   // same in both phases (each phase has its own fake HOME)
+
+        /// <summary>
+        /// Runtime caches of DNDM that are rebuilt after a load (never saved by design), registered with kit.saveload's fingerprint.
+        /// FW-REQUEST: a public way to declare transient fields (SaveFingerprint.Transient is internal; reached by reflection here),
+        /// see _Planung_Upgrade_2026-11-24/handoff/FW_requests/DefinitelyNotDevMode.md #10.
+        /// </summary>
+        static void DeclareTransient(TestContext t)
+        {
+            var f = typeof(KitTestSuite).Assembly.GetType("JBFramework.Testing.SaveFingerprint")?.GetField("Transient", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
+            if (!(f?.GetValue(null) is List<(string, string)> list)) { t.Note("SaveFingerprint.Transient not reachable: cache fields will show as differences"); return; }
+            var add = new List<(string, string)>
+            {
+                (@"CompPowerPlantDevilsElectro\.cachedTick$", "DNDM electroharvester: tick of the last output calculation (recomputed every 250 ticks)"),
+                (@"DNDMExtrasMapComponent\.sources", "DNDM Extras: list of aura/heal sources, rebuilt from the standing buildings"),
+                (@"MapComponent_DNDMThermostats\.comps", "DNDM Temperature: registration list of thermostats, filled again when they spawn (order differs)"),
+            };
+            foreach (var a in add) if (!list.Contains(a)) list.Add(a);
+        }
 
         public override IEnumerable<int> Run(TestContext t)
         {
+            DeclareTransient(t);
             var map = t.Map;
             var existing = map.listerThings.AllThings.Where(x => x.def.GetModExtension<DNDMDefExtension>() != null && x.Faction == Faction.OfPlayer).ToList();
             if (existing.Count == 0)
