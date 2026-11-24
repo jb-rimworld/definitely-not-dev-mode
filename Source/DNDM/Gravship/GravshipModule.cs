@@ -37,21 +37,9 @@ namespace DNDM
         public bool breachProof = true;
         /// <summary>Life Support: rooms are kept between these temperatures (C).</summary>
         public float tempMin = 18f, tempMax = 24f;
-        /// <summary>Off (default) = buildings of a switched-off family keep working (identity rule). On = off means off.</summary>
-        public bool offStopsStanding = false;
 
         public GravshipModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            for (int i = 0; i < Families.Length; i++) Scribe_Values.Look(ref on[i], "Gravship_on_" + Families[i], true);
-            Scribe_Values.Look(ref noCooldown, "Gravship_noCooldown", true);
-            Scribe_Values.Look(ref perfectFlight, "Gravship_perfectFlight", true);
-            Scribe_Values.Look(ref breachProof, "Gravship_breachProof", true);
-            Scribe_Values.Look(ref tempMin, "Gravship_tempMin", 18f);
-            Scribe_Values.Look(ref tempMax, "Gravship_tempMax", 24f);
-            Scribe_Values.Look(ref offStopsStanding, "Gravship_offStopsStanding", false);
-        }
 
         public override void Apply()
         {
@@ -81,15 +69,10 @@ namespace DNDM
 
         /// <summary>
         /// Whether standing buildings of a family do their work. Checks the area first; a switched-off family keeps
-        /// working (identity rule: off only hides it from the architect) unless <see cref="offStopsStanding"/> is set.
+        /// working (identity rule: off only hides it from the architect) unless the global setting "switched-off areas also stop what already stands" is on (DNDMAreas.Works).
         /// False without Odyssey.
         /// </summary>
-        public static bool Works(string family)
-        {
-            if (DNDMAreas.On("Gravship/" + family)) return true;
-            var m = Instance;
-            return m != null && m.Available && !m.offStopsStanding;
-        }
+        public static bool FamWorks(string family) => DNDMAreas.Works("Gravship/" + family);
 
         // ---------------- defs ----------------
         static ThingDef computerDef, anchorDef;
@@ -106,7 +89,7 @@ namespace DNDM
         /// <summary>A Devil's Flight Computer stands on this engine's valid substructure (works on the old and on the new map).</summary>
         public static bool HasComputer(Building_GravEngine engine)
         {
-            if (engine == null || !engine.Spawned || ComputerDef == null || !Works("FlightComputer")) return false;
+            if (engine == null || !engine.Spawned || ComputerDef == null || !FamWorks("FlightComputer")) return false;
             foreach (Thing t in engine.Map.listerThings.ThingsOfDef(ComputerDef))
                 if (engine.OnValidSubstructure(t)) return true;
             return false;
@@ -114,6 +97,6 @@ namespace DNDM
 
         /// <summary>A Devil's Grav Anchor stands on this map (the vanilla checks only know ThingDefOf.GravAnchor).</summary>
         public static bool HasAnchor(Map map)
-            => map != null && AnchorDef != null && Works("GravAnchor") && map.listerThings.AnyThingWithDef(AnchorDef);
+            => map != null && AnchorDef != null && FamWorks("GravAnchor") && map.listerThings.AnyThingWithDef(AnchorDef);
     }
 }

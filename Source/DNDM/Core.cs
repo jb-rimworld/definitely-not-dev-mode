@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using HarmonyLib;
+using JBFramework;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -20,7 +20,12 @@ namespace DNDM
         [Unsaved(false)] public DesignationCategoryDef vanillaTab;
     }
 
-    /// <summary>Persistent restore-points so Apply() can run repeatedly without compounding changes.</summary>
+    /// <summary>
+    /// Persistent restore points for fields of CompProperties (glower radius, heat, base power) so Apply() can run repeatedly
+    /// without compounding changes. Def fields themselves are set from absolute values.
+    /// FW-REQUEST: KitDefEdits cannot address CompProperties fields (comps is a list); this baseline cache stays until it can
+    /// (see _Planung_Upgrade_2026-11-24/handoff/FW_requests/DefinitelyNotDevMode.md).
+    /// </summary>
     public static class Orig
     {
         sealed class RefKeyComparer : IEqualityComparer<(object owner, string key)>
@@ -38,39 +43,45 @@ namespace DNDM
         }
     }
 
+    /// <summary>The mod's log: goes to the framework log of DNDM (own file; info lines reach the game log only with "Detailed log").</summary>
     public static class DNDMLog
     {
-        public static void Msg(string m) => Log.Message("[DNDM] " + m);
-        public static void Warn(string m) => Log.Warning("[DNDM] " + m);
-        public static void Err(string m) => Log.Error("[DNDM] " + m);
+        static KitLog L => DNDMMod.K?.Log;
+        public static void Msg(string m) { if (L != null) L.Info("DNDM", m); else Log.Message("[DNDM] " + m); }
+        public static void Warn(string m) { if (L != null) L.Warn("DNDM", m); else Log.Warning("[DNDM] " + m); }
+        public static void Err(string m) { if (L != null) L.Error("DNDM", m); else Log.Error("[DNDM] " + m); }
     }
 
     /// <summary>
-    /// One feature area (Light, Power, Replicator, ...). Subclasses are discovered by reflection and need a public
-    /// parameterless constructor. They own their settings fields: save them in <see cref="ExposeData"/> with keys
-    /// prefixed by <see cref="Id"/>, draw them in <see cref="DrawSettings"/>, and (re)apply them in <see cref="Apply"/>.
+    /// One feature area (Light, Power, Replicator, ...) = one section of the settings window (<see cref="SectionId"/>).
+    /// Subclasses are discovered by reflection and need a public parameterless constructor. Their settings fields are plain
+    /// fields that the framework fills (<see cref="DNDMSync"/>, registrations in DNDMSettingsTable.g.cs); <see cref="Apply"/>
+    /// (re)applies them to defs.
     /// </summary>
     public abstract class DNDMModule
     {
         /// <summary>Short id; equals DNDMDefExtension.category of the defs this module owns, e.g. "Light".</summary>
         public abstract string Id { get; }
-        /// <summary>Keyed translation key of the settings tab label.</summary>
-        public virtual string LabelKey => "DNDM_Tab_" + Id;
-        /// <summary>Sort order in the settings tabs.</summary>
+        /// <summary>Sort order of the areas.</summary>
         public virtual int Order => 100;
-        /// <summary>Master switch (area on/off, read through <see cref="DNDMAreas.On"/>). When false the module's buildables are hidden in the architect menu; standing ones keep working.</summary>
-        public bool enabled = true;
-        /// <summary>False when the module needs something that is not there (another mod): it is then not registered at all (no tab, no settings, no Apply).</summary>
+        /// <summary>The framework section of this area (storage key: never rename).</summary>
+        public virtual string SectionId => Id.ToLowerInvariant();
+        /// <summary>False for rule areas without buildings (Production, ZeroBuild, Wealth): for them "off" always means off.</summary>
+        public virtual bool HasBuildables => true;
+        /// <summary>
+        /// The area does its work right now: switched on, or switched off while "switched-off areas also stop working" is off
+        /// (then only new buildings are hidden; what stands keeps working). Rule areas: only when on.
+        /// </summary>
+        public bool Works => DNDMAreas.Works(Id);
+        /// <summary>False when the module needs something that is not there (a DLC or another mod): its section is shown as "needs X".</summary>
         public virtual bool Available => true;
         /// <summary>Sub area of one of this module's defs ("InstantDoor"), or null. Read by <see cref="DNDMAreas"/>.</summary>
         public virtual string SubAreaOf(Def d) => null;
-        /// <summary>Whether a sub area is switched on (the module itself is checked by <see cref="DNDMAreas.On"/>).</summary>
+        /// <summary>Whether a sub area (family) is switched on (the module itself is checked by <see cref="DNDMAreas.On"/>).</summary>
         public virtual bool SubAreaOn(string sub) => true;
         /// <summary>Section in the Devil's architect tab for modules the core does not know yet (new areas sort after the old ones).</summary>
         public virtual int ArchitectSection => 20 + Order / 100;
 
-        public virtual void ExposeData() { }
-        public virtual void DrawSettings(Listing_Standard list) { }
         /// <summary>Called once when all defs are loaded (before the first Apply). Resolve defs, cache things here.</summary>
         public virtual void OnDefsLoaded() { }
         /// <summary>Apply current settings to defs/comps. Must be idempotent (use <see cref="Orig"/> to restore baselines).</summary>
@@ -84,23 +95,13 @@ namespace DNDM
                 if (Owns(d)) yield return d;
         }
         public bool Owns(Def d) => d.GetModExtension<DNDMDefExtension>()?.category == Id;
-
-        /// <summary>Settings helper: a checkbox with translated label (key) and optional tooltip key (key + "_Tip").</summary>
-        protected static void Check(Listing_Standard l, string key, ref bool value)
-        {
-            l.CheckboxLabeled(key.Translate(), ref value, (key + "_Tip").CanTranslate() ? (key + "_Tip").Translate().ToString() : null);
-        }
-
-        /// <summary>Settings helper: labelled float slider; shows "label: value".</summary>
-        protected static void Slider(Listing_Standard l, string key, ref float value, float min, float max, string format = "0.##")
-        {
-            l.Label(key.Translate() + ": " + value.ToString(format));
-            value = l.Slider(value, min, max);
-        }
     }
 
     public static class DNDMRegistry
     {
+        /// <summary>Every module class, available or not (the settings registrations need all of them).</summary>
+        public static List<DNDMModule> All = new List<DNDMModule>();
+        /// <summary>The modules whose DLC/mod is present (they apply, tick and show in the architect).</summary>
         public static List<DNDMModule> Modules = new List<DNDMModule>();
         static bool built;
         public static void Build()
@@ -109,15 +110,30 @@ namespace DNDM
             built = true;
             foreach (var t in typeof(DNDMRegistry).Assembly.GetTypes().Where(t => !t.IsAbstract && typeof(DNDMModule).IsAssignableFrom(t)))
             {
-                try { var m = (DNDMModule)Activator.CreateInstance(t); if (m.Available) Modules.Add(m); }
+                try
+                {
+                    var m = (DNDMModule)Activator.CreateInstance(t);
+                    All.Add(m);
+                    bool avail = false;
+                    try { avail = m.Available; } catch (Exception e) { DNDMLog.Warn("Module " + t.Name + ": availability check failed (" + e.Message + "); treated as not available"); }
+                    if (avail) Modules.Add(m);
+                }
                 catch (Exception e) { DNDMLog.Err("Module " + t.Name + " failed to construct: " + e); }
             }
+            All.Sort((a, b) => a.Order.CompareTo(b.Order));
             Modules.Sort((a, b) => a.Order.CompareTo(b.Order));
         }
-        public static T Get<T>() where T : DNDMModule => Modules.OfType<T>().FirstOrDefault();
+        /// <summary>The module of type T (also when its DLC/mod is missing; check <see cref="DNDMModule.Available"/>).</summary>
+        public static T Get<T>() where T : DNDMModule => All.OfType<T>().FirstOrDefault();
+        public static DNDMModule ById(string id) => All.FirstOrDefault(m => m.Id == id);
     }
 
-    public class DNDMSettings : ModSettings
+    /// <summary>
+    /// Settings object (class name kept from 1.x: it names the node in the settings file). The values themselves live in the
+    /// framework (template + per-save profile); the fields below are the live cache the code reads, filled by <see cref="DNDMSync"/>.
+    /// Non-numeric data (mod exclusion lists) stays here and in the settings file (all games).
+    /// </summary>
+    public sealed class DNDMSettings : KitSettingsBase
     {
         /// <summary>Tier factors for Mk. I / II / III (vanilla = 1). Defaults: x3, x10, x100.</summary>
         public float[] tierFactor = { 3f, 10f, 100f };
@@ -126,117 +142,102 @@ namespace DNDM
         public bool useDevilsTab = true;
         /// <summary>M2: also list the entries in the vanilla tabs they used to be in (default off). Forced on while the Devil's tab is off.</summary>
         public bool alsoInVanillaTabs = false;
+        /// <summary>G13a: switched-off areas also stop what already stands (default off: off only hides new buildings).</summary>
+        public bool offStopsStanding = false;
 
         public float Tier(int tier) => tier >= 1 && tier <= 3 ? tierFactor[tier - 1] : 1f;
 
-        public override void ExposeData()
+        protected override void ExposeExtra()
         {
-            for (int i = 0; i < 3; i++) Scribe_Values.Look(ref tierFactor[i], "tierFactor" + (i + 1), new[] { 3f, 10f, 100f }[i]);
-            Scribe_Values.Look(ref showFlavor, "showFlavor", true);
-            Scribe_Values.Look(ref useDevilsTab, "useDevilsTab", true);
-            Scribe_Values.Look(ref alsoInVanillaTabs, "alsoInVanillaTabs", false);
-            foreach (var m in DNDMRegistry.Modules)
+            var prod = DNDMRegistry.Get<ProductionModule>();
+            var zb = DNDMRegistry.Get<ZeroBuildModule>();
+            var rep = DNDMRegistry.Get<ReplicatorModule>();
+            if (prod != null) { Scribe_Values.Look(ref prod.excludedMods, "Production_excludedMods", ""); if (prod.excludedMods == null) prod.excludedMods = ""; }
+            if (zb != null) { Scribe_Values.Look(ref zb.excludedMods, "ZeroBuild_excludedMods", ""); if (zb.excludedMods == null) zb.excludedMods = ""; }
+            if (rep != null)
             {
-                Scribe_Values.Look(ref m.enabled, m.Id + "_enabled", true);
-                try { m.ExposeData(); } catch (Exception e) { DNDMLog.Err("ExposeData " + m.Id + ": " + e.Message); }
+                Scribe_Collections.Look(ref rep.excludedMods, "Replicator_excludedMods", LookMode.Value);
+                if (rep.excludedMods == null) rep.excludedMods = new List<string>();
             }
-            base.ExposeData();
+            if (Scribe.mode == LoadSaveMode.LoadingVars) MigrateRuleAreas();
+        }
+
+        /// <summary>
+        /// 1.x files: Production and ZeroBuild were on only when their "_init" marker said the player had configured them
+        /// (their "_enabled" key defaulted to true and is written only when false). Rebuild exactly that decision once.
+        /// </summary>
+        void MigrateRuleAreas()
+        {
+            foreach (var (id, sec) in new[] { ("Production", "production"), ("ZeroBuild", "zerobuild") })
+            {
+                string init = null, enabled = null;
+                try { Scribe_Values.Look(ref init, id + "_init"); Scribe_Values.Look(ref enabled, id + "_enabled"); } catch { continue; }
+                if (init == null && enabled == null) continue;   // no 1.x node: nothing to migrate
+                bool on = string.Equals(init?.Trim(), "True", StringComparison.OrdinalIgnoreCase)
+                          && !string.Equals(enabled?.Trim(), "False", StringComparison.OrdinalIgnoreCase);
+                Kit?.Template.SetSection(sec, on);
+                Kit?.Log.Info("Migration", "section:" + sec + "=" + on + " (from " + id + "_init=" + (init ?? "-") + ", " + id + "_enabled=" + (enabled ?? "-") + ")");
+            }
         }
     }
 
-    public class DNDMMod : Mod
+    /// <summary>
+    /// The mod class (name kept from 1.x: it names the settings file Mod_DefinitelyNotDevMode_DNDMMod.xml). Everything else
+    /// (window, sections, per save, presets, compatibility, diagnosis) is JB Framework.
+    /// </summary>
+    public sealed class DNDMMod : KitModBase
     {
+        /// <summary>The live settings cache (see <see cref="DNDMSettings"/>).</summary>
         public static DNDMSettings Settings;
-        public static Harmony Harmony;
-        string tab = "General";
-        Vector2 scroll;
-        float viewHeight = 600f;
+        static HarmonyLib.Harmony harmony;
+        /// <summary>For the few patches applied by hand (soft integrations found at runtime, e.g. HHBridge). Same id as the framework uses.</summary>
+        public static HarmonyLib.Harmony Harmony => harmony ?? (harmony = new HarmonyLib.Harmony("juliusberger00.definitelynotdevmode"));
+        /// <summary>The framework context of this mod (null only before the mod class was created).</summary>
+        public static KitMod K => Framework.Of<DNDMMod>();
 
-        public DNDMMod(ModContentPack pack) : base(pack)
+        public DNDMMod(ModContentPack pack) : base(pack, new KitInfo
+        {
+            Name = "Definitely Not Dev Mode",
+            ShortId = "DNDM",
+            KeyPrefix = "DNDM",
+            Version = "2.0.0",
+            PerSave = true,
+            WorkshopId = "3819605019",
+            Url = "https://github.com/jb-rimworld/definitely-not-dev-mode",
+            LicenseLine = "MIT",
+            FirstStartPitch = "Cheat buildings in their own \"Devil's\" architect tab. Pick how strong Mk. I / II / III are; every area can be switched off later in Mod settings.",
+            Theme = new KitTheme { Accent = new Color(0.86f, 0.24f, 0.20f), MarkTex = "Things/DNDM/Production/DevilCreator_MkIII_south" },
+        })
+        {
+            Settings = Kit?.Settings as DNDMSettings ?? Settings ?? new DNDMSettings();
+            DNDMSync.PullAll();
+        }
+
+        protected override void Register(KitRegistry r)
         {
             DNDMRegistry.Build();
-            Settings = GetSettings<DNDMSettings>();
-            Harmony = new Harmony("juliusberger00.definitelynotdevmode");
-            try { Harmony.PatchAll(typeof(DNDMMod).Assembly); }
-            catch (Exception e) { DNDMLog.Err("Harmony.PatchAll failed: " + e); }
+            Settings = new DNDMSettings();   // cache object until the framework created the real one (then the constructor swaps it)
+            DNDMSettingsSetup.Register(r);
         }
 
-        public override string SettingsCategory() => "Definitely Not Dev Mode";
+        protected override void OnDefsLoaded() => DNDMApply.Startup();
 
-        public override void DoSettingsWindowContents(Rect inRect)
-        {
-            Text.Font = GameFont.Small;
-            var left = new Rect(inRect.x, inRect.y, 170f, inRect.height);
-            var right = new Rect(inRect.x + 180f, inRect.y, inRect.width - 180f, inRect.height);
-            var tabs = new List<(string id, string label)> { ("General", "DNDM_Tab_General".Translate()) };
-            tabs.AddRange(DNDMRegistry.Modules.Select(m => (m.Id, m.LabelKey.Translate().ToString())));
-            float y = left.y;
-            foreach (var (id, label) in tabs)
-            {
-                var r = new Rect(left.x, y, left.width, 28f);
-                if (tab == id) Widgets.DrawHighlight(r);
-                if (Widgets.ButtonText(r, label)) { tab = id; scroll = Vector2.zero; viewHeight = 600f; }
-                y += 30f;
-            }
-            var view = new Rect(0f, 0f, right.width - 18f, viewHeight);
-            Widgets.BeginScrollView(right, ref scroll, view);
-            var list = new Listing_Standard { maxOneColumn = true };
-            list.Begin(view);
-            try
-            {
-                if (tab == "General") DrawGeneral(list);
-                else
-                {
-                    var m = DNDMRegistry.Modules.FirstOrDefault(x => x.Id == tab);
-                    if (m != null)
-                    {
-                        list.CheckboxLabeled("DNDM_ModuleEnabled".Translate(), ref m.enabled, "DNDM_ModuleEnabled_Tip".Translate());
-                        list.GapLine();
-                        m.DrawSettings(list);
-                    }
-                }
-            }
-            catch (Exception e) { DNDMLog.Warn("Settings tab " + tab + ": " + e.Message); }
-            finally
-            {
-                viewHeight = Mathf.Max(list.CurHeight + 20f, 100f);
-                list.End();
-                Widgets.EndScrollView();
-            }
-        }
+        protected override void OnSettingsChanged(string key) => DNDMSync.Changed(key);
 
-        void DrawGeneral(Listing_Standard l)
-        {
-            l.Label("DNDM_General_Intro".Translate());
-            l.GapLine();
-            l.Label("DNDM_General_Tiers".Translate());
-            for (int i = 0; i < 3; i++)
-            {
-                l.Label("Mk. " + new[] { "I", "II", "III" }[i] + ": x" + Settings.tierFactor[i].ToString("0.#"));
-                Settings.tierFactor[i] = Mathf.Round(l.Slider(Settings.tierFactor[i], 1f, 1000f));
-            }
-            l.GapLine();
-            l.CheckboxLabeled("DNDM_General_UseDevilsTab".Translate(), ref Settings.useDevilsTab, "DNDM_General_UseDevilsTab_Tip".Translate());
-            l.CheckboxLabeled("DNDM_General_AlsoVanillaTabs".Translate(), ref Settings.alsoInVanillaTabs, "DNDM_General_AlsoVanillaTabs_Tip".Translate());
-            l.Label("DNDM_General_BuildRule".Translate());
-            l.GapLine();
-            if (l.ButtonText("DNDM_ReapplyNow".Translate())) DNDMApply.All();
-        }
-
-        public override void WriteSettings()
-        {
-            base.WriteSettings();
-            if (Current.ProgramState == ProgramState.Playing || DefDatabase<ThingDef>.DefCount > 0) DNDMApply.All();
-            DNDMArchitect.RefreshTabs();
-        }
+        protected override IEnumerable<string> Diagnosis() => DNDMSettingsSetup.Diagnosis();
     }
 
-    [StaticConstructorOnStartup]
     public static class DNDMApply
     {
-        static DNDMApply()
+        static bool started;
+
+        /// <summary>Once, after all defs are loaded (framework OnDefsLoaded).</summary>
+        public static void Startup()
         {
+            if (started) return;
+            started = true;
             DNDMRegistry.Build();
+            DNDMSync.PullAll();
             foreach (var m in DNDMRegistry.Modules)
             {
                 try { m.OnDefsLoaded(); } catch (Exception e) { DNDMLog.Err("OnDefsLoaded " + m.Id + ": " + e); }
@@ -246,14 +247,24 @@ namespace DNDM
             DNDMLog.Msg("loaded " + DNDMRegistry.Modules.Count + " modules: " + string.Join(", ", DNDMRegistry.Modules.Select(m => m.Id)));
         }
 
+        public static bool Started => started;
+
+        /// <summary>Applies every working module, lets rule areas that are off put the vanilla state back.</summary>
         public static void All()
         {
-            foreach (var m in DNDMRegistry.Modules)
+            foreach (var m in DNDMRegistry.Modules) One(m);
+        }
+
+        public static void One(DNDMModule m)
+        {
+            if (m == null || !started) return;
+            // Visibility is not handled here: PlaceWorker_DNDMGate asks DNDMAreas.On per designator (B2).
+            try
             {
-                // Visibility is not handled here any more: PlaceWorker_DNDMGate asks DNDMAreas.On per designator (B2).
-                try { if (m.enabled) m.Apply(); }
-                catch (Exception e) { DNDMLog.Err("Apply " + m.Id + ": " + e); }
+                if (m.Works) m.Apply();
+                else if (m is IDNDMRestorable r) r.RestoreVanilla();
             }
+            catch (Exception e) { DNDMLog.Err("Apply " + m.Id + ": " + e); }
         }
     }
 

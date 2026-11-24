@@ -88,20 +88,6 @@ namespace DNDM
         }
 
         // ---- save / load ----------------------------------------------------------------------------------------------
-        public override void ExposeData()
-        {
-            for (int i = 0; i < 3; i++)
-            {
-                Scribe_Values.Look(ref reactorWatts[i], Id + "_reactorW" + (i + 1), DefaultReactorW[i]);
-                Scribe_Values.Look(ref batteryCapWd[i], Id + "_batteryCap" + (i + 1), DefaultBatteryCapWd[i]);
-            }
-            Scribe_Values.Look(ref windFactor, Id + "_windFactor", DefaultWindFactor);
-            Scribe_Values.Look(ref solarFactor, Id + "_solarFactor", DefaultSolarFactor);
-            Scribe_Values.Look(ref batteryUseTierFactors, Id + "_batteryUseTierFactors", true);
-            Scribe_Values.Look(ref batteryEfficiency, Id + "_batteryEfficiency", DefaultBatteryEfficiency);
-            Scribe_Values.Look(ref noShortCircuit, Id + "_noShortCircuit", true);
-            if (Scribe.mode == LoadSaveMode.PostLoadInit) Sanitize();
-        }
 
         void Sanitize()
         {
@@ -132,35 +118,6 @@ namespace DNDM
         }
 
         // ---- settings UI ----------------------------------------------------------------------------------------------
-        public override void DrawSettings(Listing_Standard l)
-        {
-            l.Label("DNDM_Power_Intro".Translate());
-            l.GapLine();
-
-            for (int i = 0; i < 3; i++)
-                LogIntField(l, "DNDM_Power_ReactorOutput".Translate(Roman[i]), ref reactorWatts[i], ref bufReactor[i], MinWatts, MaxWatts, "W");
-
-            l.GapLine();
-            FloatField(l, "DNDM_Power_WindFactor", ref windFactor, ref bufWind, MinFactor, MaxFactor);
-            FloatField(l, "DNDM_Power_SolarFactor", ref solarFactor, ref bufSolar, MinFactor, MaxFactor);
-
-            l.GapLine();
-            Check(l, "DNDM_Power_BatteryUseTierFactors", ref batteryUseTierFactors);
-            for (int i = 0; i < 3; i++)
-            {
-                if (batteryUseTierFactors)
-                    l.Label("DNDM_Power_BatteryCapDerived".Translate(Roman[i], BatteryCapacity(i).ToString("#,0"), DNDMMod.Settings.Tier(i + 1).ToString("0.#")));
-                else
-                    LogIntField(l, "DNDM_Power_BatteryCap".Translate(Roman[i]), ref batteryCapWd[i], ref bufCap[i], MinCapWd, MaxCapWd, "Wd");
-            }
-            l.Label("DNDM_Power_BatteryEfficiency".Translate() + ": " + batteryEfficiency.ToString("0.00"), -1f, "DNDM_Power_BatteryEfficiency_Tip".Translate().ToString());
-            batteryEfficiency = l.Slider(batteryEfficiency, 0.05f, 1f);
-
-            l.GapLine();
-            Check(l, "DNDM_Power_NoShortCircuit", ref noShortCircuit);
-            l.Gap(6f);
-            if (l.ButtonText("DNDM_Power_Reset".Translate())) ResetToDefaults();
-        }
 
         /// <summary>Label + logarithmic slider + exact numeric entry for large ranges (100 W .. 100 MW).</summary>
         static void LogIntField(Listing_Standard l, string label, ref int value, ref string buffer, int min, int max, string unit)

@@ -68,7 +68,7 @@ namespace DNDM
         {
             Building culprit = __0;
             var m = DNDMRegistry.Get<PowerModule>();
-            if (m == null || !m.enabled || !m.noShortCircuit || culprit == null) return true;
+            if (m == null || !m.Works || !m.noShortCircuit || culprit == null) return true;
             PowerNet net = culprit.PowerComp?.PowerNet;
             if (!PowerModule.NetHasDevishGear(net)) return true;
             string key = DNDMMod.Settings == null || DNDMMod.Settings.showFlavor ? "DNDM_Power_ShortCircuitFizzled" : "DNDM_Power_ShortCircuitFizzled_Plain";

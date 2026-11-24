@@ -36,12 +36,6 @@ namespace DNDM
 
         public MiscRobotsModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref topUpBattery, "MiscRobots_topUpBattery", true);
-            Scribe_Values.Look(ref healPerPulse, "MiscRobots_healPerPulse", 5f);
-            healPerPulse = Mathf.Clamp(healPerPulse, 0f, 1000f);
-        }
 
         public override void OnDefsLoaded() => RobotType();
 

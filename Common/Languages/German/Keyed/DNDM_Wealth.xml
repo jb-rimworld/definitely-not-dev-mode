@@ -1,9 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Wealth>Wohlstand</DNDM_Tab_Wealth>
-  <DNDM_Wealth_Intro>Der Kolonie-Wohlstand bestimmt, wie hart Plünderer zuschlagen. Standardmäßig ist jedes Definitely-Not-Dev-Mode-Ding exakt nichts wert, dein Denkmal der Cleverness ruft also keine zusätzlichen Plünderer. Hier abschalten, wenn dir der Druck fehlt. Wird diese Kategorie deaktiviert, gilt wieder der Standard.</DNDM_Wealth_Intro>
-  <DNDM_Wealth_Count>Unsere Dinge zählen für Wohlstand und Raid-Punkte</DNDM_Wealth_Count>
-  <DNDM_Wealth_Count_Tip>Aus (Standard): Definitely-Not-Dev-Mode-Dinge haben einen Marktwert von 0. An: Sie werden bepreist wie alles andere und Raids skalieren mit ihnen.</DNDM_Wealth_Count_Tip>
-  <DNDM_Wealth_Count_Tip2>Gilt für Gebäude, Gegenstände und Böden. Bestehende Karten werden sofort neu gezählt.</DNDM_Wealth_Count_Tip2>
-  <DNDM_Wealth_Now>Diese Karte: Gegenstände {0}, Gebäude {1} (Böden allein {2}), vom Erzähler verwendeter Wohlstand {3}.</DNDM_Wealth_Now>
 </LanguageData>

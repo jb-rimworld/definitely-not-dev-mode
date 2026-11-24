@@ -1,22 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Console>Konsole</DNDM_Tab_Console>
 
   <!-- Einstellungen (Beschriftungen für das gemeinsame Einstellungsfenster) -->
-  <DNDM_Console_Set_Radius>Teufels-Konsole: Reichweite in Feldern (0 = nur wer darauf steht)</DNDM_Console_Set_Radius>
-  <DNDM_Console_Set_PocketRadius>Taschen-Konsole: Reichweite in Feldern</DNDM_Console_Set_PocketRadius>
-  <DNDM_Console_Set_MapWide>Alle Figuren der Karte zeigen, nicht nur die in Reichweite</DNDM_Console_Set_MapWide>
-  <DNDM_Console_Set_Strangers>Auch Besucher, Händler, Angreifer und wilde Tiere bearbeiten</DNDM_Console_Set_Strangers>
-  <DNDM_Console_Set_Pause>Spiel pausieren, solange das Konsolenfenster offen ist</DNDM_Console_Set_Pause>
-  <DNDM_Console_Set_Confirm>Vor Schritten nachfragen, die sich nicht rückgängig machen lassen</DNDM_Console_Set_Confirm>
-  <DNDM_Console_Set_UndoDepth>Rückgängig-Schritte, solange das Fenster offen ist</DNDM_Console_Set_UndoDepth>
-  <DNDM_Console_Set_LedgerMax>Zeilen im Kassenbuch je Spiel</DNDM_Console_Set_LedgerMax>
-  <DNDM_Console_Sub_Status>Teil der Seite: Fraktion, Gefangene, Sklaven, Anwerben</DNDM_Console_Sub_Status>
-  <DNDM_Console_Sub_Resurrect>Leichen auf der Konsole wiederbeleben</DNDM_Console_Sub_Resurrect>
-  <DNDM_Console_Sub_Genes>Seite Gene (Biotech)</DNDM_Console_Sub_Genes>
-  <DNDM_Console_Sub_Faith>Seite Glaube (Ideology)</DNDM_Console_Sub_Faith>
-  <DNDM_Console_Sub_Royalty>Seite Adel (Royalty)</DNDM_Console_Sub_Royalty>
-  <DNDM_Console_Sub_Anomaly>Seite Anomalie (Anomaly)</DNDM_Console_Sub_Anomaly>
 
   <!-- Gebäude -->
   <DNDM_Console_Open>Teufels-Konsole öffnen</DNDM_Console_Open>

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using JBFramework;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -15,7 +16,7 @@ namespace DNDM
     }
 
     /// <summary>Once a day lets guests arrive through H&amp;H's own arrival incident (Mk. I..III = more guests). Rare tick only.</summary>
-    public class CompDevilsConcierge : ThingComp, IDNDMTierState
+    public class CompDevilsConcierge : ThingComp, IKitTierState
     {
         public const int Day = 60000, Unset = int.MinValue;
         int lastTick = Unset;
@@ -32,7 +33,7 @@ namespace DNDM
 
         public override void CompTickRare()
         {
-            if (!parent.Spawned || !HospitalityModule.Instance.enabled) return;
+            if (!parent.Spawned || !HospitalityModule.Instance.Works) return;
             int now = Find.TickManager.TicksGame;
             if (lastTick == Unset) lastTick = now;
             if (now - lastTick < Day) return;
@@ -81,7 +82,7 @@ namespace DNDM
     }
 
     /// <summary>Once a day books silver into the Silverline colony account (not into the world as silver). Without an account: nothing happens.</summary>
-    public class CompDevilsAtm : ThingComp, IDNDMTierState
+    public class CompDevilsAtm : ThingComp, IKitTierState
     {
         int lastTick = CompDevilsConcierge.Unset;
         double lastAmount = -1;
@@ -95,7 +96,7 @@ namespace DNDM
 
         public override void CompTickRare()
         {
-            if (!parent.Spawned || !HospitalityModule.Instance.enabled) return;
+            if (!parent.Spawned || !HospitalityModule.Instance.Works) return;
             int now = Find.TickManager.TicksGame;
             if (lastTick == CompDevilsConcierge.Unset) lastTick = now;
             if (now - lastTick < CompDevilsConcierge.Day) return;

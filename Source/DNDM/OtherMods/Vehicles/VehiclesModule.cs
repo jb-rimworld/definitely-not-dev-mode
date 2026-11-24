@@ -32,11 +32,6 @@ namespace DNDM
 
         public VehiclesModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref refuel, "Vehicles_refuel", true);
-            Scribe_Values.Look(ref repair, "Vehicles_repair", true);
-        }
 
         public override void OnDefsLoaded() => VehiclesBridge.Init();
     }

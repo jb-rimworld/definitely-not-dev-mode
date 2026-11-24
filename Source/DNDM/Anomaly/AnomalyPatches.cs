@@ -17,7 +17,7 @@ namespace DNDM
         static void Postfix(Pawn pawn, StringBuilder sb, ref float __result)
         {
             if (__result < 0f) return;
-            if (!AnomalyModule.Works("HoldingPlatform") && !AnomalyModule.Works("Warden")) return;
+            if (!AnomalyModule.FamWorks("HoldingPlatform") && !AnomalyModule.FamWorks("Warden")) return;
             if (!AnomalyModule.HeldAbsolutely(pawn)) return;
             __result = -1f;
             if (sb != null) { sb.AppendLineIfNotEmpty(); sb.Append("  - " + "DNDM_Anomaly_EscapeNever".Translate()); }
@@ -33,7 +33,7 @@ namespace DNDM
         static void Prefix(CompActivity __instance, ref float activity)
         {
             if (activity <= 0f || !(__instance.parent is Pawn p) || !(p.ParentHolder is Building_HoldingPlatform)) return;
-            if (!AnomalyModule.Works("HoldingPlatform") && !AnomalyModule.Works("Warden")) return;
+            if (!AnomalyModule.FamWorks("HoldingPlatform") && !AnomalyModule.FamWorks("Warden")) return;
             if (AnomalyModule.HeldAbsolutely(p)) activity = 0f;
         }
     }
@@ -46,27 +46,9 @@ namespace DNDM
 
         static void Prefix(Thing studiedThing, ref float knowledgeAmount)
         {
-            if (knowledgeAmount <= 0f || !AnomalyModule.Works("ResearchLectern")) return;
+            if (knowledgeAmount <= 0f || !AnomalyModule.FamWorks("ResearchLectern")) return;
             float f = AnomalyModule.LecternFactor(studiedThing?.MapHeld);
             if (f > 1f) knowledgeAmount *= f;
-        }
-    }
-
-    /// <summary>Changing the tier of an occupied holding platform would eject the entity (DeSpawn ejects): refuse with a message instead.</summary>
-    [HarmonyPatch(typeof(TierSwap), nameof(TierSwap.Swap))]
-    public static class Patch_DNDMNoSwapOccupiedPlatform
-    {
-        static bool Prepare() => ModsConfig.AnomalyActive;
-
-        static bool Prefix(Thing old, ref Thing __result)
-        {
-            if (old is Building_HoldingPlatform hp && hp.Occupied)
-            {
-                Messages.Message("DNDM_Anomaly_SwapOccupied".Translate(), hp, MessageTypeDefOf.RejectInput, false);
-                __result = null;
-                return false;
-            }
-            return true;
         }
     }
 }

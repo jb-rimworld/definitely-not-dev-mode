@@ -82,7 +82,7 @@ namespace DNDM
         {
             if (depth != 1 || !FloorsCache.AnyMove) return;
             var m = FloorsModule.Instance;
-            if (m == null || !m.effectsEnabled) return;
+            if (m == null || !m.Works) return;
             Map map = pawn?.Map;
             if (map == null) return;
             TerrainDef terrain = c.GetTerrain(map);
@@ -140,7 +140,7 @@ namespace DNDM
         {
             if (!FloorsCache.AnyHeal && !FloorsCache.AnyPrison) return;
             var m = FloorsModule.Instance;
-            if (m == null || !m.effectsEnabled) return;
+            if (m == null || !m.Works) return;
             int interval = m.healInterval < 15 ? 15 : m.healInterval;
             if ((Find.TickManager.TicksGame + map.uniqueID * 7) % interval != 0) return;
 

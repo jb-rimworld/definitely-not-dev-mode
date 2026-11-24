@@ -102,7 +102,7 @@ namespace DNDM
         protected override ThoughtState CurrentStateInternal(Pawn p)
         {
             var m = FurnitureModule.Instance;
-            if (m == null || !m.enabled || p == null || !p.Spawned) return false;
+            if (m == null || !m.Works || p == null || !p.Spawned) return false;
             if (m.emColonyOnly && !FurnitureModule.IsColonyPawn(p)) return false;
             int t = FurnitureModule.BestEmanatorTierAt(p.Map, p.Position);
             if (t == 0 || m.emMood[t - 1] <= 0f) return false;

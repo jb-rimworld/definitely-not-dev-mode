@@ -16,7 +16,7 @@ namespace DNDM
         static void Postfix(Pawn __instance, ref WorkTags __result)
         {
             if (__result == WorkTags.None || GameComponent_DNDMConsole.Freed.Count == 0) return;
-            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.On("Console")) return;
+            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.Works("Console")) return;
             __result = WorkTags.None;
         }
     }
@@ -27,7 +27,7 @@ namespace DNDM
         static void Postfix(Pawn __instance, List<WorkTypeDef> __result)
         {
             if (__result == null || __result.Count == 0 || GameComponent_DNDMConsole.Freed.Count == 0) return;
-            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.On("Console")) return;
+            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.Works("Console")) return;
             __result.Clear(); // the pawn's own cache list; Notify_DisabledWorkTypesChanged rebuilds it when the flag goes
         }
     }

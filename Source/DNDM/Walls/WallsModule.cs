@@ -49,31 +49,7 @@ namespace DNDM
         public float Beauty(DNDMWallKind kind, int tier) =>
             kind == DNDMWallKind.Everlasting ? Mathf.Round(beautyBase * 5f) : Mathf.Round(beautyBase * T(tier) * 10f) / 10f;
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref hpBase, "Walls_hpBase", 300f);
-            Scribe_Values.Look(ref freeHpBase, "Walls_freeHpBase", 500f);
-            Scribe_Values.Look(ref beautyBase, "Walls_beautyBase", 1f);
-            Scribe_Values.Look(ref showFreeWalls, "Walls_showFreeWalls", false);
-        }
 
-        public override void DrawSettings(Listing_Standard l)
-        {
-            l.Label("DNDM_Walls_Intro".Translate());
-            l.GapLine();
-            Slider(l, "DNDM_Walls_HpBase", ref hpBase, 50f, 5000f, "0");
-            hpBase = Mathf.Round(hpBase / 50f) * 50f;
-            l.Label("DNDM_Walls_HpPreview".Translate(Hp(DNDMWallKind.Stuff, 1).ToString("0"), Hp(DNDMWallKind.Stuff, 2).ToString("0"), Hp(DNDMWallKind.Stuff, 3).ToString("0")));
-            Slider(l, "DNDM_Walls_FreeHpBase", ref freeHpBase, 50f, 5000f, "0");
-            freeHpBase = Mathf.Round(freeHpBase / 50f) * 50f;
-            l.Label("DNDM_Walls_FreeHpPreview".Translate(Hp(DNDMWallKind.Free, 1).ToString("0"), Hp(DNDMWallKind.Free, 2).ToString("0"), Hp(DNDMWallKind.Free, 3).ToString("0")));
-            Slider(l, "DNDM_Walls_BeautyBase", ref beautyBase, 0f, 10f, "0.#");
-            beautyBase = Mathf.Round(beautyBase * 2f) / 2f;
-            l.Label("DNDM_Walls_BeautyPreview".Translate(Beauty(DNDMWallKind.Stuff, 1).ToString("0.#"), Beauty(DNDMWallKind.Stuff, 2).ToString("0.#"),
-                Beauty(DNDMWallKind.Stuff, 3).ToString("0.#"), Beauty(DNDMWallKind.Everlasting, 0).ToString("0.#")));
-            l.Label("DNDM_Walls_ApplyNote".Translate());
-            Check(l, "DNDM_Walls_ShowFree", ref showFreeWalls);
-        }
 
         public override string SubAreaOf(Def d) => d.GetModExtension<DNDMWallExt>()?.kind == DNDMWallKind.Free ? "Free" : null;
 

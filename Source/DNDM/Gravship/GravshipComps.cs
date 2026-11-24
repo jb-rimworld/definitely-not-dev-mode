@@ -21,7 +21,7 @@ namespace DNDM
         void Fill()
         {
             var f = Fuel;
-            if (f == null || !GravshipModule.Works("FuelTank")) return;
+            if (f == null || !GravshipModule.FamWorks("FuelTank")) return;
             if (f.Fuel < f.Props.fuelCapacity) f.Refuel(f.Props.fuelCapacity);
         }
 
@@ -51,7 +51,7 @@ namespace DNDM
             base.CompTickRare();
             var m = GravshipModule.Instance;
             var e = Engine;
-            if (e == null || m == null || !m.noCooldown || !GravshipModule.Works("FlightComputer")) return;
+            if (e == null || m == null || !m.noCooldown || !GravshipModule.FamWorks("FlightComputer")) return;
             if (e.cooldownCompleteTick > GenTicks.TicksGame) e.cooldownCompleteTick = -1;
         }
 
@@ -109,7 +109,7 @@ namespace DNDM
             base.CompTickRare();
             var map = parent.Map;
             var m = GravshipModule.Instance;
-            if (map == null || m == null || !GravshipModule.Works("LifeSupport")) return;
+            if (map == null || m == null || !GravshipModule.FamWorks("LifeSupport")) return;
             rooms.Clear();
             var own = parent.GetRoom();
             if (own != null) rooms.Add(own);
@@ -179,6 +179,6 @@ namespace DNDM
     public class CompDevilsGravAnchor : ThingComp
     {
         public override string CompInspectStringExtra()
-            => (GravshipModule.Works("GravAnchor") ? "DNDM_Gravship_AnchorInspect" : "DNDM_Gravship_AnchorOff").Translate();
+            => (GravshipModule.FamWorks("GravAnchor") ? "DNDM_Gravship_AnchorInspect" : "DNDM_Gravship_AnchorOff").Translate();
     }
 }

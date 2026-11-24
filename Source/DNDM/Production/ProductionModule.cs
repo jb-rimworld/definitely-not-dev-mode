@@ -27,8 +27,13 @@ namespace DNDM
     ///    the product per stuff and cannot be written into the recipe
     ///  - every original value is snapshotted and restored on every Apply, so Apply is idempotent
     /// </summary>
+    /// <summary>The ingredient rule of the Production area (stored as its number: never renumber).</summary>
+    public enum DNDMIngredientMode { Vanilla = 0, OneUnit = 1, None = 2 }
+
     public sealed class ProductionModule : DNDMModule, IDNDMRestorable
     {
+        /// <summary>A rule area without buildings: off means off (its section is off by default).</summary>
+        public override bool HasBuildables => false;
         public override string Id => "Production";
         public override int Order => 900;
 
@@ -57,70 +62,28 @@ namespace DNDM
         List<ModContentPack> candidatePacks;
         int modifiedCount, eligibleCount;
 
-        public ProductionModule()
-        {
-            // Production meddles with other mods' recipes: off until Julius switches it on.
-            enabled = false;
-        }
 
         // ------------------------------------------------------------ settings
 
-        public override void ExposeData()
+        /// <summary>The "Production: mods" settings page: mods whose recipes stay untouched, and the effect count.</summary>
+        public void DrawModsPage(Listing_Standard list)
         {
-            // Core saves "<Id>_enabled" with default TRUE. A settings file written before this module existed would
-            // therefore switch it on. This marker is only ever written by us, so no marker = never configured = off.
-            bool init = Scribe.mode == LoadSaveMode.Saving;
-            Scribe_Values.Look(ref init, "Production_init", false);
-            if (Scribe.mode == LoadSaveMode.LoadingVars && !init) enabled = false;
-
-            Scribe_Values.Look(ref ingredientMode, "Production_ingredientMode", IngOne);
-            Scribe_Values.Look(ref zeroSkills, "Production_zeroSkills", true);
-            Scribe_Values.Look(ref workFactor, "Production_workFactor", 0.5f);
-            Scribe_Values.Look(ref outputFactor, "Production_outputFactor", 2f);
-            Scribe_Values.Look(ref excludedMods, "Production_excludedMods", "");
-
-            ingredientMode = Mathf.Clamp(ingredientMode, IngOff, IngNone);
-            workFactor = Mathf.Clamp(workFactor, 0f, 3f);
-            outputFactor = Mathf.Clamp(outputFactor, 0.1f, 100f);
-            if (excludedMods == null) excludedMods = "";
-        }
-
-        public override void DrawSettings(Listing_Standard list)
-        {
-            list.Label(ProdUi.T("DNDM_Prod_Intro"));
-            list.Gap(8f);
-
-            list.Label(ProdUi.T("DNDM_Prod_Ingredients"));
-            if (list.RadioButton(ProdUi.T("DNDM_Prod_Ing_Off"), ingredientMode == IngOff, 12f, ProdUi.T("DNDM_Prod_Ing_Off_Tip"))) ingredientMode = IngOff;
-            if (list.RadioButton(ProdUi.T("DNDM_Prod_Ing_One"), ingredientMode == IngOne, 12f, ProdUi.T("DNDM_Prod_Ing_One_Tip"))) ingredientMode = IngOne;
-            if (list.RadioButton(ProdUi.T("DNDM_Prod_Ing_None"), ingredientMode == IngNone, 12f, ProdUi.T("DNDM_Prod_Ing_None_Tip"))) ingredientMode = IngNone;
-            list.Gap(6f);
-
-            Check(list, "DNDM_Prod_ZeroSkills", ref zeroSkills);
-            list.Gap(6f);
-
-            Slider(list, "DNDM_Prod_WorkFactor", ref workFactor, 0f, 3f, "0.00");
-            workFactor = Mathf.Round(workFactor * 20f) / 20f;
-            ProdUi.Hint(list, "DNDM_Prod_WorkFactor_Tip");
-            list.Gap(6f);
-
-            outputFactor = ProdUi.LogSlider(list, ProdUi.T("DNDM_Prod_OutputFactor"), outputFactor, 0.1f, 100f);
-            ProdUi.Hint(list, "DNDM_Prod_OutputFactor_Tip");
-            list.Gap(10f);
-
             list.Label(ProdUi.T("DNDM_Prod_Excluded"));
-            excludedMods = list.TextEntry(excludedMods, 2);
+            string before = excludedMods;
+            excludedMods = list.TextEntry(excludedMods ?? "", 2);
             if (list.ButtonText(ProdUi.T("DNDM_Prod_PickMods")))
             {
                 EnsureCandidates();
-                ProdModFilter.OpenPicker(() => excludedMods, v => excludedMods = v, candidatePacks ?? new List<ModContentPack>());
+                ProdModFilter.OpenPicker(() => excludedMods, v => { excludedMods = v; DNDMPages.ExtraChanged(this); }, candidatePacks ?? new List<ModContentPack>());
             }
             ProdUi.Hint(list, "DNDM_Prod_Excluded_Tip");
+            if (before != excludedMods) DNDMPages.ExtraChanged(this);
             list.GapLine();
-
             list.Label(ProdUi.T("DNDM_Prod_Stats").Replace("{0}", modifiedCount.ToString()).Replace("{1}", eligibleCount.ToString()));
             if (list.ButtonText(ProdUi.T("DNDM_ReapplyNow"))) ProdLifecycle.ApplyAllNow();
         }
+
+
 
         // ------------------------------------------------------------ lifecycle
 
@@ -138,7 +101,7 @@ namespace DNDM
         {
             foreach (var kv in snaps)
                 if (kv.Key.regenerateOnDifficultyChange) kv.Value.hasIng = false; // baseline is now whatever vanilla just wrote
-            if (enabled && candidates != null)
+            if (Works && candidates != null)
             {
                 try { Apply(); }
                 catch (Exception e) { DNDMLog.Err("Production re-apply after regeneration: " + e); }

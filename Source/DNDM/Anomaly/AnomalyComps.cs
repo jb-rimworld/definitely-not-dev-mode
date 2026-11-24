@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using HarmonyLib;
+using JBFramework;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -22,7 +23,7 @@ namespace DNDM
         public override string CompInspectStringExtra()
         {
             var m = AnomalyModule.Instance;
-            if (Props.absolute && m != null && m.mk3Absolute && AnomalyModule.Works("HoldingPlatform")) return "DNDM_Anomaly_PlatformAbsolute".Translate();
+            if (Props.absolute && m != null && m.mk3Absolute && AnomalyModule.FamWorks("HoldingPlatform")) return "DNDM_Anomaly_PlatformAbsolute".Translate();
             return null;
         }
     }
@@ -38,7 +39,7 @@ namespace DNDM
         public override string CompInspectStringExtra()
         {
             if (!parent.Spawned) return null;
-            if (!AnomalyModule.Works("Warden")) return "DNDM_Anomaly_WardenOff".Translate();
+            if (!AnomalyModule.FamWorks("Warden")) return "DNDM_Anomaly_WardenOff".Translate();
             return "DNDM_Anomaly_WardenInspect".Translate(AnomalyModule.OccupiedPlatforms(parent.Map).Count());
         }
     }
@@ -56,7 +57,7 @@ namespace DNDM
     /// (vanilla rule: body size x density, nothing after extraction), multiplies by the factor and drops whole units
     /// next to itself. Needs no cable and does not touch the entities or vanilla harvesters.
     /// </summary>
-    public class CompDevilsBioferrite : ThingComp, IDNDMTierState
+    public class CompDevilsBioferrite : ThingComp, IKitTierState
     {
         public CompProperties_DevilsBioferrite Props => (CompProperties_DevilsBioferrite)props;
         float stored;
@@ -73,7 +74,7 @@ namespace DNDM
         {
             base.CompTickRare();
             var map = parent.Map;
-            if (map == null || !AnomalyModule.Works("BioferriteHarvester")) { lastPerDay = 0f; return; }
+            if (map == null || !AnomalyModule.FamWorks("BioferriteHarvester")) { lastPerDay = 0f; return; }
             lastPerDay = PerDay(map);
             stored += lastPerDay * 250f / 60000f;
             int whole = Mathf.FloorToInt(stored);
@@ -123,7 +124,7 @@ namespace DNDM
                     cachedTick = now;
                     cached = 0f;
                     var m = AnomalyModule.Instance;
-                    if (m != null && parent.Spawned && AnomalyModule.Works("Electroharvester"))
+                    if (m != null && parent.Spawned && AnomalyModule.FamWorks("Electroharvester"))
                     {
                         float body = 0f;
                         foreach (var p in AnomalyModule.OccupiedPlatforms(parent.Map)) body += p.HeldPawn.BodySize;
@@ -170,7 +171,7 @@ namespace DNDM
         public override void CompTickRare()
         {
             base.CompTickRare();
-            if (!hold || !AnomalyModule.Works("MonolithDial")) return;
+            if (!hold || !AnomalyModule.FamWorks("MonolithDial")) return;
             var mono = Monolith;
             if (mono != null && autoTickRef(mono) > 0) autoTickRef(mono) = -99999;
         }
@@ -238,7 +239,7 @@ namespace DNDM
         {
             base.CompTickRare();
             var m = AnomalyModule.Instance;
-            if (m == null || !m.noRitualCooldown || !AnomalyModule.Works("RitualFocus")) return;
+            if (m == null || !m.noRitualCooldown || !AnomalyModule.FamWorks("RitualFocus")) return;
             var mgr = Find.PsychicRitualManager;
             if (mgr == null) return;
             foreach (var d in DefDatabase<PsychicRitualDef>.AllDefsListForReading) mgr.ClearCooldown(d);
@@ -267,7 +268,7 @@ namespace DNDM
             base.CompTickRare();
             fed = 0;
             var map = parent.Map;
-            if (map == null || !AnomalyModule.Works("GhoulTrough")) return;
+            if (map == null || !AnomalyModule.FamWorks("GhoulTrough")) return;
             foreach (var p in map.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer))
             {
                 if (!p.IsGhoul) continue;

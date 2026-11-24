@@ -54,17 +54,6 @@ namespace DNDM
 
         public override bool SubAreaOn(string sub) => sub == "Tower" ? towerOn : sub == "Aura" ? auraOn : true;
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref towerOn, "DBH_on_Tower", true);
-            Scribe_Values.Look(ref auraOn, "DBH_on_Aura", true);
-            Scribe_Values.Look(ref towerHotWater, "DBH_towerHotWater", true);
-            Scribe_Values.Look(ref towerCleanNet, "DBH_towerCleanNet", true);
-            Scribe_Values.Look(ref auraHygiene, "DBH_auraHygiene", true);
-            Scribe_Values.Look(ref auraBladder, "DBH_auraBladder", true);
-            Scribe_Values.Look(ref auraThirst, "DBH_auraThirst", true);
-            Scribe_Values.Look(ref auraPrisoners, "DBH_auraPrisoners", true);
-        }
 
         public override void OnDefsLoaded() => DBHBridge.Init();
     }

@@ -15,7 +15,7 @@ namespace DNDM
     public sealed class FurnitureModule : DNDMModule
     {
         public static FurnitureModule Instance;
-        public static bool Active => Instance != null && Instance.enabled;
+        public static bool Active => Instance != null && Instance.Works;
 
         public override string Id => "Furniture";
         public override int Order => 60;
@@ -86,90 +86,8 @@ namespace DNDM
         public static bool CoversWholeMap(float radius) => radius >= WholeMapRadius;
 
         // =====================================================================================
-        public override void ExposeData()
-        {
-            string p = Id + "_";
-            Scribe_Values.Look(ref bedInstantRest, p + "bedInstantRest", true);
-            Scribe_Values.Look(ref bedRestEffectiveness, p + "bedRestEffectiveness", 10f);
-            Scribe_Values.Look(ref bedHungerFactor, p + "bedHungerFactor", 0.25f);
-            Scribe_Values.Look(ref bedFillFood, p + "bedFillFood", false);
-            Scribe_Values.Look(ref bedHealPerHour, p + "bedHealPerHour", 300f);
-            Scribe_Values.Look(ref bedCureScars, p + "bedCureScars", true);
-            Scribe_Values.Look(ref bedCureDiseases, p + "bedCureDiseases", true);
-            Scribe_Values.Look(ref bedCureChronic, p + "bedCureChronic", true);
-            Scribe_Values.Look(ref bedCurePerDay, p + "bedCurePerDay", 24f);
-            Scribe_Values.Look(ref bedRegrowLimbs, p + "bedRegrowLimbs", true);
-            Scribe_Values.Look(ref bedImmunity, p + "bedImmunity", 50f);
-            Scribe_Values.Look(ref bedSurgery, p + "bedSurgery", 10f);
-            Scribe_Values.Look(ref bedTend, p + "bedTend", 2f);
-            Scribe_Values.Look(ref bedPsyfocusPctPerDay, p + "bedPsyfocusPctPerDay", 200f);
-            Scribe_Values.Look(ref bedHeatPerSecond, p + "bedHeatPerSecond", 2f);
-
-            Scribe_Values.Look(ref tableImpressiveness, p + "tableImpressiveness", 50f);
-            Scribe_Values.Look(ref dresserImpressiveness, p + "dresserImpressiveness", 80f);
-            Scribe_Values.Look(ref maxCountedPerRoom, p + "maxCountedPerRoom", 3);
-            Scribe_Values.Look(ref linkToOtherBeds, p + "linkToOtherBeds", true);
-
-            Scribe_Values.Look(ref bureauBedroom, p + "bureauBedroom", true);
-            Scribe_Values.Look(ref bureauThrone, p + "bureauThrone", true);
-            Scribe_Values.Look(ref bureauOther, p + "bureauOther", true);
-            Scribe_Values.Look(ref substitutes, p + "substitutes", true);
-            Scribe_Values.Look(ref bureauImpressiveness, p + "bureauImpressiveness", 250f);
-
-            for (int i = 0; i < 3; i++)
-            {
-                Scribe_Values.Look(ref emMood[i], p + "emMood" + (i + 1), DefMood[i]);
-                Scribe_Values.Look(ref emPsyfocusPctPerDay[i], p + "emPsyfocus" + (i + 1), DefPsy[i]);
-                Scribe_Values.Look(ref emHeatPerSecond[i], p + "emHeat" + (i + 1), DefHeat[i]);
-            }
-            Scribe_Values.Look(ref emColonyOnly, p + "emColonyOnly", true);
-        }
 
         // =====================================================================================
-        public override void DrawSettings(Listing_Standard l)
-        {
-            Header(l, "DNDM_Furn_SecBeds");
-            Check(l, "DNDM_Furn_InstantRest", ref bedInstantRest);
-            Slider(l, "DNDM_Furn_RestEff", ref bedRestEffectiveness, 1f, 100f, "0.#");
-            Slider(l, "DNDM_Furn_Hunger", ref bedHungerFactor, 0f, 1f, "0.00");
-            Check(l, "DNDM_Furn_FillFood", ref bedFillFood);
-            Slider(l, "DNDM_Furn_HealPerHour", ref bedHealPerHour, 0f, 2000f, "0");
-            Check(l, "DNDM_Furn_CureScars", ref bedCureScars);
-            Check(l, "DNDM_Furn_CureDiseases", ref bedCureDiseases);
-            Check(l, "DNDM_Furn_CureChronic", ref bedCureChronic);
-            Slider(l, "DNDM_Furn_CurePerDay", ref bedCurePerDay, 0f, 200f, "0.#");
-            Check(l, "DNDM_Furn_Regrow", ref bedRegrowLimbs);
-            Slider(l, "DNDM_Furn_Immunity", ref bedImmunity, 1f, 100f, "0.#");
-            Slider(l, "DNDM_Furn_Surgery", ref bedSurgery, 1f, 20f, "0.#");
-            Slider(l, "DNDM_Furn_Tend", ref bedTend, 0f, 5f, "0.##");
-            Slider(l, "DNDM_Furn_BedPsyfocus", ref bedPsyfocusPctPerDay, 0f, 2400f, "0");
-            Slider(l, "DNDM_Furn_BedHeat", ref bedHeatPerSecond, 0f, 50f, "0.#");
-
-            Header(l, "DNDM_Furn_SecRoom");
-            Slider(l, "DNDM_Furn_TableImpr", ref tableImpressiveness, 0f, 300f, "0");
-            Slider(l, "DNDM_Furn_DresserImpr", ref dresserImpressiveness, 0f, 300f, "0");
-            float mc = maxCountedPerRoom;
-            Slider(l, "DNDM_Furn_MaxCounted", ref mc, 1f, 10f, "0");
-            maxCountedPerRoom = Mathf.Clamp(Mathf.RoundToInt(mc), 1, 10);
-            Check(l, "DNDM_Furn_LinkOtherBeds", ref linkToOtherBeds);
-
-            Header(l, "DNDM_Furn_SecBureau");
-            Check(l, "DNDM_Furn_BureauBedroom", ref bureauBedroom);
-            Check(l, "DNDM_Furn_BureauThrone", ref bureauThrone);
-            Check(l, "DNDM_Furn_BureauOther", ref bureauOther);
-            Check(l, "DNDM_Furn_Substitutes", ref substitutes);
-            Slider(l, "DNDM_Furn_BureauImpr", ref bureauImpressiveness, 0f, 1000f, "0");
-
-            Header(l, "DNDM_Furn_SecEmanator");
-            l.Label("DNDM_Furn_EmRadiusInfo".Translate(RadiusText(1), RadiusText(2), RadiusText(3)));
-            Check(l, "DNDM_Furn_ColonyOnly", ref emColonyOnly);
-            for (int i = 0; i < 3; i++)
-            {
-                TierSlider(l, "DNDM_Furn_EmMood", i, ref emMood[i], 0f, 100f, "0");
-                TierSlider(l, "DNDM_Furn_EmPsyfocus", i, ref emPsyfocusPctPerDay[i], 0f, 2400f, "0");
-                TierSlider(l, "DNDM_Furn_EmHeat", i, ref emHeatPerSecond[i], 0f, 50f, "0.#");
-            }
-        }
 
         static void Header(Listing_Standard l, string key)
         {
@@ -373,7 +291,7 @@ namespace DNDM
         public static bool Waives(RoomRequirement req, Room room)
         {
             var m = Instance;
-            if (m == null || !m.enabled || req == null || room == null) return false;
+            if (m == null || !m.Works || req == null || room == null) return false;
             Map map = room.Map;
             if (map == null) return false;
 
@@ -411,7 +329,7 @@ namespace DNDM
         public static float ImpressivenessBonus(Room room)
         {
             var m = Instance;
-            if (m == null || !m.enabled || room == null) return 0f;
+            if (m == null || !m.Works || room == null) return 0f;
             Map map = room.Map;
             if (map == null) return 0f;
             float bonus = 0f;
@@ -426,7 +344,7 @@ namespace DNDM
         public static float BureauFloor(Room room)
         {
             var m = Instance;
-            if (m == null || !m.enabled || room == null || m.bureauImpressiveness <= 0f || BureauDef == null) return 0f;
+            if (m == null || !m.Works || room == null || m.bureauImpressiveness <= 0f || BureauDef == null) return 0f;
             Map map = room.Map;
             if (map == null || map.listerThings.ThingsOfDef(BureauDef).Count == 0) return 0f;
             return room.ContainsThing(BureauDef) ? m.bureauImpressiveness : 0f;

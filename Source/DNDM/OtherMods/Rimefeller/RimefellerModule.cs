@@ -31,12 +31,6 @@ namespace DNDM
 
         public RimefellerModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref refillTicks, "Rimefeller_refillTicks", 30);
-            if (refillTicks < 1) refillTicks = 1;
-            if (refillTicks > 2500) refillTicks = 2500;
-        }
 
         public override void OnDefsLoaded() => RimefellerBridge.Init();
     }

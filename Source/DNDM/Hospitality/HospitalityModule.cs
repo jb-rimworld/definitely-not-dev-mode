@@ -49,7 +49,7 @@ namespace DNDM
         public static CroupierMode CroupierModeOn(Map map)
         {
             var m = Instance;
-            if (m == null || !m.enabled || !m.on[(int)Fam.Croupier] || map == null) return CroupierMode.Off;
+            if (m == null || !DNDMAreas.Works("Hospitality/Croupier") || map == null) return CroupierMode.Off;
             if (croupierDef == null) croupierDef = m.defs[(int)Fam.Croupier, 0];
             if (croupierDef == null) return CroupierMode.Off;
             var best = CroupierMode.Off;
@@ -66,7 +66,7 @@ namespace DNDM
         public static bool CriticStands()
         {
             var m = Instance;
-            if (m == null || !m.enabled || !m.on[(int)Fam.Critic]) return false;
+            if (m == null || !DNDMAreas.Works("Hospitality/Critic")) return false;
             if (criticDef == null) criticDef = m.defs[(int)Fam.Critic, 0];
             if (criticDef == null) return false;
             foreach (var map in Find.Maps) if (map.IsPlayerHome && map.listerBuildings.ColonistsHaveBuilding(criticDef)) return true;
@@ -74,44 +74,8 @@ namespace DNDM
         }
 
         // ---------------- save ----------------
-        public override void ExposeData()
-        {
-            for (int i = 0; i < 4; i++) Scribe_Values.Look(ref on[i], "Hospitality_on_" + FamName[i], true);
-            Scribe_Values.Look(ref guestsBase, "Hospitality_guestsBase", 1f);
-            Scribe_Values.Look(ref guestsCap, "Hospitality_guestsCap", 30f);
-            Scribe_Values.Look(ref atmBase, "Hospitality_atmBase", 100f);
-            Scribe_Values.Look(ref croupierLoseFactor, "Hospitality_croupierLoseFactor", 3f);
-        }
 
         // ---------------- settings UI ----------------
-        public override void DrawSettings(Listing_Standard l)
-        {
-            l.Label("DNDM_Hospitality_Intro".Translate());
-            l.GapLine();
-            Check(l, "DNDM_Hospitality_On_Concierge", ref on[(int)Fam.Concierge]);
-            if (on[(int)Fam.Concierge])
-            {
-                Slider(l, "DNDM_Hospitality_GuestsBase", ref guestsBase, 1f, 10f, "0"); guestsBase = Mathf.Round(guestsBase);
-                Slider(l, "DNDM_Hospitality_GuestsCap", ref guestsCap, 1f, 100f, "0"); guestsCap = Mathf.Round(guestsCap);
-                l.Label("DNDM_Hospitality_GuestsPreview".Translate(GuestsPerDay(1), GuestsPerDay(2), GuestsPerDay(3)));
-            }
-            l.GapLine();
-            Check(l, "DNDM_Hospitality_On_Atm", ref on[(int)Fam.Atm]);
-            if (on[(int)Fam.Atm])
-            {
-                Slider(l, "DNDM_Hospitality_AtmBase", ref atmBase, 10f, 1000f, "0"); atmBase = Mathf.Round(atmBase / 10f) * 10f;
-                l.Label("DNDM_Hospitality_AtmPreview".Translate(AtmSilverPerDay(1).ToString("0"), AtmSilverPerDay(2).ToString("0"), AtmSilverPerDay(3).ToString("0")));
-            }
-            l.GapLine();
-            Check(l, "DNDM_Hospitality_On_Croupier", ref on[(int)Fam.Croupier]);
-            if (on[(int)Fam.Croupier])
-            {
-                Slider(l, "DNDM_Hospitality_LoseFactor", ref croupierLoseFactor, 1f, 20f, "0.#");
-                l.Label("DNDM_Hospitality_CroupierNote".Translate());
-            }
-            l.GapLine();
-            Check(l, "DNDM_Hospitality_On_Critic", ref on[(int)Fam.Critic]);
-        }
 
         // ---------------- defs ----------------
         public override void OnDefsLoaded()

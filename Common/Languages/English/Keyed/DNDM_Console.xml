@@ -1,22 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Console>Console</DNDM_Tab_Console>
 
   <!-- settings (labels for the shared settings kit) -->
-  <DNDM_Console_Set_Radius>Devil's Console: reach in cells (0 = only whoever stands on it)</DNDM_Console_Set_Radius>
-  <DNDM_Console_Set_PocketRadius>Pocket Console: reach in cells</DNDM_Console_Set_PocketRadius>
-  <DNDM_Console_Set_MapWide>List every pawn on the map, not only those in reach</DNDM_Console_Set_MapWide>
-  <DNDM_Console_Set_Strangers>Visitors, traders, raiders and wild animals can be edited too</DNDM_Console_Set_Strangers>
-  <DNDM_Console_Set_Pause>Pause the game while the console window is open</DNDM_Console_Set_Pause>
-  <DNDM_Console_Set_Confirm>Ask before steps that cannot be undone</DNDM_Console_Set_Confirm>
-  <DNDM_Console_Set_UndoDepth>Undo steps kept while the window is open</DNDM_Console_Set_UndoDepth>
-  <DNDM_Console_Set_LedgerMax>Ledger lines kept per game</DNDM_Console_Set_LedgerMax>
-  <DNDM_Console_Sub_Status>Page part: faction, prisoner, slave, recruit</DNDM_Console_Sub_Status>
-  <DNDM_Console_Sub_Resurrect>Resurrect corpses on the console</DNDM_Console_Sub_Resurrect>
-  <DNDM_Console_Sub_Genes>Genes page (Biotech)</DNDM_Console_Sub_Genes>
-  <DNDM_Console_Sub_Faith>Faith page (Ideology)</DNDM_Console_Sub_Faith>
-  <DNDM_Console_Sub_Royalty>Royalty page (Royalty)</DNDM_Console_Sub_Royalty>
-  <DNDM_Console_Sub_Anomaly>Anomaly page (Anomaly)</DNDM_Console_Sub_Anomaly>
 
   <!-- building -->
   <DNDM_Console_Open>Open the Devil's Console</DNDM_Console_Open>

@@ -24,6 +24,8 @@ namespace DNDM
     /// </summary>
     public sealed class WealthModule : DNDMModule, IDNDMRestorable
     {
+        /// <summary>No section of its own: the one switch "Devil's things count for wealth" is on the General page.</summary>
+        public override bool HasBuildables => false;
         public override string Id => "Wealth";
         public override int Order => 920;
 
@@ -33,30 +35,7 @@ namespace DNDM
         bool refreshedOnce;
         bool lastActive = true;
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref countDndmThings, "Wealth_countDndmThings", false);
-        }
 
-        public override void DrawSettings(Listing_Standard list)
-        {
-            list.Label(ProdUi.T("DNDM_Wealth_Intro"));
-            list.Gap(8f);
-            Check(list, "DNDM_Wealth_Count", ref countDndmThings);
-            ProdUi.Hint(list, "DNDM_Wealth_Count_Tip2");
-            list.GapLine();
-
-            if (Current.ProgramState == ProgramState.Playing && Find.CurrentMap != null)
-            {
-                var w = Find.CurrentMap.wealthWatcher;
-                list.Label(ProdUi.T("DNDM_Wealth_Now")
-                    .Replace("{0}", w.WealthItems.ToString("F0"))
-                    .Replace("{1}", w.WealthBuildings.ToString("F0"))
-                    .Replace("{2}", w.WealthFloorsOnly.ToString("F0"))
-                    .Replace("{3}", Find.CurrentMap.PlayerWealthForStoryteller.ToString("F0")));
-            }
-            if (list.ButtonText(ProdUi.T("DNDM_ReapplyNow"))) ProdLifecycle.ApplyAllNow();
-        }
 
         public override void OnDefsLoaded() => EnsureStatPart();
 

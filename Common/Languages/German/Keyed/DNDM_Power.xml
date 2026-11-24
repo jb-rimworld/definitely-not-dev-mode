@@ -1,20 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Power>Strom</DNDM_Tab_Power>
 
-  <DNDM_Power_Intro>Reaktoren (konstante Leistung), Windrad und Solarpanel (Vanilla-Mechanik, vervielfacht), Batterien in drei Größen. Alles ist kostenlos baubar, woher der Strom kommt, fragt keiner. Änderungen wirken sofort.</DNDM_Power_Intro>
   <DNDM_Power_ReactorOutput>Reaktor Mk. {0} Leistung</DNDM_Power_ReactorOutput>
-  <DNDM_Power_WindFactor>Windrad-Faktor (Vanilla 2.300 W)</DNDM_Power_WindFactor>
-  <DNDM_Power_SolarFactor>Solarpanel-Faktor (Vanilla 1.700 W)</DNDM_Power_SolarFactor>
   <DNDM_Power_BatteryUseTierFactors>Batteriekapazität aus den allgemeinen Stufenfaktoren</DNDM_Power_BatteryUseTierFactors>
   <DNDM_Power_BatteryUseTierFactors_Tip>An: Kapazität = Vanilla-Batterie (600 Wd) x Faktor Mk. I / II / III aus dem Reiter Allgemein. Aus: Kapazität je Stufe selbst festlegen. Sehr große Werte lassen die Float-Rechnung des Spiels winzige Lade-/Entladeraten wegrunden (eine 60.000-Wd-Batterie ignoriert Rinnsale unter etwa 100 W). Harmlos, aber jetzt weißt du es.</DNDM_Power_BatteryUseTierFactors_Tip>
   <DNDM_Power_BatteryCapDerived>Batterie Mk. {0}: {1} Wd (Vanilla 600 Wd x{2})</DNDM_Power_BatteryCapDerived>
   <DNDM_Power_BatteryCap>Batterie Mk. {0} Kapazität</DNDM_Power_BatteryCap>
   <DNDM_Power_BatteryEfficiency>Lade-Wirkungsgrad der Batterien (Vanilla 0,50)</DNDM_Power_BatteryEfficiency>
   <DNDM_Power_BatteryEfficiency_Tip>Anteil der ankommenden Energie, der tatsächlich gespeichert wird. 1,00 = keine Verluste, denn Teufels-Batterien glauben nicht an Thermodynamik.</DNDM_Power_BatteryEfficiency_Tip>
-  <DNDM_Power_NoShortCircuit>Kurzschlüsse verpuffen in Netzen mit Teufels-Stromtechnik</DNDM_Power_NoShortCircuit>
-  <DNDM_Power_NoShortCircuit_Tip>Das Vanilla-Kurzschluss-Ereignis leert alle Batterien des Netzes und explodiert (Radius bis 15). Bei 60.000-Wd-Batterien ist das einfach unhöflich. An: Das Ereignis tut nichts in Netzen, die mindestens einen Teufels-Generator oder eine Teufels-Batterie enthalten.</DNDM_Power_NoShortCircuit_Tip>
-  <DNDM_Power_Reset>Strom-Einstellungen zurücksetzen</DNDM_Power_Reset>
   <DNDM_Power_ShortCircuitFizzled>Ein Kurzschluss hat es versucht, dann die Teufels-Isolierung bemerkt und aufgegeben.</DNDM_Power_ShortCircuitFizzled>
   <DNDM_Power_ShortCircuitFizzled_Plain>Ein Kurzschluss wurde abgefangen, weil das Netz Teufels-Stromtechnik enthält. Nichts ist explodiert.</DNDM_Power_ShortCircuitFizzled_Plain>
 

@@ -26,7 +26,7 @@ namespace DNDM
         {
             foreach (var m in DNDMRegistry.Modules)
             {
-                if (m.enabled || !(m is IDNDMRestorable r)) continue;
+                if (m.Works || !(m is IDNDMRestorable r)) continue;
                 try { r.RestoreVanilla(); }
                 catch (Exception e) { DNDMLog.Err("RestoreVanilla " + m.Id + ": " + e); }
             }
@@ -38,30 +38,6 @@ namespace DNDM
             DNDMApply.All();
             RestoreDisabledModules();
         }
-    }
-
-    /// <summary>
-    /// Narrow Harmony postfix on <c>DNDMMod.WriteSettings</c> (settings window closed): Core re-applies every ENABLED module
-    /// but never tells a disabled one to let go, so Production / ZeroBuild / Wealth are asked to restore here.
-    /// Deliberately NOT a patch on <c>DNDMApply.All</c>: that class has a startup constructor which must not be triggered
-    /// early by Harmony (defs are not loaded yet while the mod constructor patches).
-    /// Skipped (and logged) if the target is missing.
-    /// </summary>
-    [HarmonyPatch]
-    static class ProdShared_RestoreDisabledModules
-    {
-        static MethodBase Find() => AccessTools.DeclaredMethod(typeof(DNDMMod), "WriteSettings");
-
-        static bool Prepare()
-        {
-            if (Find() != null) return true;
-            DNDMLog.Warn("DNDMMod.WriteSettings not found - disabled Production/ZeroBuild/Wealth modules will only revert on restart.");
-            return false;
-        }
-
-        static MethodBase TargetMethod() => Find();
-
-        static void Postfix() => ProdLifecycle.RestoreDisabledModules();
     }
 
     /// <summary>Mod exclusion list (package ids) shared by Production and ZeroBuild.</summary>

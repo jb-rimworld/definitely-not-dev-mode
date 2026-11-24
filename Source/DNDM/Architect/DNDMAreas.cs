@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using RimWorld;
 using Verse;
 
@@ -7,7 +8,7 @@ namespace DNDM
     /// <summary>
     /// The one place that says whether a feature area is on. An area id is a module id ("Walls", "Extras", a future
     /// "GeneLab") or a module id plus a sub area ("Extras/InstantDoor", "Walls/Free"). Backed by the existing settings:
-    /// <see cref="DNDMModule.enabled"/> plus the module's own <see cref="DNDMModule.SubAreaOn"/>.
+    /// the framework section of the module (<see cref="DNDMModule.SectionId"/>) plus the module's own family switch (<see cref="DNDMModule.SubAreaOn"/>).
     /// A module that is not available (its DLC or mod is missing) is off.
     /// Adding an area = a new <see cref="DNDMModule"/> subclass (Id, Available) + defs whose DNDMDefExtension.category is that Id.
     /// </summary>
@@ -59,7 +60,7 @@ namespace DNDM
             {
                 if (id == "Hospitality") continue;  // availability comes from HHBridge (soft detection), not a load folder
                 bool want = pkg == null || ModsConfig.IsActive(pkg);
-                bool have = Module(id) != null;
+                bool have = DNDMRegistry.Modules.Any(m => m.Id == id);
                 if (want != have) DNDMLog.Warn("area " + id + ": package " + (pkg ?? "-") + (want ? " active but module missing" : " inactive but module registered"));
             }
         }
@@ -67,25 +68,57 @@ namespace DNDM
         static DNDMModule Module(string id)
         {
             if (id == null) return null;
-            if (byId.Count != DNDMRegistry.Modules.Count)
+            if (byId.Count != DNDMRegistry.All.Count)
             {
                 byId.Clear();
-                foreach (var m in DNDMRegistry.Modules) byId[m.Id] = m;
+                foreach (var m in DNDMRegistry.All) byId[m.Id] = m;
             }
             byId.TryGetValue(id, out var mod);
             return mod;
         }
 
-        /// <summary>True when the area (and, for "Module/Sub", its module) is switched on and available.</summary>
+        /// <summary>
+        /// True when the area (and, for "Module/Sub", its family) is switched on and available: new buildings of it can be placed.
+        /// Areas without a framework section (Wealth) are always on.
+        /// </summary>
         public static bool On(string areaId)
         {
             if (string.IsNullOrEmpty(areaId)) return true;
             int slash = areaId.IndexOf('/');
             string id = slash < 0 ? areaId : areaId.Substring(0, slash);
             DNDMModule m = Module(id);
-            if (m == null || !m.enabled || !m.Available) return false;
+            if (m == null || !m.Available) return false;
+            var k = DNDMMod.K;
+            if (k != null && DNDMSettingsSetup.HasSection(m) && !k.On(m.SectionId)) return false;
             if (slash < 0) return true;
             return m.SubAreaOn(areaId.Substring(slash + 1));
+        }
+
+        /// <summary>The global rule (G13a): switched-off areas also stop what already stands (default off).</summary>
+        public static bool OffStopsStanding => DNDMMod.Settings != null && DNDMMod.Settings.offStopsStanding;
+
+        /// <summary>
+        /// The one switch-off rule of the mod (PLAN G13a). Area on: works. Area (or family) off: hidden from the architect and
+        /// no new buildings, while what already stands keeps working, unless the global setting "switched-off areas also stop
+        /// working" is on. Rule areas without buildings (Production, ZeroBuild) work only while on. Missing DLC/mod: never.
+        /// </summary>
+        public static bool Works(string areaId)
+        {
+            if (string.IsNullOrEmpty(areaId)) return true;
+            if (On(areaId)) return true;
+            int slash = areaId.IndexOf('/');
+            DNDMModule m = Module(slash < 0 ? areaId : areaId.Substring(0, slash));
+            if (m == null || !m.Available || !m.HasBuildables) return false;
+            var k = DNDMMod.K;
+            if (k != null && DNDMSettingsSetup.HasSection(m) && k.IsPaused(m.SectionId)) return false;   // paused after errors: really off
+            return !OffStopsStanding;
+        }
+
+        /// <summary><see cref="Works"/> for the area of a def (foreign defs: true).</summary>
+        public static bool DefWorks(Def d)
+        {
+            string a = AreaOf(d);
+            return a == null || Works(a);
         }
 
         /// <summary>Area id of a DNDM def ("Extras/InstantDoor"), null for foreign defs.</summary>

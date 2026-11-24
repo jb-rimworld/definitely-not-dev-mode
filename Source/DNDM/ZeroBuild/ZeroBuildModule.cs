@@ -31,6 +31,8 @@ namespace DNDM
     /// </summary>
     public sealed class ZeroBuildModule : DNDMModule, IDNDMRestorable
     {
+        /// <summary>A rule area without buildings: off means off (its section is off by default).</summary>
+        public override bool HasBuildables => false;
         public override string Id => "ZeroBuild";
         public override int Order => 910;
 
@@ -77,66 +79,27 @@ namespace DNDM
         int affected;
         bool touched;
 
-        public ZeroBuildModule()
-        {
-            // Rewrites every buildable in the game: off until Julius switches it on.
-            enabled = false;
-        }
 
         // ------------------------------------------------------------ settings
 
-        public override void ExposeData()
+        /// <summary>The "Zero Build: mods" settings page: mods whose buildings stay untouched, and the effect count.</summary>
+        public void DrawModsPage(Listing_Standard list)
         {
-            // see ProductionModule.ExposeData: Core's "enabled" key defaults to TRUE, our marker makes "never configured" mean off
-            bool init = Scribe.mode == LoadSaveMode.Saving;
-            Scribe_Values.Look(ref init, "ZeroBuild_init", false);
-            if (Scribe.mode == LoadSaveMode.LoadingVars && !init) enabled = false;
-
-            Scribe_Values.Look(ref freeMaterials, "ZeroBuild_freeMaterials", true);
-            Scribe_Values.Look(ref everyoneCanBuild, "ZeroBuild_everyoneCanBuild", true);
-            Scribe_Values.Look(ref workPercent, "ZeroBuild_workPercent", 0f);
-            Scribe_Values.Look(ref guaranteedSuccess, "ZeroBuild_guaranteedSuccess", true);
-            Scribe_Values.Look(ref includeTerrain, "ZeroBuild_includeTerrain", true);
-            Scribe_Values.Look(ref researchedOnly, "ZeroBuild_researchedOnly", false);
-            Scribe_Values.Look(ref devalue, "ZeroBuild_devalue", false);
-            Scribe_Values.Look(ref excludedMods, "ZeroBuild_excludedMods", "");
-
-            workPercent = Mathf.Clamp(workPercent, 0f, 100f);
-            if (excludedMods == null) excludedMods = "";
-        }
-
-        public override void DrawSettings(Listing_Standard list)
-        {
-            list.Label(ProdUi.T("DNDM_ZB_Intro"));
-            list.Gap(8f);
-
-            Check(list, "DNDM_ZB_FreeMaterials", ref freeMaterials);
-            Check(list, "DNDM_ZB_EveryoneCanBuild", ref everyoneCanBuild);
-            Check(list, "DNDM_ZB_Guaranteed", ref guaranteedSuccess);
-            Check(list, "DNDM_ZB_IncludeTerrain", ref includeTerrain);
-            list.Gap(6f);
-
-            Slider(list, "DNDM_ZB_Work", ref workPercent, 0f, 100f, "0");
-            workPercent = Mathf.Round(workPercent);
-            ProdUi.Hint(list, "DNDM_ZB_Work_Tip");
-            list.Gap(6f);
-
-            Check(list, "DNDM_ZB_ResearchedOnly", ref researchedOnly);
-            Check(list, "DNDM_ZB_Devalue", ref devalue);
-            list.Gap(8f);
-
             list.Label(ProdUi.T("DNDM_ZB_Excluded"));
-            excludedMods = list.TextEntry(excludedMods, 2);
+            string before = excludedMods;
+            excludedMods = list.TextEntry(excludedMods ?? "", 2);
             if (list.ButtonText(ProdUi.T("DNDM_Prod_PickMods")))
             {
                 EnsureCandidates();
-                ProdModFilter.OpenPicker(() => excludedMods, v => excludedMods = v, candidatePacks ?? new List<ModContentPack>());
+                ProdModFilter.OpenPicker(() => excludedMods, v => { excludedMods = v; DNDMPages.ExtraChanged(this); }, candidatePacks ?? new List<ModContentPack>());
             }
+            if (before != excludedMods) DNDMPages.ExtraChanged(this);
             list.GapLine();
-
             list.Label(ProdUi.T("DNDM_ZB_Stats").Replace("{0}", affected.ToString()));
             if (list.ButtonText(ProdUi.T("DNDM_ReapplyNow"))) ProdLifecycle.ApplyAllNow();
         }
+
+
 
         // ------------------------------------------------------------ lifecycle
 

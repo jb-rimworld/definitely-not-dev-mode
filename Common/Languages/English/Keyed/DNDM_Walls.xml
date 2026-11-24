@@ -1,20 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Walls>Walls</DNDM_Tab_Walls>
-  <DNDM_Walls_Intro>Walls that are pretty, sturdy and practically free. Devil's Wall Mk. I to III takes exactly 1 unit of any wall material and looks like it; the Everlasting Wall needs nothing and cannot be damaged. Devil's Free Wall (made of nothing) is hidden unless you switch it on below.</DNDM_Walls_Intro>
-  <DNDM_Walls_HpBase>Devil's Wall: hit points at x1, before the material (vanilla wall: 300)</DNDM_Walls_HpBase>
-  <DNDM_Walls_HpPreview>Devil's Wall: Mk. I = {0}, Mk. II = {1}, Mk. III = {2} hit points, then times the material (steel x1, plasteel x2.8, wood less).</DNDM_Walls_HpPreview>
-  <DNDM_Walls_FreeHpBase>Devil's Free Wall: hit points at x1</DNDM_Walls_FreeHpBase>
-  <DNDM_Walls_FreeHpPreview>Devil's Free Wall: Mk. I = {0}, Mk. II = {1}, Mk. III = {2} hit points.</DNDM_Walls_FreeHpPreview>
-  <DNDM_Walls_BeautyBase>Beauty per wall at x1 (vanilla wall: 0)</DNDM_Walls_BeautyBase>
-  <DNDM_Walls_BeautyPreview>Beauty per wall: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}, Everlasting = {3}. Walls count for the beauty of the rooms they border.</DNDM_Walls_BeautyPreview>
-  <DNDM_Walls_ApplyNote>Numbers apply when you close the settings. Standing walls get the new maximum right away; their current hit points catch up when they are repaired.</DNDM_Walls_ApplyNote>
   <DNDM_Walls_Label_Stuff>Devil's Wall</DNDM_Walls_Label_Stuff>
   <DNDM_Walls_Label_Free>Devil's Free Wall</DNDM_Walls_Label_Free>
   <DNDM_Walls_Label_Everlasting>Devil's Everlasting Wall</DNDM_Walls_Label_Everlasting>
   <DNDM_Walls_Desc_Stuff>A wall made from one single unit of anything. {0} hit points before the material has its say, beauty {1}, does not burn. Physics was not consulted.</DNDM_Walls_Desc_Stuff>
   <DNDM_Walls_Desc_Free>A wall made from nothing. {0} hit points, beauty {1}, does not burn. Accounting is thrilled.</DNDM_Walls_Desc_Free>
   <DNDM_Walls_Desc_Everlasting>A wall that does not take damage. Not "a lot of hit points", none needed. Beauty {1}, free. Raiders may file their complaints at the door.</DNDM_Walls_Desc_Everlasting>
-  <DNDM_Walls_ShowFree>Show Devil's Free Wall Mk. I to III in the architect menu</DNDM_Walls_ShowFree>
-  <DNDM_Walls_ShowFree_Tip>Off by default: one rule, walls and doors take 1 unit of any material. Free walls that already stand keep working either way.</DNDM_Walls_ShowFree_Tip>
 </LanguageData>

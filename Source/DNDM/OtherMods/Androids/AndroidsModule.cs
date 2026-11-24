@@ -34,13 +34,6 @@ namespace DNDM
 
         public AndroidsModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref fillMemory, "Androids_fillMemory", true);
-            Scribe_Values.Look(ref cureNeutroloss, "Androids_cureNeutroloss", true);
-            Scribe_Values.Look(ref healPerPulse, "Androids_healPerPulse", 5f);
-            healPerPulse = Mathf.Clamp(healPerPulse, 0f, 1000f);
-        }
     }
 
     public class CompProperties_DevilsAndroidBay : CompProperties

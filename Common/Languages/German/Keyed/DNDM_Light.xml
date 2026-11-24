@@ -1,28 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Light>Licht</DNDM_Tab_Light>
 
-  <DNDM_Light_Intro>Fackeln, Lampen, ein Flutlicht und zwei Sonnenlampen. Kein Strom, kein Brennstoff, keine Kosten, keine Ausreden. Radius und Helligkeit wirken sofort auch auf bereits leuchtende Lampen.</DNDM_Light_Intro>
 
-  <DNDM_Light_RadiusFactor>Lichtradius-Faktor (alle Lampen und Sonnenlampe Mk. I)</DNDM_Light_RadiusFactor>
-  <DNDM_Light_RadiusFactor_Tip>Multipliziert den Vanilla-Leuchtradius (Fackel 10, Wandfackel 9, Stehlampe 12, Wandlampe 11, Flutlicht 24, Sonnenlampe 14/7). Mehr als 40 Felder kann das Spiel nicht.</DNDM_Light_RadiusFactor_Tip>
-  <DNDM_Light_Brightness>Helligkeits-Faktor</DNDM_Light_Brightness>
-  <DNDM_Light_Brightness_Tip>Multipliziert die Lichtstärke, auch bei Farben aus der Farbwahl. Mehr Helligkeit beleuchtet mehr Felder am äußeren Rand des Radius.</DNDM_Light_Brightness_Tip>
-  <DNDM_Light_SunMk2Radius>Sonnenlampe Mk. II: voll beleuchteter Radius (Pflanzen wachsen)</DNDM_Light_SunMk2Radius>
-  <DNDM_Light_SunMk2Radius_Tip>Felder um die Lampe, die für Pflanzen als voll beleuchtet gelten. Das schwächere Außenlicht reicht weiter, bis zur Spielgrenze von 40 Feldern.</DNDM_Light_SunMk2Radius_Tip>
-  <DNDM_Light_RadiusNote>Leistungshinweis: Das Spiel begrenzt Lichtradien hart auf 40 Felder. Ein großer Radius kostet nur einmalig ein wenig, wenn die Lampe gebaut wird oder sich eine Wand daneben ändert, nicht pro Frame.</DNDM_Light_RadiusNote>
 
-  <DNDM_Light_Heat>Fackeln und Sonnenlampen geben Wärme ab</DNDM_Light_Heat>
-  <DNDM_Light_Heat_Tip>Wie Vanilla-Fackeln wärmen sie nur Räume, die kälter als 23 °C sind. Die Sonnenlampen halten sich an dieselbe höfliche Regel (die Vanilla-Version heizt einfach weiter). Die übrigen Lampen heizen nie.</DNDM_Light_Heat_Tip>
-  <DNDM_Light_HeatFactor>Wärme-Faktor</DNDM_Light_HeatFactor>
 
-  <DNDM_Light_ColorPicker>Lampen können die Farbe wechseln</DNDM_Light_ColorPicker>
-  <DNDM_Light_ColorPicker_Tip>Stehlampe, Wandlampe, Flutlicht und beide Sonnenlampen bekommen die Farbwahl. Fackeln behalten ihre Flammenfarbe.</DNDM_Light_ColorPicker_Tip>
-  <DNDM_Light_ColorPickerNoResearch>Farbwahl ohne Forschung „Farbige Lichter“</DNDM_Light_ColorPickerNoResearch>
-  <DNDM_Light_ColorPickerNoResearch_Tip>Vanilla sperrt die Farbwahl hinter der Forschung „Farbige Lichter“. Das hier ist Definitely Not Dev Mode, also: nein.</DNDM_Light_ColorPickerNoResearch_Tip>
 
-  <DNDM_Light_SunSchedule>Sonnenlampen schalten nachts ab</DNDM_Light_SunSchedule>
-  <DNDM_Light_SunSchedule_Tip>Vanilla-Sonnenlampen schalten außerhalb der Pflanzen-Wachstumszeit (6:00 bis 19:12 Uhr) ab, um Strom zu sparen. Diese hier haben keine Stromrechnung, also schlafen sie standardmäßig nie. Pflanzen ruhen nachts trotzdem.</DNDM_Light_SunSchedule_Tip>
 
   <DNDM_Light_Desc_Torch>Eine Fackel, die nichts verbrennt und nichts kostet. Die Flamme ist Deko, das Licht ist sehr echt. Leuchtet {0} Felder weit und wärmt mit {2} Wärme pro Sekunde (nur unter 23 °C). Alles davon steht in den Einstellungen.</DNDM_Light_Desc_Torch>
   <DNDM_Light_Desc_WallTorch>Eine Fackel an der Wand, weil der Boden langsam voll wurde. Verbrennt nichts, kostet nichts. Leuchtet {0} Felder weit und wärmt mit {2} Wärme pro Sekunde (nur unter 23 °C).</DNDM_Light_Desc_WallTorch>

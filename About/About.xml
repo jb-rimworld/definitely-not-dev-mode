@@ -6,6 +6,8 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
+  <modVersion>2.0.0</modVersion>
+  <url>https://github.com/jb-rimworld/definitely-not-dev-mode</url>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -13,9 +15,15 @@
       <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
       <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
     </li>
+    <li>
+      <packageId>juliusberger.jbframework</packageId>
+      <displayName>JB Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/JBFRAMEWORK_WORKSHOP_ID</steamWorkshopUrl>
+    </li>
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
+    <li>juliusberger.jbframework</li>
     <li>Ludeon.RimWorld</li>
     <li>Ludeon.RimWorld.Royalty</li>
     <li>Ludeon.RimWorld.Ideology</li>
@@ -32,71 +40,30 @@
     <li>SmashPhil.VehicleFramework</li>
     <li>vanillaracesexpanded.android</li>
   </loadAfter>
-  <description>Call it Dev Mode and feel bad about it. Call it Definitely Not Dev Mode and feel great.
+  <description>Cheat buildings instead of the dev console: god-mode furniture, free walls, instant doors, an item spawner and areas for every DLC, all in their own "Devil's" architect tab. A colonist still has to build them, so it is definitely not Dev Mode.
 
-You wanted the console. You did not want the guilt. So here are 66 buildings and 19 floors that do roughly what Dev Mode would do, except they sit in the architect menu and a colonist has to build them. That makes them honest, hard-working furniture. Completely different thing. We checked.
+== WHAT YOU GET ==
+- Own architect tab "Devil's", one entry per family. Pick the entry, then Mk. I / II / III (x3 / x10 / x100 by default), then the material for walls and doors.
+- "Change tier" on a placed building: free, instant, keeps material, hit points, paint, storage, bills and battery charge.
+- One building rule: Devil's things cost nothing; Devil's Walls and Instant Doors take exactly 1 unit of any material.
+- Core areas: Light, Floors (mud, plasteel, healing, fertile, prison...), Walls, Furniture (healing beds, noble bureau, emanator), Power, Temperature, Defense, Extras (infinite shelf, research bank, growth lamp, mood aura, healing station, instant doors), the Devil's Creator (any item, 387 presets) and the Devil's Console (pawn editor).
+- DLC areas, shown only with their DLC: Genes and Mechs (Biotech), Faith (Ideology), Crown (Royalty), Gravship (Odyssey), The Unknown (Anomaly).
+- Mod areas, shown only with that mod: Hearth &amp; Harbor, Vanilla Expanded Framework, Misc. Robots, Dubs Bad Hygiene, Vanilla Psycasts Expanded, Rimefeller, Rimatomics, Vehicle Framework, VRE Android.
+- Two sledgehammers, off by default: Production (every recipe) and Zero Build (every building of the game).
 
-== HOW IT IS ORGANISED ==
-- Everything sits in its own architect tab, "Devil's": 26 entries, one per family, sorted into structure, floors, furniture, light, climate, power, defense, production and extras. A setting also lists them in the vanilla tabs they came from (off by default). Another one turns the Devil's tab off.
-- Families with tiers come in Mk. I / II / III: pick the entry, then the tier. One set of tier factors, x3 / x10 / x100 by default.
-- Built the wrong Mk.? Select it and press "Change tier". Free, instant, on the spot. Material, hit points ratio, paint, storage settings, stored items, Creator bills and battery charge stay.
-- One building rule: Devil's things cost nothing. Devil's Walls Mk. I to III and Instant Doors take exactly 1 unit of any material, so they look like it. The material menu opens right after the tier and also offers materials you do not have yet.
-- Research 0, build work tiny. Market value 0 by default, so your monument to cleverness does not summon bigger raids. There is a switch if you miss the pressure.
-- Every area can be switched off on its own. Switched off means hidden from the architect menu; what already stands keeps working. Every number is a slider that applies live, and descriptions update with the numbers.
-
-== LIGHT ==
-- Torch, Wall Torch, Standing Lamp, Wall Lamp, Floodlight, Sun Lamp Mk. I and Mk. II. No power, no fuel, no excuses.
-- Radius and brightness x1.5 over vanilla (slider, up to the game's 40-cell cap). Colour picker without the research.
-
-== FLOORS ==
-- Mud Floor: slows enemies x3 / x10 / x100. Your colonists walk across at full speed.
-- Plasteel Tile: everyone 2x / 4x / 6x faster. Reality-Breaking Floor: 10x speed, beauty 1000. Physics filed a complaint.
-- Healing Floor, Fertile Floor, Light Floor (every tile is a lamp).
-- Prison Floor Mk. I / II / III: prisoners slow down and lose resistance, will and certainty every day.
-
-== WALLS AND DOORS ==
-- Devil's Wall Mk. I / II / III: 1 unit of any material, looks like it. Everlasting Wall: free, takes no damage.
-- Instant Door Mk. I / II / III: opens 3x / 10x / 100x faster than vanilla, 1 unit of any material. A door placed on a Devil's wall replaces it directly, no demolition crew needed.
-- Devil's Free Wall Mk. I / II / III (made of nothing) still exists for those who want it: switch it on in the Walls settings.
-
-== FURNITURE ==
-- Bed and Double Bed: instant sleep, wounds, diseases, scars and chronic conditions give up, missing limbs grow back. The double bed counts as a royal bed, because who would check.
-- End Table, Dresser and Noble Bureau: royal room requirements met, room at least 250 impressive (slider). You still need the throne.
-- Psychic Emanator Mk. I / II / III: 45 cells / 150 cells / whole map. Colonists, slaves and prisoners only.
-
-== POWER ==
-- Reactor Mk. I / II / III: 5 kW / 500 kW / 5 MW, no fuel. Wind Turbine and Solar Panel at 10x.
-- Battery Mk. I / II / III: never explodes. Short circuits fizzle on grids with Devil's power gear.
-
-== TEMPERATURE ==
-Campfire, Cooler Mk. I / II / III, Hellfire, Space Freezer, Ultimate Temperature Unit. They do not heat or cool. They declare. Enclosed rooms only, no power.
-Warning, and we mean it: Hellfire sets anything flammable in the room on fire, wooden walls included. Nobody survives Hellfire or the Space Freezer. The inspect pane warns you too.
-
-== DEFENSE ==
-- Turret Mk. I / II / III: no ammo, no power, no friendly fire, up to 1200 damage a shot.
-- Spike Trap Mk. I / II / III: up to 10,000 damage, enemies only, re-arms itself.
-- Sandbags and Barricade: allies behind them are missed 95% of the time.
-
-== PRODUCTION AND THE CREATOR ==
-Devil's Creator Mk. I / II / III: free choice of about 815 things in a vanilla game (plus your mods), or 387 one-click presets. Combat Extended ammo included when CE is there. Instant, no power.
-Two sledgehammers, off by default because they touch other mods' content: Production (ordinary recipes need one unit of one ingredient) and Zero Build (every building in the game costs nothing; research still required).
-
-== EXTRAS ==
-Infinite Shelf, Research Bank, Growth Lamp, Mood Aura, Healing Station, each Mk. I / II / III, each with its own switch.
-
-== DEVIL'S HOSPITALITY (only with Hearth &amp; Harbor) ==
-Concierge Mk. I / II / III, ATM Mk. I / II / III, Croupier, Critic. Appears only when Hearth &amp; Harbor is running.
+== SETTINGS ==
+Mod settings (JB Framework window): an overview with a switch per area, a page per area with search, typed numbers and presets Subtle / Generous / Absurd for the Mk. factors. Settings are per save; the template is used for new games. A switched-off area disappears from the architect menu, and what already stands keeps working (one setting makes it stop as well). Your settings from version 1.x are taken over.
 
 == COMPATIBILITY ==
-- RimWorld 1.7 only. Requires Harmony. DLCs optional. English and German.
-- Adding the mod mid-game is fine. Before removing it, tear down the Devil's buildings and floors, or your save will have opinions.
+- Needs Harmony and JB Framework. DLCs and the other mods are optional and detected by themselves (Compatibility page in the settings).
+- Built and tested on RimWorld 1.7. There is no 1.6 build of this mod.
+- Cheat things are never sold by traders and never given to NPCs. Market value 0 by default, so raids do not grow with them.
+- Adding the mod mid-game is fine. Before removing it, use "Prepare for removal" on the Diagnosis page of the settings.
 - Multiplayer: not supported, not tested.
-
-Go on. Nobody is watching. And if they are, it is not Dev Mode.
 
 == KEYWORDS ==
 cheat, cheat buildings, god mode, dev mode, sandbox, creative mode, overpowered, easy mode, unlimited, spawner, item spawner, free walls
 
 == TRANSPARENCY ==
-This mod was built with the help of Claude Code, which is exactly the kind of help a mod called Definitely Not Dev Mode deserves. Copyright belongs to Julius Berger. The code is free for anyone to use: take it, change it, do whatever you want with it. Credit and a mention are welcome, but not needed. Nobody here is in a position to lecture you about shortcuts.</description>
+Built with the help of Claude Code. Copyright Julius Berger; the code is MIT licensed.</description>
 </ModMetaData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PLAN G13d: cheat content never reaches traders. Every Devil's thing (a ThingDef with DNDM.DNDMDefExtension, in Common and in
+     every loaded area folder) gets tradeability None, also those that inherit nothing from a base. Area bases already set it;
+     this covers the core buildings that had none (default All). -->
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[modExtensions/li[@Class="DNDM.DNDMDefExtension"] and not(tradeability)]</xpath>
+    <value>
+      <tradeability>None</tradeability>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[modExtensions/li[@Class="DNDM.DNDMDefExtension"]]/tradeability[not(text()="None")]</xpath>
+    <value>
+      <tradeability>None</tradeability>
+    </value>
+  </Operation>
+</Patch>

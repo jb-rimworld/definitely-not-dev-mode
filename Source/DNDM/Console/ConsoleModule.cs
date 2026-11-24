@@ -59,20 +59,6 @@ namespace DNDM
         /// <summary>True when the Console area and the given page are on (null page = area only).</summary>
         public static bool PageOn(string sub) => DNDMAreas.On(sub == null ? "Console" : "Console/" + sub);
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref radius, "Console_radius", 12f);
-            Scribe_Values.Look(ref pocketRadius, "Console_pocketRadius", 3f);
-            Scribe_Values.Look(ref mapWide, "Console_mapWide", false);
-            Scribe_Values.Look(ref allowStrangers, "Console_allowStrangers", true);
-            Scribe_Values.Look(ref pauseWhileOpen, "Console_pauseWhileOpen", true);
-            Scribe_Values.Look(ref confirmFinal, "Console_confirmFinal", true);
-            Scribe_Values.Look(ref undoDepth, "Console_undoDepth", 60);
-            Scribe_Values.Look(ref ledgerMax, "Console_ledgerMax", 400);
-            for (int i = 0; i < SubAreas.Length; i++)
-                Scribe_Values.Look(ref on[i], "Console_on_" + SubAreas[i], true);
-            if (Scribe.mode == LoadSaveMode.PostLoadInit) Clamp();
-        }
 
         public void Clamp()
         {

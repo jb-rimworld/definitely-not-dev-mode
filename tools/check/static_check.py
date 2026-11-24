@@ -11,6 +11,7 @@
 9. conditional areas Areas/<AreaId>/: tools/check/areas_check.py (LoadFolders <-> DNDMAreas.All <-> modules, references
    available under each area's condition, EN/DE parity per scope, textures, no defName collisions with each other or vanilla/DLC)
 10. Other mods areas: tools/check/othermods_check.py
+11. the JB Framework settings table and its English/German texts are generated and current: tools/settings/gen.py --check
 Exit code 0 = all fine."""
 import re, sys, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
@@ -222,6 +223,11 @@ for (t, n), d in defs.items():
         pct = str(round(float(q.text) * 100))
         if pct + "%" not in d.findtext("description") or pct + " %" not in (de_txt.get(n + ".description") or ""): bad.append(f"{n}: quality {pct} % not in the descriptions")
 print(f"[areas] {nchecked} description numbers checked against def data")
+
+# [kit adoption] the generated settings table and its EN/DE texts are current (tools/settings/gen.py)
+p = subprocess.run([sys.executable, "-I", str(R / "tools/settings/gen.py"), "--check"], capture_output=True, text=True)
+print("[settings] " + (p.stdout.strip().splitlines() or ["?"])[0])
+if p.returncode != 0: bad += [l for l in p.stdout.splitlines() if l.startswith(("ERROR", "not current"))] or ["settings gen --check failed: " + p.stderr.strip()[-200:]]
 
 for b in bad: print("FAIL", b)
 print(f"{len(trees)} XML files, {len(defs)} defs, {len(en)} keyed keys, {len(used)} keys used in code, {len(members)} members checked: {len(bad)} problem(s)")

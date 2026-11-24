@@ -19,7 +19,7 @@ namespace DNDM
 
         static void Postfix(float progress, LordJob_Ritual jobRitual)
         {
-            if (progress < 1f || !GravshipModule.Works("FlightComputer")) return;
+            if (progress < 1f || !GravshipModule.FamWorks("FlightComputer")) return;
             var m = GravshipModule.Instance;
             if (m == null || !m.perfectFlight) return;
             var engine = jobRitual?.selectedTarget.Thing?.TryGetComp<CompPilotConsole>()?.engine;
@@ -40,7 +40,7 @@ namespace DNDM
 
         static void Prefix(WorldComponent_GravshipController __instance)
         {
-            if (!GravshipModule.Works("FlightComputer")) return;
+            if (!GravshipModule.FamWorks("FlightComputer")) return;
             var m = GravshipModule.Instance;
             if (m == null || !m.perfectFlight) return;
             var engine = gravshipRef(__instance)?.Engine;
@@ -60,7 +60,7 @@ namespace DNDM
 
         static void Postfix(WorldComponent_GravshipController __instance, Building_GravEngine engine)
         {
-            if (!GravshipModule.Works("GravAnchor") || hasAnchorRef(__instance)) return;
+            if (!GravshipModule.FamWorks("GravAnchor") || hasAnchorRef(__instance)) return;
             if (GravshipModule.HasAnchor(engine?.Map)) hasAnchorRef(__instance) = true;
         }
     }
@@ -73,7 +73,7 @@ namespace DNDM
 
         static void Postfix(Map __instance, ref bool __result)
         {
-            if (__result || !GravshipModule.Works("GravAnchor")) return;
+            if (__result || !GravshipModule.FamWorks("GravAnchor")) return;
             if (GravshipModule.HasAnchor(__instance)) __result = true;
         }
     }
@@ -86,7 +86,7 @@ namespace DNDM
 
         static bool Prefix(Building_GravEngine engine, Action launchAction)
         {
-            if (!GravshipModule.Works("GravAnchor") || launchAction == null) return true;
+            if (!GravshipModule.FamWorks("GravAnchor") || launchAction == null) return true;
             if (!GravshipModule.HasAnchor(engine?.Map)) return true;
             launchAction();
             return false;
@@ -102,7 +102,7 @@ namespace DNDM
         static void Postfix(Room __instance, ref float __result)
         {
             if (__result <= 0f || BreachProofRooms.Count == 0) return;
-            if (!GravshipModule.Works("LifeSupport")) return;
+            if (!GravshipModule.FamWorks("LifeSupport")) return;
             if (BreachProofRooms.Has(__instance) && !__instance.TouchesMapEdge) __result = 0f;
         }
     }

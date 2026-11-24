@@ -89,30 +89,6 @@ namespace DNDM
         public static bool IsDevilsGene(GeneDef g) => g?.GetModExtension<DNDMDefExtension>()?.category == "Genes";
 
         // ---------------- save ----------------
-        public override void ExposeData()
-        {
-            for (int i = 0; i < FamCount; i++) Scribe_Values.Look(ref on[i], "Genes_on_" + FamName[i], true);
-            Scribe_Values.Look(ref printerArchite, "Genes_printerArchite", true);
-            Scribe_Values.Look(ref printerDevils, "Genes_printerDevils", true);
-            Scribe_Values.Look(ref printerIntoBank, "Genes_printerIntoBank", true);
-            Scribe_Values.Look(ref printerBankRange, "Genes_printerBankRange", 20f);
-            Scribe_Values.Look(ref bankWaiveArchite, "Genes_bankWaiveArchite", true);
-            Scribe_Values.Look(ref implanterRadius, "Genes_implanterRadius", 8f);
-            Scribe_Values.Look(ref implanterAura, "Genes_implanterAura", true);
-            Scribe_Values.Look(ref vatNoUpkeep, "Genes_vatNoUpkeep", true);
-            Scribe_Values.Look(ref bandUnlimitedRange, "Genes_bandUnlimitedRange", true);
-            Scribe_Values.Look(ref gestatorAnyResearch, "Genes_gestatorAnyResearch", true);
-            Scribe_Values.Look(ref npcGenes, "Genes_npcGenes", false);
-            int[] capDef = { 20, 100, 1000 }, cpxDef = { 25, 100, 999 }, bandDef = { 20, 100, 1000 };
-            float[] rDef = { 8f, 20f, 999f };
-            for (int i = 0; i < 3; i++)
-            {
-                Scribe_Values.Look(ref bankCapacity[i], "Genes_bankCapacity" + Roman[i], capDef[i]);
-                Scribe_Values.Look(ref bankComplexity[i], "Genes_bankComplexity" + Roman[i], cpxDef[i]);
-                Scribe_Values.Look(ref bandBonus[i], "Genes_bandBonus" + Roman[i], bandDef[i]);
-                Scribe_Values.Look(ref rechargerRadius[i], "Genes_rechargerRadius" + Roman[i], rDef[i]);
-            }
-        }
 
         // ---------------- defs ----------------
         public override void OnDefsLoaded()

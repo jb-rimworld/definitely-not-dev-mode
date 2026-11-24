@@ -40,12 +40,6 @@ namespace DNDM
 
         public VPEModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref xpAura, "VPE_xpAura", true);
-            Scribe_Values.Look(ref pathsIgnoreRequirements, "VPE_pathsIgnoreRequirements", false);
-            Scribe_Values.Look(ref levelLetters, "VPE_levelLetters", false);
-        }
 
         public override void OnDefsLoaded() => VPEBridge.Init();
     }

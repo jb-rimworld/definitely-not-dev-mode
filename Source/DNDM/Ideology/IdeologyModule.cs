@@ -39,8 +39,6 @@ namespace DNDM
         public bool bestOutcomeAtMkIII = true;
         /// <summary>Scriptorium standing: a reform may change structure, memes and styles at once.</summary>
         public bool reformNoLimit = true;
-        /// <summary>Patches keep working while the area is switched off as long as a building stands ("standing buildings keep working").</summary>
-        public bool standingKeepWorking = true;
 
         readonly ThingDef[][] defs = new ThingDef[6][];
 
@@ -50,12 +48,7 @@ namespace DNDM
         public ThingDef[] Defs(Fam f) => defs[(int)f];
 
         /// <summary>Effect gate for patches and comps: the family is on, or standing buildings keep working.</summary>
-        public static bool Live(Fam f)
-        {
-            var m = Instance;
-            if (m == null || !m.Available) return false;
-            return DNDMAreas.On("Ideology/" + FamName[(int)f]) || m.standingKeepWorking;
-        }
+        public static bool Live(Fam f) => DNDMAreas.Works("Ideology/" + FamName[(int)f]);
 
         public float Radius(int tier) => FaithUtil.Radius(radius, tier);
 
@@ -74,20 +67,6 @@ namespace DNDM
         }
 
         // ---------------- save ----------------
-        public override void ExposeData()
-        {
-            for (int i = 0; i < on.Length; i++) Scribe_Values.Look(ref on[i], "Ideology_on_" + FamName[i], true);
-            float[] r0 = { 9.9f, 19.9f, 0f }, c0 = { 0.25f, 0.5f, 0.99f };
-            for (int t = 0; t < 3; t++)
-            {
-                Scribe_Values.Look(ref radius[t], "Ideology_radius_Mk" + FaithUtil.Roman[t], r0[t]);
-                Scribe_Values.Look(ref certaintyPerDay[t], "Ideology_certaintyPerDay_Mk" + FaithUtil.Roman[t], c0[t]);
-                Scribe_Values.Look(ref ritualBonus[t], "Ideology_ritualBonus_Mk" + FaithUtil.Roman[t], c0[t]);
-            }
-            Scribe_Values.Look(ref bestOutcomeAtMkIII, "Ideology_bestOutcomeAtMkIII", true);
-            Scribe_Values.Look(ref reformNoLimit, "Ideology_reformNoLimit", true);
-            Scribe_Values.Look(ref standingKeepWorking, "Ideology_standingKeepWorking", true);
-        }
 
         // ---------------- defs ----------------
         public override void OnDefsLoaded()

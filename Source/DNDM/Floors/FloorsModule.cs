@@ -24,8 +24,6 @@ namespace DNDM
         static readonly float[] DefaultOwnTier = { 3f, 10f, 100f };
         static readonly float[] DefaultPlasteelSpeed = { 2f, 4f, 6f };
 
-        /// <summary>Master switch for what existing floors DO (building them is the category switch).</summary>
-        public bool effectsEnabled = true;
         /// <summary>True: Mk. I/II/III use the global tier factors from the General tab; false: the three own factors below.</summary>
         public bool followGlobalTiers = true;
         public float[] ownTier = (float[])DefaultOwnTier.Clone();
@@ -58,7 +56,6 @@ namespace DNDM
 
         void ResetDefaults()
         {
-            effectsEnabled = true;
             followGlobalTiers = true;
             ownTier = (float[])DefaultOwnTier.Clone();
             mudAffectsEveryone = false;
@@ -108,35 +105,6 @@ namespace DNDM
         public float PrisonWillPerDay(int tier) => Mathf.Max(0f, prisonWillBase * TierFactor(tier));
         public float PrisonCertaintyPerDay(int tier) => Mathf.Max(0f, prisonCertBase * TierFactor(tier));
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref effectsEnabled, "Floors_effectsEnabled", true);
-            Scribe_Values.Look(ref followGlobalTiers, "Floors_followGlobalTiers", true);
-            for (int i = 0; i < 3; i++)
-            {
-                Scribe_Values.Look(ref ownTier[i], "Floors_ownTier" + (i + 1), DefaultOwnTier[i]);
-                Scribe_Values.Look(ref plasteelSpeed[i], "Floors_plasteelSpeed" + (i + 1), DefaultPlasteelSpeed[i]);
-            }
-            Scribe_Values.Look(ref mudAffectsEveryone, "Floors_mudAffectsEveryone", false);
-            Scribe_Values.Look(ref plasteelBeautyBase, "Floors_plasteelBeautyBase", 3f);
-            Scribe_Values.Look(ref plasteelCleanBase, "Floors_plasteelCleanBase", 0.5f);
-            Scribe_Values.Look(ref realitySpeed, "Floors_realitySpeed", 10f);
-            Scribe_Values.Look(ref realityBeauty, "Floors_realityBeauty", 1000f);
-            Scribe_Values.Look(ref realityClean, "Floors_realityClean", 100f);
-            Scribe_Values.Look(ref healBase, "Floors_healBase", 0.25f);
-            Scribe_Values.Look(ref healInterval, "Floors_healInterval", 120);
-            Scribe_Values.Look(ref healScars, "Floors_healScars", false);
-            Scribe_Values.Look(ref healIllness, "Floors_healIllness", true);
-            Scribe_Values.Look(ref healAllFactions, "Floors_healAllFactions", false);
-            Scribe_Values.Look(ref fertilityBase, "Floors_fertilityBase", 1f);
-            for (int i = 0; i < 3; i++)
-                Scribe_Values.Look(ref prisonSlow[i], "Floors_prisonSlow" + (i + 1), DefaultPrisonSlow[i]);
-            Scribe_Values.Look(ref prisonSlowSlaves, "Floors_prisonSlowSlaves", false);
-            Scribe_Values.Look(ref prisonResistBase, "Floors_prisonResistBase", 2f);
-            Scribe_Values.Look(ref prisonWillBase, "Floors_prisonWillBase", 0.05f);
-            Scribe_Values.Look(ref prisonCertBase, "Floors_prisonCertBase", 0.01f);
-            Scribe_Values.Look(ref prisonHeal, "Floors_prisonHeal", true);
-        }
 
         // ---- settings UI ----
         static void Header(Listing_Standard l, string key)
@@ -183,82 +151,6 @@ namespace DNDM
             if (changed) ApplyDefStats();
         }
 
-        public override void DrawSettings(Listing_Standard l)
-        {
-            Check(l, "DNDM_Floors_Effects", ref effectsEnabled);
-            Check(l, "DNDM_Floors_FollowTiers", ref followGlobalTiers);
-            if (!followGlobalTiers)
-            {
-                for (int i = 0; i < 3; i++)
-                {
-                    SliderTip(l, "DNDM_Floors_OwnTier" + (i + 1), ref ownTier[i], 1f, 1000f, "0");
-                    Snap(ref ownTier[i], 1f);
-                }
-            }
-            l.Label("DNDM_Floors_LiveNote".Translate());
-
-            Header(l, "DNDM_Floors_H_Mud");
-            Check(l, "DNDM_Floors_MudEveryone", ref mudAffectsEveryone);
-            l.Label("DNDM_Floors_MudInfo".Translate());
-
-            Header(l, "DNDM_Floors_H_Plasteel");
-            for (int i = 0; i < 3; i++)
-            {
-                SliderTip(l, "DNDM_Floors_PlasteelSpeed" + (i + 1), ref plasteelSpeed[i], 1f, 100f, "0.#");
-                Snap(ref plasteelSpeed[i], 0.5f);
-            }
-            SliderTip(l, "DNDM_Floors_PlasteelBeauty", ref plasteelBeautyBase, 0f, 30f, "0.#");
-            Snap(ref plasteelBeautyBase, 0.5f);
-            SliderTip(l, "DNDM_Floors_PlasteelClean", ref plasteelCleanBase, 0f, 5f, "0.##");
-            Snap(ref plasteelCleanBase, 0.05f);
-
-            Header(l, "DNDM_Floors_H_Reality");
-            SliderTip(l, "DNDM_Floors_RealitySpeed", ref realitySpeed, 1f, 100f, "0.#");
-            Snap(ref realitySpeed, 0.5f);
-            SliderTip(l, "DNDM_Floors_RealityBeauty", ref realityBeauty, 0f, 5000f, "0");
-            Snap(ref realityBeauty, 10f);
-            SliderTip(l, "DNDM_Floors_RealityClean", ref realityClean, 0f, 1000f, "0");
-            Snap(ref realityClean, 5f);
-
-            Header(l, "DNDM_Floors_H_Heal");
-            SliderTip(l, "DNDM_Floors_HealBase", ref healBase, 0.05f, 5f, "0.##");
-            Snap(ref healBase, 0.05f);
-            float interval = healInterval;
-            SliderTip(l, "DNDM_Floors_HealInterval", ref interval, 15f, 600f, "0");
-            healInterval = (int)(Mathf.Round(interval / 5f) * 5f);
-            Check(l, "DNDM_Floors_HealScars", ref healScars);
-            Check(l, "DNDM_Floors_HealIllness", ref healIllness);
-            Check(l, "DNDM_Floors_HealAll", ref healAllFactions);
-
-            Header(l, "DNDM_Floors_H_Fertile");
-            SliderTip(l, "DNDM_Floors_FertileBase", ref fertilityBase, 0.1f, 5f, "0.##");
-            Snap(ref fertilityBase, 0.1f);
-
-            Header(l, "DNDM_Floors_H_Prison");
-            for (int i = 0; i < 3; i++)
-            {
-                SliderTip(l, "DNDM_Floors_PrisonSlow" + (i + 1), ref prisonSlow[i], 1f, 20f, "0.#");
-                Snap(ref prisonSlow[i], 0.5f);
-            }
-            Check(l, "DNDM_Floors_PrisonSlaves", ref prisonSlowSlaves);
-            SliderTip(l, "DNDM_Floors_PrisonResist", ref prisonResistBase, 0f, 20f, "0.#");
-            Snap(ref prisonResistBase, 0.5f);
-            SliderTip(l, "DNDM_Floors_PrisonWill", ref prisonWillBase, 0f, 1f, "0.##");
-            Snap(ref prisonWillBase, 0.01f);
-            SliderTip(l, "DNDM_Floors_PrisonCert", ref prisonCertBase, 0f, 0.2f, "0.###");
-            Snap(ref prisonCertBase, 0.005f);
-            Check(l, "DNDM_Floors_PrisonHeal", ref prisonHeal);
-
-            Header(l, "DNDM_Floors_H_Light");
-            l.Label("DNDM_Floors_LightInfo".Translate());
-
-            l.Gap(12f);
-            if (l.ButtonText("DNDM_Floors_Reset".Translate())) ResetDefaults();
-
-            // Speed / mud / heal numbers are read live by the patch and the pulse component; Beauty, Cleanliness,
-            // fertility and the descriptions are rewritten right away (also while the category is switched off).
-            ApplyDefStatsIfChanged();
-        }
 
         // ---- applying ----
         public override void OnDefsLoaded()

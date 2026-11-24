@@ -68,9 +68,24 @@ namespace DNDM
         /// <summary>Largest radius GenDraw can draw a ring for (precalculated radial pattern), with a little margin.</summary>
         public static float RingMax => Mathf.Min(79f, GenRadial.MaxRadialPatternRadius - 0.5f);
 
-        public static bool TurretsActive => Instance != null && Instance.enabled && Instance.turrets;
-        public static bool TrapsActive => Instance != null && Instance.enabled && Instance.traps;
-        public static bool CoverActive => Instance != null && Instance.enabled && Instance.cover;
+        public static bool TurretsActive => Instance != null && DNDMAreas.Works("Defense/Turrets");
+        public static bool TrapsActive => Instance != null && DNDMAreas.Works("Defense/Traps");
+        public static bool CoverActive => Instance != null && DNDMAreas.Works("Defense/Cover");
+
+        /// <summary>Families (sub areas): Turrets, Traps, Cover; each hidden from the architect by its own switch.</summary>
+        public override string SubAreaOf(Def d)
+        {
+            if (d == null) return null;
+            for (int i = 0; i < 3; i++)
+            {
+                if (turretDefs[i] == d) return "Turrets";
+                if (trapDefs[i] == d) return "Traps";
+            }
+            if (d == barricadeDef || d == sandbagsDef) return "Cover";
+            return null;
+        }
+
+        public override bool SubAreaOn(string sub) => sub == "Turrets" ? turrets : sub == "Traps" ? traps : sub == "Cover" ? cover : true;
 
         /// <summary>Chance that a missed shot of this bullet def gets redirected onto its intended target.</summary>
         public static float PrecisionFor(ThingDef bulletDef)
@@ -82,73 +97,7 @@ namespace DNDM
         }
 
         // =====================================================================================
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref turrets, "Defense_turrets", true);
-            Scribe_Values.Look(ref traps, "Defense_traps", true);
-            Scribe_Values.Look(ref cover, "Defense_cover", true);
-            float[] rDef = { 45f, 62f, 79f };
-            float[] pDef = { 0.5f, 0.8f, 1f };
-            for (int i = 0; i < 3; i++)
-            {
-                Scribe_Values.Look(ref range[i], "Defense_range" + (i + 1), rDef[i]);
-                Scribe_Values.Look(ref precision[i], "Defense_precision" + (i + 1), pDef[i]);
-            }
-            Scribe_Values.Look(ref damageScale, "Defense_damageScale", 1f);
-            Scribe_Values.Look(ref fireRateScale, "Defense_fireRateScale", 1f);
-            Scribe_Values.Look(ref minCooldown, "Defense_minCooldown", 0.25f);
-            Scribe_Values.Look(ref trapDamageScale, "Defense_trapDamageScale", 1f);
-            Scribe_Values.Look(ref trapSingleUse, "Defense_trapSingleUse", false);
-            Scribe_Values.Look(ref coverBlock, "Defense_coverBlock", 0.95f);
-        }
 
-        public override void DrawSettings(Listing_Standard l)
-        {
-            l.Label("DNDM_Defense_Intro".Translate());
-            l.GapLine();
-
-            // ---- turrets ----
-            Check(l, "DNDM_Defense_Turrets", ref turrets);
-            if (turrets)
-            {
-                for (int i = 0; i < 3; i++)
-                {
-                    l.Label("DNDM_Defense_Range".Translate(Roman[i]) + ": " + range[i].ToString("0"));
-                    range[i] = SnapRange(l.Slider(range[i], MinRange, MaxRange));
-                }
-                l.Label("DNDM_Defense_RangeNote".Translate(RingMax.ToString("0"), VanillaRingCutoff.ToString("0"), AvoidGridMaxRange.ToString("0")));
-                for (int i = 0; i < 3; i++)
-                {
-                    l.Label("DNDM_Defense_Precision".Translate(Roman[i]) + ": " + precision[i].ToStringPercent());
-                    precision[i] = Mathf.Round(l.Slider(precision[i], 0f, 1f) * 20f) / 20f;
-                }
-                Slider(l, "DNDM_Defense_DamageScale", ref damageScale, 0.1f, 10f, "0.##");
-                Slider(l, "DNDM_Defense_FireRateScale", ref fireRateScale, 0.1f, 10f, "0.##");
-                Slider(l, "DNDM_Defense_MinCooldown", ref minCooldown, 0.1f, 5f, "0.##");
-                l.Label("DNDM_Defense_TurretSummary".Translate(SummaryLine(0), SummaryLine(1), SummaryLine(2)));
-                l.Label("DNDM_Defense_CENote".Translate());
-            }
-            l.GapLine();
-
-            // ---- traps ----
-            Check(l, "DNDM_Defense_Traps", ref traps);
-            if (traps)
-            {
-                Slider(l, "DNDM_Defense_TrapDamageScale", ref trapDamageScale, 0.1f, 10f, "0.##");
-                Check(l, "DNDM_Defense_TrapSingleUse", ref trapSingleUse);
-                l.Label("DNDM_Defense_TrapSummary".Translate(TrapDamage(1).ToString("0"), TrapDamage(2).ToString("0"), TrapDamage(3).ToString("0")));
-            }
-            l.GapLine();
-
-            // ---- cover ----
-            Check(l, "DNDM_Defense_Cover", ref cover);
-            if (cover)
-            {
-                l.Label("DNDM_Defense_CoverBlock".Translate() + ": " + coverBlock.ToStringPercent());
-                coverBlock = Mathf.Round(l.Slider(coverBlock, 0.5f, 0.99f) * 100f) / 100f;
-                l.Label("DNDM_Defense_CoverNote".Translate());
-            }
-        }
 
         string SummaryLine(int i)
             => "DNDM_Defense_SummaryLine".Translate(Roman[i], Damage(i + 1).ToString(), Cooldown(i + 1).ToString("0.##"), range[i].ToString("0")).ToString();

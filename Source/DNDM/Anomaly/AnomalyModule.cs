@@ -32,19 +32,9 @@ namespace DNDM
         public bool noRitualCooldown = true;
         /// <summary>Electroharvester: watts per unit of body size of a held entity before the tier factor (vanilla: 200).</summary>
         public float electroWattsPerBodySize = 200f;
-        /// <summary>Off (default) = buildings of a switched-off family keep working (identity rule). On = off means off.</summary>
-        public bool offStopsStanding = false;
 
         public AnomalyModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            for (int i = 0; i < Families.Length; i++) Scribe_Values.Look(ref on[i], "Anomaly_on_" + Families[i], true);
-            Scribe_Values.Look(ref mk3Absolute, "Anomaly_mk3Absolute", true);
-            Scribe_Values.Look(ref noRitualCooldown, "Anomaly_noRitualCooldown", true);
-            Scribe_Values.Look(ref electroWattsPerBodySize, "Anomaly_electroWattsPerBodySize", 200f);
-            Scribe_Values.Look(ref offStopsStanding, "Anomaly_offStopsStanding", false);
-        }
 
         public override void Apply()
         {
@@ -69,13 +59,8 @@ namespace DNDM
             return i < 0 || on[i];
         }
 
-        /// <summary>Area first; a switched-off family keeps working unless <see cref="offStopsStanding"/>. False without Anomaly.</summary>
-        public static bool Works(string family)
-        {
-            if (DNDMAreas.On("Anomaly/" + family)) return true;
-            var m = Instance;
-            return m != null && m.Available && !m.offStopsStanding;
-        }
+        /// <summary>The one switch-off rule (DNDMAreas.Works) for an Anomaly family. False without Anomaly.</summary>
+        public static bool FamWorks(string family) => DNDMAreas.Works("Anomaly/" + family);
 
         // ---------------- defs ----------------
         static ThingDef wardenDef;
@@ -116,15 +101,15 @@ namespace DNDM
             if (!(p?.ParentHolder is Building_HoldingPlatform plat)) return false;
             var m = Instance;
             if (m == null) return false;
-            if (m.mk3Absolute && plat.def.GetCompProperties<CompProperties_DevilsPlatform>()?.absolute == true && Works("HoldingPlatform")) return true;
+            if (m.mk3Absolute && plat.def.GetCompProperties<CompProperties_DevilsPlatform>()?.absolute == true && FamWorks("HoldingPlatform")) return true;
             var map = plat.MapHeld;
-            return map != null && WardenDef != null && Works("Warden") && map.listerThings.AnyThingWithDef(WardenDef);
+            return map != null && WardenDef != null && FamWorks("Warden") && map.listerThings.AnyThingWithDef(WardenDef);
         }
 
         /// <summary>Knowledge factor from the strongest Devil's Research Lectern on the map (1 = none).</summary>
         public static float LecternFactor(Map map)
         {
-            if (map == null || !Works("ResearchLectern")) return 1f;
+            if (map == null || !FamWorks("ResearchLectern")) return 1f;
             float f = 1f;
             foreach (var d in Lecterns)
                 if (map.listerThings.AnyThingWithDef(d))

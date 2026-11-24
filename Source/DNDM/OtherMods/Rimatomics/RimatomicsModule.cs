@@ -40,12 +40,6 @@ namespace DNDM
 
         public RimatomicsModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref capTemperature, "Rimatomics_capTemperature", true);
-            Scribe_Values.Look(ref endlessFuel, "Rimatomics_endlessFuel", true);
-            Scribe_Values.Look(ref repairCores, "Rimatomics_repairCores", true);
-        }
 
         public override void OnDefsLoaded() => RimatomicsBridge.Init();
     }

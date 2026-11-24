@@ -109,33 +109,6 @@ namespace DNDM
         }
 
         // ---------------- save ----------------
-        public override void ExposeData()
-        {
-            for (int i = 0; i < FamCount; i++)
-                Scribe_Values.Look(ref on[i], "Extras_on_" + FamName[i], true);
-            Scribe_Values.Look(ref shelfBase, "Extras_shelfBase", 3f);
-            Scribe_Values.Look(ref shelfMax, "Extras_shelfMax", 300f);
-            Scribe_Values.Look(ref bankBase, "Extras_bankBase", 1f);
-            Scribe_Values.Look(ref bankAnyProject, "Extras_bankAnyProject", true);
-            Scribe_Values.Look(ref lampNight, "Extras_lampNight", true);
-            Scribe_Values.Look(ref lampCropsOnly, "Extras_lampCropsOnly", false);
-            Scribe_Values.Look(ref auraBase, "Extras_auraBase", 1.5f);
-            Scribe_Values.Look(ref auraGuests, "Extras_auraGuests", true);
-            Scribe_Values.Look(ref healBase, "Extras_healBase", 10f);
-            Scribe_Values.Look(ref healDiseaseBase, "Extras_healDiseaseBase", 0.5f);
-            Scribe_Values.Look(ref healScarsFromTier, "Extras_healScarsFromTier", 2f);
-            Scribe_Values.Look(ref healAnimals, "Extras_healAnimals", true);
-            Scribe_Values.Look(ref healGuests, "Extras_healGuests", true);
-            Scribe_Values.Look(ref doorBaseTicks, "Extras_doorBaseTicks", 45f);
-            Scribe_Values.Look(ref doorCloseFactor, "Extras_doorCloseFactor", 0.5f);
-            Scribe_Values.Look(ref doorHpBase, "Extras_doorHpBase", 400f);
-            for (int i = 0; i < 3; i++)
-            {
-                Scribe_Values.Look(ref lampRadius[i], "Extras_lampRadius" + Roman[i], new[] { 5f, 8f, 12f }[i]);
-                Scribe_Values.Look(ref auraRadius[i], "Extras_auraRadius" + Roman[i], new[] { 6f, 10f, 16f }[i]);
-                Scribe_Values.Look(ref healRadius[i], "Extras_healRadius" + Roman[i], new[] { 4f, 7f, 12f }[i]);
-            }
-        }
 
         // ---------------- settings UI ----------------
         static void TierSliders(Listing_Standard l, string key, float[] arr, float min, float max)
@@ -147,86 +120,6 @@ namespace DNDM
             }
         }
 
-        public override void DrawSettings(Listing_Standard l)
-        {
-            l.Label("DNDM_Extras_Intro".Translate());
-            l.GapLine();
-
-            // Infinite shelf
-            Check(l, "DNDM_Extras_On_Shelf", ref on[(int)Fam.Shelf]);
-            if (on[(int)Fam.Shelf])
-            {
-                Slider(l, "DNDM_Extras_ShelfBase", ref shelfBase, 1f, 10f, "0");
-                shelfBase = Mathf.Round(shelfBase);
-                Slider(l, "DNDM_Extras_ShelfMax", ref shelfMax, 3f, 1000f, "0");
-                shelfMax = Mathf.Round(shelfMax);
-                l.Label("DNDM_Extras_ShelfPreview".Translate(ShelfCapacity(1), ShelfCapacity(2), ShelfCapacity(3)));
-            }
-            l.GapLine();
-
-            // Research bank
-            Check(l, "DNDM_Extras_On_Bank", ref on[(int)Fam.Bank]);
-            if (on[(int)Fam.Bank])
-            {
-                Slider(l, "DNDM_Extras_BankBase", ref bankBase, 0.25f, 5f, "0.##");
-                Check(l, "DNDM_Extras_BankAny", ref bankAnyProject);
-                l.Label("DNDM_Extras_BankPreview".Translate(BankFactor(1).ToString("0.#"), BankFactor(2).ToString("0.#"), BankFactor(3).ToString("0.#")));
-            }
-            l.GapLine();
-
-            // Growth lamp
-            Check(l, "DNDM_Extras_On_Lamp", ref on[(int)Fam.Lamp]);
-            if (on[(int)Fam.Lamp])
-            {
-                TierSliders(l, "DNDM_Extras_LampRadius", lampRadius, 2f, 20f);
-                Check(l, "DNDM_Extras_LampNight", ref lampNight);
-                Check(l, "DNDM_Extras_LampCrops", ref lampCropsOnly);
-                l.Label("DNDM_Extras_LampPreview".Translate(LampFactor(1).ToString("0.#"), LampFactor(2).ToString("0.#"), LampFactor(3).ToString("0.#")));
-            }
-            l.GapLine();
-
-            // Mood aura
-            Check(l, "DNDM_Extras_On_Aura", ref on[(int)Fam.Aura]);
-            if (on[(int)Fam.Aura])
-            {
-                TierSliders(l, "DNDM_Extras_AuraRadius", auraRadius, 2f, 30f);
-                Slider(l, "DNDM_Extras_AuraBase", ref auraBase, 0.5f, 10f, "0.#");
-                Check(l, "DNDM_Extras_AuraGuests", ref auraGuests);
-                l.Label("DNDM_Extras_AuraPreview".Translate(AuraMood(1).ToString("0.#"), AuraMood(2).ToString("0.#"), AuraMood(3).ToString("0.#")));
-            }
-            l.GapLine();
-
-            // Healing station
-            Check(l, "DNDM_Extras_On_Station", ref on[(int)Fam.Station]);
-            if (on[(int)Fam.Station])
-            {
-                TierSliders(l, "DNDM_Extras_HealRadius", healRadius, 2f, 20f);
-                Slider(l, "DNDM_Extras_HealBase", ref healBase, 1f, 50f, "0");
-                Slider(l, "DNDM_Extras_HealDisease", ref healDiseaseBase, 0.05f, 5f, "0.##");
-                string from = Mathf.RoundToInt(healScarsFromTier) <= 3
-                    ? "Mk. " + Roman[Mathf.Clamp(Mathf.RoundToInt(healScarsFromTier), 1, 3) - 1]
-                    : "DNDM_Extras_Never".Translate().ToString();
-                l.Label("DNDM_Extras_HealScars".Translate() + ": " + from);
-                healScarsFromTier = Mathf.Round(l.Slider(healScarsFromTier, 1f, 4f));
-                Check(l, "DNDM_Extras_HealGuests", ref healGuests);
-                Check(l, "DNDM_Extras_HealAnimals", ref healAnimals);
-                l.Label("DNDM_Extras_HealPreview".Translate(HealHpPerDay(1).ToString("0"), HealHpPerDay(2).ToString("0"), HealHpPerDay(3).ToString("0")));
-            }
-            l.GapLine();
-
-            // Instant door
-            Check(l, "DNDM_Extras_On_Door", ref on[(int)Fam.Door]);
-            if (on[(int)Fam.Door])
-            {
-                Slider(l, "DNDM_Extras_DoorTicks", ref doorBaseTicks, 5f, 90f, "0");
-                doorBaseTicks = Mathf.Round(doorBaseTicks);
-                Slider(l, "DNDM_Extras_DoorClose", ref doorCloseFactor, 0.1f, 2f, "0.##");
-                l.Label("DNDM_Extras_DoorPreview".Translate(DoorOpenTicks(1), DoorOpenTicks(2), DoorOpenTicks(3), DoorCloseTicks()));
-                Slider(l, "DNDM_Extras_DoorHp", ref doorHpBase, 50f, 5000f, "0");
-                doorHpBase = Mathf.Round(doorHpBase / 50f) * 50f;
-                l.Label("DNDM_Extras_DoorHpPreview".Translate(DoorHp(1).ToString("0"), DoorHp(2).ToString("0"), DoorHp(3).ToString("0")));
-            }
-        }
 
         // ---------------- def handling ----------------
         public override void OnDefsLoaded()

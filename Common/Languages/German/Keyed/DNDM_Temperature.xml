@@ -1,27 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Temperature>Temperatur</DNDM_Tab_Temperature>
 
   <!-- Einstellungen -->
-  <DNDM_Temp_Intro>Diese Geräte heizen oder kühlen nicht wirklich, sie legen die Raumtemperatur einfach fest, die Raumgröße spielt also keine Rolle. Sie wirken nur in geschlossenen Räumen (alles, was als draußen zählt, wird vom Wetter überschrieben). WARNUNG: Kolonisten überleben die Extremwerte nicht. Das geht auf dein Konto.</DNDM_Temp_Intro>
-  <DNDM_Temp_Campfire>Teufels-Lagerfeuer hält</DNDM_Temp_Campfire>
-  <DNDM_Temp_Cooler1>Teufels-Kühler Mk. I hält</DNDM_Temp_Cooler1>
-  <DNDM_Temp_Cooler2>Teufels-Kühler Mk. II hält</DNDM_Temp_Cooler2>
-  <DNDM_Temp_Cooler3>Teufels-Kühler Mk. III hält</DNDM_Temp_Cooler3>
-  <DNDM_Temp_Hellfire>Teufels-Höllenfeuer hält</DNDM_Temp_Hellfire>
-  <DNDM_Temp_Freezer>Teufels-Weltraum-Tiefkühler hält</DNDM_Temp_Freezer>
-  <DNDM_Temp_UltimateDefault>Ultimative Temperatureinheit, Starttemperatur (neue Geräte; gebaute im Spiel einstellen)</DNDM_Temp_UltimateDefault>
-  <DNDM_Temp_Strict>Strenge Thermostate (exakte Temperatur)</DNDM_Temp_Strict>
-  <DNDM_Temp_Strict_Tip>An: Jedes Gerät erzwingt seine exakte Temperatur, das Lagerfeuer kühlt also auch einen heißen Raum und die Kühler wärmen auch einen kalten. Aus: Heizer heizen nur, Kühler kühlen nur, wie im Basisspiel.</DNDM_Temp_Strict_Tip>
-  <DNDM_Temp_Reach>Auch die Räume hinter den Türen einstellen</DNDM_Temp_Reach>
-  <DNDM_Temp_Reach_Tip>Aus: nur der Raum, in dem das Gerät steht. An: zusätzlich jeder Raum direkt hinter seinen Türen (bis zu 32 Räume). Räume, die durch Lüftungen verbunden sind, gleichen die Lüftungen ohnehin an.</DNDM_Temp_Reach_Tip>
-  <DNDM_Temp_RequirePower>Geräte brauchen Strom</DNDM_Temp_RequirePower>
-  <DNDM_Temp_RequirePower_Tip>Aus (Standard): kein Strom, kein Kabel, keine Ausreden. An: Kühler, Höllenfeuer, Weltraum-Tiefkühler und Ultimative Einheit funktionieren nur an einem versorgten Stromnetz (das Lagerfeuer ist ein Feuer und braucht nie Strom).</DNDM_Temp_RequirePower_Tip>
-  <DNDM_Temp_Watts>Strom pro Gerät (Kühler Mk. I = 1x; Mk. II = 2x; Mk. III = 4x; Höllenfeuer und Weltraum-Tiefkühler = 8x; Ultimative Einheit = 12x)</DNDM_Temp_Watts>
-  <DNDM_Temp_Interval>Thermostat-Intervall</DNDM_Temp_Interval>
-  <DNDM_Temp_Interval_Tip>Wie oft die Geräte die Temperatur setzen. 120 Ticks entsprechen dem Temperaturausgleich des Basisspiels; höhere Werte sparen etwas CPU, niedrigere halten den Raum bei offenen Dächern und Wänden genauer.</DNDM_Temp_Interval_Tip>
-  <DNDM_Temp_Ticks>Ticks</DNDM_Temp_Ticks>
-  <DNDM_Temp_Reset>Temperatur-Einstellungen zurücksetzen</DNDM_Temp_Reset>
 
   <!-- Infofeld -->
   <DNDM_Temp_Insp_Target>Hält den Raum auf: {0}</DNDM_Temp_Insp_Target>

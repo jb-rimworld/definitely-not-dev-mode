@@ -39,35 +39,7 @@ namespace DNDM
 
         public LightModule() { Instance = this; }
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref radiusFactor, "Light_radiusFactor", 1.5f);
-            Scribe_Values.Look(ref brightness, "Light_brightness", 1.5f);
-            Scribe_Values.Look(ref heat, "Light_heat", true);
-            Scribe_Values.Look(ref heatFactor, "Light_heatFactor", 1f);
-            Scribe_Values.Look(ref colorPicker, "Light_colorPicker", true);
-            Scribe_Values.Look(ref colorPickerNoResearch, "Light_colorPickerNoResearch", true);
-            Scribe_Values.Look(ref sunSchedule, "Light_sunSchedule", false);
-            Scribe_Values.Look(ref sunMk2Radius, "Light_sunMk2Radius", 24f);
-        }
 
-        public override void DrawSettings(Listing_Standard l)
-        {
-            l.Label("DNDM_Light_Intro".Translate());
-            l.GapLine();
-            TipSlider(l, "DNDM_Light_RadiusFactor", ref radiusFactor, 0.25f, 4f, "0.##");
-            TipSlider(l, "DNDM_Light_Brightness", ref brightness, 0.25f, 4f, "0.##");
-            TipSlider(l, "DNDM_Light_SunMk2Radius", ref sunMk2Radius, 5f, 38f, "0");
-            l.Label("DNDM_Light_RadiusNote".Translate());
-            l.GapLine();
-            Check(l, "DNDM_Light_Heat", ref heat);
-            if (heat) Slider(l, "DNDM_Light_HeatFactor", ref heatFactor, 0f, 10f, "0.##");
-            l.GapLine();
-            Check(l, "DNDM_Light_ColorPicker", ref colorPicker);
-            if (colorPicker) Check(l, "DNDM_Light_ColorPickerNoResearch", ref colorPickerNoResearch);
-            l.GapLine();
-            Check(l, "DNDM_Light_SunSchedule", ref sunSchedule);
-        }
 
         /// <summary>Slider with the "_Tip" tooltip on its label (the shared helper has no tooltip).</summary>
         static void TipSlider(Listing_Standard l, string key, ref float value, float min, float max, string format)

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using HarmonyLib;
+using JBFramework;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -67,7 +68,6 @@ namespace DNDM
                 }
                 AddGate(d);
             }
-            TierSwap.InstallComps();
             DNDMLog.Msg("architect: " + moved + " buildables in the Devil's tab.");
         }
 
@@ -247,25 +247,16 @@ namespace DNDM
     }
 
     /// <summary>
-    /// One architect entry for a family. Tier pick first; for a stuffed tier the material menu follows at once (fixes B1:
-    /// vanilla's dropdown never opens Designator_Build's material menu). Families without stuff keep the vanilla menu.
+    /// One architect entry for a family in the Devil's tab (sorted, sectioned) or a mirror entry in a vanilla tab (shown only
+    /// when "also list in vanilla tabs" is on). Tier pick = vanilla's menu; the material menu after it comes from JB Framework.
     /// </summary>
     public class Designator_DNDMDropdown : Designator_Dropdown
     {
         public readonly bool mirror;
-        static AccessTools.FieldRef<Designator_Dropdown, Designator> activeRef;
 
         public Designator_DNDMDropdown(bool mirror) { this.mirror = mirror; }
 
         public override bool Visible => (!mirror || DNDMArchitect.ShowInVanillaTabs) && base.Visible;
-
-        static Designator Active(Designator_Dropdown dd)
-        {
-            if (activeRef == null) activeRef = AccessTools.FieldRefAccess<Designator_Dropdown, Designator>("activeDesignator");
-            return activeRef(dd);
-        }
-
-        static bool Stuffed(Designator d) => d is Designator_Build b && b.PlacingDef is ThingDef td && td.MadeFromStuff;
 
         public override void ProcessInput(Event ev)
         {
@@ -275,97 +266,13 @@ namespace DNDM
                 // one-element entry (mirrored single): no menu, act at once
                 if (!CheckCanInteract()) return;
                 SetActiveDesignator(visible[0]);
-                if (Stuffed(visible[0])) DNDMMaterialMenu.Open((Designator_Build)visible[0]);
+                if (KitMaterialMenu.IsStuffed(visible[0])) KitMaterialMenu.Open((Designator_Build)visible[0]);
                 else { CurActivateSound?.PlayOneShotOnCamera(); Find.DesignatorManager.Select(visible[0]); }
                 return;
             }
-            if (!Elements.Any(Stuffed)) { base.ProcessInput(ev); return; }
-            if (!CheckCanInteract()) return;
-            var opts = new List<FloatMenuOption>();
-            foreach (var des in Elements)
-            {
-                if (!des.Visible) continue;
-                Designator local = des;
-                Action pick = () =>
-                {
-                    SetActiveDesignator(local);
-                    if (Stuffed(local)) DNDMMaterialMenu.Open((Designator_Build)local);
-                    else
-                    {
-                        CurActivateSound?.PlayOneShotOnCamera();
-                        Find.DesignatorManager.Select(local);
-                    }
-                };
-                var place = des as Designator_Place;
-                if (place?.icon is Texture2D tex)
-                {
-                    var o = new FloatMenuOption(des.LabelCap, pick, tex, place.IconDrawColor);
-                    if (place.PlacingDef is TerrainDef) o.iconTexCoords = Widgets.CroppedTerrainTextureRect(tex);
-                    opts.Add(o);
-                }
-                else opts.Add(new FloatMenuOption(des.LabelCap, pick));
-            }
-            if (opts.Count == 0) return;
-            Find.WindowStack.Add(new FloatMenu(opts));
-            var active = Active(this);
-            if (active != null) Find.DesignatorManager.Select(active);
-        }
-    }
-
-    /// <summary>
-    /// Material menu for Devil's walls and doors (M3: "always offered"). Lists every material on the map first, like vanilla;
-    /// when the map has none, or under "Other materials", the remaining allowed materials, marked "none on the map"
-    /// (the blueprint then waits for one unit, as it says). Never silently falls back to a default.
-    /// </summary>
-    public static class DNDMMaterialMenu
-    {
-        static AccessTools.FieldRef<Designator_Build, bool> writeStuffRef;
-        static bool writeStuffTried;
-
-        static void MarkChosen(Designator_Build des)
-        {
-            if (!writeStuffTried)
-            {
-                writeStuffTried = true;
-                if (AccessTools.Field(typeof(Designator_Build), "writeStuff") != null)
-                    writeStuffRef = AccessTools.FieldRefAccess<Designator_Build, bool>("writeStuff");
-            }
-            if (writeStuffRef != null) writeStuffRef(des) = true;
-        }
-
-        static float Commonality(ThingDef s) => s.stuffProps?.commonality ?? 0f;
-
-        public static void Open(Designator_Build des)
-        {
-            var def = des.PlacingDef as ThingDef;
-            Map map = Find.CurrentMap;
-            if (def == null || map == null) return;
-            var all = GenStuff.AllowedStuffsFor(def).ToList();
-            var onMap = all.Where(s => map.listerThings.ThingsOfDef(s).Count > 0)
-                .OrderByDescending(Commonality).ThenBy(s => s.BaseMarketValue).ToList();
-            var rest = all.Where(s => !onMap.Contains(s)).OrderByDescending(Commonality).ThenBy(s => s.BaseMarketValue).ToList();
-            var opts = new List<FloatMenuOption>();
-            foreach (var s in onMap) opts.Add(Option(des, def, s, false));
-            if (onMap.Count == 0) foreach (var s in rest) opts.Add(Option(des, def, s, true));
-            else if (rest.Count > 0)
-                opts.Add(new FloatMenuOption("DNDM_Material_Other".Translate(rest.Count), () =>
-                    Find.WindowStack.Add(new FloatMenu(rest.Select(s => Option(des, def, s, true)).ToList()))));
-            if (opts.Count == 0) { Messages.Message("NoStuffsToBuildWith".Translate(), MessageTypeDefOf.RejectInput, false); return; }
-            Find.WindowStack.Add(new FloatMenu(opts) { onCloseCallback = () => MarkChosen(des) });
-            Find.DesignatorManager.Select(des);
-        }
-
-        static FloatMenuOption Option(Designator_Build des, ThingDef def, ThingDef stuff, bool none)
-        {
-            string label = GenLabel.ThingLabel(def, stuff).CapitalizeFirst();
-            if (none) label += " " + "DNDM_Material_NoneOnMap".Translate();
-            return new FloatMenuOption(label, () =>
-            {
-                des.SetStuffDef(stuff);
-                MarkChosen(des);
-                SoundDefOf.Tick_Tiny.PlayOneShotOnCamera();
-                Find.DesignatorManager.Select(des);
-            }, stuff);
+            // Tier menu = vanilla's dropdown menu (icons included); for a stuffed tier the framework's material menu follows
+            // (KitMaterialMenu.AfterDropdownPick, registered in DNDMSettingsSetup): fixes B1 in one shared place.
+            base.ProcessInput(ev);
         }
     }
 }

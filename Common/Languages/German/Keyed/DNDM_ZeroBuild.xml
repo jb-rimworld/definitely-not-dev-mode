@@ -1,21 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_ZeroBuild>Zero Build</DNDM_Tab_ZeroBuild>
-  <DNDM_ZB_Intro>Alles, was du bauen kannst, kostet nichts, jeder Kolonist kann es bauen, und der Bau schlägt nie fehl. Die Forschung bleibt Pflicht, wir haben ja Standards. Standardmäßig aus; gilt für Gebäude und Böden aller Mods.</DNDM_ZB_Intro>
-  <DNDM_ZB_FreeMaterials>Gebäude kosten kein Material</DNDM_ZB_FreeMaterials>
-  <DNDM_ZB_FreeMaterials_Tip>Gebäude und Böden brauchen null Material, Stuff eingeschlossen. Betten behalten einen Preis von einer Einheit: ohne würde sich jeder Kolonist beschweren, auf dem Boden geschlafen zu haben.</DNDM_ZB_FreeMaterials_Tip>
-  <DNDM_ZB_EveryoneCanBuild>Jeder kann alles bauen</DNDM_ZB_EveryoneCanBuild>
-  <DNDM_ZB_EveryoneCanBuild_Tip>Bau- und Kunst-Skillanforderungen aller Gebäude sind 0.</DNDM_ZB_EveryoneCanBuild_Tip>
-  <DNDM_ZB_Guaranteed>Bauen gelingt immer</DNDM_ZB_Guaranteed>
-  <DNDM_ZB_Guaranteed_Tip>Die Bau-Erfolgschance ist auf 100 % festgenagelt. Bei sehr wenig Arbeit pro Gebäude steigen die Fehlschlagchancen, also lass das an, wenn du den Aufwand senkst.</DNDM_ZB_Guaranteed_Tip>
-  <DNDM_ZB_IncludeTerrain>Auch Böden und Gelände</DNDM_ZB_IncludeTerrain>
-  <DNDM_ZB_IncludeTerrain_Tip>Böden, Brücken und anderes baubares Gelände werden wie Gebäude behandelt.</DNDM_ZB_IncludeTerrain_Tip>
-  <DNDM_ZB_Work>Bauaufwand in % von Vanilla</DNDM_ZB_Work>
-  <DNDM_ZB_Work_Tip>0 % heißt das Minimum von 1 Arbeitseinheit. Das Abreißen von Gebäuden hängt am selben Wert, mit einer Untergrenze von 20 Arbeit.</DNDM_ZB_Work_Tip>
-  <DNDM_ZB_ResearchedOnly>Nur bereits erforschte Gebäude</DNDM_ZB_ResearchedOnly>
-  <DNDM_ZB_ResearchedOnly_Tip>Nur Gebäude mit abgeschlossener Forschung sind gratis. Forschungsvoraussetzungen werden nie angefasst, nicht Erforschtes lässt sich also ohnehin nicht bauen; das entscheidet nur, was die Infokarten behaupten.</DNDM_ZB_ResearchedOnly_Tip>
-  <DNDM_ZB_Devalue>Auch das Preisschild entfernen (senkt Wohlstand)</DNDM_ZB_Devalue>
-  <DNDM_ZB_Devalue_Tip>Leert zusätzlich die im Def gespeicherte Kostenliste. Gebäude, deren Wert aus den Kosten berechnet wird, verlieren dann den größten Teil ihres Marktwerts: weniger Kolonie-Wohlstand, weniger Raid-Punkte. Aus behält den Vanilla-Wert, die Raids bleiben so ehrlich wie immer.</DNDM_ZB_Devalue_Tip>
   <DNDM_ZB_Excluded>Ausgeschlossene Mods (Package-IDs, mit Komma getrennt)</DNDM_ZB_Excluded>
   <DNDM_ZB_Stats>Aktuell betroffen: {0} baubare Dinge.</DNDM_ZB_Stats>
 </LanguageData>

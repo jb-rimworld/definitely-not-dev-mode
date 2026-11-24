@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using HarmonyLib;
+using JBFramework;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -34,7 +35,7 @@ namespace DNDM
     /// Genepack container of the Devil's Gene Bank. A tier change destroys the building with WillReplace, and vanilla
     /// destroys the contents then (ClearAndDestroyContents); this comp hands the packs to the new tier instead.
     /// </summary>
-    public class CompDNDMGeneBank : CompGenepackContainer, IDNDMTierState
+    public class CompDNDMGeneBank : CompGenepackContainer, IKitTierState
     {
         List<Thing> handOver;
 
@@ -240,7 +241,7 @@ namespace DNDM
             if (Faction != Faction.OfPlayer) yield break;
             yield return new Command_Action
             {
-                defaultLabel = "DNDM_Genes_VatSpeed".Translate(TierSwap.Roman(speedTier), GenesModule.VatFactor(speedTier).ToString("0.#")),
+                defaultLabel = "DNDM_Genes_VatSpeed".Translate(KitTiers.Roman(speedTier), GenesModule.VatFactor(speedTier).ToString("0.#")),
                 defaultDesc = "DNDM_Genes_VatSpeed_Desc".Translate(),
                 icon = def.uiIcon,
                 action = () => speedTier = speedTier % 3 + 1
@@ -250,7 +251,7 @@ namespace DNDM
         public override string GetInspectString()
         {
             string s = base.GetInspectString();
-            string line = "DNDM_Genes_VatSpeed".Translate(TierSwap.Roman(speedTier), GenesModule.VatFactor(speedTier).ToString("0.#"));
+            string line = "DNDM_Genes_VatSpeed".Translate(KitTiers.Roman(speedTier), GenesModule.VatFactor(speedTier).ToString("0.#"));
             return s.NullOrEmpty() ? line : s + "\n" + line;
         }
 
@@ -297,7 +298,7 @@ namespace DNDM
         HediffStage stage;
 
         public override bool ShouldRemove => tier <= 0;
-        public override string LabelInBrackets => tier > 0 ? "Mk. " + TierSwap.Roman(tier) : null;
+        public override string LabelInBrackets => tier > 0 ? "Mk. " + KitTiers.Roman(tier) : null;
 
         public override HediffStage CurStage
         {

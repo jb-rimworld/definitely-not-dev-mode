@@ -1,31 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Replicator>Creator</DNDM_Tab_Replicator>
 
   <!-- settings -->
-  <DNDM_Replicator_SettingsIntro>One bench, one search box, a few hundred presets, everything a pawn could carry. It is not dev mode if it has a progress bar. Usually.</DNDM_Replicator_SettingsIntro>
-  <DNDM_Replicator_MaxAmount>Max amount per bill run</DNDM_Replicator_MaxAmount>
-  <DNDM_Replicator_MaxAmount_Tip>Upper limit of the amount field in the creator window (1 to 10,000).</DNDM_Replicator_MaxAmount_Tip>
-  <DNDM_Replicator_MaxSeparate>Max non-stackable things per run</DNDM_Replicator_MaxSeparate>
-  <DNDM_Replicator_MaxSeparate_Tip>Things that cannot stack (guns, armor, furniture) spawn one by one. 10,000 separate rifles is technically possible and practically a slideshow. Default: 500.</DNDM_Replicator_MaxSeparate_Tip>
-  <DNDM_Replicator_MaxBills>Max bills per Creator</DNDM_Replicator_MaxBills>
-  <DNDM_Replicator_MaxBills_Tip>Vanilla benches stop at 15. Presets add one bill per thing, so the Creator allows more (default 100, up to 250). Every bill is checked when a pawn looks for work, so do not go wild on a potato.</DNDM_Replicator_MaxBills_Tip>
-  <DNDM_Replicator_WorkPerSilver>Work per silver of value</DNDM_Replicator_WorkPerSilver>
-  <DNDM_Replicator_WorkPerSilver_Tip>Work = this x market value of the whole order, divided by the Mk. factor. 0 = instant (default), for people who have places to be.</DNDM_Replicator_WorkPerSilver_Tip>
-  <DNDM_Replicator_Instant>instant</DNDM_Replicator_Instant>
-  <DNDM_Replicator_PowerDraw>Power draw</DNDM_Replicator_PowerDraw>
-  <DNDM_Replicator_PowerDraw_Tip>0 = no power and no conduit needed (default). Above 0 the Creator only works while powered.</DNDM_Replicator_PowerDraw_Tip>
-  <DNDM_Replicator_NoPower>none, runs on denial</DNDM_Replicator_NoPower>
-  <DNDM_Replicator_DefaultQuality>Default quality</DNDM_Replicator_DefaultQuality>
-  <DNDM_Replicator_AllowQualityChoice>Choose quality per bill</DNDM_Replicator_AllowQualityChoice>
-  <DNDM_Replicator_AllowQualityChoice_Tip>When off, everything comes out in the default quality above. Legendary is one click away either way. We are not judging.</DNDM_Replicator_AllowQualityChoice_Tip>
-  <DNDM_Replicator_IncludeMinified>Include minifiable buildings (furniture, sculptures, ...)</DNDM_Replicator_IncludeMinified>
-  <DNDM_Replicator_IncludeMinified_Tip>They arrive packed, ready to install.</DNDM_Replicator_IncludeMinified_Tip>
-  <DNDM_Replicator_AllowModItems>Include things from non-official mods</DNDM_Replicator_AllowModItems>
-  <DNDM_Replicator_AllowModItems_Tip>When off, only Core and DLC things are listed (presets included).</DNDM_Replicator_AllowModItems_Tip>
-  <DNDM_Replicator_Tiers>Mk. I / II / III divide the work by x{0} / x{1} / x{2} (General tab). With "instant" they are all equally instant, just in different colors.</DNDM_Replicator_Tiers>
-  <DNDM_Replicator_ShowModList>Exclude things from specific mods... ({0} excluded)</DNDM_Replicator_ShowModList>
-  <DNDM_Replicator_HideModList>Hide mod list ({0} excluded)</DNDM_Replicator_HideModList>
   <DNDM_Replicator_ModListHint>Ticked mods are hidden from the creator list and from presets. Existing bills keep working.</DNDM_Replicator_ModListHint>
   <DNDM_Replicator_ExcludeMod>Exclude {0} ({1} things)</DNDM_Replicator_ExcludeMod>
   <DNDM_Replicator_ClearExcluded>Clear exclusion list</DNDM_Replicator_ClearExcluded>

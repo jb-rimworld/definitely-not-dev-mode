@@ -1,52 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Floors>Böden</DNDM_Tab_Floors>
 
-  <DNDM_Floors_Effects>Boden-Effekte aktiv (Tempo, Schlamm, Heilung)</DNDM_Floors_Effects>
-  <DNDM_Floors_Effects_Tip>Hauptschalter dafür, was bestehende Böden TUN. Ob man sie BAUEN kann, steuert der Kategorie-Schalter oben. Abschalten, falls sich ein Boden mal zu sehr nach Feature anfühlt.</DNDM_Floors_Effects_Tip>
-  <DNDM_Floors_FollowTiers>Globale Stufenfaktoren verwenden (Tab Allgemein)</DNDM_Floors_FollowTiers>
-  <DNDM_Floors_FollowTiers_Tip>Schlamm-Verlangsamung, Heilung, Fruchtbarkeit und Plasteel-Schönheit/-Sauberkeit skalieren mit den Faktoren für Mk. I / II / III. Aus: die drei eigenen Faktoren unten, nur für Böden.</DNDM_Floors_FollowTiers_Tip>
-  <DNDM_Floors_OwnTier1>Eigener Stufenfaktor Mk. I (x)</DNDM_Floors_OwnTier1>
-  <DNDM_Floors_OwnTier2>Eigener Stufenfaktor Mk. II (x)</DNDM_Floors_OwnTier2>
-  <DNDM_Floors_OwnTier3>Eigener Stufenfaktor Mk. III (x)</DNDM_Floors_OwnTier3>
-  <DNDM_Floors_LiveNote>Alles hier wirkt sofort, auch die Beschreibungen. Bestehende Böden funktionieren weiter, auch wenn die Kategorie ausgeschaltet ist.</DNDM_Floors_LiveNote>
 
-  <DNDM_Floors_H_Mud>Schlammboden</DNDM_Floors_H_Mud>
-  <DNDM_Floors_MudEveryone>Schlamm bremst alle, nicht nur Feinde</DNDM_Floors_MudEveryone>
-  <DNDM_Floors_MudEveryone_Tip>Aus (Standard): nur Gegner bleiben stecken, deine Kolonisten laufen mit vollem Tempo drüber. An: der klassische „alle leiden“-Schlamm.</DNDM_Floors_MudEveryone_Tip>
-  <DNDM_Floors_MudInfo>Gegner-Verlangsamung = Stufenfaktor (Standard x3 / x10 / x100). Vanilla lässt eine Zelle nie länger als 450 Ticks dauern, mit x100 steckt man also so fest wie es nur geht.</DNDM_Floors_MudInfo>
 
-  <DNDM_Floors_H_Plasteel>Plasteel-Fliese</DNDM_Floors_H_Plasteel>
-  <DNDM_Floors_PlasteelSpeed1>Plasteel-Fliese Mk. I Tempo (x, alle)</DNDM_Floors_PlasteelSpeed1>
-  <DNDM_Floors_PlasteelSpeed2>Plasteel-Fliese Mk. II Tempo (x, alle)</DNDM_Floors_PlasteelSpeed2>
-  <DNDM_Floors_PlasteelSpeed3>Plasteel-Fliese Mk. III Tempo (x, alle)</DNDM_Floors_PlasteelSpeed3>
-  <DNDM_Floors_PlasteelBeauty>Plasteel-Fliese Schönheit je Stufeneinheit</DNDM_Floors_PlasteelBeauty>
-  <DNDM_Floors_PlasteelBeauty_Tip>Schönheit = dieser Wert x Stufenfaktor (Standard 3 ergibt 9 / 30 / 300).</DNDM_Floors_PlasteelBeauty_Tip>
-  <DNDM_Floors_PlasteelClean>Plasteel-Fliese Sauberkeit je Stufeneinheit</DNDM_Floors_PlasteelClean>
-  <DNDM_Floors_PlasteelClean_Tip>Sauberkeit = dieser Wert x Stufenfaktor (Standard 0,5 ergibt 1,5 / 5 / 50).</DNDM_Floors_PlasteelClean_Tip>
 
-  <DNDM_Floors_H_Reality>Realitätsbruch-Boden</DNDM_Floors_H_Reality>
-  <DNDM_Floors_RealitySpeed>Realitätsbruch-Boden Tempo (x, alle)</DNDM_Floors_RealitySpeed>
-  <DNDM_Floors_RealityBeauty>Realitätsbruch-Boden Schönheit</DNDM_Floors_RealityBeauty>
-  <DNDM_Floors_RealityClean>Realitätsbruch-Boden Sauberkeit</DNDM_Floors_RealityClean>
 
-  <DNDM_Floors_H_Heal>Heilboden</DNDM_Floors_H_Heal>
-  <DNDM_Floors_HealBase>Heilung je Verletzung und Impuls, pro Stufeneinheit (LP)</DNDM_Floors_HealBase>
-  <DNDM_Floors_HealBase_Tip>Wiederhergestellte LP je Verletzung und Impuls = dieser Wert x Stufenfaktor (Standard 0,25 ergibt 0,75 / 2,5 / 25).</DNDM_Floors_HealBase_Tip>
-  <DNDM_Floors_HealInterval>Impuls-Intervall (Ticks, 60 = 1 Sekunde)</DNDM_Floors_HealInterval>
-  <DNDM_Floors_HealScars>Auch dauerhafte Narben heilen</DNDM_Floors_HealScars>
-  <DNDM_Floors_HealIllness>Auch Krankheiten bekämpfen</DNDM_Floors_HealIllness>
-  <DNDM_Floors_HealIllness_Tip>Senkt die Schwere akuter Krankheiten (Grippe, Pest, Malaria und Verwandte) und von Blutverlust. Chronisches bleibt unangetastet.</DNDM_Floors_HealIllness_Tip>
-  <DNDM_Floors_HealAll>Alle heilen, auch Feinde</DNDM_Floors_HealAll>
 
-  <DNDM_Floors_H_Fertile>Fruchtbarkeitsboden</DNDM_Floors_H_Fertile>
-  <DNDM_Floors_FertileBase>Fruchtbarkeit je Stufeneinheit (1 = 100 %)</DNDM_Floors_FertileBase>
-  <DNDM_Floors_FertileBase_Tip>Fruchtbarkeit = dieser Wert x Stufenfaktor (Standard 1 ergibt 300 % / 1000 % / 10000 %). Pflanzen wachsen mit dieser Fruchtbarkeit mal ihrer Empfindlichkeit.</DNDM_Floors_FertileBase_Tip>
 
-  <DNDM_Floors_H_Light>Lichtboden</DNDM_Floors_H_Light>
-  <DNDM_Floors_LightInfo>Leuchtradius und -farbe sind fest in den Defs (3 / 4,5 / 6,5 Zellen). Jede Lichtfliese ist eine eigene Lampe, also nicht die ganze Karte mit Mk. III pflastern.</DNDM_Floors_LightInfo>
 
-  <DNDM_Floors_Reset>Boden-Einstellungen auf Standard zurücksetzen</DNDM_Floors_Reset>
 
   <DNDM_Floors_MudWho_Hostile>alles Feindliche, während deine Kolonisten unbehelligt drüberlaufen</DNDM_Floors_MudWho_Hostile>
   <DNDM_Floors_MudWho_All>alle, auch deine eigenen Kolonisten</DNDM_Floors_MudWho_All>
@@ -74,19 +35,6 @@
   <DNDM_Floors_Desc_Fertile2>Erde, die extra nicht da ist. Fruchtbarkeit {0} %, also ist dein Mais unvernünftig geworden.</DNDM_Floors_Desc_Fertile2>
   <DNDM_Floors_Desc_Fertile3>Erde, die die Realität hinter sich gelassen hat. Fruchtbarkeit {0} %, also säen und zurücktreten.</DNDM_Floors_Desc_Fertile3>
 
-  <DNDM_Floors_H_Prison>Gefängnisboden</DNDM_Floors_H_Prison>
-  <DNDM_Floors_PrisonSlow1>Gefangene bremsen Mk. I (x)</DNDM_Floors_PrisonSlow1>
-  <DNDM_Floors_PrisonSlow2>Gefangene bremsen Mk. II (x)</DNDM_Floors_PrisonSlow2>
-  <DNDM_Floors_PrisonSlow3>Gefangene bremsen Mk. III (x)</DNDM_Floors_PrisonSlow3>
-  <DNDM_Floors_PrisonSlow1_Tip>Gefangene (auch flüchtende) brauchen so viel länger je Feld. Wärter:innen und alle anderen laufen normal.</DNDM_Floors_PrisonSlow1_Tip>
-  <DNDM_Floors_PrisonSlaves>Auch Sklav:innen bremsen</DNDM_Floors_PrisonSlaves>
-  <DNDM_Floors_PrisonResist>Widerstand weniger pro Tag, je Stufeneinheit</DNDM_Floors_PrisonResist>
-  <DNDM_Floors_PrisonResist_Tip>Pro Tag auf dem Boden = dieser Wert x Stufenfaktor (Standard 2 ergibt 6 / 20 / 200). Rekrutieren braucht Widerstand 0.</DNDM_Floors_PrisonResist_Tip>
-  <DNDM_Floors_PrisonWill>Wille weniger pro Tag, je Stufeneinheit</DNDM_Floors_PrisonWill>
-  <DNDM_Floors_PrisonWill_Tip>Weniger Wille macht das Versklaven leichter (Standard 0,05 ergibt 0,15 / 0,5 / 5 pro Tag).</DNDM_Floors_PrisonWill_Tip>
-  <DNDM_Floors_PrisonCert>Glaubensgewissheit weniger pro Tag, je Stufeneinheit</DNDM_Floors_PrisonCert>
-  <DNDM_Floors_PrisonCert_Tip>Nur mit Ideology. Weniger Gewissheit macht das Bekehren leichter (Standard 0,01 ergibt 3 % / 10 % / 100 % pro Tag).</DNDM_Floors_PrisonCert_Tip>
-  <DNDM_Floors_PrisonHeal>Gefängnisboden heilt zusätzlich wie der Heilboden derselben Stufe</DNDM_Floors_PrisonHeal>
   <DNDM_Floors_PrisonHealsYes>Wunden heilen nebenbei, denn tote Rekrut:innen sind schlechte Rekrut:innen.</DNDM_Floors_PrisonHealsYes>
   <DNDM_Floors_Desc_Prison1>Knallorange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Gewissheit.{4} Einfach altmodische Gastfreundschaft.</DNDM_Floors_Desc_Prison1>
   <DNDM_Floors_Desc_Prison2>Noch knalligere orange Fliesen. Gefangene laufen hier {0}x langsamer und verlieren pro Tag {1} Widerstand, {2} Willen und {3} % Gewissheit.{4} Die Wärterin nennt es „Resozialisierung“.</DNDM_Floors_Desc_Prison2>

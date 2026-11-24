@@ -1,55 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Furniture>Möbel</DNDM_Tab_Furniture>
 
   <!-- Betten -->
-  <DNDM_Furn_SecBeds>Teufels-Bed und Teufels-Double Bed</DNDM_Furn_SecBeds>
-  <DNDM_Furn_InstantRest>Sofortschlaf (Erholung wird im Schlaf aufgefüllt)</DNDM_Furn_InstantRest>
-  <DNDM_Furn_InstantRest_Tip>Wer sich hinlegt, steht ein paar Sekunden später ausgeschlafen wieder auf. Schlaf ist ein Bug, das hier ist der Patch.</DNDM_Furn_InstantRest_Tip>
-  <DNDM_Furn_RestEff>Erholungswirkung (Vanilla-Bett 1)</DNDM_Furn_RestEff>
-  <DNDM_Furn_Hunger>Hunger im Bett (1 = normal, 0 = keiner)</DNDM_Furn_Hunger>
-  <DNDM_Furn_FillFood>Bett füllt auch Nahrung auf</DNDM_Furn_FillFood>
-  <DNDM_Furn_FillFood_Tip>Zimmerservice, nur dass niemand etwas bringt. Standardmäßig aus, damit die Köche ihren Job behalten.</DNDM_Furn_FillFood_Tip>
-  <DNDM_Furn_HealPerHour>Wundheilung (TP pro Stunde, alle Wunden gleichzeitig)</DNDM_Furn_HealPerHour>
-  <DNDM_Furn_CureScars>Auch Narben und alte bleibende Verletzungen heilen</DNDM_Furn_CureScars>
-  <DNDM_Furn_CureDiseases>Auch Krankheiten und Infektionen heilen</DNDM_Furn_CureDiseases>
-  <DNDM_Furn_CureChronic>Auch chronische und nur operativ behandelbare Leiden heilen</DNDM_Furn_CureChronic>
-  <DNDM_Furn_CureChronic_Tip>Rückenleiden, Demenz, grauer Star, Karzinom, Abasie, Blutfäule, Scaria, Herzinfarkt, Zirrhose, Blutverlust und alles Weitere, wofür es eine Entfernungs-OP gibt. Sterilisation und Verhütung bleiben unangetastet.</DNDM_Furn_CureChronic_Tip>
-  <DNDM_Furn_CurePerDay>Heiltempo Krankheiten/Leiden (Schweregrad pro Tag)</DNDM_Furn_CurePerDay>
-  <DNDM_Furn_Regrow>Fehlende Gliedmaßen und Organe nachwachsen lassen (alle paar Sekunden ein Teil)</DNDM_Furn_Regrow>
-  <DNDM_Furn_Regrow_Tip>Prothesen und Bionik werden nie entfernt. Nachwachsende Gliedmaßen anderer Mods bleiben in Ruhe, ebenso die Augen aller, deren Ideologie Blindheit schätzt. Rituelle Skarifizierung zählt auch nicht als Narbe.</DNDM_Furn_Regrow_Tip>
-  <DNDM_Furn_Immunity>Faktor Immunitätsaufbau (Vanilla-Bett 1,07)</DNDM_Furn_Immunity>
-  <DNDM_Furn_Surgery>Faktor OP-Erfolgschance (Vanilla-Bett 1)</DNDM_Furn_Surgery>
-  <DNDM_Furn_Tend>Bonus Behandlungsqualität (Vanilla-Krankenbett 0,1)</DNDM_Furn_Tend>
-  <DNDM_Furn_BedPsyfocus>Psyfokus-Regeneration im Bett (% pro Tag)</DNDM_Furn_BedPsyfocus>
-  <DNDM_Furn_BedHeat>Abgebaute neurale Hitze im Bett (pro Sekunde)</DNDM_Furn_BedHeat>
 
   <!-- Zimmermöbel -->
-  <DNDM_Furn_SecRoom>Teufels-End Table und Teufels-Dresser</DNDM_Furn_SecRoom>
-  <DNDM_Furn_TableImpr>Eindrucksbonus je Teufels-End Table</DNDM_Furn_TableImpr>
-  <DNDM_Furn_DresserImpr>Eindrucksbonus je Teufels-Dresser</DNDM_Furn_DresserImpr>
-  <DNDM_Furn_MaxCounted>Zählen pro Raum und Sorte (mehr bringt nichts)</DNDM_Furn_MaxCounted>
-  <DNDM_Furn_LinkOtherBeds>Auch mit allen anderen Betten verbinden, die einen Vanilla-Nachttisch/-Kommode annehmen (Neustart)</DNDM_Furn_LinkOtherBeds>
-  <DNDM_Furn_LinkOtherBeds_Tip>Vanilla- und Mod-Betten bekommen den Teufels-Bonus ebenfalls. Es werden nur unsere zwei Möbel zu deren Liste hinzugefügt. Umschalten braucht einen Neustart.</DNDM_Furn_LinkOtherBeds_Tip>
 
   <!-- Büro -->
-  <DNDM_Furn_SecBureau>Teufels-Noble Bureau</DNDM_Furn_SecBureau>
-  <DNDM_Furn_BureauBedroom>Büro erlässt die Anforderungen an royale Schlafzimmer</DNDM_Furn_BureauBedroom>
-  <DNDM_Furn_BureauBedroom_Tip>Größe, Boden, Eindruck, Möbel, verbotene Gebäude: alles erfüllt, wenn das Büro im Schlafzimmer steht. Ein eigenes Bett in einem Raum ohne Fremde braucht die Person trotzdem.</DNDM_Furn_BureauBedroom_Tip>
-  <DNDM_Furn_BureauThrone>Büro erlässt die Anforderungen an Thronsäle</DNDM_Furn_BureauThrone>
-  <DNDM_Furn_BureauThrone_Tip>Neben einen zugewiesenen Thron stellen. Den Thron selbst braucht es weiterhin, wir sind ja keine Unmenschen.</DNDM_Furn_BureauThrone_Tip>
-  <DNDM_Furn_BureauOther>Büro erlässt alle übrigen Raumanforderungen (Ideologie-Altäre und Ähnliches)</DNDM_Furn_BureauOther>
-  <DNDM_Furn_Substitutes>Teufels-Möbel zählen als ihr Vanilla-Original</DNDM_Furn_Substitutes>
-  <DNDM_Furn_Substitutes_Tip>Auch ohne Büro: Das Teufels-Double Bed zählt als königliches Bett/Doppelbett, das Teufels-Bed als Bett, der Teufels-End Table als Nachttisch und der Teufels-Dresser als Kommode in jeder Raumanforderung.</DNDM_Furn_Substitutes_Tip>
 
   <!-- Emanatoren -->
-  <DNDM_Furn_SecEmanator>Teufels-Psychic Emanator Mk. I / II / III</DNDM_Furn_SecEmanator>
-  <DNDM_Furn_EmRadiusInfo>Reichweite = 15 Felder x Stufenfaktor (Reiter Allgemein): Mk. I {0}, Mk. II {1}, Mk. III {2}. Wirkt durch Wände. Überlappende Felder addieren sich nicht, das stärkste gewinnt.</DNDM_Furn_EmRadiusInfo>
-  <DNDM_Furn_ColonyOnly>Nur Kolonist:innen, Sklav:innen und Gefangene profitieren</DNDM_Furn_ColonyOnly>
-  <DNDM_Furn_ColonyOnly_Tip>Der Vanilla-Emanator muntert auch Angreifer auf. Diese hier haben Ansprüche.</DNDM_Furn_ColonyOnly_Tip>
-  <DNDM_Furn_EmMood>Mk. {0}: Stimmungsbonus (skaliert mit psychischer Empfindlichkeit)</DNDM_Furn_EmMood>
-  <DNDM_Furn_EmPsyfocus>Mk. {0}: Psyfokus-Regeneration (% pro Tag)</DNDM_Furn_EmPsyfocus>
-  <DNDM_Furn_EmHeat>Mk. {0}: abgebaute neurale Hitze (pro Sekunde)</DNDM_Furn_EmHeat>
   <DNDM_Furn_WholeMap>ganze Karte</DNDM_Furn_WholeMap>
   <DNDM_Furn_RadiusCells>{0} Felder</DNDM_Furn_RadiusCells>
   <DNDM_Furn_EmInspect>Feld: {0}, Stimmung +{1}, Psyfokus +{2}% pro Tag, neurale Hitze -{3}/s</DNDM_Furn_EmInspect>
@@ -63,6 +21,4 @@
   <DNDM_Furn_Desc_Emanator1>Ein Psychic Emanator, für den du nicht um eine Quest betteln musstest. Feld: {0}, +{1} Stimmung, +{2}% Psyfokus pro Tag. Wirkt durch Wände und durch dein Gewissen.</DNDM_Furn_Desc_Emanator1>
   <DNDM_Furn_Desc_Emanator2>Lautere Schwingungen. Feld: {0}, +{1} Stimmung, +{2}% Psyfokus pro Tag, und {3} neurale Hitze pro Sekunde verdunsten still und leise.</DNDM_Furn_Desc_Emanator2>
   <DNDM_Furn_Desc_Emanator3>Verdächtig gute Gefühle für alle in Reichweite ({0}): +{1} Stimmung, +{2}% Psyfokus pro Tag, {3} neurale Hitze pro Sekunde einfach weg.</DNDM_Furn_Desc_Emanator3>
-  <DNDM_Furn_BureauImpr>Räume mit Büro sind mindestens so beeindruckend</DNDM_Furn_BureauImpr>
-  <DNDM_Furn_BureauImpr_Tip>Ein Raum mit dem Büro erreicht mindestens diesen Eindruck, egal was (nicht) darin steht. Ab 170 gilt er als „unglaublich beeindruckend“, ab 240 als „wundersam beeindruckend“. 0 = aus.</DNDM_Furn_BureauImpr_Tip>
 </LanguageData>

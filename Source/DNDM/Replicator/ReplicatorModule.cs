@@ -52,24 +52,33 @@ namespace DNDM
 
         public ReplicatorModule() { Instance = this; }
 
-        public override void ExposeData()
+        /// <summary>The "Creator: mods" settings page: mods whose things the Creator does not offer.</summary>
+        public void DrawModsPage(Listing_Standard l)
         {
-            Scribe_Values.Look(ref maxAmount, Id + "_maxAmount", HardMaxAmount);
-            Scribe_Values.Look(ref maxSeparate, Id + "_maxSeparate", 500);
-            Scribe_Values.Look(ref maxBills, Id + "_maxBills", 100);
-            Scribe_Values.Look(ref workPerSilver, Id + "_workPerSilver", 0f);
-            Scribe_Values.Look(ref powerDraw, Id + "_powerDraw", 0f);
-            Scribe_Values.Look(ref defaultQuality, Id + "_defaultQuality", QualityCategory.Normal);
-            Scribe_Values.Look(ref allowQualityChoice, Id + "_allowQualityChoice", true);
-            Scribe_Values.Look(ref includeMinified, Id + "_includeMinified", true);
-            Scribe_Values.Look(ref allowModItems, Id + "_allowModItems", true);
-            Scribe_Collections.Look(ref excludedMods, Id + "_excludedMods", LookMode.Value);
-            if (Scribe.mode == LoadSaveMode.PostLoadInit || Scribe.mode == LoadSaveMode.LoadingVars)
+            l.Label("DNDM_Replicator_ModListHint".Translate());
+            l.Gap(6f);
+            foreach (var (mcp, count) in ReplicatorCatalog.ModsWithThings())
             {
-                if (excludedMods == null) excludedMods = new List<string>();
-                Sanitize();
+                string id = mcp.PackageId?.ToLowerInvariant();
+                if (id == null) continue;
+                bool ex = excludedMods.Contains(id);
+                bool was = ex;
+                l.CheckboxLabeled("DNDM_Replicator_ExcludeMod".Translate(mcp.Name, count), ref ex);
+                if (ex != was)
+                {
+                    if (ex) excludedMods.Add(id); else excludedMods.Remove(id);
+                    ReplicatorCatalog.Invalidate();
+                    DNDMPages.ExtraChanged(this);
+                }
+            }
+            if (excludedMods.Count > 0 && l.ButtonText("DNDM_Replicator_ClearExcluded".Translate()))
+            {
+                excludedMods.Clear();
+                ReplicatorCatalog.Invalidate();
+                DNDMPages.ExtraChanged(this);
             }
         }
+
 
         void Sanitize()
         {
@@ -131,73 +140,5 @@ namespace DNDM
             ReplicatorCatalog.Invalidate();
         }
 
-        public override void DrawSettings(Listing_Standard l)
-        {
-            l.Label("DNDM_Replicator_SettingsIntro".Translate());
-            l.Gap(6f);
-
-            l.Label("DNDM_Replicator_MaxAmount".Translate() + ": " + maxAmount.ToString("N0"), tipSignal: "DNDM_Replicator_MaxAmount_Tip".Translate().ToString());
-            maxAmount = Mathf.Clamp(Mathf.RoundToInt(l.Slider(maxAmount, 1f, HardMaxAmount)), 1, HardMaxAmount);
-
-            l.Label("DNDM_Replicator_MaxSeparate".Translate() + ": " + maxSeparate.ToString("N0"), tipSignal: "DNDM_Replicator_MaxSeparate_Tip".Translate().ToString());
-            maxSeparate = Mathf.Clamp(Mathf.RoundToInt(l.Slider(maxSeparate, 1f, HardMaxAmount)), 1, HardMaxAmount);
-
-            l.Label("DNDM_Replicator_MaxBills".Translate() + ": " + maxBills, tipSignal: "DNDM_Replicator_MaxBills_Tip".Translate().ToString());
-            maxBills = Mathf.Clamp(Mathf.RoundToInt(l.Slider(maxBills, 15f, HardMaxBills)), 1, HardMaxBills);
-
-            string work = workPerSilver <= 0f ? "DNDM_Replicator_Instant".Translate().ToString() : workPerSilver.ToString("0.00");
-            l.Label("DNDM_Replicator_WorkPerSilver".Translate() + ": " + work, tipSignal: "DNDM_Replicator_WorkPerSilver_Tip".Translate().ToString());
-            workPerSilver = Mathf.Round(l.Slider(workPerSilver, 0f, 5f) * 100f) / 100f;
-
-            string pw = powerDraw <= 0f ? "DNDM_Replicator_NoPower".Translate().ToString() : powerDraw.ToString("0") + " W";
-            l.Label("DNDM_Replicator_PowerDraw".Translate() + ": " + pw, tipSignal: "DNDM_Replicator_PowerDraw_Tip".Translate().ToString());
-            powerDraw = Mathf.Round(l.Slider(powerDraw, 0f, 5000f) / 10f) * 10f;
-
-            if (l.ButtonTextLabeled("DNDM_Replicator_DefaultQuality".Translate(), defaultQuality.GetLabel().CapitalizeFirst()))
-            {
-                var opts = new List<FloatMenuOption>();
-                foreach (QualityCategory q in Enum.GetValues(typeof(QualityCategory)))
-                {
-                    var qq = q;
-                    opts.Add(new FloatMenuOption(qq.GetLabel().CapitalizeFirst(), () => defaultQuality = qq));
-                }
-                Find.WindowStack.Add(new FloatMenu(opts));
-            }
-            Check(l, "DNDM_Replicator_AllowQualityChoice", ref allowQualityChoice);
-            bool before = includeMinified;
-            Check(l, "DNDM_Replicator_IncludeMinified", ref includeMinified);
-            bool beforeMods = allowModItems;
-            Check(l, "DNDM_Replicator_AllowModItems", ref allowModItems);
-            if (before != includeMinified || beforeMods != allowModItems) ReplicatorCatalog.Invalidate();
-
-            l.GapLine();
-            l.Label("DNDM_Replicator_Tiers".Translate(DNDMMod.Settings.Tier(1).ToString("0.#"), DNDMMod.Settings.Tier(2).ToString("0.#"), DNDMMod.Settings.Tier(3).ToString("0.#")));
-            l.GapLine();
-
-            if (l.ButtonText((showModList ? "DNDM_Replicator_HideModList" : "DNDM_Replicator_ShowModList").Translate(excludedMods.Count)))
-                showModList = !showModList;
-            if (showModList)
-            {
-                l.Label("DNDM_Replicator_ModListHint".Translate());
-                foreach (var (mcp, count) in ReplicatorCatalog.ModsWithThings())
-                {
-                    string id = mcp.PackageId?.ToLowerInvariant();
-                    if (id == null) continue;
-                    bool ex = excludedMods.Contains(id);
-                    bool was = ex;
-                    l.CheckboxLabeled("DNDM_Replicator_ExcludeMod".Translate(mcp.Name, count), ref ex);
-                    if (ex != was)
-                    {
-                        if (ex) excludedMods.Add(id); else excludedMods.Remove(id);
-                        ReplicatorCatalog.Invalidate();
-                    }
-                }
-                if (excludedMods.Count > 0 && l.ButtonText("DNDM_Replicator_ClearExcluded".Translate()))
-                {
-                    excludedMods.Clear();
-                    ReplicatorCatalog.Invalidate();
-                }
-            }
-        }
     }
 }

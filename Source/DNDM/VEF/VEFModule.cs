@@ -49,14 +49,6 @@ namespace DNDM
 
         public override bool SubAreaOn(string sub) => sub == "Tap" ? tapOn : sub == "Totem" ? totemOn : true;
 
-        public override void ExposeData()
-        {
-            Scribe_Values.Look(ref tapOn, "VEF_on_Tap", true);
-            Scribe_Values.Look(ref totemOn, "VEF_on_Totem", true);
-            Scribe_Values.Look(ref tapSurplusPerDay, "VEF_tapSurplusPerDay", 6000f);
-            Scribe_Values.Look(ref tapFeedsConverters, "VEF_tapFeedsConverters", true);
-            tapSurplusPerDay = Mathf.Clamp(tapSurplusPerDay, 0f, 1000000f);
-        }
 
         public override void OnDefsLoaded() => PipeBridge.Init();
     }

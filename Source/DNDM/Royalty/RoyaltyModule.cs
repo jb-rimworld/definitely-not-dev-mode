@@ -38,7 +38,6 @@ namespace DNDM
         public bool waiveApparelFood = true;
         /// <summary>Honor amounts of the three Notary buttons.</summary>
         public int[] honorSteps = { 1, 10, 100 };
-        public bool standingKeepWorking = true;
 
         readonly ThingDef[][] defs = new ThingDef[4][];
 
@@ -48,12 +47,7 @@ namespace DNDM
         public ThingDef[] Defs(Fam f) => defs[(int)f];
         public float Radius(int tier) => FaithUtil.Radius(radius, tier);
 
-        public static bool Live(Fam f)
-        {
-            var m = Instance;
-            if (m == null || !m.Available) return false;
-            return DNDMAreas.On("Royalty/" + FamName[(int)f]) || m.standingKeepWorking;
-        }
+        public static bool Live(Fam f) => DNDMAreas.Works("Royalty/" + FamName[(int)f]);
 
         public static bool NotaryStands()
         {
@@ -85,21 +79,6 @@ namespace DNDM
         }
 
         // ---------------- save ----------------
-        public override void ExposeData()
-        {
-            for (int i = 0; i < on.Length; i++) Scribe_Values.Look(ref on[i], "Royalty_on_" + FamName[i], true);
-            float[] r0 = { 9.9f, 19.9f, 0f }, f0 = { 0.25f, 0.5f, 0.99f };
-            int[] h0 = { 1, 10, 100 };
-            for (int t = 0; t < 3; t++)
-            {
-                Scribe_Values.Look(ref radius[t], "Royalty_radius_Mk" + FaithUtil.Roman[t], r0[t]);
-                Scribe_Values.Look(ref fontPerHour[t], "Royalty_fontPerHour_Mk" + FaithUtil.Roman[t], f0[t]);
-                Scribe_Values.Look(ref honorSteps[t], "Royalty_honorStep" + (t + 1), h0[t]);
-            }
-            Scribe_Values.Look(ref titleGrantsRewards, "Royalty_titleGrantsRewards", true);
-            Scribe_Values.Look(ref waiveApparelFood, "Royalty_waiveApparelFood", true);
-            Scribe_Values.Look(ref standingKeepWorking, "Royalty_standingKeepWorking", true);
-        }
 
         // ---------------- defs ----------------
         public override void OnDefsLoaded()

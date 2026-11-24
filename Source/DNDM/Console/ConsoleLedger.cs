@@ -117,7 +117,7 @@ namespace DNDM
         {
             if (frozen.Count == 0) return;
             if (Find.TickManager.TicksGame % 60 != 0) return;
-            if (!DNDMAreas.On("Console")) return;
+            if (!DNDMAreas.Works("Console")) return;
             tmpById.Clear();
             foreach (Pawn p in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive) tmpById[p.thingIDNumber] = p;
             for (int i = 0; i < frozen.Count; i++)

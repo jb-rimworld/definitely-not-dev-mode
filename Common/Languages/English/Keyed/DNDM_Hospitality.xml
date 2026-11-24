@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DNDM_Tab_Hospitality>Hospitality</DNDM_Tab_Hospitality>
   <DNDM_Hospitality_Intro>Only here because Hearth &amp; Harbor is running. Four buildings that make an inn, a casino and a bank behave: a Concierge that sends guests every day, an ATM that pays into your Silverline account, a Croupier that fixes the odds and a Critic that loves everyone. All free, all switched on and off separately. Existing buildings keep working when you switch one off.</DNDM_Hospitality_Intro>
 
   <DNDM_Hospitality_On_Concierge>Devil's Concierge: available to build</DNDM_Hospitality_On_Concierge>
