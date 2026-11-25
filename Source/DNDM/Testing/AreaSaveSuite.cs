@@ -107,7 +107,9 @@ namespace DNDM.Testing
             else t.Note("no Anomaly: anomaly part skipped");
 
             // Gravship: a small ship (engine, Devil's thruster + fuel tank + flight computer) launched with a Devil's anchor on the map
-            if (ModsConfig.OdysseyActive && GravshipModule.Instance != null)
+            // DNDM_NO_FLIGHT=1 (removal runs): no ship in flight; landing needs a player's choice the probe cannot give
+            if (System.Environment.GetEnvironmentVariable("DNDM_NO_FLIGHT") == "1") t.Note("DNDM_NO_FLIGHT: gravship part skipped");
+            else if (ModsConfig.OdysseyActive && GravshipModule.Instance != null)
             {
                 var ship = new CellRect(r.minX + 2, r.minZ + 8, 12, 8);
                 foreach (var c in ship) Substructure(map, c);

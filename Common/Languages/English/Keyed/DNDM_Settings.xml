@@ -735,6 +735,8 @@
   <DNDM.Page.creatormods>Creator: mods</DNDM.Page.creatormods>
   <DNDM.Page.productionmods>Production: mods</DNDM.Page.productionmods>
   <DNDM.Page.zerobuildmods>Zero Build: mods</DNDM.Page.zerobuildmods>
+  <DNDM.FirstStartPitch>Cheat buildings in their own "Devil's" architect tab. Pick how strong Mk. I / II / III are; every area can be switched off later in Mod settings.</DNDM.FirstStartPitch>
+  <DNDM.Page.removal>Remove the mod</DNDM.Page.removal>
   <DNDM.Enum.QualityCategory.Awful>Awful</DNDM.Enum.QualityCategory.Awful>
   <DNDM.Enum.QualityCategory.Poor>Poor</DNDM.Enum.QualityCategory.Poor>
   <DNDM.Enum.QualityCategory.Normal>Normal</DNDM.Enum.QualityCategory.Normal>

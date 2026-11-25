@@ -735,6 +735,8 @@
   <DNDM.Page.creatormods>Schöpfer: Mods</DNDM.Page.creatormods>
   <DNDM.Page.productionmods>Produktion: Mods</DNDM.Page.productionmods>
   <DNDM.Page.zerobuildmods>Zero Build: Mods</DNDM.Page.zerobuildmods>
+  <DNDM.FirstStartPitch>Cheat-Gebäude in einem eigenen Architekt-Reiter „Teufelskram“. Wähle, wie stark Mk. I / II / III sind; jeder Bereich lässt sich später in den Mod-Einstellungen ausschalten.</DNDM.FirstStartPitch>
+  <DNDM.Page.removal>Mod entfernen</DNDM.Page.removal>
   <DNDM.Enum.QualityCategory.Awful>Schrecklich</DNDM.Enum.QualityCategory.Awful>
   <DNDM.Enum.QualityCategory.Poor>Schlecht</DNDM.Enum.QualityCategory.Poor>
   <DNDM.Enum.QualityCategory.Normal>Normal</DNDM.Enum.QualityCategory.Normal>

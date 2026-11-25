@@ -170,7 +170,7 @@ namespace DNDM
         public int Prune()
         {
             var alive = new HashSet<int>();
-            foreach (Pawn p in PawnsFinder.All_AliveOrDead) if (p != null && !p.Dead && !p.Discarded) alive.Add(p.thingIDNumber);
+            foreach (Pawn p in PawnsFinder.All_AliveOrDead) if (p != null && !p.Dead && !p.Destroyed && !p.Discarded) alive.Add(p.thingIDNumber);
             int n = frozen.RemoveAll(f => !alive.Contains(f.pawnId));
             int before = Freed.Count;
             Freed.RemoveWhere(id => !alive.Contains(id));

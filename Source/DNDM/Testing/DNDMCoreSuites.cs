@@ -123,7 +123,9 @@ namespace DNDM.Testing
             t.Check(gate.AllowsPlacing(door, other, Rot4.North, t.Map, null, standing).Accepted, "reinstalling a standing (minified) one stays allowed");
             t.Check(DNDMAreas.DefWorks(door) && standing.GetInspectString().Contains("DNDM_AreaOffKeeps".Translate().ToString()), "the standing door keeps working and says so in the inspect pane");
             g.Set("dndm.offStopsStanding", true); Apply();
-            t.Check(!DNDMAreas.DefWorks(door) && standing.GetInspectString().Contains("DNDM_AreaOffStopped".Translate().ToString()), "with \"switched-off areas also stop\": not working, inspect pane says so");
+            // doors never stop (a stopped door could trap pawns): the inspect pane says that instead of "stopped" (player review P1)
+            t.Check(!DNDMAreas.DefWorks(door) && !DNDMAreas.Stopped(standing) && standing.GetInspectString().Contains("DNDM_AreaOffKeepsAlways".Translate().ToString()),
+                "with \"switched-off areas also stop\": the area stops, the door keeps working and the inspect pane says so");
             g.Set("dndm.offStopsStanding", false); g.Set("dndm.extrasOnInstantDoor", true); Apply();
             t.Check(gate.IsBuildDesignatorVisible(door) && DNDMAreas.DefWorks(door), "switched on again: visible and working");
             standing.Destroy(DestroyMode.Vanish);

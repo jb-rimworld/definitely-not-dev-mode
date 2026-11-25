@@ -175,6 +175,8 @@ def keyed(lang):
         add(P + ".Compat." + cat_key(c["name"]) + ".What", c["en"], c["de"])
     for pg in S.PAGES:
         add(P + ".Page." + pg["id"], pg["en"], pg["de"])
+    for k, en, ge in S.EXTRA_KEYS:
+        add(P + "." + k, en, ge)
     for et, vals in S.ENUMS.items():
         for name, en, ge in vals:
             add(P + ".Enum." + et + "." + name, en, ge)

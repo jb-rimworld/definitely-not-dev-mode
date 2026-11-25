@@ -1003,3 +1003,11 @@ ENUMS = {
     "DNDMIngredientMode": [("Vanilla", "Leave them alone", "Unverändert lassen"), ("OneUnit", "One unit of one ingredient", "Eine Einheit einer Zutat"),
                            ("None", "No ingredients at all", "Gar keine Zutaten")],
 }
+
+# keys of registrations made in code (DNDMSettingsSetup / KitInfo), so the generated files hold every key kit.defs asks for
+EXTRA_KEYS = [
+    ("FirstStartPitch",
+     "Cheat buildings in their own \"Devil's\" architect tab. Pick how strong Mk. I / II / III are; every area can be switched off later in Mod settings.",
+     "Cheat-Gebäude in einem eigenen Architekt-Reiter „Teufelskram“. Wähle, wie stark Mk. I / II / III sind; jeder Bereich lässt sich später in den Mod-Einstellungen ausschalten."),
+    ("Page.removal", "Remove the mod", "Mod entfernen"),
+]

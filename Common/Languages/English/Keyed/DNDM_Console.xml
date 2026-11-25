@@ -31,7 +31,7 @@
   <DNDM_Console_Undone>Undone: {0}</DNDM_Console_Undone>
   <DNDM_Console_Failed>The Devil declined "{0}": {1}</DNDM_Console_Failed>
   <DNDM_Console_NoUndo>This one cannot be undone. Not even by the Devil.</DNDM_Console_NoUndo>
-  <DNDM_Console_FinalMark>[final]</DNDM_Console_FinalMark>
+  <DNDM_Console_FinalMark>(final)</DNDM_Console_FinalMark>
   <DNDM_Console_Footer>Every edit is one step. Undo takes back the last one while this window is open.</DNDM_Console_Footer>
   <DNDM_Console_NoMatch>No match.</DNDM_Console_NoMatch>
   <DNDM_Console_Set>Set</DNDM_Console_Set>
