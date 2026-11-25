@@ -109,7 +109,7 @@ namespace DNDM
     /// <summary>Power from every held entity on the map: body size x watts per body size (vanilla 200) x factor. No vanilla cap, no damage to the entity.</summary>
     public class CompPowerPlantDevilsElectro : CompPowerPlant
     {
-        float cached;
+        [JBFramework.KitTransient("output of the last calculation, recomputed every 250 ticks")] float cached;
         [JBFramework.KitTransient("tick of the last output calculation, recomputed every 250 ticks")] int cachedTick = -9999;
 
         CompProperties_DevilsElectro P => (CompProperties_DevilsElectro)props;

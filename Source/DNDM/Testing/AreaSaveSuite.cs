@@ -179,7 +179,11 @@ namespace DNDM.Testing
                     {
                         var mech = PawnById(f[1]);
                         var bh = mech?.health.hediffSet.hediffs.OfType<Hediff_DNDMBand>().FirstOrDefault();
-                        t.Check(bh != null && mech.mechanitor?.TotalBandwidth.ToString() == f[2], "the band hediff is back, bandwidth " + mech?.mechanitor?.TotalBandwidth + " (was " + f[2] + ")");
+                        // the bonus follows the band nodes standing now (dndm.saveload in the same run adds nodes after this suite's phase 1)
+                        var gm2 = GenesModule.Instance;
+                        int expect = 0;
+                        for (int ti = 0; ti < 3; ti++) if (gm2?.bands[ti] != null) expect += map.listerThings.ThingsOfDef(gm2.bands[ti]).Count(x => x.Faction == Faction.OfPlayer) * gm2.BandBonus(ti + 1);
+                        t.Check(bh != null && bh.Bonus == expect, "the band hediff is back, +" + bh?.Bonus + " = the nodes on the map (" + expect + "; bandwidth " + mech?.mechanitor?.TotalBandwidth + ", was " + f[2] + " before other nodes were placed)");
                         break;
                     }
                     case "hunger":
