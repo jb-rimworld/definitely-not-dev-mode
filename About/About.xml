@@ -40,33 +40,15 @@
     <li>SmashPhil.VehicleFramework</li>
     <li>vanillaracesexpanded.android</li>
   </loadAfter>
-  <description>Cheat buildings instead of the dev console. Free walls and instant doors, healing beds, reactors that need no fuel, an item spawner, a pawn editor you stand on, and extra buildings for every DLC. All of it sits in its own "Devil's" architect tab. A colonist still has to build them, so it is definitely not Dev Mode.
+  <description>Cheat buildings instead of the dev console: free walls and instant doors, healing beds, reactors without fuel, an item spawner (Devil's Creator), a pawn editor you stand on (Devil's Console) and extra buildings for every DLC and for nine other mods. All of it sits in its own "Devil's" architect tab, one entry per family, mostly in three strengths (Mk. I / II / III) that you can change in place. A colonist still has to build them, so it is definitely not Dev Mode.
 
-== WHAT YOU GET ==
-- Own architect tab "Devil's", one entry per family. Pick the entry, then Mk. I / II / III (x3 / x10 / x100 by default), then the material for walls and doors.
-- "Change tier" on a placed building: free, instant, keeps material, hit points, paint, storage, bills and battery charge.
-- One building rule: Devil's things cost nothing; Devil's Walls and Instant Doors take exactly 1 unit of any material.
-- Core areas: Light, Floors (mud, plasteel, healing, fertile, prison...), Walls, Furniture (healing beds, noble bureau, emanator), Power, Temperature, Defense, Extras (infinite shelf, research bank that finishes the current project on request, growth lamp, mood aura, healing station, instant doors).
-- Devil's Creator: makes any item, with 387 presets.
-- Devil's Console: stand on it and edit a pawn (skills, passions, traits, health, needs, genes, faith, royalty, relations), with undo. It also calls in a new colonist and clears the skies (weather and bad map conditions).
-- DLC areas, shown only with their DLC: Genes and Mechs (Biotech), Faith (Ideology), Crown (Royalty), Gravship (Odyssey), The Unknown (Anomaly).
-- Mod areas, shown only with that mod: Hearth &amp; Harbor, Vanilla Expanded Framework, Misc. Robots, Dubs Bad Hygiene, Vanilla Psycasts Expanded, Rimefeller, Rimatomics, Vehicle Framework, VRE Android.
-- Two sledgehammers, off by default: Production (every recipe) and Zero Build (every building of the game).
+Settings: one switch per area, per save, with presets. A switched-off area disappears from the architect menu; what stands keeps working unless you tell it to stop. Your 1.x settings are taken over.
 
-== SETTINGS ==
-Mod settings (JB Framework window): an overview with a switch per area, a page per area with search, typed numbers and presets Subtle / Generous / Absurd for the Mk. factors. Settings are per save; the template is used for new games. A switched-off area disappears from the architect menu and what already stands keeps working; one setting makes it stop as well (doors, walls, storage and batteries never stop). Your settings from version 1.x are taken over.
+Needs Harmony and JB Framework. Built and tested on RimWorld 1.7. There is no 1.6 build of this mod. Cheat things are never sold by traders and never given to NPCs. Adding the mod mid-game is fine.
 
-== COMPATIBILITY ==
-- Needs Harmony and JB Framework. DLCs and the other mods are optional and detected by themselves (Compatibility page in the settings).
-- Built and tested on RimWorld 1.7. There is no 1.6 build of this mod.
-- Cheat things are never sold by traders and never given to NPCs; a colonist who leaves your faction loses the Devil's genes until they come back. Market value 0 by default, so raids do not grow with them.
-- Adding the mod mid-game is fine.
-- Removing it: in the mod settings open "Remove the mod" and press "Prepare this save for removal (all areas)", then save. That save loads without the mod and without a single red error. Without preparing, the colony still loads and plays on, but the game shows red "could not find class" errors once while loading and every Devil's building and floor is gone.
-- Multiplayer: not supported, not tested.
+Removing it: Mod settings, "Remove the mod", "Prepare this save for removal (all areas)", then save. That save loads without the mod and without a single red error. Without preparing, the colony still loads and plays on, but the game shows red "could not find class" errors once while loading and every Devil's building and floor is gone.
 
-== KEYWORDS ==
-cheat, cheat buildings, god mode, dev mode, sandbox, creative mode, overpowered, easy mode, unlimited, spawner, item spawner, pawn editor, free walls
+Keywords: cheat, cheat buildings, god mode, dev mode, sandbox, creative mode, item spawner, pawn editor.
 
-== TRANSPARENCY ==
-Built with the help of Claude Code. Source: https://github.com/jb-rimworld/definitely-not-dev-mode. Copyright Julius Berger; the code is MIT licensed.</description>
+Multiplayer: not supported, not tested. Built with the help of Claude Code. Source: https://github.com/jb-rimworld/definitely-not-dev-mode (MIT).</description>
 </ModMetaData>
