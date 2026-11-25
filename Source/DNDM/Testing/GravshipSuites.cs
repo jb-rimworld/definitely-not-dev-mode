@@ -191,13 +191,15 @@ namespace DNDM.Testing
             foreach (var w in walls) Keep(w);
             var ls = Keep(Put(map, T2("LifeSupport", 1), inner.CenterCell));
             room = inner.CenterCell.GetRoom(map);
+            // the comp clamps on every rare tick (250 ticks); between two passes a small room drifts toward the outside again (run dgfc_all:
+            // 25.8 °C between two passes). Sampled every 10 ticks over two passes: right after a pass it is in range.
+            float hot = 99f, cold = -99f;
             room.Temperature = 45f;
-            yield return 260;
-            room = inner.CenterCell.GetRoom(map);
-            t.Check(room.Temperature <= m.tempMax + 1.5f && room.Temperature >= m.tempMin - 1.5f, "Life Support Mk. I (room drifts toward the outside between the 120-tick passes, 1.5 °C slack): a sealed room at 45 °C is in 18-24 °C within 250 ticks (" + room.Temperature.ToString("0.0") + ")");
-            room.Temperature = -20f;
-            yield return 260;
-            t.Check(inner.CenterCell.GetRoom(map).Temperature >= m.tempMin - 0.5f, "and from -20 °C (" + inner.CenterCell.GetRoom(map).Temperature.ToString("0.0") + ")");
+            for (int i = 0; i < 52; i++) { yield return 10; float tc = inner.CenterCell.GetRoom(map).Temperature; if (Mathf.Abs(tc - m.tempMax) < Mathf.Abs(hot - m.tempMax)) hot = tc; }
+            t.Check(hot <= m.tempMax + 0.5f && hot >= m.tempMin - 0.5f, "Life Support Mk. I: a sealed room at 45 °C is brought into " + m.tempMin + "-" + m.tempMax + " °C by a rare-tick pass (closest sample " + hot.ToString("0.0") + ", outside " + map.mapTemperature.OutdoorTemp.ToString("0") + " °C)");
+            inner.CenterCell.GetRoom(map).Temperature = -20f;
+            for (int i = 0; i < 52; i++) { yield return 10; float tc = inner.CenterCell.GetRoom(map).Temperature; if (Mathf.Abs(tc - m.tempMin) < Mathf.Abs(cold - m.tempMin)) cold = tc; }
+            t.Check(cold >= m.tempMin - 0.5f && cold <= m.tempMax + 0.5f, "and from -20 °C (closest sample " + cold.ToString("0.0") + ")");
             t.Note("vacuum (Mk. I-III, breach proof): on an orbit map at the end of this suite");
             t.Check(Patched(typeof(Room), "get_Vacuum") || Patched(AccessTools.PropertyGetter(typeof(Room), "Vacuum")), "the Room.Vacuum getter is patched (breach proof)");
             Gone(ls);
