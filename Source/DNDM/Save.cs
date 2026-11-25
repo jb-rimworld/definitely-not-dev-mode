@@ -141,6 +141,8 @@ namespace DNDM
             if (k == null || Current.ProgramState != ProgramState.Playing) { report.Add("No game is running."); return report; }
             int flying = InFlight();
             if (flying > 0) report.Add("DNDM_Removal_InFlight".Translate(flying));
+            // saves from now on are written as the game without DNDM reads them (DNDMHashLayout); not while a ship still carries ours
+            DNDMHashLayout.Prepared = flying == 0;
             foreach (var m in DNDMRegistry.Modules)
             {
                 if (!DNDMSettingsSetup.HasSection(m)) continue;
