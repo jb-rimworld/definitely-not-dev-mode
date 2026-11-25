@@ -10,8 +10,9 @@ Library: H&H `hhart.style` (Canvas, Frame, slab, cabinet, palette). This module 
 """
 import math
 import sys
+from pathlib import Path
 
-sys.path.insert(0, "/Users/julius/Documents/Coding/22_RimWorld/HearthHarbor/tools/art")
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "HearthHarbor" / "tools" / "art"))  # the hhart pipeline next to this repo
 from hhart.style import *  # noqa: F401,F403  (Canvas, Frame, slab, cabinet, P, OUT, light, dark, mix, arc_pts, rrect_pts, U)
 from hhart.style import Canvas, Frame, P, OUT, light, dark, mix, arc_pts  # explicit for linters
 

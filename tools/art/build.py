@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-sys.path.insert(0, "/Users/julius/Documents/Coding/22_RimWorld/HearthHarbor/tools/art")
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "HearthHarbor" / "tools" / "art"))  # the hhart pipeline next to this repo
 import numpy as np
 import resvg_py
 from PIL import Image, ImageDraw, ImageFont
