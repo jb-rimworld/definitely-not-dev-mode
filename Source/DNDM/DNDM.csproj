@@ -5,6 +5,10 @@
     <AssemblyName>DNDM</AssemblyName>
     <RootNamespace>DNDM</RootNamespace>
     <NoWarn>$(NoWarn);CS8981</NoWarn>
+    <!-- the missing-framework guard (JBFramework/build/JBGuard.props; LoadFolders.xml loads it only without the framework) -->
+    <JBGuard>true</JBGuard>
+    <JBGuardLoss>its Devil's buildings, floors and genes</JBGuardLoss>
+    <JBGuardLossDe>alle Teufels-Gebäude, -Böden und -Gene</JBGuardLossDe>
   </PropertyGroup>
   <Import Project="$(MSBuildProjectDirectory)/../../../JBFramework/build/JBMod.props" />
 </Project>
