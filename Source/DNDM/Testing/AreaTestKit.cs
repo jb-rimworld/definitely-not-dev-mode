@@ -198,24 +198,12 @@ namespace DNDM.Testing
             }
         }
 
-        public static bool Shot(string name)
+        /// <summary>A screenshot through the harness when JB_UI_SHOTS is set; true when one was taken.</summary>
+        public static bool Shot(TestContext t, string name)
         {
-            string dir = ShotDir;
-            if (dir == null) return false;
-            try
-            {
-                Directory.CreateDirectory(dir);
-                ScreenCapture.CaptureScreenshot(Path.Combine(dir, name + ".png"));
-                return true;
-            }
-            catch (Exception e) { Log.Warning("[DNDM test] screenshot failed: " + e.Message); return false; }
-        }
-
-        /// <summary>Waits until <paramref name="frames"/> more frames were drawn (ticks run many per frame). Gives up after 3000 ticks.</summary>
-        public static IEnumerable<int> Frames(int frames)
-        {
-            int until = Time.frameCount + frames, guard = 0;
-            while (Time.frameCount < until && guard++ < 3000) yield return 1;
+            if (ShotDir == null) return false;
+            t.Shot(name);
+            return true;
         }
 
         /// <summary>Every buildable DNDM ThingDef of an area (module id), sorted by family and tier.</summary>

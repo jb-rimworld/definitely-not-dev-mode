@@ -110,7 +110,7 @@ namespace DNDM
     public class CompPowerPlantDevilsElectro : CompPowerPlant
     {
         float cached;
-        int cachedTick = -9999;
+        [JBFramework.KitTransient("tick of the last output calculation, recomputed every 250 ticks")] int cachedTick = -9999;
 
         CompProperties_DevilsElectro P => (CompProperties_DevilsElectro)props;
 

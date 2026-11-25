@@ -114,6 +114,10 @@ for r in S.ROWS:
     if flag(r, "restart"): call += ".NeedsRestart()"
     st = flag(r, "step")
     if st: call += ".WithStep(%s)" % num(st)
+    rq = flag(r, "requires")
+    if rq:
+        rk, _, state = rq.partition(":")
+        call += ".RequiresSetting(%s, %s)" % (cs(rk), "false" if state == "off" else "true")
     hd = flag(r, "hard")
     if hd:
         a, bb = hd.split(","); call += ".HardLimits(%s, %s)" % (num(a), num(bb))
@@ -138,8 +142,9 @@ W("")
 W("        internal static void Pages(KitRegistry r)")
 W("        {")
 for pg in S.PAGES:
-    W("            r.Page(%s, %s, %s).WithOrder(%d).InSection(%s)%s;" % (cs(pg["id"]), cs(pg["en"]), pg["draw"], pg["order"], cs(pg["section"]),
-                                                              ".WithIcon(%s)" % cs(pg["icon"]) if pg.get("icon") else ""))
+    W("            r.Page(%s, %s, %s).WithOrder(%d).InSection(%s)%s%s;" % (cs(pg["id"]), cs(pg["en"]), pg["draw"], pg["order"], cs(pg["section"]),
+                                                              ".WithIcon(%s)" % cs(pg["icon"]) if pg.get("icon") else "",
+                                                              ".AsGlobal()" if pg.get("globalpage") else ""))
 W("        }")
 W("    }")
 W("}")

@@ -127,12 +127,8 @@ namespace DNDM.Testing
             }
         }
 
-        /// <summary>Delivers pending setting changes to DNDM now (as the framework does on the next frame) and re-applies dirty areas.</summary>
-        public static void Apply()
-        {
-            try { typeof(KitMod).GetMethod("FlushChanges", BindingFlags.Instance | BindingFlags.NonPublic)?.Invoke(K, null); } catch { }
-            DNDMSync.TryFlush();
-        }
+        /// <summary>Takes the changed settings now (the framework would deliver them on the next frame) and re-applies every area.</summary>
+        public static void Apply() => DNDMSync.ApplyNow();
 
         // menus --------------------------------------------------------------------------------------------------------------
         static readonly FieldInfo optionsField = typeof(FloatMenu).GetField("options", BindingFlags.Instance | BindingFlags.NonPublic);

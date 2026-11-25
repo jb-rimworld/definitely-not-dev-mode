@@ -135,7 +135,7 @@ namespace DNDM.Testing
             // target refresh (realtime clock on Waylith): a pawn walking into reach appears without reopening
             var b = Keep(Colonist(map, cell + new IntVec3(6, 0, 0)));
             float rt0 = Time.realtimeSinceStartup;
-            foreach (var y in Frames(30)) yield return y;
+            foreach (var y in t.Frames(30)) yield return y;
             float rt1 = Time.realtimeSinceStartup;
             dlg.RefreshTargets();
             t.Check(rt1 > rt0, "unverified point: Time.realtimeSinceStartup advances on Waylith (" + rt0.ToString("0.00") + " -> " + rt1.ToString("0.00") + ")");

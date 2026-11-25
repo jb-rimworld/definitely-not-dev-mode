@@ -201,12 +201,12 @@ namespace DNDM.Testing
             t.Check(!dlgR.AnyChooseOneChanges, "with a Scriptorium the getter says \"no one-change limit\" (direct call)");
             Spy.Patch();
             Find.WindowStack.Add(dlgR);
-            foreach (var y in Frames(4)) yield return y;
+            foreach (var y in t.Frames(4)) yield return y;
             var structMode = Spy.Modes.Where(x => x.Key == newIdeo.StructureMeme).Select(x => x.Value).ToList();
             t.Check(structMode.Count > 0 && structMode.All(x => x == IdeoEditMode.Reform), "drawn reform window: the structure meme stays editable after a style change (modes: " + string.Join(",", structMode.Distinct()) + ") — the patch is not inlined away");
             Gone(scr);
             Spy.Modes.Clear();
-            foreach (var y in Frames(4)) yield return y;
+            foreach (var y in t.Frames(4)) yield return y;
             structMode = Spy.Modes.Where(x => x.Key == newIdeo.StructureMeme).Select(x => x.Value).ToList();
             t.Check(dlgR.AnyChooseOneChanges && structMode.Count > 0 && structMode.All(x => x == IdeoEditMode.None), "Scriptorium removed: the one-change limit is back (structure meme greyed: " + string.Join(",", structMode.Distinct()) + ")");
             dlgR.Close(false);

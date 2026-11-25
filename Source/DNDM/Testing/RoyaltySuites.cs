@@ -76,11 +76,11 @@ namespace DNDM.Testing
                 dlg.forcePause = false; dlg.absorbInputAroundWindow = false; dlg.closeOnClickedOutside = false;
                 AreaKit.SetField(dlg, "pawn", noble);
                 int errs = Find.WindowStack.Windows.Count;
-                foreach (var y in Frames(3)) yield return y;
-                Shot("royalty_notary_all_" + LanguageDatabase.activeLanguage?.folderName);
+                foreach (var y in t.Frames(3)) yield return y;
+                Shot(t, "royalty_notary_all_" + LanguageDatabase.activeLanguage?.folderName);
                 AreaKit.SetField(dlg, "search", "baron");
-                foreach (var y in Frames(3)) yield return y;
-                Shot("royalty_notary_baron_" + LanguageDatabase.activeLanguage?.folderName);
+                foreach (var y in t.Frames(3)) yield return y;
+                Shot(t, "royalty_notary_baron_" + LanguageDatabase.activeLanguage?.folderName);
                 t.Check(Find.WindowStack.IsOpen(dlg), "the dialog draws (all titles, then searched \"baron\") and stays open");
                 var baron = DefDatabase<RoyalTitleDef>.GetNamed("Baron");
                 var hits = empire.def.RoyalTitlesAwardableInSeniorityOrderForReading.Where(x => x.GetLabelFor(noble).ToLowerInvariant().Contains("baron") || x.defName.ToLowerInvariant().Contains("baron")).ToList();

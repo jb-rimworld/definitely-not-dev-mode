@@ -55,9 +55,9 @@ namespace DNDM.Testing
                 {
                     foreach (var w in Find.WindowStack.Windows.ToList()) if (w is LudeonTK.EditWindow_Log || w is Dialog_MessageBox || w is FloatMenu) w.Close(false);
                     Find.CameraDriver.SetRootPosAndSize(r.CenterCell.ToVector3Shifted(), size);
-                    foreach (var y in Frames(6)) yield return y;
-                    t.Check(Shot("dndm_area_" + area + "_" + (size < 12f ? "close" : "normal")), area + " screenshot at zoom " + size);
-                    foreach (var y in Frames(3)) yield return y;
+                    foreach (var y in t.Frames(6)) yield return y;
+                    t.Check(Shot(t, "dndm_area_" + area + "_" + (size < 12f ? "close" : "normal")), area + " screenshot at zoom " + size);
+                    foreach (var y in t.Frames(3)) yield return y;
                 }
                 foreach (var m in made) Gone(m);
             }

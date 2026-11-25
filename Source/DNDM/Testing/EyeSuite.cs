@@ -32,23 +32,23 @@ namespace DNDM.Testing
             t.Note("order: " + string.Join(" | ", entries.Select(d => d.Label)));
 
             Find.MainTabsRoot.SetCurrentTab(MainButtonDefOf.Architect, false);
-            foreach (var y in Frames(3)) yield return y;
+            foreach (var y in t.Frames(3)) yield return y;
             var arch = MainButtonDefOf.Architect.TabWindow as MainTabWindow_Architect;
             var panels = AccessTools.Field(typeof(MainTabWindow_Architect), "desPanelsCached")?.GetValue(arch) as List<ArchitectCategoryTab>;
             var mine = panels?.FirstOrDefault(p => p.def == tab);
             t.Check(mine != null, "the architect lists the Devil's tab (" + panels?.Count + " tabs)");
             if (arch != null && mine != null) arch.selectedDesPanel = mine;
-            foreach (var y in Frames(6)) yield return y;
-            Shot("dndm_eye_architect_devils");
-            foreach (var y in Frames(2)) yield return y;
+            foreach (var y in t.Frames(6)) yield return y;
+            Shot(t, "dndm_eye_architect_devils");
+            foreach (var y in t.Frames(2)) yield return y;
             Find.MainTabsRoot.EscapeCurrentTab(false);
 
             var dlg = new Dialog_ModSettings(K.Mod) { forcePause = false };
             Find.WindowStack.Add(dlg);
-            foreach (var y in Frames(8)) yield return y;
+            foreach (var y in t.Frames(8)) yield return y;
             t.Check(dlg.IsOpen, "the settings window opens");
-            Shot("dndm_eye_settings_overview");
-            foreach (var y in Frames(2)) yield return y;
+            Shot(t, "dndm_eye_settings_overview");
+            foreach (var y in t.Frames(2)) yield return y;
             dlg.Close(false);
         }
     }

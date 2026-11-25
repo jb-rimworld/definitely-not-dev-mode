@@ -185,6 +185,7 @@ namespace DNDM
         public override void Apply()
         {
             Sanitize();
+            DNDMEdits.Ed?.Restore("power");   // XML outputs back; the values below are computed from them
             // ---- generators -------------------------------------------------------------------------------------------
             for (int i = 0; i < 3; i++) SetOutput(reactorDefs[i], reactorWatts[i]);
             SetOutput(windDef, VanillaBase(windDef) * windFactor);
@@ -207,17 +208,16 @@ namespace DNDM
         /// <summary>Output in positive Watts for a CompPowerPlant* def (the vanilla field stores production as negative consumption).</summary>
         static void SetOutput(ThingDef def, float watts)
         {
-            var p = def?.GetCompProperties<CompProperties_Power>();
-            if (p == null || BasePowerRef == null) return;
-            BasePowerRef(p) = -Mathf.Max(0f, watts);
+            if (def?.GetCompProperties<CompProperties_Power>() == null) return;
+            DNDMEdits.Comp<CompProperties_Power>(def, "basePowerConsumption", -Mathf.Max(0f, watts), "power");
         }
 
-        /// <summary>The XML value of a wind/solar def (positive W), remembered once so repeated Apply() does not compound.</summary>
+        /// <summary>The XML value of a wind/solar def (positive W); Apply restores the "power" edits first, so this is never compounded.</summary>
         static float VanillaBase(ThingDef def)
         {
             var p = def?.GetCompProperties<CompProperties_Power>();
             if (p == null || BasePowerRef == null) return 0f;
-            return -Orig.Remember(p, def.defName + "|baseW", BasePowerRef(p));
+            return -BasePowerRef(p);
         }
 
         /// <summary>

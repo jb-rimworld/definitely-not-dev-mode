@@ -989,11 +989,11 @@ COMPAT = [
 
 PAGES = [
     dict(id="creatormods", en="Creator: mods", de="Schöpfer: Mods", draw="DNDMPages.DrawCreatorMods", section="replicator", order=200,
-         icon="Things/DNDM/Production/DevilCreator_MkIII_south"),
+         icon="Things/DNDM/Production/DevilCreator_MkIII_south", globalpage=True),
     dict(id="productionmods", en="Production: mods", de="Produktion: Mods", draw="DNDMPages.DrawProductionMods", section="production", order=210,
-         icon="Things/DNDM/Production/DevilCreator_MkI_south"),
+         icon="Things/DNDM/Production/DevilCreator_MkI_south", globalpage=True),
     dict(id="zerobuildmods", en="Zero Build: mods", de="Zero Build: Mods", draw="DNDMPages.DrawZeroBuildMods", section="zerobuild", order=220,
-         icon="Things/DNDM/Walls/Icons/DevilEverlastingWall_MenuIcon"),
+         icon="Things/DNDM/Walls/Icons/DevilEverlastingWall_MenuIcon", globalpage=True),
 ]
 
 ENUMS = {

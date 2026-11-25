@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using HarmonyLib;
 using JBFramework;
 using RimWorld;
 using Verse;
@@ -121,11 +120,14 @@ namespace DNDM
             }
         }
 
-        /// <summary>Re-applies the dirty modules unless the settings window is still open (then on close).</summary>
-        public static void TryFlush()
+        /// <summary>
+        /// Re-applies the dirty modules unless the settings window is still open (then <see cref="DNDMMod"/>'s
+        /// OnSettingsWindowClosed calls it with <paramref name="windowClosing"/> true).
+        /// </summary>
+        public static void TryFlush(bool windowClosing = false)
         {
             if (!dirtyAll && !dirtyTabs && dirty.Count == 0) return;
-            if (!DNDMApply.Started || WindowOpen) return;
+            if (!DNDMApply.Started || (!windowClosing && WindowOpen)) return;
             var todo = dirtyAll ? DNDMRegistry.Modules.ToList() : dirty.Where(m => DNDMRegistry.Modules.Contains(m)).ToList();
             bool tabs = dirtyTabs || dirtyAll || dirty.Count > 0;
             dirty.Clear(); dirtyAll = false; dirtyTabs = false;
@@ -136,21 +138,14 @@ namespace DNDM
         /// <summary>Re-apply one module at the next flush (window closed).</summary>
         public static void MarkDirty(DNDMModule m) { if (m != null) dirty.Add(m); TryFlush(); }
 
+        /// <summary>Tests: takes every current value now and re-applies every area (instead of waiting for the framework's delivery).</summary>
+        public static void ApplyNow()
+        {
+            PullAll(); dirtyAll = true; dirtyTabs = true;
+            TryFlush(true);
+        }
+
         /// <summary>True while changes wait for the settings window to close (tests).</summary>
         public static bool Pending => dirtyAll || dirtyTabs || dirty.Count > 0;
-    }
-
-    /// <summary>Delivers the settings changes made while the window was open, once it is closed (one cheap check per frame).</summary>
-    // FW-REQUEST: a "settings window closed" hook (KitModBase.OnSettingsWindowClosed or change key "window:closed") would replace this
-    // patch; see _Planung_Upgrade_2026-11-24/handoff/FW_requests/DefinitelyNotDevMode.md #5.
-    [HarmonyPatch(typeof(Root), nameof(Root.Update))]
-    static class Patch_DNDMSettingsFlush
-    {
-        static void Postfix()
-        {
-            if (!DNDMSync.Pending) return;
-            try { DNDMSync.TryFlush(); }
-            catch (Exception e) { DNDMMod.K?.Fail(KitMod.Core, "SettingsFlush", e); }
-        }
     }
 }

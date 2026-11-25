@@ -25,12 +25,10 @@ namespace DNDM.Testing
         public override IEnumerable<int> Run(TestContext t)
         {
             var made = new List<Thing>();
-            float scale0 = Prefs.UIScale;
             var g = new SettingsGuard();
             try { foreach (var y in Body(t, made, g)) yield return y; }
             finally
             {
-                Prefs.UIScale = scale0;
                 g.Restore();
                 ConsoleKit.CloseAll();
                 foreach (var x in made) Gone(x);
@@ -64,15 +62,15 @@ namespace DNDM.Testing
             var sizes = new[] { (720f, "1280x720"), (1080f, "1920x1080"), (1440f, "2560x1440") };
             int shots = 0;
             foreach (var (h, tag) in sizes)
+            using (t.ScreenHeight((int)h))
             {
-                Prefs.UIScale = Screen.height / h;
-                foreach (var y in Frames(4)) yield return y;
+                foreach (var y in t.Frames(4)) yield return y;
                 t.Note(tag + ": UI " + UI.screenWidth + "x" + UI.screenHeight + " (real " + Screen.width + "x" + Screen.height + ", scale " + Prefs.UIScale.ToString("0.###") + ")");
                 var screen = new Rect(0f, 0f, UI.screenWidth, UI.screenHeight);
                 var dlg = new Dialog_DNDMConsole(con, p);
                 dlg.forcePause = false;      // a paused game stops the test runner's ticks
                 Find.WindowStack.Add(dlg);
-                foreach (var y in Frames(4)) yield return y;
+                foreach (var y in t.Frames(4)) yield return y;
                 t.Check(Inside(dlg.windowRect, screen), tag + ": window " + R(dlg.windowRect) + " inside the screen " + R(screen));
                 t.Check(dlg.windowRect.width >= Mathf.Min(1000f, screen.width - 24f) - 1f && dlg.windowRect.height >= Mathf.Min(720f, screen.height - 24f) - 1f, tag + ": window uses its design size or the screen");
                 dlg.ActFillAll();   // an undo step, so the header shows the Undo button
@@ -90,29 +88,29 @@ namespace DNDM.Testing
                     {
                         if (name != "colonist" && (page == "Health" || page == "Needs" || page == "Skills" || page == "Traits")) continue;
                         dlg.tab = page;
-                        foreach (var y in Frames(3)) yield return y;
+                        foreach (var y in t.Frames(3)) yield return y;
                         int f0 = Time.frameCount;
-                        foreach (var y in Frames(2)) yield return y;
+                        foreach (var y in t.Frames(2)) yield return y;
                         var L = dlg.Last;
                         bool drawn = L.Page == page && L.Frame >= f0 - 1;
                         t.Check(drawn && L.PageError == null, tag + " " + name + " " + page + ": drawn, nothing thrown" + (L.PageError != null ? " (" + L.PageError + ")" : ""));
                         bool inside = Inside(L.Targets, L.In) && Inside(L.Header, L.In) && Inside(L.Tabs, L.In) && Inside(L.Body, L.In) && Inside(L.Foot, L.In)
                             && L.Targets.xMax <= L.Body.xMin && L.Tabs.yMax <= L.Body.yMin + 0.5f && L.Body.yMax <= L.Foot.yMin + 0.5f && L.Body.height >= 200f;
                         t.Check(inside, tag + " " + name + " " + page + ": targets " + R(L.Targets) + ", tabs " + R(L.Tabs) + " (" + L.TabRows + " rows), body " + R(L.Body) + " inside " + R(L.In));
-                        if (Shot("dndm_console_" + tag + "_" + name + "_" + page)) shots++;
-                        foreach (var y in Frames(2)) yield return y;
+                        if (Shot(t, "dndm_console_" + tag + "_" + name + "_" + page)) shots++;
+                        foreach (var y in t.Frames(2)) yield return y;
                     }
                 }
                 // the Overview with a picker open (backstory list on the right)
                 dlg.Select(p);
                 dlg.tab = "Overview";
                 dlg.OpenPick("Childhood");
-                foreach (var y in Frames(4)) yield return y;
+                foreach (var y in t.Frames(4)) yield return y;
                 t.Check(dlg.Last.PageError == null, tag + ": Overview with the childhood picker drawn");
-                if (Shot("dndm_console_" + tag + "_colonist_Overview_picker")) shots++;
-                foreach (var y in Frames(2)) yield return y;
+                if (Shot(t, "dndm_console_" + tag + "_colonist_Overview_picker")) shots++;
+                foreach (var y in t.Frames(2)) yield return y;
                 dlg.Close(false);
-                foreach (var y in Frames(2)) yield return y;
+                foreach (var y in t.Frames(2)) yield return y;
             }
             if (ShotDir != null) t.Check(shots > 0, "screenshots written: " + shots);
         }

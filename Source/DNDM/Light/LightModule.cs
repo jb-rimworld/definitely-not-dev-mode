@@ -61,6 +61,8 @@ namespace DNDM
         static readonly System.Reflection.FieldInfo DescCacheField =
             typeof(ThingDef).GetField("descriptionDetailedCached", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
 
+        const string EditGroup = "light";
+
         public override void Apply()
         {
             if (defs == null) OnDefsLoaded();
@@ -69,34 +71,36 @@ namespace DNDM
             heatFactor = Mathf.Clamp(heatFactor, 0f, 20f);
             sunMk2Radius = Mathf.Clamp(sunMk2Radius, 3f, 38f);
 
+            DNDMEdits.Ed?.Restore(EditGroup);   // the XML values are back; every value below is computed from them
             foreach (ThingDef d in defs)
             {
                 CompProperties_Glower g = d.GetCompProperties<CompProperties_Glower>();
                 if (g != null)
                 {
-                    float origRadius = Orig.Remember(g, "glowRadius", g.glowRadius);
-                    float origOver = Orig.Remember(g, "overlightRadius", g.overlightRadius);
-                    bool origPicker = Orig.Remember(g, "colorPicker", g.colorPickerEnabled);
+                    float origRadius = g.glowRadius, origOver = g.overlightRadius;
+                    bool origPicker = g.colorPickerEnabled;
+                    float radius, over = origOver;
                     if (d.defName == SunMk2)
                     {
                         // fully lit (plants grow) up to ol; weak glow beyond; never above the engine limit
-                        float ol = sunMk2Radius;
-                        g.overlightRadius = ol;
-                        g.glowRadius = Mathf.Min(MaxGlow, ol + Mathf.Max(7f, ol * 0.6f));
+                        over = sunMk2Radius;
+                        radius = Mathf.Min(MaxGlow, over + Mathf.Max(7f, over * 0.6f));
                     }
                     else
                     {
-                        g.glowRadius = Mathf.Clamp(origRadius * radiusFactor, 1f, MaxGlow);
-                        if (origOver > 0f) g.overlightRadius = Mathf.Clamp(origOver * radiusFactor, 1f, g.glowRadius - 1f);
+                        radius = Mathf.Clamp(origRadius * radiusFactor, 1f, MaxGlow);
+                        if (origOver > 0f) over = Mathf.Clamp(origOver * radiusFactor, 1f, radius - 1f);
                     }
+                    DNDMEdits.Comp<CompProperties_Glower>(d, "glowRadius", radius, EditGroup);
+                    DNDMEdits.Comp<CompProperties_Glower>(d, "overlightRadius", over, EditGroup);
+                    DNDMEdits.Comp<CompProperties_Glower>(d, "colorPickerEnabled", origPicker && colorPicker, EditGroup);
                     if (g.overlightRadius > 0f)
                         d.specialDisplayRadius = Mathf.Max(0.5f, 0.95f * (g.overlightRadius - 1f) + 0.1f); // matches vanilla 7 -> 5.8
-                    g.colorPickerEnabled = origPicker && colorPicker;
                 }
 
                 CompProperties_HeatPusher h = d.GetCompProperties<CompProperties_HeatPusher>();
                 if (h != null)
-                    h.heatPerSecond = Orig.Remember(h, "heatPerSecond", h.heatPerSecond) * (heat ? heatFactor : 0f);
+                    DNDMEdits.Comp<CompProperties_HeatPusher>(d, "heatPerSecond", h.heatPerSecond * (heat ? heatFactor : 0f), EditGroup);
 
                 UpdateDescription(d, g, h);
             }

@@ -21,25 +21,21 @@ namespace DNDM
     }
 
     /// <summary>
-    /// Persistent restore points for fields of CompProperties (glower radius, heat, base power) so Apply() can run repeatedly
-    /// without compounding changes. Def fields themselves are set from absolute values.
-    /// FW-REQUEST: KitDefEdits cannot address CompProperties fields (comps is a list); this baseline cache stays until it can
-    /// (see _Planung_Upgrade_2026-11-24/handoff/FW_requests/DefinitelyNotDevMode.md).
+    /// DNDM's reversible def edits through the framework's shared ledger (<see cref="KitDefEdits"/>): an area restores its group and
+    /// sets the new values from the originals, so <see cref="DNDMModule.Apply"/> can run repeatedly without compounding changes.
     /// </summary>
-    public static class Orig
+    public static class DNDMEdits
     {
-        sealed class RefKeyComparer : IEqualityComparer<(object owner, string key)>
+        static KitDefEdits ed;
+        /// <summary>The edit book of DNDM (null only before the framework created the mod).</summary>
+        public static KitDefEdits Ed { get { if (ed == null && DNDMMod.K != null) ed = KitDefEdits.For(DNDMMod.K); return ed; } }
+
+        /// <summary>Sets a field of the first comp of type <typeparamref name="T"/>; logs once when the framework refuses it.</summary>
+        public static void Comp<T>(ThingDef def, string field, object value, string group) where T : CompProperties
         {
-            public bool Equals((object owner, string key) a, (object owner, string key) b) => ReferenceEquals(a.owner, b.owner) && a.key == b.key;
-            public int GetHashCode((object owner, string key) k) => System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(k.owner) * 31 + (k.key?.GetHashCode() ?? 0);
-        }
-        static readonly Dictionary<(object owner, string key), object> store = new Dictionary<(object owner, string key), object>(new RefKeyComparer());
-        /// <summary>Returns the value first seen for (owner,key); records <paramref name="current"/> on first call.</summary>
-        public static T Remember<T>(object owner, string key, T current)
-        {
-            var k = (owner, key);
-            if (!store.TryGetValue(k, out var v)) { store[k] = current; return current; }
-            return (T)v;
+            var e = Ed;
+            if (def == null || e == null) return;
+            if (!e.SetComp<T>(def, field, value, group)) DNDMLog.Warn("could not set " + typeof(T).Name + "." + field + " of " + def.defName);
         }
     }
 
@@ -84,7 +80,7 @@ namespace DNDM
 
         /// <summary>Called once when all defs are loaded (before the first Apply). Resolve defs, cache things here.</summary>
         public virtual void OnDefsLoaded() { }
-        /// <summary>Apply current settings to defs/comps. Must be idempotent (use <see cref="Orig"/> to restore baselines).</summary>
+        /// <summary>Apply current settings to defs/comps. Must be idempotent (use <see cref="DNDMEdits"/> for comp fields).</summary>
         public virtual void Apply() { }
 
         public IEnumerable<BuildableDef> OwnedDefs()
@@ -223,6 +219,9 @@ namespace DNDM
         protected override void OnDefsLoaded() => DNDMApply.Startup();
 
         protected override void OnSettingsChanged(string key) => DNDMSync.Changed(key);
+
+        /// <summary>The areas changed while the window was open are re-applied once, now (never per slider frame).</summary>
+        protected override void OnSettingsWindowClosed() => DNDMSync.TryFlush(true);
 
         protected override IEnumerable<string> Diagnosis() => DNDMSettingsSetup.Diagnosis();
     }
