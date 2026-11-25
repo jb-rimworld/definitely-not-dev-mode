@@ -161,7 +161,7 @@ for area, info in AREAS.items():
         blob = "\n".join(f.read_text(errors="ignore") for f in dd.rglob("*.xml"))
         for nm in names:
             if f"<defName>{nm}</defName>" not in blob: fail(f"{area}: def {nm} not in {info['ws']}/{rel}")
-    notes.append(f'{area}: LoadFolders needs <li IfModActive="{info["pkg"]}">Areas/{area}</li> inside <v1.7>')
+    notes.append(f'{area}: LoadFolders needs <li IfModActiveAll="juliusberger.jbframework,{info["pkg"]}">Areas/{area}</li> inside <v1.7>')
 
 if DECOMP.exists():
     for rel, rx in VANILLA:

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Static checks for the conditional area folders Areas/<AreaId>/ of Definitely Not Dev Mode. Called by static_check.py.
-A conditional area loads only with its DLC / mod (LoadFolders.xml, IfModActive). Everything below asks: does every
+A conditional area loads only with its DLC / mod and JB Framework (LoadFolders.xml, IfModActiveAll). Everything below asks: does every
 combination of active DLCs / mods still load cleanly?
 1. LoadFolders.xml, DNDMAreas.All (C#), the Areas/ folders and each module's Available agree on the packageId
 2. defs referenced from an area exist given its condition: DNDM defs only from Common or the same area, vanilla defs
@@ -37,15 +37,25 @@ def parse(f):
 # ---------- 1. LoadFolders <-> DNDMAreas.All <-> folders <-> module Available ----------
 lf = parse(R / "LoadFolders.xml")
 lf_areas = {}
+FW = "juliusberger.jbframework"   # every folder loads only with JB Framework; without it only the guard (Guard, Guard/1.7)
 for li in (lf.find("v1.7") if lf is not None else []):
     t = (li.text or "").strip()
     if t.startswith("Areas/"):
         aid = t.split("/", 1)[1]
         if aid in lf_areas: fail(f"LoadFolders: {t} listed twice")
-        cond = li.get("IfModActive")
-        if not cond: fail(f"LoadFolders: {t} has no IfModActive condition")
+        ids = [x.strip() for x in (li.get("IfModActiveAll") or "").split(",") if x.strip()]
+        if li.get("IfModActive") or len(ids) != 2 or ids[0].lower() != FW:
+            fail(f'LoadFolders: {t} needs IfModActiveAll="{FW},<its DLC or mod>" (gated by the framework AND its DLC/mod)')
+            cond = ids[-1] if ids else li.get("IfModActive")
+        else:
+            cond = ids[1]
         lf_areas[aid] = cond
-    elif t not in ("Common", "1.7"): fail(f"LoadFolders: unexpected folder {t}")
+    elif t in ("Common", "1.7"):
+        if (li.get("IfModActive") or "").lower() != FW: fail(f'LoadFolders: {t} needs IfModActive="{FW}"')
+    elif t in ("Guard", "Guard/1.7"):
+        if (li.get("IfModNotActive") or "").lower() != FW: fail(f'LoadFolders: {t} needs IfModNotActive="{FW}"')
+        if not (R / t).is_dir(): fail(f"LoadFolders: {t} is listed but missing (build the mod: JBFramework/build/JBGuard.props)")
+    else: fail(f"LoadFolders: unexpected folder {t}")
 folders = {p.name for p in (R / "Areas").iterdir() if p.is_dir()} if (R / "Areas").exists() else set()
 for a in folders - lf_areas.keys(): fail(f"Areas/{a} exists but is not in LoadFolders.xml (never loaded)")
 for a in lf_areas.keys() - folders: fail(f"LoadFolders lists Areas/{a}, folder missing")
