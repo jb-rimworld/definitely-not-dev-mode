@@ -25,7 +25,7 @@ namespace DNDM.Testing
         public override IEnumerable<int> Run(TestContext t)
         {
             var map = t.Map;
-            bool phase2 = File.Exists(ListFile) && map.listerThings.ThingsOfDef(ConsoleKit.Console).Any();
+            bool phase2 = t.Phase == 2;
             var it = phase2 ? Load(t, map) : Build(t, map);
             foreach (var y in it) yield return y;
         }
@@ -48,7 +48,7 @@ namespace DNDM.Testing
             dlg.ActFreed(true);
             dlg.ActSkill(SkillDefOf.Cooking, 17);
             int n = ConsoleKit.Comp.ledger.Count(e => e.consoleId == con.thingIDNumber);
-            t.Check(n == 3 && GameComponent_DNDMConsole.Freed.Contains(p.thingIDNumber) && ConsoleKit.Comp.IsFrozen(p, NeedDefOf.Food), "phase 1: kept full, freed, 3 ledger lines");
+            t.Check(n == 3 && ConsoleState.Freed.Contains(p.thingIDNumber) && ConsoleKit.Comp.IsFrozen(p, NeedDefOf.Food), "phase 1: kept full, freed, 3 ledger lines");
             File.WriteAllText(ListFile, p.ThingID + "|" + con.ThingID + "|" + n);
             yield return 2;
         }
@@ -64,7 +64,7 @@ namespace DNDM.Testing
             var comp = ConsoleKit.Comp;
             t.Check(comp.ledger.Count(e => e.consoleId == con.thingIDNumber) == int.Parse(parts[2]), "phase 2: ledger lines survived");
             t.Check(comp.IsFrozen(p, NeedDefOf.Food) && comp.IsFrozen(p, NeedDefOf.Rest), "phase 2: kept-full needs survived");
-            t.Check(GameComponent_DNDMConsole.Freed.Contains(p.thingIDNumber) && !p.WorkTagIsDisabled(WorkTags.Violent) && !p.WorkTagIsDisabled(WorkTags.Social), "phase 2: still free from work incapabilities");
+            t.Check(ConsoleState.Freed.Contains(p.thingIDNumber) && !p.WorkTagIsDisabled(WorkTags.Violent) && !p.WorkTagIsDisabled(WorkTags.Social), "phase 2: still free from work incapabilities");
             t.Check(p.skills.GetSkill(SkillDefOf.Cooking).Level == 17, "phase 2: the skill edit stayed");
             p.needs.food.CurLevelPercentage = 0.1f;
             yield return 130;

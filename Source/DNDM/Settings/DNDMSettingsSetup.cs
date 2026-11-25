@@ -45,13 +45,15 @@ namespace DNDM
                 var mm = m;
                 s.WhenSwitched(on => DNDMMod.K?.Log.Info(mm.Id, "area switched " + (on ? "on" : "off")));
                 s.WithDiagnosis(() => AreaLines(mm));
-                s.WithRemoval(rep => KitRemoval.RemoveThings(d => d.GetModExtension<DNDMDefExtension>()?.category == mm.Id, rep));
-                s.WithRemoval(rep => RemoveFloors(mm, rep));
+                s.WithRemoval(rep => DNDMSave.RemoveArea(mm, rep));
+                if (mm is ConsoleModule) s.WithRemoval(rep => ConsoleState.Instance?.ClearAll(rep));
             }
             DNDMSettingsTable.Settings(r);
             DNDMSettingsTable.Presets(r);
             DNDMSettingsTable.Compat(r);
             DNDMSettingsTable.Pages(r);
+            r.Page("removal", "Remove the mod", DNDMPages.DrawRemoval).WithOrder(900);
+            DNDMSave.Register(r);
             KitKnown.Declare(k, KitTags.ChangesArchitect, KitTags.ReplacesConstruction, KitTags.ChangesStorage, KitTags.Editor,
                 KitTags.AddsPipeNetworks, KitTags.Robots, KitTags.Psycasts, KitTags.Genes, KitTags.ChangesBillsUi, KitTags.Guests, KitTags.Multiplayer);
 
@@ -59,23 +61,6 @@ namespace DNDM
             KitMaterialMenu.AfterDropdownPick(k, d => d.GetModExtension<DNDMDefExtension>() != null && d.MadeFromStuff, true);
             // an occupied holding platform would eject its entity on a swap (DeSpawn ejects): no tier gizmo while occupied
             KitTiers.Families(k, TierFamily, TierOfDef, t => !(t is Building_HoldingPlatform hp && hp.Occupied), AfterTierSwap);
-        }
-
-        /// <summary>"Prepare for removal": Devil's floors of the area go back to what lies under them (a save without the mod then has no unknown terrain).</summary>
-        static void RemoveFloors(DNDMModule m, List<string> report)
-        {
-            if (Find.Maps == null) return;
-            int n = 0;
-            foreach (var map in Find.Maps)
-                foreach (var c in map.AllCells)
-                {
-                    var t = map.terrainGrid.TerrainAt(c);
-                    if (t?.GetModExtension<DNDMDefExtension>()?.category != m.Id) continue;
-                    map.terrainGrid.RemoveTopLayer(c, false);
-                    if (map.terrainGrid.TerrainAt(c)?.GetModExtension<DNDMDefExtension>() != null) map.terrainGrid.SetTerrain(c, TerrainDefOf.Soil);
-                    n++;
-                }
-            if (n > 0) report.Add(m.Id + ": " + n + " Devil's floor tiles removed");
         }
 
         /// <summary>Tier family of a DNDM building: its architect family (dropdown group) and, for walls, the wall kind.</summary>
@@ -105,10 +90,16 @@ namespace DNDM
             int defs = 0, standing = 0;
             foreach (var d in DefDatabase<ThingDef>.AllDefsListForReading)
                 if (d.GetModExtension<DNDMDefExtension>()?.category == m.Id) defs++;
+            foreach (var d in DefDatabase<TerrainDef>.AllDefsListForReading)   // floors are terrain, not things
+                if (d.GetModExtension<DNDMDefExtension>()?.category == m.Id) defs++;
             if (Current.ProgramState == ProgramState.Playing && Find.Maps != null)
                 foreach (var map in Find.Maps)
                     foreach (var t in map.listerThings.AllThings)
                         if (t.def.GetModExtension<DNDMDefExtension>()?.category == m.Id) standing++;
+            if (m is FloorsModule && Current.ProgramState == ProgramState.Playing && Find.Maps != null)
+                foreach (var map in Find.Maps)
+                    foreach (var c in map.AllCells)
+                        if (map.terrainGrid.TopTerrainAt(c)?.GetModExtension<DNDMDefExtension>()?.category == m.Id) standing++;
             yield return m.Id + ": " + defs + " defs, " + standing + " placed in this game, " + (m.Works ? "working" : "not working")
                          + (DNDMAreas.On(m.Id) ? "" : " (switched off" + (DNDMAreas.OffStopsStanding ? ", standing ones stop)" : ", standing ones keep working)"));
         }

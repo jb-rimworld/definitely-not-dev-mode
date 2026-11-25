@@ -35,7 +35,7 @@ namespace DNDM.Testing
         public override IEnumerable<int> Run(TestContext t)
         {
             var map = t.Map;
-            bool phase2 = File.Exists(ListFile) && map.listerThings.AllThings.Any(x => x.def.defName == "DNDM_Anomaly_HoldingPlatform_MkIII");
+            bool phase2 = t.Phase == 2;
             var it = phase2 ? Load(t, map) : Build(t, map);
             foreach (var y in it) yield return y;
         }
@@ -81,7 +81,9 @@ namespace DNDM.Testing
                 eater.genes.AddGene(DefDatabase<GeneDef>.GetNamed("DNDM_Gene_Hunger_MkII"), true);
                 yield return 320;
                 var bh = mech.health.hediffSet.GetFirstHediffOfDef(gm.bandHediff) as Hediff_DNDMBand;
-                t.Check(bh != null && bh.Bonus == 20, "phase 1: the mechanitor has the Devil's band (+" + bh?.Bonus + ")");
+                // +20 from this Mk. I node; more when another suite of the run (dndm.saveload) placed band nodes of every tier
+                int others = map.listerThings.AllThings.Count(x => gm.bands.Contains(x.def)) - 1;
+                t.Check(bh != null && (others > 0 ? bh.Bonus >= 20 : bh.Bonus == 20), "phase 1: the mechanitor has the Devil's band (+" + bh?.Bonus + (others > 0 ? ", " + others + " more band nodes on the map" : "") + ")");
                 facts.Add("band|" + mech.ThingID + "|" + mech.mechanitor.TotalBandwidth);
                 t.Check(eater.health.hediffSet.hediffs.Any(h => h is Hediff_DNDMHunger), "phase 1: a colonist with Hunger Mk. II (gene + hediff)");
                 facts.Add("hunger|" + eater.ThingID);

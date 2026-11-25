@@ -1,4 +1,6 @@
+using System.Collections.Generic;
 using JBFramework;
+using RimWorld;
 using UnityEngine;
 using Verse;
 
@@ -30,6 +32,48 @@ namespace DNDM
                 l.End();
                 Widgets.EndScrollView();
             }
+        }
+
+        static List<string> lastRemoval;
+        static Vector2 scrollRemoval;
+
+        /// <summary>
+        /// "Remove the mod": what removal does with and without preparing, and ONE button that prepares this save for every area at once
+        /// (the per-area buttons stay on each area's page).
+        /// </summary>
+        internal static void DrawRemoval(Rect r)
+        {
+            var l = new Listing_Standard { maxOneColumn = true };
+            l.Begin(r);
+            l.Label("DNDM_Removal_Intro".Translate());
+            l.Gap(6f);
+            l.Label("DNDM_Removal_Unprepared".Translate());
+            l.Gap(10f);
+            bool playing = Current.ProgramState == ProgramState.Playing;
+            var b = l.GetRect(36f);
+            b.width = Mathf.Min(b.width, 420f);
+            if (!playing)
+            {
+                GUI.color = Color.grey;
+                Widgets.Label(b, "DNDM_Removal_NoGame".Translate());
+                GUI.color = Color.white;
+            }
+            else if (Widgets.ButtonText(b, "DNDM_Removal_Button".Translate()))
+                Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation("DNDM_Removal_Confirm".Translate(), () => lastRemoval = DNDMSave.PrepareAll(), true));
+            TooltipHandler.TipRegion(b, "DNDM_Removal_Tip".Translate());
+            if (lastRemoval != null)
+            {
+                l.Gap(10f);
+                l.Label("DNDM_Removal_Done".Translate());
+                var rest = l.GetRect(Mathf.Max(60f, r.height - l.CurHeight - 4f));
+                string text = lastRemoval.Count == 0 ? "-" : string.Join("\n", lastRemoval);
+                float h = Text.CalcHeight(text, rest.width - 18f);
+                var view = new Rect(0f, 0f, rest.width - 18f, h);
+                Widgets.BeginScrollView(rest, ref scrollRemoval, view);
+                Widgets.Label(view, text);
+                Widgets.EndScrollView();
+            }
+            l.End();
         }
 
         /// <summary>A list on a custom page changed: re-apply that area once the window closes (the game then writes the settings file).</summary>

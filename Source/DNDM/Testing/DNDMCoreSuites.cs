@@ -311,7 +311,25 @@ namespace DNDM.Testing
                 bool decon = wall.Spawned && map.designationManager.DesignationOn(wall, DesignationDefOf.Deconstruct) != null;
                 t.Check(bp != null && !decon, "no deconstruct job for the wall");
                 var w = new Wait();
-                foreach (var y in w.Until(() => At(map, c, doorDef) != null, 9000)) yield return y;
+                // the builder was downed by something else on the map in two runs (dar2, dar3; no injury, cause unseen): a downed or
+                // dead builder is described in full and replaced by a fresh one, so the door case tests the door, not the map
+                int replaced = 0;
+                foreach (var y in w.Until(() =>
+                {
+                    if (At(map, c, doorDef) != null) return true;
+                    if (builder == null || builder.Dead || builder.Downed || !builder.Spawned)
+                    {
+                        if (replaced < 2)
+                        {
+                            t.Note("builder unable to work, replaced: " + BuilderState(builder, map));
+                            if (builder != null && !builder.Destroyed) builder.Destroy(DestroyMode.Vanish);
+                            builder = Builder(map, r.CenterCell);
+                            replaced++;
+                        }
+                    }
+                    return false;
+                }, 12000)) yield return y;
+                if (replaced > 0) t.Note(replaced + " builder(s) replaced in this case (see the notes above for the cause)");
                 if (!w.Ok)
                 {
                     var here = c.GetThingList(map).Select(x => x.def.defName + (x is Frame f ? " (frame, work left " + f.WorkLeft.ToString("0") + ", material " + string.Join("/", f.TotalMaterialCost().Select(cc => cc.thingDef.defName + " " + f.resourceContainer.TotalStackCountOfDef(cc.thingDef) + "/" + cc.count)) + ")" : ""));
@@ -582,7 +600,7 @@ namespace DNDM.Testing
         {
             var map = t.Map;
             var existing = map.listerThings.AllThings.Where(x => x.def.GetModExtension<DNDMDefExtension>() != null && x.Faction == Faction.OfPlayer).ToList();
-            if (existing.Count == 0)
+            if (t.Phase == 1)   // the framework knows the phase (a save of another suite may hold Devil's things too)
             {
                 var defs = DefDatabase<ThingDef>.AllDefsListForReading.Where(d => d.GetModExtension<DNDMDefExtension>() != null && d.BuildableByPlayer && d.category == ThingCategory.Building).ToList();
                 var lines = new List<string>();

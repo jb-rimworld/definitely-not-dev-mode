@@ -43,7 +43,7 @@ namespace DNDM
 
     /// <summary>
     /// Sets the temperature of the room the building stands in directly to the target (no heating-power maths, so the room
-    /// size does not matter). Driven by <see cref="MapComponent_DNDMThermostats"/> instead of a per-building ticker.
+    /// size does not matter). Driven by <see cref="DNDM.Thermostats"/> instead of a per-building ticker.
     /// Rooms that count as outdoors are skipped: their temperature is overwritten by the weather every equalisation anyway.
     /// </summary>
     public class CompDNDMThermostat : ThingComp
@@ -78,13 +78,13 @@ namespace DNDM
             tempControl = parent.GetComp<CompTempControl>();
             trader = parent.GetComp<CompPowerTrader>();
             flick = parent.GetComp<CompFlickable>();
-            parent.Map.GetComponent<MapComponent_DNDMThermostats>()?.Register(this);
+            DNDMMaps.Thermostats(parent.Map)?.Register(this);
         }
 
         public override void PostDeSpawn(Map map, DestroyMode mode = DestroyMode.Vanish)
         {
             base.PostDeSpawn(map, mode);
-            map?.GetComponent<MapComponent_DNDMThermostats>()?.Unregister(this);
+            DNDMMaps.Thermostats(map)?.Unregister(this);
         }
 
         public Status GetStatus(out Room room)
@@ -208,12 +208,16 @@ namespace DNDM
         }
     }
 
-    /// <summary>Drives all thermostat comps of one map from a single tick hook (no ticker on the buildings themselves).</summary>
+    /// <summary>The map component of saves made before 2.0's save support (it held nothing). Kept so they load; never written again.</summary>
     public class MapComponent_DNDMThermostats : MapComponent
     {
-        readonly List<CompDNDMThermostat> comps = new List<CompDNDMThermostat>();
-
         public MapComponent_DNDMThermostats(Map map) : base(map) { }
+    }
+
+    /// <summary>Drives all thermostat comps of one map from a single tick hook (no ticker on the buildings themselves). One per map (<see cref="DNDMMaps"/>).</summary>
+    public sealed class Thermostats
+    {
+        readonly List<CompDNDMThermostat> comps = new List<CompDNDMThermostat>();
 
         public void Register(CompDNDMThermostat c)
         {
@@ -225,7 +229,7 @@ namespace DNDM
             comps.Remove(c);
         }
 
-        public override void MapComponentTick()
+        public void Tick()
         {
             if (comps.Count == 0) return;
             int interval = TempRuntime.interval;
@@ -236,7 +240,7 @@ namespace DNDM
             for (int i = 0; i < comps.Count; i++)
             {
                 CompDNDMThermostat c = comps[i];
-                if (c.parent.Spawned) c.DoWork();
+                if (c.parent.Spawned && !(DNDMAreas.OffStopsStanding && DNDMAreas.Stopped(c.parent))) c.DoWork();
             }
         }
     }

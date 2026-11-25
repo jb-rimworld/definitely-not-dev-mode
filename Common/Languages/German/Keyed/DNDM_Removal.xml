@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Removal_Intro>Bevor du Definitely Not Dev Mode aus einer laufenden Kolonie entfernst, drück einmal den Knopf unten und speichere dann. Er schaltet jeden Bereich aus und nimmt heraus, was die Mod in diesen Spielstand gelegt hat: Teufels-Gebäude (auch abgebaute, Blaupausen und Rahmen; das Material bekommst du zurück), Teufels-Böden (der Boden darunter kommt zurück), Teufels-Gene (auch in Genpaketen, Xenokeimen und Embryonen), ihre Gesundheitszustände, Stimmungserinnerungen, Schöpfer-Aufträge und die Notizen der Konsole. Dieser Spielstand lädt danach ohne die Mod und ohne einen einzigen roten Fehler.</DNDM_Removal_Intro>
+  <DNDM_Removal_Unprepared>Ohne Vorbereitung lädt die Kolonie trotzdem und spielt weiter, aber das Spiel zeigt beim Laden einmal rote Fehler „could not find class“, und alle Teufels-Gebäude und -Böden sind weg.</DNDM_Removal_Unprepared>
+  <DNDM_Removal_Button>Spielstand fürs Entfernen vorbereiten (alle Bereiche)</DNDM_Removal_Button>
+  <DNDM_Removal_Tip>Schaltet jeden Bereich aus und entfernt alles von der Mod aus diesem Spielstand. Leg vorher eine Sicherung an: Das lässt sich nicht rückgängig machen.</DNDM_Removal_Tip>
+  <DNDM_Removal_Confirm>Jetzt alles von Definitely Not Dev Mode aus diesem Spielstand entfernen? Alle Bereiche werden ausgeschaltet, Teufels-Gebäude, -Böden, -Gene und die Notizen der Konsole entfernt. Leg vorher eine Sicherung an: Das lässt sich nicht rückgängig machen.</DNDM_Removal_Confirm>
+  <DNDM_Removal_NoGame>Lade zuerst die Kolonie: Dieser Knopf wirkt auf das laufende Spiel.</DNDM_Removal_NoGame>
+  <DNDM_Removal_Done>Fertig. Speichere jetzt; danach kann die Mod entfernt werden. Entfernt wurde:</DNDM_Removal_Done>
+  <DNDM_Removal_InFlight>Ein Gravschiff ist mit {0} Teufels-Gebäuden an Bord unterwegs: Sie bleiben, bis es gelandet ist. Lande es und drück den Knopf dann noch einmal.</DNDM_Removal_InFlight>
+</LanguageData>

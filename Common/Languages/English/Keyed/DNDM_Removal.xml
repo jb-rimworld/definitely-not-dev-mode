@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Removal_Intro>Before you remove Definitely Not Dev Mode from a running colony, press the button below once, then save. It switches every area off and takes out what the mod put into this save: Devil's buildings (also minified, blueprints and frames; you get their material back), Devil's floors (the ground underneath comes back), Devil's genes (also in genepacks, xenogerms and embryos), its hediffs, mood memories, Creator bills and the Console's notes. That save then loads without the mod and without a single red error.</DNDM_Removal_Intro>
+  <DNDM_Removal_Unprepared>Without preparing, the colony still loads and plays on, but the game shows red "could not find class" errors once while loading, and every Devil's building and floor is gone.</DNDM_Removal_Unprepared>
+  <DNDM_Removal_Button>Prepare this save for removal (all areas)</DNDM_Removal_Button>
+  <DNDM_Removal_Tip>Switches every area off and removes everything of the mod from this save. Save a backup first: this cannot be undone.</DNDM_Removal_Tip>
+  <DNDM_Removal_Confirm>Remove everything of Definitely Not Dev Mode from this save now? All areas are switched off, Devil's buildings, floors, genes and Console notes are removed. Save a backup first: this cannot be undone.</DNDM_Removal_Confirm>
+  <DNDM_Removal_NoGame>Load the colony first: this button works on the running game.</DNDM_Removal_NoGame>
+  <DNDM_Removal_Done>Done. Save the game now; then the mod can be removed. What was removed:</DNDM_Removal_Done>
+  <DNDM_Removal_InFlight>A gravship is in flight with {0} Devil's buildings aboard: they stay until it has landed. Land it, then press the button again.</DNDM_Removal_InFlight>
+</LanguageData>

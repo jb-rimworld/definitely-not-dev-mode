@@ -48,6 +48,30 @@ namespace DNDM
     /// </summary>
     public class Building_DNDMResearchBank : Building_ResearchBench
     {
+        /// <summary>One button: the current research project is finished now (the research tab's own completion, letter included).</summary>
+        public override IEnumerable<Gizmo> GetGizmos()
+        {
+            foreach (Gizmo g in base.GetGizmos()) yield return g;
+            if (Faction != Faction.OfPlayer) yield break;
+            var proj = Find.ResearchManager?.GetProject();
+            var cmd = new Command_Action
+            {
+                defaultLabel = "DNDM_Extras_FinishResearch".Translate(),
+                defaultDesc = "DNDM_Extras_FinishResearch_Desc".Translate(),
+                icon = def.uiIcon,
+                action = () =>
+                {
+                    var p = Find.ResearchManager.GetProject();
+                    if (p == null) return;
+                    Find.ResearchManager.FinishProject(p, false, null, true);
+                },
+            };
+            if (proj == null) cmd.Disable("DNDM_Extras_FinishResearch_None".Translate());
+            else if (!DNDMAreas.DefWorks(def)) cmd.Disable("DNDM_AreaOffStopped".Translate());
+            else cmd.defaultLabel = "DNDM_Extras_FinishResearch_Proj".Translate(proj.LabelCap);
+            yield return cmd;
+        }
+
         public override string GetInspectString()
         {
             string s = base.GetInspectString();
@@ -61,13 +85,19 @@ namespace DNDM
         }
     }
 
-    /// <summary>
-    /// Drives growth lamp, mood aura and healing station. Created automatically for every map by the game
-    /// (MapComponent subclass, nothing to save). Each kind runs once per 250 ticks at its own phase, and only when at least
-    /// one building of that kind exists on the map.
-    /// </summary>
+    /// <summary>The map component of saves made before 2.0's save support (it held nothing). Kept so they load; never written again.</summary>
     public class DNDMExtrasMapComponent : MapComponent
     {
+        public DNDMExtrasMapComponent(Map map) : base(map) { }
+    }
+
+    /// <summary>
+    /// Drives growth lamp, mood aura and healing station. One per map (<see cref="DNDMMaps"/>, nothing to save). Each kind runs once
+    /// per 250 ticks at its own phase, and only when at least one building of that kind exists on the map.
+    /// </summary>
+    public sealed class ExtrasPulse
+    {
+        readonly Map map;
         const int Interval = 250;
 
         struct Source
@@ -85,9 +115,9 @@ namespace DNDM
         readonly List<Source> sources = new List<Source>(8);
         readonly HashSet<int> seen = new HashSet<int>();
 
-        public DNDMExtrasMapComponent(Map map) : base(map) { }
+        public ExtrasPulse(Map map) { this.map = map; }
 
-        public override void MapComponentTick()
+        public void Tick()
         {
             ExtrasModule m = ExtrasModule.Instance;
             if (m == null) return;
@@ -110,7 +140,7 @@ namespace DNDM
                 for (int i = 0; i < list.Count; i++)
                 {
                     Thing t = list[i];
-                    if (!t.Spawned) continue;
+                    if (!t.Spawned || (DNDMAreas.OffStopsStanding && DNDMAreas.Stopped(t))) continue;
                     if (checkFlick)
                     {
                         CompFlickable flick = (t as ThingWithComps)?.GetComp<CompFlickable>();

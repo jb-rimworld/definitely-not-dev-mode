@@ -124,19 +124,26 @@ namespace DNDM
         }
     }
 
-    /// <summary>
-    /// Healing floors. Terrain has no tick of its own, so this map component looks at the spawned pawns every
-    /// <see cref="FloorsModule.healInterval"/> ticks (default 2 s) and heals those standing on a healing tile.
-    /// No allocations; skipped entirely when no healing floor def is loaded.
-    /// </summary>
+    /// <summary>The map component of saves made before 2.0's save support (it held nothing). Kept so they load; never written again.</summary>
     public sealed class FloorsPulseComponent : MapComponent
+    {
+        public FloorsPulseComponent(Map map) : base(map) { }
+    }
+
+    /// <summary>
+    /// Healing floors. Terrain has no tick of its own, so this pulse looks at the spawned pawns every
+    /// <see cref="FloorsModule.healInterval"/> ticks (default 2 s) and heals those standing on a healing tile.
+    /// No allocations; skipped entirely when no healing floor def is loaded. One per map (<see cref="DNDMMaps"/>), nothing saved.
+    /// </summary>
+    public sealed class FloorsPulse
     {
         const float IllnessFactor = 0.1f;
         const float BloodLossFactor = 0.1f;
+        readonly Map map;
 
-        public FloorsPulseComponent(Map map) : base(map) { }
+        public FloorsPulse(Map map) { this.map = map; }
 
-        public override void MapComponentTick()
+        public void Tick()
         {
             if (!FloorsCache.AnyHeal && !FloorsCache.AnyPrison) return;
             var m = FloorsModule.Instance;

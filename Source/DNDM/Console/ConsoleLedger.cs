@@ -39,13 +39,14 @@ namespace DNDM
     }
 
     /// <summary>
-    /// Per game state of the Console area: the ledger, frozen needs and pawns freed from work incapabilities.
-    /// Only ints, strings and defs are saved (no references), so removing the mod or losing a world pawn never leaves a
-    /// dangling reference. Discovered by RimWorld through the (Game) constructor.
+    /// Per game state of the Console area: the ledger, frozen needs and pawns freed from work incapabilities. Saved through the
+    /// framework (<c>r.SaveData</c>, inside JB Framework's game component), so a save names no class of this mod. Only ints, strings and
+    /// defs are saved (no references): removing the mod or losing a world pawn never leaves a dangling reference.
     /// </summary>
-    public class GameComponent_DNDMConsole : GameComponent
+    public sealed class ConsoleState
     {
-        public static GameComponent_DNDMConsole Instance;
+        /// <summary>The state of the running game (a new one per game; see <see cref="Reset"/>).</summary>
+        public static ConsoleState Instance;
 
         public List<ConsoleLedgerEntry> ledger = new List<ConsoleLedgerEntry>();
         public List<ConsoleFrozenNeed> frozen = new List<ConsoleFrozenNeed>();
@@ -54,11 +55,15 @@ namespace DNDM
         /// <summary>Pawns whose work incapabilities are lifted (read by the work tag patch, hot path).</summary>
         public static readonly HashSet<int> Freed = new HashSet<int>();
 
-        public GameComponent_DNDMConsole(Game game) { Instance = this; Freed.Clear(); }
+        /// <summary>The framework's per-game reset (new game, or before a save is read).</summary>
+        public static void Reset() { Instance = new ConsoleState(); Freed.Clear(); }
 
-        public static GameComponent_DNDMConsole Get() => Instance ?? Current.Game?.GetComponent<GameComponent_DNDMConsole>();
+        public static ConsoleState Get() => Instance ?? (Current.Game != null ? Instance = new ConsoleState() : null);
 
-        public override void ExposeData()
+        /// <summary>SaveData callback (and the legacy component's ExposeData for saves made before 2.0's save support).</summary>
+        public static void Expose() => (Instance ?? (Instance = new ConsoleState())).ExposeData();
+
+        public void ExposeData()
         {
             if (Scribe.mode == LoadSaveMode.Saving) { freedList.Clear(); freedList.AddRange(Freed); }
             Scribe_Collections.Look(ref ledger, "ledger", LookMode.Deep);
@@ -128,9 +133,11 @@ namespace DNDM
                 if (Freed.Contains(p.thingIDNumber)) p.Notify_DisabledWorkTypesChanged();
         }
 
-        public override void GameComponentTick()
+        /// <summary>Every tick from the mod's OnTick (framework): keeps frozen needs full, follows the area switch, prunes old entries.</summary>
+        public void Tick(int ticks)
         {
-            if (Find.TickManager.TicksGame % 60 != 0) return;
+            if (ticks % 60 != 0) return;
+            if (ticks % 60000 == 0) Prune();
             bool works = DNDMAreas.Works("Console");
             CheckAreaSwitch(works);
             if (frozen.Count == 0 || !works) return;
@@ -143,6 +150,47 @@ namespace DNDM
                 if (n != null && n.CurLevel < n.MaxLevel) n.CurLevel = n.MaxLevel;
             }
             tmpById.Clear();
+        }
+
+        /// <summary>Prepare for removal: forgets the ledger, frozen needs and freed pawns (work incapabilities come back at once).</summary>
+        public void ClearAll(List<string> report)
+        {
+            int n = ledger.Count + frozen.Count + Freed.Count;
+            var freedIds = new HashSet<int>(Freed);
+            ledger.Clear(); frozen.Clear(); Freed.Clear(); freedList.Clear();
+            foreach (Pawn p in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive)
+                if (freedIds.Contains(p.thingIDNumber)) p.Notify_DisabledWorkTypesChanged();
+            if (n > 0) report?.Add("Console: ledger, kept-full needs and freed pawns cleared (" + n + " entries)");
+        }
+
+        /// <summary>
+        /// Frozen-need and freed entries of pawns that are dead or no longer exist are dropped once a day (the list never grows forever).
+        /// The ledger itself is capped by its own setting.
+        /// </summary>
+        public int Prune()
+        {
+            var alive = new HashSet<int>();
+            foreach (Pawn p in PawnsFinder.All_AliveOrDead) if (p != null && !p.Dead && !p.Discarded) alive.Add(p.thingIDNumber);
+            int n = frozen.RemoveAll(f => !alive.Contains(f.pawnId));
+            int before = Freed.Count;
+            Freed.RemoveWhere(id => !alive.Contains(id));
+            return n + before - Freed.Count;
+        }
+    }
+
+    /// <summary>
+    /// The Console's game component of saves made before 2.0's save support. Kept (same name) only so those saves load: its
+    /// ExposeData reads the old fields into <see cref="ConsoleState"/>; the framework never writes it again and drops it after the load
+    /// (<c>r.LegacyComponent</c>), so new saves name no class of this mod.
+    /// </summary>
+    public class GameComponent_DNDMConsole : GameComponent
+    {
+        public GameComponent_DNDMConsole(Game game) { }
+
+        public override void ExposeData()
+        {
+            if (Scribe.mode == LoadSaveMode.Saving) return;   // never written (the framework strips it anyway)
+            ConsoleState.Expose();
         }
     }
 }

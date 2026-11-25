@@ -39,6 +39,21 @@ namespace DNDM
         }
     }
 
+    /// <summary>Small text helpers for numbers in player texts.</summary>
+    public static class DNDMText
+    {
+        /// <summary>A number with the decimal separator of the game's language (German "1,6", English "1.6").</summary>
+        public static string Dec(float v, string format)
+        {
+            string s = v.ToString(format, System.Globalization.CultureInfo.InvariantCulture);
+            string lang = LanguageDatabase.activeLanguage?.folderName ?? "";
+            return lang.StartsWith("German") ? s.Replace('.', ',') : s;
+        }
+
+        /// <summary>"1 tick" / "45 ticks" in the game's language.</summary>
+        public static string Ticks(int n) => n == 1 ? "DNDM_Tick1".Translate().Resolve() : "DNDM_TickN".Translate(n).Resolve();
+    }
+
     /// <summary>The mod's log: goes to the framework log of DNDM (own file; info lines reach the game log only with "Detailed log").</summary>
     public static class DNDMLog
     {
@@ -222,6 +237,13 @@ namespace DNDM
 
         /// <summary>The areas changed while the window was open are re-applied once, now (never per slider frame).</summary>
         protected override void OnSettingsWindowClosed() => DNDMSync.TryFlush(true);
+
+        /// <summary>The per-game helpers that used to be game/map components (they are no longer saved as classes of this mod).</summary>
+        protected override void OnTick(int ticksGame)
+        {
+            ConsoleState.Instance?.Tick(ticksGame);
+            DNDMMaps.Tick();
+        }
 
         protected override IEnumerable<string> Diagnosis() => DNDMSettingsSetup.Diagnosis();
     }
