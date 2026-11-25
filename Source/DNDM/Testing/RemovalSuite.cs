@@ -62,9 +62,30 @@ namespace DNDM.Testing
             if (flying > 0)
             {
                 t.Check(report.Any(l => l.Contains(flying.ToString()) && l == "DNDM_Removal_InFlight".Translate(flying).ToString()), "the report names the " + flying + " Devil's buildings aboard the gravship in flight");
-                // test only: the ship cannot land within this run, so it leaves the world (its buildings would otherwise stay in the save)
-                foreach (var g in Find.WorldObjects.AllWorldObjects.OfType<RimWorld.Planet.Gravship>().ToList()) Find.WorldObjects.Remove(g);
-                yield return 2;
+                // the player's way, as the report says: let it land (test builds confirm the landing like the button, LandingConfirm.cs),
+                // then press again. The ship arrives 200-400 ticks after its launch, so it may already have landed by now.
+                int waited = 0;
+                while (waited < 4000 && (DNDMSave.InFlight() > 0 || Find.GravshipController.LandingAreaConfirmationInProgress
+                       || WorldComponent_GravshipController.CutsceneInProgress || LongEventHandler.AnyEventNowOrWaiting))
+                { waited += 30; yield return 30; }
+                int still = DNDMSave.InFlight();
+                t.Check(still == 0, "the gravship landed (" + waited + " ticks waited, landings confirmed " + TestLandingConfirm.Confirmed + ", " + still + " still aboard)");
+                if (still > 0)
+                {
+                    // never landed: the ship leaves the world so the rest of the suite still says something (its buildings would stay)
+                    foreach (var g in Find.WorldObjects.AllWorldObjects.OfType<RimWorld.Planet.Gravship>().ToList()) Find.WorldObjects.Remove(g);
+                    yield return 2;
+                }
+                else
+                {
+                    var landed = new List<Thing>();
+                    foreach (var m in Find.Maps) ThingOwnerUtility.GetAllThingsRecursively(m, landed, false);
+                    int onMaps = landed.Count(x => Ours(x.def));
+                    var again = DNDMSave.PrepareAll();
+                    t.Note("pressed again after the landing (" + onMaps + " Devil's things on the maps): " + string.Join(" | ", again));
+                    t.Check(!again.Contains("DNDM_Removal_InFlight".Translate(flying).ToString()), "pressed again after the landing: nothing reported in flight any more");
+                    yield return 120;
+                }
             }
 
             // nothing of DNDM in the running game

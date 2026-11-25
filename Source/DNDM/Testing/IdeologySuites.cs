@@ -139,7 +139,7 @@ namespace DNDM.Testing
                 t.Check(allBest, "Lectern Mk. III: three rolls at 5 % quality all give the best outcome (positivity " + bestIdx + ")");
                 // unverified point: the bonus in the ritual's start window
                 t.Check(Patched(typeof(Dialog_BeginRitual), "PopulateQualityFactors"), "the ritual start window's quality list is patched");
-                var dlg = (Dialog_BeginRitual)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(Dialog_BeginRitual));
+                var dlg = (Dialog_BeginRitual)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(Dialog_BeginRitual));
                 AreaKit.SetField(dlg, "map", map); AreaKit.SetField(dlg, "ritual", ritual); AreaKit.SetField(dlg, "outcome", w.def);
                 var pop = AccessTools.Method(typeof(Patch_DevilsLecternPreview), "Postfix");
                 var list = new List<QualityFactor>();

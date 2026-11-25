@@ -151,7 +151,7 @@ namespace DNDM.Testing
             int bad = 0;
             var ctl = Find.GravshipController;
             var gravField = AccessTools.Field(typeof(WorldComponent_GravshipController), "gravship");
-            var ship = (Gravship)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(Gravship));
+            var ship = (Gravship)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(Gravship));
             var engField = AccessTools.GetDeclaredFields(typeof(Gravship)).FirstOrDefault(f => f.FieldType == typeof(Building_GravEngine));
             engField?.SetValue(ship, engine);
             object oldShip = gravField.GetValue(ctl);
