@@ -128,6 +128,8 @@ namespace DNDM.Testing
                 t.Check(engine != null && engine.Spawned && engine.OnValidSubstructure(tank), "phase 1: a grav engine with a Devil's thruster, fuel tank and flight computer on substructure");
                 if (!TileFinder.TryFindPassableTileWithTraversalDistance(map.Tile, 15, 30, out var target)) target = map.Tile;
                 int maps0 = Find.Maps.Count;
+                // a real launch always sets launchInfo (pilot ritual, or the dev "launch instantly" button); vanilla LandingEnded reads it
+                engine.launchInfo = new LaunchInfo { quality = 1f, doNegativeOutcome = false };
                 Find.GravshipController.InitiateTakeoff(engine, target);
                 var w = new Wait();
                 foreach (var y in w.Until(() => Find.WorldObjects.AllWorldObjects.OfType<Gravship>().Any(), 6000)) yield return y;
@@ -139,7 +141,7 @@ namespace DNDM.Testing
                 {
                     int devils = gs.Things.Count(x => x.def.GetModExtension<DNDMDefExtension>() != null);
                     t.Check(devils >= 2, "the Devil's buildings are on board (" + devils + ")");
-                    facts.Add("ship|" + gs.ID + "|" + devils + "|" + gs.destinationTile);
+                    facts.Add("ship|" + gs.ID + "|" + devils + "|" + gs.destinationTile + "|" + engine.ThingID);
                 }
             }
             else t.Note("no Odyssey: gravship part skipped");
@@ -208,17 +210,31 @@ namespace DNDM.Testing
                     }
                     case "ship":
                     {
+                        // the ship may already have arrived during the harness's start delay (TestLandingConfirm clicked "Confirm landing")
                         var gs = Find.WorldObjects.AllWorldObjects.OfType<Gravship>().FirstOrDefault(x => x.ID.ToString() == f[1]);
-                        int devils = gs?.Things.Count(x => x.def.GetModExtension<DNDMDefExtension>() != null) ?? -1;
-                        t.Check(gs != null && devils.ToString() == f[2], "the gravship is still in flight with its Devil's buildings (" + devils + "/" + f[2] + ", destination " + gs?.destinationTile + ")");
+                        if (gs != null)
+                        {
+                            int devils = gs.Things.Count(x => x.def.GetModExtension<DNDMDefExtension>() != null);
+                            t.Check(devils.ToString() == f[2], "the gravship is still in flight with its Devil's buildings (" + devils + "/" + f[2] + ", destination " + gs.destinationTile + ")");
+                        }
+                        else t.Note("the gravship had already arrived when this suite started");
+                        // the player's case: it lands (landing confirmed like a click), the buildings stand on the landing map, the game plays on
+                        var w = new Wait();
+                        foreach (var y in w.Until(() => !Find.WorldObjects.AllWorldObjects.OfType<Gravship>().Any() && Find.CurrentGravship == null
+                            && !WorldComponent_GravshipController.CutsceneInProgress && !Find.GravshipController.LandingAreaConfirmationInProgress, 6000)) yield return y;
+                        var engines = Find.Maps.SelectMany(m => m.listerThings.ThingsOfDef(ThingDefOf.GravEngine)).OfType<Building_GravEngine>().ToList();
+                        var engine = engines.FirstOrDefault(e => f.Length > 4 && e.ThingID == f[4])
+                                     ?? engines.FirstOrDefault(e => e.Map == TestLandingConfirm.LastLandingMap);
+                        t.Note("grav engines on the maps after the landing: " + string.Join(", ", engines.Select(e => e.ThingID + " on " + e.Map)) + " (launched: " + (f.Length > 4 ? f[4] : "?") + ")");
+                        int landed = engine == null ? -1 : engine.Map.listerThings.AllThings.Count(x => x.def.GetModExtension<DNDMDefExtension>() != null && engine.ValidSubstructure.Contains(x.Position));
+                        t.Check(w.Ok && engine != null && engine.Spawned && landed.ToString() == f[2], "the gravship landed with its Devil's buildings (" + landed + "/" + f[2] + " on " + engine?.Map + "; landings confirmed in this run " + TestLandingConfirm.Confirmed + ")");
+                        int t0 = Find.TickManager.TicksGame;
+                        yield return 600;
+                        t.Check(Find.TickManager.TicksGame - t0 >= 600, "the game plays on after the landing (" + (Find.TickManager.TicksGame - t0) + " ticks)");
                         break;
                     }
                 }
             }
-            // the ship would arrive within a few hundred ticks and vanilla then pauses for the player's landing spot (run dndm_as hung
-            // there until it was stopped): it has proven what it should, so it is taken out of the world before the game plays on
-            foreach (var gs in Find.WorldObjects.AllWorldObjects.OfType<Gravship>().ToList()) gs.Destroy();
-            yield return 600;
             t.Note("red errors after the load are counted by the harness for the whole run (exit code)");
         }
     }
