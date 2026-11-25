@@ -133,6 +133,27 @@ namespace DNDM.Testing
             return true;
         }
 
+        /// <summary>
+        /// Makes a titled colonist one vanilla makes apparel demands of: vanilla drops every apparel demand of a nudist (the Nudist
+        /// trait, or an ideoligion that prefers nudity; ApparelUtility.IsRequirementActive). Removes the trait, moves the pawn to an
+        /// ideoligion without nudity when there is one, drops the cached requirement lists. Returns a note for the check text.
+        /// </summary>
+        public static string MakeDemanding(Pawn p)
+        {
+            string note = "";
+            var nudistDef = DefDatabase<TraitDef>.GetNamedSilentFail("Nudist");
+            var nudist = nudistDef == null ? null : p.story?.traits.GetTrait(nudistDef);
+            if (nudist != null) { p.story.traits.RemoveTrait(nudist); note += ", Nudist trait removed"; }
+            if (ModsConfig.IdeologyActive && p.Ideo != null && p.Ideo.IdeoPrefersNudity())
+            {
+                var clothed = Find.IdeoManager.IdeosListForReading.FirstOrDefault(i => !i.IdeoPrefersNudity());
+                note += ", ideoligion " + p.Ideo.name + " prefers nudity: moved to " + (clothed?.name ?? "(none found)");
+                if (clothed != null) p.ideo.SetIdeo(clothed);
+            }
+            p.apparel?.Notify_TitleChanged();
+            return note;
+        }
+
         /// <summary>Gravship substructure on a cell (top layers removed first: substructure is a foundation and refuses a floor above).</summary>
         public static void Substructure(Map map, IntVec3 c)
         {

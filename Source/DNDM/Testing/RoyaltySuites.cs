@@ -113,6 +113,10 @@ namespace DNDM.Testing
             var asc = noble.story.traits.GetTrait(TraitDefOf.Ascetic);
             if (asc != null) noble.story.traits.RemoveTrait(asc);
             noble.royalty.MostSeniorTitle.conceited = true;   // vanilla: food demands only for conceited nobles
+            // vanilla: a nudist (trait, or an ideoligion that prefers nudity) has no apparel demand at all, Notary or not
+            // (ApparelUtility.IsRequirementActive). The random noble had one in 2 of 27 runs (probe 25.11.: a Nudism ideoligion = 60/60
+            // nobles without demand, the Nudist trait about 1 in 60): the check needs a noble vanilla makes demands of.
+            string clothedNote = AreaKit.MakeDemanding(noble);
 
             // 30. waiver: food and apparel thoughts; visiting noble keeps vanilla rules --------------------------------------------
             t.Check(Patched(typeof(FoodUtility), "InappropriateForTitle") && Patched(typeof(ThoughtWorker_RoyalTitleApparelRequirementNotMet), "CurrentStateInternal"), "the Notary patches are applied");
@@ -132,7 +136,8 @@ namespace DNDM.Testing
             Gone(notary);
             bool foodBack = FoodUtility.InappropriateForTitle(meal, noble, false);
             bool apparelBack = apparelThought.Worker.CurrentState(noble).Active;
-            t.Check(foodBack && apparelBack, "Notary gone: the rules are back (food " + foodBack + ", apparel thought " + apparelBack + ")");
+            int demands = noble.apparel.ActiveRequirementsForReading.Count;
+            t.Check(foodBack && apparelBack, "Notary gone: the rules are back (food " + foodBack + ", apparel thought " + apparelBack + "; vanilla apparel demands on this noble " + demands + clothedNote + ")");
 
             // 32. majordomo ------------------------------------------------------------------------------------------------------
             var inner = new CellRect(r.minX + 6, r.minZ + 1, 4, 4);
