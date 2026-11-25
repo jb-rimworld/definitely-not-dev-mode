@@ -21,4 +21,6 @@
 - German: every building has a German name, and the game's own terms are used (Fertigkeiten, Hingabe, Plastahl, Windturbine, Solargenerator, Kühlung, Marinerüstung, Schutzjacke, Todesschlaf).
 - Text fixes: mud floor, campfire and cooler descriptions, "1 tick", decimal commas in German, no "-0 W" on the Creator, no "-0 neural heat" on the emanator.
 - Removal: saves made with this version name no game or map component of the mod; older saves keep loading with all Console data. "Remove the mod" in the settings prepares a save for removal in one click (buildings, floors, genes also in genepacks, hediffs, memories, Creator bills, Console notes), after which it loads without the mod and without a red error.
+- A gravship taking off with a grav anchor on the map no longer shows a red "Collection was modified" error now and then (a vanilla slip the Devil's Grav Anchor runs into as well).
+- Ore veins and rocks keep their identity when the mod is added to a running colony or removed after "Prepare for removal" (gold veins used to vanish, with a red error after removal).
 - Needs JB Framework (a new dependency). If JB Framework is missing, the game offers to install it when it starts.
