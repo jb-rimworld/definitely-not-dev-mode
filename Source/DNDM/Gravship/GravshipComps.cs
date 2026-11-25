@@ -101,8 +101,8 @@ namespace DNDM
     public class CompDevilsLifeSupport : ThingComp
     {
         public CompProperties_DevilsLifeSupport Props => (CompProperties_DevilsLifeSupport)props;
-        readonly HashSet<Room> rooms = new HashSet<Room>();
-        int lastRooms;
+        [JBFramework.KitTransient("rooms of the last pass, found again on the next pass after a load (rooms are not saved)")] readonly HashSet<Room> rooms = new HashSet<Room>();
+        [JBFramework.KitTransient("count of the last pass, recomputed every pass")] int lastRooms;
 
         public override void CompTickRare()
         {

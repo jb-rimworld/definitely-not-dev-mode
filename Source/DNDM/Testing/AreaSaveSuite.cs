@@ -162,7 +162,9 @@ namespace DNDM.Testing
                 {
                     case "vat":
                     {
-                        var vat = map.listerThings.AllThings.OfType<Building_DNDMGrowthVat>().FirstOrDefault();
+                        // the vat that holds the child (dndm.saveload in the same run places an empty one too)
+                        var vat = map.listerThings.AllThings.OfType<Building_DNDMGrowthVat>().FirstOrDefault(v => v.innerContainer.Any(x => x.ThingID == f[1]))
+                                  ?? map.listerThings.AllThings.OfType<Building_DNDMGrowthVat>().FirstOrDefault();
                         var child = vat?.innerContainer.OfType<Pawn>().FirstOrDefault();
                         t.Check(child != null && child.ThingID == f[1] && vat.speedTier.ToString() == f[2] && vat.Working, "the child is still in the vat, speed Mk. " + vat?.speedTier + ", working " + vat?.Working);
                         break;
