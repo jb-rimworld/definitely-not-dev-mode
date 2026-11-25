@@ -166,7 +166,12 @@ namespace DNDM
             try
             {
                 if (!ModsConfig.OdysseyActive || Find.WorldObjects == null) return 0;
-                return Find.WorldObjects.AllWorldObjects.OfType<RimWorld.Planet.Gravship>().Sum(g => g.Things.Count(t => Ours(t.def)));
+                // ships on the world map, and the current one while its landing spot is being chosen (then it is no world object;
+                // vanilla force-pauses, but the settings can still be opened); things already placed on a map do not count
+                var ships = Find.WorldObjects.AllWorldObjects.OfType<RimWorld.Planet.Gravship>().ToList();
+                var current = Current.Game?.Gravship;
+                if (current != null && !ships.Contains(current)) ships.Add(current);
+                return ships.Sum(g => g.Things.Count(t => t != null && !t.Spawned && Ours(t.def)));
             }
             catch { return 0; }
         }
