@@ -61,7 +61,6 @@ namespace DNDM
     {
         public CompProperties_DevilsBioferrite Props => (CompProperties_DevilsBioferrite)props;
         float stored;
-        float lastPerDay;
 
         public float PerDay(Map map)
         {
@@ -74,9 +73,8 @@ namespace DNDM
         {
             base.CompTickRare();
             var map = parent.Map;
-            if (map == null || !AnomalyModule.FamWorks("BioferriteHarvester")) { lastPerDay = 0f; return; }
-            lastPerDay = PerDay(map);
-            stored += lastPerDay * 250f / 60000f;
+            if (map == null || !AnomalyModule.FamWorks("BioferriteHarvester")) return;
+            stored += PerDay(map) * 250f / 60000f;
             int whole = Mathf.FloorToInt(stored);
             if (whole < 1) return;
             stored -= whole;
@@ -90,8 +88,11 @@ namespace DNDM
             }
         }
 
+        // the rate is computed when shown (only while selected): a cached copy was not saved and showed 0 for up to 250 ticks after a load
+        float ShownPerDay => parent.Map != null && AnomalyModule.FamWorks("BioferriteHarvester") ? PerDay(parent.Map) : 0f;
+
         public override string CompInspectStringExtra()
-            => "DNDM_Anomaly_BioferriteInspect".Translate(lastPerDay.ToString("0.##"), Props.factor.ToString("0.#"), stored.ToString("0.00"));
+            => "DNDM_Anomaly_BioferriteInspect".Translate(ShownPerDay.ToString("0.##"), Props.factor.ToString("0.#"), stored.ToString("0.00"));
 
         public override void PostExposeData() { base.PostExposeData(); Scribe_Values.Look(ref stored, "dndmStored", 0f); }
 
