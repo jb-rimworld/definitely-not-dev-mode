@@ -114,6 +114,21 @@ namespace DNDM.Testing
                 "the Devil's tab shows no building any more");
             t.CheckNoRedErrors(mark, "preparing for removal: no red error of ours");
 
+            // gold veins: saved by short hash in the compressed thing grid, and MineableGold's number is the one DNDM_Light_FloodLight
+            // pushes aside (DNDMHashLayout). Three full-health veins next to the floors; the game without DNDM must read them back.
+            var goldDef = DefDatabase<ThingDef>.GetNamedSilentFail("MineableGold");
+            int goldPlaced = 0;
+            if (goldDef != null)
+                for (int i = 0; i < 3; i++)
+                {
+                    var c = c0 + new IntVec3(i, 0, 5);
+                    if (!c.InBounds(map)) continue;
+                    foreach (var x in c.GetThingList(map).ToList()) if (!(x is Pawn) && x.def.destroyable) x.Destroy(DestroyMode.Vanish);
+                    GenSpawn.Spawn(ThingMaker.MakeThing(goldDef), c, map, WipeMode.Vanish); goldPlaced++;
+                }
+            t.Note("short hashes of the game that DNDM moves: " + (DNDMHashLayout.Moved.Count == 0 ? "none" : string.Join(", ", DNDMHashLayout.Moved)) + "; gold veins placed: " + goldPlaced);
+            t.Check(DNDMHashLayout.Prepared && DNDMHashLayout.WriteWithout(), "after preparing, saves are written as the game without DNDM reads them");
+
             // a save made now names no class and no def of DNDM (the framework's profile keys "dndm.x" are plain values)
             t.SaveGame("jb_dndm_prepared");
             yield return 2;
@@ -121,8 +136,42 @@ namespace DNDM.Testing
             if (!File.Exists(path)) { t.Check(false, "the prepared save was written (" + path + ")"); yield break; }
             string xml = File.ReadAllText(path);
             var hits = Regex.Matches(xml, @"DNDM[._][A-Za-z0-9_]+").Cast<Match>().Select(m => m.Value).GroupBy(v => v).OrderByDescending(g => g.Count()).ToList();
+            var meta = Regex.Match(xml, "<meta>.*?</meta>", RegexOptions.Singleline).Value;
+            t.Check(meta.Length > 0 && !meta.ToLowerInvariant().Contains("definitelynotdevmode"), "the prepared save's header does not list DNDM (the game without it reads it as its own)");
             t.Check(hits.Count == 0, "the prepared save names no class or def of DNDM" + (hits.Count > 0 ? " (" + string.Join(", ", hits.Take(12).Select(g => g.Key + " x" + g.Count())) + ")" : ""));
             yield return 30;
+        }
+    }
+    /// <summary>
+    /// dndm.hashload (explicit): run on a save written WITHOUT DNDM (e.g. the end save of `jbmod removal`, which holds the gold veins of
+    /// dndm.prepremoval) loaded WITH DNDM: the save's header does not name DNDM, so it is read with the game's numbers
+    /// (DNDMHashLayout) and the veins come back as gold, not as a Devil's flood light number.
+    ///   jbmod DefinitelyNotDevMode load <removal_out/jb_removal_end.rws> dhl --suites dndm.hashload
+    /// </summary>
+    sealed class HashLoadSuite : KitTestSuite
+    {
+        public override string Name => "dndm.hashload";
+        public override int MaxTicks => 600;
+        public override bool ExplicitOnly => true;
+        public override bool KeepsLoadedGame => true;
+
+        public override IEnumerable<int> Run(TestContext t)
+        {
+            var ids = ScribeMetaHeaderUtility.loadedModIdsList;
+            bool named = ids != null && ids.Any(DNDMHashLayout.SameMod);
+            t.Check(!named, "the loaded save was written without DNDM (header: " + (ids == null ? "none" : ids.Count + " mods") + ")");
+            t.Check(DNDMHashLayout.Without, "it was read with the numbers of the game without DNDM");
+            var gold = DefDatabase<ThingDef>.GetNamedSilentFail("MineableGold");
+            int veins = gold == null ? 0 : Find.Maps.Sum(m => m.listerThings.ThingsOfDef(gold).Count);
+            t.Check(veins >= 3, "gold veins are gold again (" + veins + " on the maps)");
+            var flood = DefDatabase<ThingDef>.GetNamedSilentFail("DNDM_Light_FloodLight");
+            int floods = flood == null ? 0 : Find.Maps.Sum(m => m.listerThings.ThingsOfDef(flood).Count);
+            t.Check(floods == 0, "no Devil's flood light came out of the save (" + floods + ")");
+            yield return 1;
+            // the next save of this game names DNDM and is written with the game's own numbers
+            t.SaveGame("jb_dndm_hashload");
+            yield return 2;
+            t.Check(!DNDMHashLayout.Without, "saving again uses the game's own numbers (the header now names DNDM)");
         }
     }
 }
