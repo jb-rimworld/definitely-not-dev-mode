@@ -153,6 +153,26 @@ namespace DNDM
         }
     }
 
+    /// <summary>
+    /// Takeoff with a grav anchor (the Devil's anchor makes vanilla take this path, vanilla's own anchor does too): right after the ship
+    /// left, vanilla calls VacuumComponent.RebuildData while the launch site's regions are still dirty. Its MergeRoomsIntoGroups loops
+    /// over map.regionGrid.AllRooms and asks for the room beside an open vent or door, which rebuilds the dirty regions INSIDE that loop:
+    /// "Collection was modified", a red error at takeoff (seen in p3b_sl and in a vanilla-only Odyssey run, 2 of 25 takeoffs). The
+    /// regions are rebuilt first, as the loop would do anyway; a clean map costs one bool check. Test: dndm.gravship ("vacuum data
+    /// rebuilt over dirty regions"), which fails without this patch.
+    /// </summary>
+    [HarmonyPatch(typeof(VacuumComponent), nameof(VacuumComponent.RebuildData))]
+    public static class Patch_DNDMVacuumRegionsFirst
+    {
+        static bool Prepare() => ModsConfig.OdysseyActive;
+
+        static void Prefix(VacuumComponent __instance)
+        {
+            var u = __instance?.map?.regionAndRoomUpdater;
+            if (u != null && u.Enabled && u.AnythingToRebuild) u.TryRebuildDirtyRegionsAndRooms();
+        }
+    }
+
     /// <summary>Life Support Mk. III: a room it marked counts as airtight even when exposed to space (hot getter: early outs first).</summary>
     [HarmonyPatch(typeof(Room), nameof(Room.Vacuum), MethodType.Getter)]
     public static class Patch_DNDMBreachProof
