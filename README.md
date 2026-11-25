@@ -8,6 +8,7 @@ so it is definitely not Dev Mode.
 - Steam Workshop: 3819605019
 - Needs [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) and JB Framework (settings window, per-save
   values, save support, tests). DLCs and other mods are optional.
+- If JB Framework is missing, the game offers to install it when it starts (only a small guard of this mod loads until then).
 - Built and tested on RimWorld 1.7. There is no 1.6 build of this mod.
 
 ## What it adds
@@ -39,12 +40,14 @@ JBFramework/tools/jbmod DefinitelyNotDevMode build                 # 1.7/Assembl
 JBFramework/tools/jbmod DefinitelyNotDevMode test all <label>      # every in-game suite (dndm.*, kit.*)
 JBFramework/tools/jbmod DefinitelyNotDevMode saveload <label> --suites dndm.areasave,dndm.saveload,dndm.consolesave
 JBFramework/tools/jbmod DefinitelyNotDevMode removal <label> --build dndm.areasave,dndm.saveload,dndm.consolesave,dndm.prepremoval
+JBFramework/tools/jbmod DefinitelyNotDevMode noframework <label>   # without JB Framework: only the guard loads, one window
 python3 -I tools/check/static_check.py                              # XML, keys EN/DE, textures, settings table
 python3 -I tools/settings/gen.py                                    # settings table + texts from tools/settings/spec.py
 ```
 
 Layout: `Common/` (defs, patches, languages, textures for every version), `Areas/<Id>/` (DLC and mod areas, loaded through
-`LoadFolders.xml` only with their DLC or mod), `1.7/Assemblies`, `Source/DNDM` (one folder per area, `Testing/` only in test builds),
+`LoadFolders.xml` only with their DLC or mod), `Guard/` (built by JB Framework's `build/JBGuard.props`; the only folder that loads
+without JB Framework), `1.7/Assemblies`, `Source/DNDM` (one folder per area, `Testing/` only in test builds),
 `tools/` (art pipeline, checks, settings generator). Multiplayer: not supported, not tested.
 
 Built with the help of Claude Code. Copyright Julius Berger; MIT licensed.
