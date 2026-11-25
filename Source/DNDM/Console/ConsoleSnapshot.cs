@@ -66,7 +66,7 @@ namespace DNDM
             p = pawn;
             aspects = a;
             if (Has(ConsoleAspect.Skills) && p.skills != null)
-                skills = p.skills.skills.Select(s => (s, s.Level, s.xpSinceLastLevel, s.passion)).ToList();
+                skills = p.skills.skills.Select(s => (s, s.levelInt, s.xpSinceLastLevel, s.passion)).ToList();   // levelInt: Level adds gene/trait aptitudes, the setter does not
             if (Has(ConsoleAspect.Traits) && p.story?.traits != null)
                 traits = p.story.traits.allTraits.ToList();
             if (Has(ConsoleAspect.Health) && p.health?.hediffSet != null)
@@ -113,7 +113,7 @@ namespace DNDM
         /// <summary>Puts the captured parts back. Each part is guarded on its own so one failure does not stop the rest.</summary>
         public void Restore()
         {
-            Guard(() => { if (skills != null) foreach (var s in skills) { s.rec.Level = s.level; s.rec.xpSinceLastLevel = s.xp; s.rec.passion = s.passion; } });
+            Guard(() => { if (skills != null) foreach (var s in skills) { s.rec.levelInt = s.level; s.rec.xpSinceLastLevel = s.xp; s.rec.passion = s.passion; } });
             Guard(RestoreGenes); // before traits: genes bring forced traits
             Guard(RestoreTraits);
             Guard(RestoreHealth);

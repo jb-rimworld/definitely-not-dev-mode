@@ -182,7 +182,13 @@ namespace DNDM.Testing
             var last = Options(TopMenu()).FirstOrDefault(x => x.Label.StartsWith(psy.LabelShortCap));
             CloseMenus();
             t.Check(last != null && last.action == null, "at level " + maxLvl + " the option is disabled: \"" + last?.Label + "\"");
-            var ctrl = Keep(Colonist(map, CellFinder.RandomClosewalkCellNear((font.Position + new IntVec3(30, 0, 0)).ClampInsideMap(map), map, 4))) as Pawn;
+            // the control spot must really lie outside the aura: "30 cells east" clamped at the map edge landed inside it (integration run 25.11.)
+            IntVec3 far = IntVec3.Invalid;
+            foreach (var c in GenRadial.RadialCellsAround(font.Position, 45f, true))
+                if (c.InBounds(map) && c.DistanceTo(font.Position) >= 25f && c.Standable(map) && !c.Fogged(map) && c.GetFirstBuilding(map) == null
+                    && map.reachability.CanReach(font.Position, c, Verse.AI.PathEndMode.OnCell, TraverseMode.PassDoors, Danger.Deadly)) { far = c; break; }
+            if (!far.IsValid) far = CellFinder.RandomClosewalkCellNear((font.Position + new IntVec3(30, 0, 0)).ClampInsideMap(map), map, 4);
+            var ctrl = Keep(Colonist(map, far)) as Pawn;
             for (int i = 0; i < maxLvl; i++) ctrl.ChangePsylinkLevel(1, sendLetter: false);
             t.Note("psy: psylink " + psy.GetPsylinkLevel() + ", max heat " + psy.psychicEntropy.MaxEntropy + "; control: psylink " + ctrl.GetPsylinkLevel() + ", max heat " + ctrl.psychicEntropy.MaxEntropy);
             var hediffs0 = psy.health.hediffSet.hediffs.Where(h => h.def != HediffDefOf.PsychicEntropy).Select(h => h.def.defName).OrderBy(x => x).ToList();
@@ -191,7 +197,7 @@ namespace DNDM.Testing
             float inRange = 0f, outside = 0f;
             foreach (var y in Cooling(psy, 500, v => inRange = v)) yield return y;
             var home = psy.Position;
-            psy.Position = ctrl.Position; psy.Notify_Teleported();   // ~30 cells away, Mk. I reaches 9.9
+            psy.Position = far; psy.Notify_Teleported();   // at least 25 cells away, Mk. I reaches 9.9
             foreach (var y in Cooling(psy, 500, v => outside = v)) yield return y;
             psy.Position = home; psy.Notify_Teleported();
             float extra = inRange - outside;

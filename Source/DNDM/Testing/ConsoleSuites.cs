@@ -117,7 +117,9 @@ namespace DNDM.Testing
             var pocket = Keep(Spawn(map, ConsoleKit.Pocket, null, r.Min + new IntVec3(28, 0, 16), Rot4.North)) as Building_DNDMConsole;
             t.Check(con != null && pocket != null, "58: both spawn as Building_DNDMConsole");
             if (con == null) yield break;
+            // the skill checks need a colonist who can shoot and fight (a random "incapable of violence" colonist failed 3 checks in the integration run)
             var a = Keep(Colonist(map, cell));
+            for (int i = 0; i < 10 && (a.skills.GetSkill(SkillDefOf.Shooting).TotallyDisabled || a.skills.GetSkill(SkillDefOf.Melee).TotallyDisabled); i++) { Gone(a); a = Keep(Colonist(map, cell)); }
             a.Position = cell; a.Notify_Teleported();
             a.jobs.StopAll();
             if (a.drafter != null) a.drafter.Drafted = true;      // stays on the console
@@ -177,6 +179,21 @@ namespace DNDM.Testing
             t.Check(dlg.UndoCount == 1 && ConsoleKit.LastEntry?.text == dlg.UndoTop && ConsoleKit.LastEntry.final == false, "60: one undo step and one ledger line");
             dlg.Undo();
             t.Check(ConsoleKit.Skills(a) == before, "60: undo puts level, xp and passion back exactly");
+            // a skill aptitude (gene, trait or hediff) is part of Level but not of the stored level: undo must not add it twice
+            // (found by the integration run on a Hearth & Harbor guest with an aptitude gene: Construction 8 -> 16 after undo)
+            var apt = ModsConfig.BiotechActive ? DefDatabase<GeneDef>.GetNamedSilentFail("AptitudeStrong_Shooting") : null;
+            if (apt != null && a.genes != null)
+            {
+                a.genes.AddGene(apt, true);
+                shoot.DirtyAptitudes();
+                int base0 = shoot.levelInt, shown0 = shoot.Level;
+                dlg.ActSkill(SkillDefOf.Shooting, 12);
+                dlg.Undo();
+                t.Check(shoot.levelInt == base0 && shoot.Level == shown0, "60: with a shooting aptitude (+" + shoot.Aptitude + ") undo puts the stored level back (" + base0 + " -> " + shoot.levelInt + ", shown " + shown0 + " -> " + shoot.Level + ")");
+                a.genes.RemoveGene(a.genes.GetGene(apt));
+                shoot.DirtyAptitudes();
+            }
+            before = ConsoleKit.Skills(a);
             dlg.ActAllSkills(20);
             dlg.ActAllPassions(Passion.Major);
             t.Check(a.skills.skills.All(s => (s.TotallyDisabled || s.Level == 20) && s.passion == Passion.Major), "60: all skills 20 (incapable ones read 0 in vanilla), all burning");
