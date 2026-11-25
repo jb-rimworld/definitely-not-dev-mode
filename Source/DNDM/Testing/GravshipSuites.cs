@@ -202,6 +202,29 @@ namespace DNDM.Testing
             t.Check(cold >= m.tempMin - 0.5f && cold <= m.tempMax + 0.5f, "and from -20 °C (closest sample " + cold.ToString("0.0") + ")");
             t.Note("vacuum (Mk. I-III, breach proof): on an orbit map at the end of this suite");
             t.Check(Patched(typeof(Room), "get_Vacuum") || Patched(AccessTools.PropertyGetter(typeof(Room), "Vacuum")), "the Room.Vacuum getter is patched (breach proof)");
+            // takeoff with a grav anchor (vanilla's or the Devil's): vanilla rebuilds the vacuum data right after the ship left, while the
+            // regions are still dirty; MergeRoomsIntoGroups asks for the room beside an open vent or door, which rebuilds the regions
+            // inside its own loop over the rooms: "Collection was modified", red (run p3b_sl at takeoff; also in a vanilla-only run).
+            // Repro without a launch: a vent in this room's wall, every region dirty, RebuildData. Patch_DNDMVacuumRegionsFirst.
+            var ventDef = DefDatabase<ThingDef>.GetNamedSilentFail("Vent");
+            var vacuum = map.GetComponent<VacuumComponent>();
+            if (ventDef != null && vacuum != null)
+            {
+                var vent = Keep(GenSpawn.Spawn(ThingMaker.MakeThing(ventDef), new IntVec3(inner.minX - 1, 0, inner.CenterCell.z), map, Rot4.East, WipeMode.Vanish));
+                if (vent is Building vb) vb.SetFaction(Faction.OfPlayer);
+                map.regionAndRoomUpdater.TryRebuildDirtyRegionsAndRooms();
+                bool exchanges = vent is Building bv && bv.ExchangeVacuum;
+                // a room elsewhere loses its walls (as the launch site loses the ship): its regions are dirty, this room's are not
+                var gone = new List<Thing>();
+                if (Field(map, 5, 5, out var r2)) { Clear(map, r2); BuildRoom(map, r2.ContractedBy(1), gone); }
+                foreach (var w in gone) w.Destroy(DestroyMode.Vanish);
+                bool dirty = map.regionDirtyer.AnyDirty;
+                string err = null;
+                try { vacuum.RebuildData(); } catch (System.Exception e) { err = e.GetType().Name + ": " + e.Message; }
+                t.Check(exchanges && dirty && err == null, "vacuum data rebuilt over dirty regions next to an open vent without an exception (as at a takeoff with a grav anchor)" + (err != null ? ": " + err : !exchanges ? ": the vent does not exchange air" : !dirty ? ": no dirty region (repro not set up)" : ""));
+                Gone(vent);
+            }
+            else t.Note("no vanilla Vent or VacuumComponent: takeoff vacuum check skipped");
             Gone(ls);
             foreach (var w in walls) Gone(w);
             Unroof(map, inner);
