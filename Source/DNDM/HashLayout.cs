@@ -19,7 +19,7 @@ namespace DNDM
     /// Each save says in its header which mods wrote it. Reading a save that names DNDM uses the game's own numbers (every save of
     /// 1.x and 2.0 was written that way). Reading a save that does not name DNDM (a colony started without it) uses the numbers the
     /// game would have given without DNDM; DNDM's own defs then take free numbers after them. A save made after "Prepare for removal"
-    /// (nothing of DNDM left, every area off) is written with those numbers and does not name DNDM in its header, so the game
+    /// (while no Devil's building or floor is on a map) is written with those numbers and does not name DNDM in its header, so the game
     /// without DNDM reads it exactly. Only ThingDef and TerrainDef are touched (the two def types the map grids store by number).
     /// </summary>
     public static class DNDMHashLayout
@@ -88,11 +88,23 @@ namespace DNDM
             DefDatabase<T>.InitializeShortHashDictionary();
         }
 
-        /// <summary>Whether a save made now should be written as without DNDM (prepared, nothing of DNDM can be built).</summary>
+        /// <summary>
+        /// Whether a save made now should be written as without DNDM: "Prepare for removal" ran in this game and no Devil's building or
+        /// floor stands on any map (an area switched on again and used: the game's own numbers and a header naming DNDM, as always).
+        /// </summary>
         public static bool WriteWithout()
         {
             if (!Prepared || Current.ProgramState != ProgramState.Playing || DNDMMod.K == null) return false;
-            return !DNDMRegistry.Modules.Any(m => DNDMSettingsSetup.HasSection(m) && DNDMMod.K.On(m.SectionId));
+            var things = DefDatabase<ThingDef>.AllDefsListForReading.Where(Ours).ToList();
+            var floors = DefDatabase<TerrainDef>.AllDefsListForReading.Where(Ours).ToList();
+            foreach (var map in Find.Maps)
+            {
+                foreach (var d in things) if (map.listerThings.ThingsOfDef(d).Count > 0) return false;
+                if (floors.Count == 0) continue;
+                var grid = map.terrainGrid;
+                foreach (var c in map.AllCells) if (Ours(grid.TopTerrainAt(c)) || Ours(grid.UnderTerrainAt(c))) return false;
+            }
+            return true;
         }
 
         internal static bool SameMod(string id)
@@ -119,7 +131,6 @@ namespace DNDM
             if (mode != ScribeMetaHeaderUtility.ScribeHeaderMode.Map) return;
             try
             {
-                DNDMHashLayout.Prepared = false;
                 var ids = ScribeMetaHeaderUtility.loadedModIdsList;
                 bool named = ids == null || ids.Any(DNDMHashLayout.SameMod);   // no list (very old save): the game's own numbers
                 DNDMHashLayout.Use(!named);
