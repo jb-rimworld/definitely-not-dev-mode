@@ -141,6 +141,7 @@ namespace DNDM.Testing
 
         public override IEnumerable<int> Run(TestContext t)
         {
+            DNDMTestKit.Calm(t, t.Map);
             var map = t.Map;
             var wall2 = T("DNDM_Wall_Stuff_MkII");
             var wall1 = T("DNDM_Wall_Stuff_MkI");
@@ -258,6 +259,7 @@ namespace DNDM.Testing
 
         public override IEnumerable<int> Run(TestContext t)
         {
+            DNDMTestKit.Calm(t, t.Map);
             var g = new SettingsGuard();
             try { foreach (var y in Body(t, g)) yield return y; }
             finally { g.Restore(); }

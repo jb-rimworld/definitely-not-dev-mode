@@ -154,7 +154,7 @@ namespace DNDM.Testing
                 var rr = Gizmo(lec3, LabelStart("DNDM_Ideology_Cmd_ResetRituals")) as Command_Action;
                 rr?.action();
                 t.Check(ritual.lastFinishedTick == -1 && ritual.abilityOnCooldownUntilTick == -1 && !ritual.RepeatPenaltyActive, "\"Reset ritual cooldowns\": last performance forgotten (the repeat penalty counts from it), ability cooldown cleared");
-                var role = ideo.RolesListForReading.FirstOrDefault(x => x.AbilitiesFor(near)?.Any() == true || x.def.grantedAbilities?.Any() == true);
+                var role = ideo.RolesListForReading.FirstOrDefault(x => (x.AbilitiesFor(near)?.Any() == true || x.def.grantedAbilities?.Any() == true) && x.RequirementsMet(near));   // a role the pawn may hold (Grand Governor needs a title: run dfin_all)
                 if (role != null)
                 {
                     role.Unassign(role.ChosenPawnSingle(), false);

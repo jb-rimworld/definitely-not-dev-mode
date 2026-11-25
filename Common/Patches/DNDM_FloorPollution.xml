@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Without Biotech there is no pollution and no pollution overlay texture: the Devil's floors then drop the overlay path they
+     inherit from vanilla's FloorBase (kit.defs: "every texture resolves", run dfin_nodlc). With Biotech they keep it. -->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech</li>
+    </mods>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[@Name="DNDM_FloorBase"]</xpath>
+      <value>
+        <pollutionOverlayTexturePath IsNull="True" />
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -100,7 +100,8 @@ namespace DNDM.Testing
 
             // ------------------------------------------------ P3 mud text, P7 family summary, P9 healing station, P17 creator inspect, P18 texts
             var mud = DefDatabase<TerrainDef>.AllDefsListForReading.FirstOrDefault(d => d.defName.StartsWith("DNDM_Floor_Mud"));
-            t.Check(mud != null && !mud.description.Contains("down") && mud.description.Contains("x slower"), "P3: mud description names the factor in a whole sentence: " + mud?.description);
+            string whoStart = "DNDM_Floors_MudWho_Hostile".Translate("\u00a7").Resolve().Split('\u00a7')[0];
+            t.Check(mud != null && mud.description.Contains(whoStart) && !mud.description.Contains("{"), "P3: mud description names the factor in a whole sentence: " + mud?.description);
             var lightEntry = EntryOf(T("DNDM_Light_StandingLamp"));
             var grp = T("DNDM_Light_StandingLamp")?.designatorDropdown;
             t.Check(lightEntry != null && grp != null && lightEntry.Desc == grp.description, "P7: a family entry shows its own summary, not its first member's (" + lightEntry?.Desc + ")");
@@ -178,7 +179,7 @@ namespace DNDM.Testing
                 var q = Keep(Colonist(map, r.Min + new IntVec3(4, 0, 16)));
                 var gd = DefDatabase<GeneDef>.GetNamedSilentFail("DNDM_Gene_Work_MkI");
                 q.genes.AddGene(gd, true);
-                var other = Find.FactionManager.AllFactions.FirstOrDefault(f => !f.IsPlayer && !f.Hidden && f.def.humanlikeFaction && !f.defeated);
+                var other = Find.FactionManager.AllFactions.FirstOrDefault(f => !f.IsPlayer && !f.Hidden && f.def.humanlikeFaction && !f.defeated && !f.HostileTo(Faction.OfPlayer));
                 if (other != null && gd != null)
                 {
                     q.SetFaction(other);

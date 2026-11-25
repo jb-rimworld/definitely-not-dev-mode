@@ -28,6 +28,7 @@ namespace DNDM.Testing
 
         public override IEnumerable<int> Run(TestContext t)
         {
+            DNDMTestKit.Calm(t, t.Map);
             if (!ModsConfig.RoyaltyActive) { t.Check(RoyaltyModule.Instance == null || !RoyaltyModule.Instance.Available, "without Royalty the area is absent"); yield break; }
             var g = new SettingsGuard();
             try { foreach (var y in Body(t, g)) yield return y; }

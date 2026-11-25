@@ -68,6 +68,29 @@ namespace DNDM.Testing
             return p;
         }
 
+        /// <summary>
+        /// Map hygiene at the start of a suite that needs calm colonists (doors, material, royalty, gravship): earlier suites of a
+        /// long run can leave a hostile or aggressive pawn behind (run dfin_all: bites and scratches, a colonist fleeing instead of
+        /// meditating; the door builder downed in dar2/dar3). They are named in a note and removed; colonists' wounds are healed.
+        /// </summary>
+        public static void Calm(TestContext t, Map map)
+        {
+            try
+            {
+                var bad = map.mapPawns.AllPawnsSpawned.Where(p => !p.Dead && (p.HostileTo(Faction.OfPlayer) || (p.InMentalState && p.MentalStateDef.IsAggro))).ToList();
+                if (bad.Count > 0)
+                    t.Note("map calmed before the suite: " + string.Join(", ", bad.Select(p => p.LabelShort + " (" + p.def.defName + ", " + (p.MentalStateDef?.defName ?? p.Faction?.Name ?? "no faction") + ") at " + p.Position)));
+                foreach (var p in bad) if (!p.Destroyed) p.Destroy(DestroyMode.Vanish);
+                foreach (var c in map.mapPawns.FreeColonistsSpawned.ToList())
+                {
+                    foreach (var h in c.health.hediffSet.hediffs.Where(h => h is Hediff_Injury || h.def == HediffDefOf.BloodLoss).ToList()) c.health.RemoveHediff(h);
+                    if (c.InMentalState) c.MentalState.RecoverFromState();
+                    c.jobs?.StopAll();
+                }
+            }
+            catch (Exception e) { t.Note("calming the map failed: " + e.Message); }
+        }
+
         /// <summary>Everything that can keep a builder from working: downed/dead, hediffs, capacities, temperature, vacuum, gas, mental state, hostiles.</summary>
         public static string BuilderState(Pawn p, Map map)
         {

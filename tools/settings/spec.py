@@ -226,7 +226,7 @@ row("F", "beautyBase", "Walls_beautyBase", (0, 10), "Beauty per wall at x1",
 # =====================================================================================================================
 section("furniture", "FurnitureModule", "Furniture",
         "Beds that heal everything, end table, dresser, noble bureau and the psychic emanator.",
-        "Möbel", "Betten, die alles heilen, Nachttisch, Kommode, Adels-Büro und der psychische Emanator.",
+        "Möbel", "Betten, die alles heilen, Nachttisch, Kommode, Adels-Büro und der Psycho-Emanator.",
         "Things/DNDM/Furniture/DevilDoubleBed_south", legacy="Furniture_enabled")
 group("Beds", "Betten")
 b("bedInstantRest", "Furniture_bedInstantRest", "Instant sleep",

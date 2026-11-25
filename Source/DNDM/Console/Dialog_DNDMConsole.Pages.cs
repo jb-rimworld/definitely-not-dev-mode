@@ -264,7 +264,7 @@ namespace DNDM
                 SkillDef d = s.def;
                 Rect row = l.Next();
                 Widgets.DrawHighlightIfMouseover(row);
-                Rect[] c = Cols(row, 120f, 50f, 50f, 26f, 26f, 26f, 0f);
+                Rect[] c = Cols(row, 120f, 50f, 70f, 26f, 26f, 26f, 0f);   // 70: German "Setzen" fits at 1280x720
                 LabelMid(c[0], d.skillLabel.CapitalizeFirst(), s.TotallyDisabled ? Color.gray : (Color?)null);
                 int lv = IntField(c[1], "sk" + d.defName, s.Level, 0, 20);
                 if (Btn(c[2], "DNDM_Console_Set".Translate(), null, lv == s.Level ? "DNDM_Console_Same".Translate().ToString() : null))
