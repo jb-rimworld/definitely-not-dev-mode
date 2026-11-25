@@ -6,7 +6,7 @@
   <DNDM.Guard.Many>Diese Mods wurden aktualisiert und brauchen jetzt die kostenlose Mod {0}. Ohne sie sind sie abgeschaltet:</DNDM.Guard.Many>
   <DNDM.Guard.ManyLine>{0}: Eine jetzt gespeicherte Kolonie verliert {1}.</DNDM.Guard.ManyLine>
   <DNDM.Guard.LossDefault>alles, was diese Mod hinzugefügt hat</DNDM.Guard.LossDefault>
-  <DNDM.Guard.Free>{0} ist kostenlos und bringt selbst nichts ins Spiel. Die Installation dauert einen Moment; danach startet das Spiel einmal neu und alles ist wieder da.</DNDM.Guard.Free>
+  <DNDM.Guard.Free>{0} ist kostenlos und bringt selbst nichts ins Spiel. Das dauert einen Moment; danach startet das Spiel einmal neu und alles ist wieder da.</DNDM.Guard.Free>
   <DNDM.Guard.InstalledOff>{0} ist schon installiert, aber abgeschaltet.</DNDM.Guard.InstalledOff>
   <DNDM.Guard.Install>{0} installieren und neu starten</DNDM.Guard.Install>
   <DNDM.Guard.Enable>{0} einschalten und neu starten</DNDM.Guard.Enable>
