@@ -44,11 +44,11 @@
 
 Settings: one switch per area, per save, with presets. A switched-off area disappears from the architect menu; what stands keeps working unless you tell it to stop. Your 1.x settings are taken over.
 
-Needs Harmony and JB Framework. If JB Framework is missing, the game offers to install it when it starts. Built and tested on RimWorld 1.7. There is no 1.6 build of this mod. Cheat things are never sold by traders and never given to NPCs. Adding the mod mid-game is fine.
+Needs Harmony and JB Framework. If JB Framework is missing, the game offers to install it. Built and tested on RimWorld 1.7. There is no 1.6 build of this mod. Cheat things are never sold by traders and never given to NPCs. Adding the mod mid-game is fine.
 
 Removing it: Mod settings, "Remove the mod", "Prepare this save for removal (all areas)", then save. That save loads without the mod and without a single red error. Without preparing, the colony still loads and plays on, but the game shows red "could not find class" errors once while loading and every Devil's building and floor is gone.
 
-Keywords: cheat, cheat buildings, god mode, dev mode, sandbox, creative mode, item spawner, pawn editor.
+Keywords: cheat, cheat buildings, god mode, sandbox, item spawner, pawn editor.
 
 Multiplayer: not supported, not tested. Built with the help of Claude Code. Source: https://github.com/jb-rimworld/definitely-not-dev-mode (MIT).</description>
 </ModMetaData>
