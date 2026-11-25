@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Descriptions are written from the settings (Keyed DNDM_Furn_Desc_*). -->
+  <DNDM_Bed.label>Teufels-Bett</DNDM_Bed.label>
+  <DNDM_DoubleBed.label>Teufels-Doppelbett</DNDM_DoubleBed.label>
+  <DNDM_EndTable.label>Teufels-Nachttisch</DNDM_EndTable.label>
+  <DNDM_Dresser.label>Teufels-Kommode</DNDM_Dresser.label>
+  <DNDM_NobleBureau.label>Teufels-Adelsbüro</DNDM_NobleBureau.label>
+  <DNDM_PsychicEmanator_I.label>Teufels-Psycho-Emanator Mk. I</DNDM_PsychicEmanator_I.label>
+  <DNDM_PsychicEmanator_II.label>Teufels-Psycho-Emanator Mk. II</DNDM_PsychicEmanator_II.label>
+  <DNDM_PsychicEmanator_III.label>Teufels-Psycho-Emanator Mk. III</DNDM_PsychicEmanator_III.label>
+</LanguageData>

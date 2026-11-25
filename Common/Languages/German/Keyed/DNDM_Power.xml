@@ -16,8 +16,8 @@
   <DNDM_Power_Reactor3_Desc>Konstant {0} W. Reicht für eine Kolonie, eine größere Kolonie und dein Gewissen (in den Mod-Einstellungen änderbar).</DNDM_Power_Reactor3_Desc>
   <DNDM_Power_Reactor_DescPlain>Liefert konstant {0} W ohne Brennstoff. Lässt sich abschalten. Leistung in den Mod-Einstellungen änderbar.</DNDM_Power_Reactor_DescPlain>
 
-  <DNDM_Power_Wind_Desc>Ein Windrad mit gesundem Selbstvertrauen: Vanilla-Windmechanik, Leistung mal {0} (in den Mod-Einstellungen änderbar). Bis zu {2} W bei ordentlichem Sturm. Es will trotzdem freie Bahn, denn auch Teufels-Luft hat Ansprüche.</DNDM_Power_Wind_Desc>
-  <DNDM_Power_Wind_DescPlain>Funktioniert wie das Vanilla-Windrad, Leistung mal {0}: {1} W bei 100 % Wind, höchstens {2} W. Braucht dieselbe freie Luftbahn.</DNDM_Power_Wind_DescPlain>
+  <DNDM_Power_Wind_Desc>Eine Windturbine mit gesundem Selbstvertrauen: Vanilla-Windmechanik, Leistung mal {0} (in den Mod-Einstellungen änderbar). Bis zu {2} W bei ordentlichem Sturm. Sie will trotzdem freie Bahn, denn auch Teufels-Luft hat Ansprüche.</DNDM_Power_Wind_Desc>
+  <DNDM_Power_Wind_DescPlain>Funktioniert wie die Vanilla-Windturbine, Leistung mal {0}: {1} W bei 100 % Wind, höchstens {2} W. Braucht dieselbe freie Luftbahn.</DNDM_Power_Wind_DescPlain>
   <DNDM_Power_Solar_Desc>Vanilla-Solarmechanik mit {0}-fachem Eifer (in den Mod-Einstellungen änderbar): bis zu {1} W bei vollem Sonnenschein. Nachts geht trotzdem nichts, Physik stand nicht im Cheat-Menü.</DNDM_Power_Solar_Desc>
   <DNDM_Power_Solar_DescPlain>Funktioniert wie der Vanilla-Solargenerator, Leistung mal {0}: bis zu {1} W bei vollem Sonnenschein, nachts oder unter Dach nichts.</DNDM_Power_Solar_DescPlain>
 

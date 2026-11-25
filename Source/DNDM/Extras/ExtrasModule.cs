@@ -61,7 +61,7 @@ namespace DNDM
 
         // Healing station
         public float[] healRadius = { 4f, 7f, 12f };
-        public float healBase = 10f;           // wound HP healed per day at x1
+        public float healBase = 240f;          // wound HP healed per day at x1 (10 an hour; Mk. I-III 30 / 100 / 1,000 an hour)
         public float healDiseaseBase = 0.5f;   // illness severity removed per day at x1
         public float healScarsFromTier = 2f;   // 1..3 = from Mk. N on, 4 = never
         public bool healAnimals = true;
@@ -210,7 +210,7 @@ namespace DNDM
             shelfMax = Mathf.Clamp(shelfMax, 3f, 1000f);
             bankBase = Mathf.Clamp(bankBase, 0.25f, 5f);
             auraBase = Mathf.Clamp(auraBase, 0.5f, 10f);
-            healBase = Mathf.Clamp(healBase, 1f, 50f);
+            healBase = Mathf.Clamp(healBase, 1f, 2000f);
             healDiseaseBase = Mathf.Clamp(healDiseaseBase, 0.05f, 5f);
             healScarsFromTier = Mathf.Clamp(healScarsFromTier, 1f, 4f);
             doorBaseTicks = Mathf.Clamp(doorBaseTicks, 5f, 90f);
@@ -238,7 +238,7 @@ namespace DNDM
                 SetText(Fam.Station, t, mk,
                     (HealScars(t) ? "DNDM_Extras_Desc_HealingStationScars" : "DNDM_Extras_Desc_HealingStation")
                         .Translate(healRadius[t - 1].ToString("0"), HealHpPerDay(t).ToString("0"), HealDiseasePerDay(t).ToString("0.##")));
-                SetText(Fam.Door, t, mk, "DNDM_Extras_Desc_InstantDoor".Translate(DoorOpenTicks(t), DoorCloseTicks(), DoorHp(t).ToString("0")));
+                SetText(Fam.Door, t, mk, "DNDM_Extras_Desc_InstantDoor".Translate(DNDMText.Ticks(DoorOpenTicks(t)), DNDMText.Ticks(DoorCloseTicks()), DoorHp(t).ToString("0")));
             }
         }
 

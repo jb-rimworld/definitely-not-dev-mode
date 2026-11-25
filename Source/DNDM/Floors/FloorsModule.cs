@@ -209,8 +209,11 @@ namespace DNDM
             switch (info.kind)
             {
                 case DNDMFloorKind.Mud:
-                    def.description = key.Translate(F(MoveMultFor(info), "0.#"),
-                        (mudAffectsEveryone ? "DNDM_Floors_MudWho_All" : "DNDM_Floors_MudWho_Hostile").Translate()).Resolve();
+                    {
+                        string mult = F(MoveMultFor(info), "0.#");
+                        def.description = key.Translate(mult,
+                            (mudAffectsEveryone ? "DNDM_Floors_MudWho_All" : "DNDM_Floors_MudWho_Hostile").Translate(mult).Resolve()).Resolve();
+                    }
                     break;
                 case DNDMFloorKind.Plasteel:
                 case DNDMFloorKind.Reality:

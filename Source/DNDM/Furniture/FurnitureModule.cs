@@ -207,7 +207,7 @@ namespace DNDM
             SetDesc(BureauDef, "DNDM_Furn_Desc_Bureau", bureauImpressiveness.ToString("0"));
             for (int i = 0; i < 3; i++)
                 SetDesc(EmanatorDefs[i], "DNDM_Furn_Desc_Emanator" + (i + 1), RadiusText(i + 1), emMood[i].ToString("0"),
-                    emPsyfocusPctPerDay[i].ToString("0"), emHeatPerSecond[i].ToString("0.#"));
+                    emPsyfocusPctPerDay[i].ToString("0"), DNDMText.Dec(emHeatPerSecond[i], "0.#"));
         }
 
         static void SetDesc(ThingDef def, string key, params NamedArgument[] args)

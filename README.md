@@ -1,0 +1,50 @@
+# Definitely Not Dev Mode – Cheat Buildings & God Mode
+
+A RimWorld 1.7 mod: cheats as buildings instead of the dev console. Everything sits in its own architect tab, "Devil's", one entry per
+family; most families come in three strengths (Mk. I / II / III) and can be changed in place later. A colonist still has to build them,
+so it is definitely not Dev Mode.
+
+- Source: https://github.com/jb-rimworld/definitely-not-dev-mode (MIT, see [LICENSE](LICENSE))
+- Steam Workshop: 3819605019
+- Needs [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) and JB Framework (settings window, per-save
+  values, save support, tests). DLCs and other mods are optional.
+- Built and tested on RimWorld 1.7. There is no 1.6 build of this mod.
+
+## What it adds
+
+| Area | What |
+|---|---|
+| Light, Floors, Walls, Furniture, Power, Temperature, Defense | lamps without power, mud/plasteel/healing/fertile/prison floors, walls and instant doors from 1 unit of any material, healing beds, reactors, thermostats, turrets, traps, cover |
+| Extras | infinite shelf, research bank (finishes the current project on request), growth lamp, mood aura, healing station |
+| Devil's Creator | any item, 387 presets, repeat modes |
+| Devil's Console | stand on it and edit a pawn (skills, passions, traits, health, needs, genes, faith, royalty, relations, factions, undo); new colonist, clear skies |
+| DLC areas | Genes & Mechs (Biotech), Faith (Ideology), Crown (Royalty), Gravship (Odyssey), The Unknown (Anomaly) |
+| Other mods | Hearth & Harbor, Vanilla Expanded Framework, Misc. Robots, Dubs Bad Hygiene, Vanilla Psycasts Expanded, Rimefeller, Rimatomics, Vehicle Framework, VRE Android |
+| Rule areas (off by default) | Production (every recipe free and instant), Zero Build (every building of the game free) |
+
+Every area is a switch in the mod settings. A switched-off area disappears from the architect menu and what already stands keeps working;
+one setting ("Switched-off areas also stop what already stands") stops it too, except doors, walls, storage and batteries.
+
+## Removing the mod
+
+Mod settings → "Remove the mod" → "Prepare this save for removal (all areas)", then save. That save loads without the mod and without a
+red error. Without preparing, the colony still loads and plays on, but the game shows red "could not find class" errors once while
+loading and every Devil's building and floor is gone. Saves made with this version name no game or map component of the mod.
+
+## Building and testing
+
+```
+export PATH="$HOME/.dotnet:$PATH"
+JBFramework/tools/jbmod DefinitelyNotDevMode build                 # 1.7/Assemblies/DNDM.dll
+JBFramework/tools/jbmod DefinitelyNotDevMode test all <label>      # every in-game suite (dndm.*, kit.*)
+JBFramework/tools/jbmod DefinitelyNotDevMode saveload <label> --suites dndm.saveload,dndm.areasave,dndm.consolesave
+JBFramework/tools/jbmod DefinitelyNotDevMode removal <label> --build dndm.saveload,dndm.areasave,dndm.consolesave,dndm.prepremoval
+python3 -I tools/check/static_check.py                              # XML, keys EN/DE, textures, settings table
+python3 -I tools/settings/gen.py                                    # settings table + texts from tools/settings/spec.py
+```
+
+Layout: `Common/` (defs, patches, languages, textures for every version), `Areas/<Id>/` (DLC and mod areas, loaded through
+`LoadFolders.xml` only with their DLC or mod), `1.7/Assemblies`, `Source/DNDM` (one folder per area, `Testing/` only in test builds),
+`tools/` (art pipeline, checks, settings generator). Multiplayer: not supported, not tested.
+
+Built with the help of Claude Code. Copyright Julius Berger; MIT licensed.

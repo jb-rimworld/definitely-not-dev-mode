@@ -212,11 +212,26 @@ namespace DNDM
                 Messages.Message("DNDM_Ideology_Msg_Relic".Translate(r.LabelCap), t, MessageTypeDefOf.PositiveEvent, false);
         }
 
+        /// <summary>
+        /// A relic hunt (vanilla quest chain) is under way: it will generate its own copy of every relic nobody found yet, so a relic
+        /// that was never generated is not delivered meanwhile (no double relic). Relics that were found and lost are always delivered.
+        /// </summary>
+        internal static bool HuntUnderWay()
+        {
+            try
+            {
+                return Find.QuestManager.QuestsListForReading.Any(q => q?.root?.defName != null && q.root.defName.Contains("RelicHunt")
+                                                                       && (q.State == QuestState.Ongoing || q.State == QuestState.NotYetAccepted));
+            }
+            catch { return false; }
+        }
+
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
         {
             if (parent.Faction != Faction.OfPlayer || !parent.Spawned) yield break;
             var ideo = IdeoHelp.Primary;
-            var missing = Missing(ideo).ToList();
+            bool hunt = HuntUnderWay();
+            var missing = Missing(ideo).Where(r => !hunt || r.GeneratedRelic != null).ToList();
             var c = FaithUtil.Cmd(parent, "DNDM_Ideology_Cmd_Relic", () =>
             {
                 var opts = missing.Select(r => new FloatMenuOption("DNDM_Ideology_Opt_Relic".Translate(r.LabelCap, r.ThingDef.LabelCap).Resolve(), () => Deliver(r))).ToList();
@@ -224,7 +239,7 @@ namespace DNDM
                 Find.WindowStack.Add(new FloatMenu(opts));
             }, missing.Count);
             if (ideo == null) c.Disable("DNDM_Ideology_Off_NoIdeo".Translate());
-            else if (missing.Count == 0) c.Disable("DNDM_Ideology_Off_NoRelicMissing".Translate());
+            else if (missing.Count == 0) c.Disable((hunt && Missing(ideo).Any() ? "DNDM_Ideology_Off_RelicHunt" : "DNDM_Ideology_Off_NoRelicMissing").Translate());
             yield return c;
         }
     }

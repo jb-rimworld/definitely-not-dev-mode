@@ -7,7 +7,7 @@ namespace DNDM
 {
     // "Free from work incapabilities": vanilla has no switch for this; the disabled tags come from backstories, traits,
     // genes, titles, roles and hediffs at read time. Two postfixes clear them for the pawns listed in
-    // GameComponent_DNDMConsole.Freed. Cost for every other pawn: one HashSet count check.
+    // ConsoleState.Freed. Cost for every other pawn: one HashSet count check.
     // With the Console area switched off the pawns fall back to their vanilla incapabilities (the list is kept).
 
     [HarmonyPatch(typeof(Pawn), nameof(Pawn.CombinedDisabledWorkTags), MethodType.Getter)]
@@ -15,8 +15,8 @@ namespace DNDM
     {
         static void Postfix(Pawn __instance, ref WorkTags __result)
         {
-            if (__result == WorkTags.None || GameComponent_DNDMConsole.Freed.Count == 0) return;
-            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.Works("Console")) return;
+            if (__result == WorkTags.None || ConsoleState.Freed.Count == 0) return;
+            if (!ConsoleState.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.Works("Console")) return;
             __result = WorkTags.None;
         }
     }
@@ -26,8 +26,8 @@ namespace DNDM
     {
         static void Postfix(Pawn __instance, List<WorkTypeDef> __result)
         {
-            if (__result == null || __result.Count == 0 || GameComponent_DNDMConsole.Freed.Count == 0) return;
-            if (!GameComponent_DNDMConsole.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.Works("Console")) return;
+            if (__result == null || __result.Count == 0 || ConsoleState.Freed.Count == 0) return;
+            if (!ConsoleState.Freed.Contains(__instance.thingIDNumber) || !DNDMAreas.Works("Console")) return;
             __result.Clear(); // the pawn's own cache list; Notify_DisabledWorkTypesChanged rebuilds it when the flag goes
         }
     }

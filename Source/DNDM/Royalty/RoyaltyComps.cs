@@ -121,7 +121,24 @@ namespace DNDM
             }
         }
 
-        static IEnumerable<(Thing tree, CompSpawnSubplant grass, int want)> Trees(Map map)
+        static Map treesMap;
+        static int treesTick = -1;
+        static List<(Thing tree, CompSpawnSubplant grass, int want)> treesCache = new List<(Thing, CompSpawnSubplant, int)>();
+
+        /// <summary>The anima trees of a map, scanned at most once per 250 ticks (the gizmo is built every frame while selected).</summary>
+        static List<(Thing tree, CompSpawnSubplant grass, int want)> Trees(Map map)
+        {
+            int now = Find.TickManager.TicksGame;
+            if (map != treesMap || treesTick < 0 || now - treesTick >= 250 || now < treesTick)
+            {
+                treesMap = map; treesTick = now;
+                treesCache = ScanTrees(map).ToList();
+            }
+            treesCache.RemoveAll(x => x.tree == null || x.tree.Destroyed);
+            return treesCache;
+        }
+
+        static IEnumerable<(Thing tree, CompSpawnSubplant grass, int want)> ScanTrees(Map map)
         {
             foreach (var t in map.listerThings.AllThings)
             {

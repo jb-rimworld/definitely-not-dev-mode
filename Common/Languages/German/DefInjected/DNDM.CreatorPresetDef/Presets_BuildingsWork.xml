@@ -92,8 +92,8 @@
   <DNDM_CP_BldB_Furniture_ThroneRoom.description>Meditationsthron, großer Meditationsthron, zwei Vorhänge und zwei Kohlebecken. Wer braucht schon einen Hof, wenn man einen Thron hat.</DNDM_CP_BldB_Furniture_ThroneRoom.description>
   <DNDM_CP_BldB_Furniture_ThroneRoom.group>Möbel</DNDM_CP_BldB_Furniture_ThroneRoom.group>
 
-  <DNDM_CP_BldB_Biotech_Deathrest.label>Totenruhe-Suite</DNDM_CP_BldB_Biotech_Deathrest.label>
-  <DNDM_CP_BldB_Biotech_Deathrest.description>Zwei Totenruhe-Särge, ein Totenruhe-Beschleuniger, ein Schlafbeschleuniger und ein neuraler Superlader. Schlaf ist etwas für Schwächlinge, aber die Särge sind gesponsert.</DNDM_CP_BldB_Biotech_Deathrest.description>
+  <DNDM_CP_BldB_Biotech_Deathrest.label>Todesschlaf-Suite</DNDM_CP_BldB_Biotech_Deathrest.label>
+  <DNDM_CP_BldB_Biotech_Deathrest.description>Zwei Todesschlafsärge, ein Todesschlafbeschleuniger, ein Schlafbeschleuniger und ein neuraler Superlader. Schlaf ist etwas für Schwächlinge, aber die Särge sind gesponsert.</DNDM_CP_BldB_Biotech_Deathrest.description>
   <DNDM_CP_BldB_Biotech_Deathrest.group>Biotech</DNDM_CP_BldB_Biotech_Deathrest.group>
 
   <DNDM_CP_BldB_Biotech_MechSupport.label>Mech-Unterstützung</DNDM_CP_BldB_Biotech_MechSupport.label>

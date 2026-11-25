@@ -141,4 +141,14 @@ namespace DNDM
         }
 
     }
+
+    /// <summary>The Creator's power connection: silent in the inspect pane while it needs no power (power draw 0 W, the default).</summary>
+    public class CompDNDMCreatorPower : CompPowerTrader
+    {
+        public override string CompInspectStringExtra()
+        {
+            if ((ReplicatorModule.Instance?.powerDraw ?? 0f) <= 0f) return null;
+            return base.CompInspectStringExtra();
+        }
+    }
 }

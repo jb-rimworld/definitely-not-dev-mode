@@ -51,7 +51,7 @@
     </building>
     <comps>
       <li Class="CompProperties_Power">
-        <compClass>CompPowerTrader</compClass>
+        <compClass>DNDM.CompDNDMCreatorPower</compClass>
         <basePowerConsumption>0</basePowerConsumption>
         <showPowerNeededIfOff>false</showPowerNeededIfOff>
       </li>

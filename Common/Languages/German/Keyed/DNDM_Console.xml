@@ -42,7 +42,7 @@
 
   <!-- Seiten -->
   <DNDM_Console_P_Overview>Übersicht</DNDM_Console_P_Overview>
-  <DNDM_Console_P_Skills>Fähigkeiten</DNDM_Console_P_Skills>
+  <DNDM_Console_P_Skills>Fertigkeiten</DNDM_Console_P_Skills>
   <DNDM_Console_P_Traits>Merkmale</DNDM_Console_P_Traits>
   <DNDM_Console_P_Health>Gesundheit</DNDM_Console_P_Health>
   <DNDM_Console_P_Needs>Bedürfnisse</DNDM_Console_P_Needs>
@@ -59,8 +59,8 @@
   <!-- Übersicht -->
   <DNDM_Console_H_Quick>Die üblichen Wünsche</DNDM_Console_H_Quick>
   <DNDM_Console_DevilsDeal>Teufelspakt</DNDM_Console_DevilsDeal>
-  <DNDM_Console_DevilsDeal_Tip>Alle Fähigkeiten auf 20 mit brennender Leidenschaft, alles geheilt, alle Bedürfnisse voll, jede schlechte Erinnerung vergessen. Ein Schritt, ein Rückgängig.</DNDM_Console_DevilsDeal_Tip>
-  <DNDM_Console_L_Deal>Teufelspakt (Fähigkeiten 20, brennende Leidenschaften, geheilt, Bedürfnisse voll, schlechte Erinnerungen weg)</DNDM_Console_L_Deal>
+  <DNDM_Console_DevilsDeal_Tip>Alle Fertigkeiten auf 20 mit brennender Hingabe, alles geheilt, alle Bedürfnisse voll, jede schlechte Erinnerung vergessen. Ein Schritt, ein Rückgängig.</DNDM_Console_DevilsDeal_Tip>
+  <DNDM_Console_L_Deal>Teufelspakt (Fertigkeiten 20, brennende Hingabe, geheilt, Bedürfnisse voll, schlechte Erinnerungen weg)</DNDM_Console_L_Deal>
   <DNDM_Console_HealAll>Alles heilen</DNDM_Console_HealAll>
   <DNDM_Console_HealAll_Tip>Entfernt jeden schlechten Zustand (Wunden, Narben, Krankheiten, Süchte, Altersleiden) und stellt fehlende Körperteile wieder her. Implantate, künstliche Teile und Mutanten- oder Unmenschlichkeitszustände bleiben.</DNDM_Console_HealAll_Tip>
   <DNDM_Console_L_HealAll>Alles geheilt</DNDM_Console_L_HealAll>
@@ -77,7 +77,7 @@
   <DNDM_Console_Title>Titel</DNDM_Console_Title>
   <DNDM_Console_L_Title>Titel gesetzt: {0}</DNDM_Console_L_Title>
   <DNDM_Console_Childhood>Kindheit</DNDM_Console_Childhood>
-  <DNDM_Console_Adulthood>Erwachsenenalter</DNDM_Console_Adulthood>
+  <DNDM_Console_Adulthood>Erwachsen</DNDM_Console_Adulthood>
   <DNDM_Console_L_Backstory>Hintergrund gesetzt: {0}</DNDM_Console_L_Backstory>
   <DNDM_Console_H_Age>Alter</DNDM_Console_H_Age>
   <DNDM_Console_AgeBio>Biologisch (Jahre)</DNDM_Console_AgeBio>
@@ -120,22 +120,22 @@
   <DNDM_Console_L_Faction>Zu Fraktion {0} gewechselt</DNDM_Console_L_Faction>
   <DNDM_Console_H_Recent>Letzter Papierkram</DNDM_Console_H_Recent>
 
-  <!-- Fähigkeiten -->
-  <DNDM_Console_AllTo>Alle Fähigkeiten auf</DNDM_Console_AllTo>
+  <!-- Fertigkeiten -->
+  <DNDM_Console_AllTo>Alle Fertigkeiten auf</DNDM_Console_AllTo>
   <DNDM_Console_AllMajor>Alle brennend</DNDM_Console_AllMajor>
   <DNDM_Console_AllMinor>Alle interessiert</DNDM_Console_AllMinor>
-  <DNDM_Console_AllNone>Keine Leidenschaft</DNDM_Console_AllNone>
-  <DNDM_Console_L_AllSkills>Alle Fähigkeiten auf {0} gesetzt</DNDM_Console_L_AllSkills>
-  <DNDM_Console_L_AllMajor>Alle Leidenschaften brennend</DNDM_Console_L_AllMajor>
-  <DNDM_Console_L_AllMinor>Alle Leidenschaften interessiert</DNDM_Console_L_AllMinor>
-  <DNDM_Console_L_AllNone>Alle Leidenschaften entfernt</DNDM_Console_L_AllNone>
+  <DNDM_Console_AllNone>Keine Hingabe</DNDM_Console_AllNone>
+  <DNDM_Console_L_AllSkills>Alle Fertigkeiten auf {0} gesetzt</DNDM_Console_L_AllSkills>
+  <DNDM_Console_L_AllMajor>Alle Hingaben brennend</DNDM_Console_L_AllMajor>
+  <DNDM_Console_L_AllMinor>Alle Hingaben interessiert</DNDM_Console_L_AllMinor>
+  <DNDM_Console_L_AllNone>Alle Hingaben entfernt</DNDM_Console_L_AllNone>
   <DNDM_Console_L_Skill>{0} auf {1} gesetzt</DNDM_Console_L_Skill>
   <DNDM_Console_L_Passion>{0}: {1}</DNDM_Console_L_Passion>
-  <DNDM_Console_PassionNone>keine Leidenschaft</DNDM_Console_PassionNone>
+  <DNDM_Console_PassionNone>keine Hingabe</DNDM_Console_PassionNone>
   <DNDM_Console_PassionMinor>interessiert</DNDM_Console_PassionMinor>
   <DNDM_Console_PassionMajor>brennend</DNDM_Console_PassionMajor>
   <DNDM_Console_SkillDisabled>unfähig</DNDM_Console_SkillDisabled>
-  <DNDM_Console_SkillDisabledNote>Graue Fähigkeiten sind durch Arbeitsunfähigkeiten gesperrt. Der Wert wird trotzdem gespeichert; auf der Übersicht befreien, um ihn zu nutzen.</DNDM_Console_SkillDisabledNote>
+  <DNDM_Console_SkillDisabledNote>Graue Fertigkeiten sind durch Arbeitsunfähigkeiten gesperrt. Der Wert wird trotzdem gespeichert; auf der Übersicht befreien, um ihn zu nutzen.</DNDM_Console_SkillDisabledNote>
 
   <!-- Merkmale -->
   <DNDM_Console_H_Traits>Merkmale ({0})</DNDM_Console_H_Traits>
@@ -242,7 +242,7 @@
   <!-- Anomalie -->
   <DNDM_Console_H_Anomaly>Das Unnatürliche</DNDM_Console_H_Anomaly>
   <DNDM_Console_MakeGhoul>Zum Ghul machen</DNDM_Console_MakeGhoul>
-  <DNDM_Console_Ghoul_Warn>{0} wird zum Ghul. Persönlichkeit, Fähigkeiten und der Großteil der Unterhaltung gehen mit.</DNDM_Console_Ghoul_Warn>
+  <DNDM_Console_Ghoul_Warn>{0} wird zum Ghul. Persönlichkeit, Fertigkeiten und der Großteil der Unterhaltung gehen mit.</DNDM_Console_Ghoul_Warn>
   <DNDM_Console_L_Ghoul>Zum Ghul gemacht</DNDM_Console_L_Ghoul>
   <DNDM_Console_RevertMutant>Mutation rückgängig</DNDM_Console_RevertMutant>
   <DNDM_Console_Revert_Warn>{0} ist kein Mutant mehr. Was die Mutation kaputt gemacht hat, bleibt kaputt; danach heilen.</DNDM_Console_Revert_Warn>
@@ -292,8 +292,16 @@
   <DNDM_Console_ResurrectRefused>{0} ist nicht aufgestanden. Manche Körper weigern sich, wie im Hauptspiel.</DNDM_Console_ResurrectRefused>
   <DNDM_Console_Unnatural>Eine unnatürliche Leiche. Die steht für niemanden auf, auch nicht für den Teufel.</DNDM_Console_Unnatural>
   <DNDM_Console_Back>Zurück</DNDM_Console_Back>
-  <DNDM_Console_PassionTip>Leidenschaft: {0}. Klick für {1}.</DNDM_Console_PassionTip>
+  <DNDM_Console_PassionTip>Hingabe: {0}. Klick für {1}.</DNDM_Console_PassionTip>
   <DNDM_Console_JustNow>gerade eben</DNDM_Console_JustNow>
   <DNDM_Console_Ago>vor {0}</DNDM_Console_Ago>
   <DNDM_Console_Wild>wild</DNDM_Console_Wild>
+  <DNDM_Console_DeadRefused>{0} ist tot: Die Konsole bearbeitet nur Lebende (eine Leiche hat ihre eigene Seite).</DNDM_Console_DeadRefused>
+  <DNDM_Console_UndoStale>Rückgängig nicht möglich: {0} ist inzwischen gestorben oder hat die Fraktion gewechselt. {1} Rückgängig-Schritt(e) von {0} verworfen.</DNDM_Console_UndoStale>
+  <DNDM_Console_Newcomer>Neue Person</DNDM_Console_Newcomer>
+  <DNDM_Console_Newcomer_Desc>Eine neue erwachsene Person kommt zur Konsole und schließt sich dir an. Kein Brief, keine Quest, kein Familiendrama.</DNDM_Console_Newcomer_Desc>
+  <DNDM_Console_Newcomer_Done>{0} hat sich der Kolonie angeschlossen.</DNDM_Console_Newcomer_Done>
+  <DNDM_Console_ClearSkies>Klarer Himmel</DNDM_Console_ClearSkies>
+  <DNDM_Console_ClearSkies_Desc>Das Wetter klart auf und jede schlechte Lage auf dieser Karte endet sofort: giftiger Niederschlag, Blitzsturm, Kälteeinbruch, Hitzewelle, Vulkanwinter und Ähnliches.</DNDM_Console_ClearSkies_Desc>
+  <DNDM_Console_ClearSkies_Done>Klarer Himmel. {0} schlechte Lage(n) beendet.</DNDM_Console_ClearSkies_Done>
 </LanguageData>

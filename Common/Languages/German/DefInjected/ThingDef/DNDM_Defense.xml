@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Descriptions of turrets, traps and cover are written from the settings (Keyed DNDM_Defense_Desc_*). -->
+  <DNDM_Defense_Sandbags.label>Teufels-Sandsäcke</DNDM_Defense_Sandbags.label>
+  <DNDM_Defense_Barricade.label>Teufels-Barrikade</DNDM_Defense_Barricade.label>
+  <DNDM_Defense_SpikeTrapMkI.label>Teufels-Stachelfalle Mk. I</DNDM_Defense_SpikeTrapMkI.label>
+  <DNDM_Defense_SpikeTrapMkII.label>Teufels-Stachelfalle Mk. II</DNDM_Defense_SpikeTrapMkII.label>
+  <DNDM_Defense_SpikeTrapMkIII.label>Teufels-Stachelfalle Mk. III</DNDM_Defense_SpikeTrapMkIII.label>
+  <DNDM_Defense_TurretMkI.label>Teufels-Geschütz Mk. I</DNDM_Defense_TurretMkI.label>
+  <DNDM_Defense_TurretMkII.label>Teufels-Geschütz Mk. II</DNDM_Defense_TurretMkII.label>
+  <DNDM_Defense_TurretMkIII.label>Teufels-Geschütz Mk. III</DNDM_Defense_TurretMkIII.label>
+  <DNDM_Defense_TurretGunMkI.label>Teufels-Geschützwaffe Mk. I</DNDM_Defense_TurretGunMkI.label>
+  <DNDM_Defense_TurretGunMkI.description>Der Teil des Teufels-Geschützes Mk. I, der den Papierkram erledigt.</DNDM_Defense_TurretGunMkI.description>
+  <DNDM_Defense_TurretGunMkII.label>Teufels-Geschützwaffe Mk. II</DNDM_Defense_TurretGunMkII.label>
+  <DNDM_Defense_TurretGunMkII.description>Der Teil des Teufels-Geschützes Mk. II, der die Beschwerden einreicht.</DNDM_Defense_TurretGunMkII.description>
+  <DNDM_Defense_TurretGunMkIII.label>Teufels-Geschützwaffe Mk. III</DNDM_Defense_TurretGunMkIII.label>
+  <DNDM_Defense_TurretGunMkIII.description>Der Teil des Teufels-Geschützes Mk. III, der die Diskussion beendet.</DNDM_Defense_TurretGunMkIII.description>
+  <DNDM_Defense_BulletMkI.label>Teufels-Kugel Mk. I</DNDM_Defense_BulletMkI.label>
+  <DNDM_Defense_BulletMkII.label>Teufels-Kugel Mk. II</DNDM_Defense_BulletMkII.label>
+  <DNDM_Defense_BulletMkIII.label>Teufels-Kugel Mk. III</DNDM_Defense_BulletMkIII.label>
+</LanguageData>

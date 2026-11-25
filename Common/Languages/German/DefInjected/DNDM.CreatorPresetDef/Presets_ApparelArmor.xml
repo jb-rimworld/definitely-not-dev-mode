@@ -12,8 +12,8 @@
   <DNDM_CP_AppB_FlakSquad_Legendary.description>Derselbe Trupp in legendärer Qualität, für die Kolonisten, die unbedingt wie ein Werbeplakat aussehen wollen.</DNDM_CP_AppB_FlakSquad_Legendary.description>
   <DNDM_CP_AppB_FlakSquad_Legendary.group>Flakrüstung</DNDM_CP_AppB_FlakSquad_Legendary.group>
 
-  <DNDM_CP_AppB_FlakJacket_Set.label>Flakjacken-Set</DNDM_CP_AppB_FlakJacket_Set.label>
-  <DNDM_CP_AppB_FlakJacket_Set.description>Flakjacke, Flakhose und Flakhelm, je eins in guter Qualität, das Upgrade, das niemand bestellt hat und alle brauchen.</DNDM_CP_AppB_FlakJacket_Set.description>
+  <DNDM_CP_AppB_FlakJacket_Set.label>Schutzjacken-Set</DNDM_CP_AppB_FlakJacket_Set.label>
+  <DNDM_CP_AppB_FlakJacket_Set.description>Schutzjacke, Schutzhose und Schutzhelm, je eins in guter Qualität, das Upgrade, das niemand bestellt hat und alle brauchen.</DNDM_CP_AppB_FlakJacket_Set.description>
   <DNDM_CP_AppB_FlakJacket_Set.group>Flakrüstung</DNDM_CP_AppB_FlakJacket_Set.group>
 
   <DNDM_CP_AppB_FlakVestHelmet_Kit.label>Flakweste und Helm</DNDM_CP_AppB_FlakVestHelmet_Kit.label>
@@ -28,13 +28,13 @@
   <DNDM_CP_AppB_ReconSquad_Legendary.description>Aufklärungsrüstung und Helm in legendärer Qualität für jeden Kolonisten, die Angreifer werden es sehr bereuen.</DNDM_CP_AppB_ReconSquad_Legendary.description>
   <DNDM_CP_AppB_ReconSquad_Legendary.group>Aufklärungsrüstung</DNDM_CP_AppB_ReconSquad_Legendary.group>
 
-  <DNDM_CP_AppB_PowerArmor_Set.label>Powerrüstungs-Set</DNDM_CP_AppB_PowerArmor_Set.label>
-  <DNDM_CP_AppB_PowerArmor_Set.description>Ein Powerrüstungsanzug und sein Helm in exzellenter Qualität, läuft wie ein Panzer, sieht aus wie ein Panzer, ist aber kein Panzer.</DNDM_CP_AppB_PowerArmor_Set.description>
-  <DNDM_CP_AppB_PowerArmor_Set.group>Powerrüstung</DNDM_CP_AppB_PowerArmor_Set.group>
+  <DNDM_CP_AppB_PowerArmor_Set.label>Marinerüstungs-Set</DNDM_CP_AppB_PowerArmor_Set.label>
+  <DNDM_CP_AppB_PowerArmor_Set.description>Eine Marinerüstung und sein Helm in exzellenter Qualität, läuft wie ein Panzer, sieht aus wie ein Panzer, ist aber kein Panzer.</DNDM_CP_AppB_PowerArmor_Set.description>
+  <DNDM_CP_AppB_PowerArmor_Set.group>Marinerüstung</DNDM_CP_AppB_PowerArmor_Set.group>
 
-  <DNDM_CP_AppB_PowerArmorSquad.label>Powerrüstungstrupp</DNDM_CP_AppB_PowerArmorSquad.label>
-  <DNDM_CP_AppB_PowerArmorSquad.description>Powerrüstung und Helm pro Kolonist in Meisterwerk-Qualität, deine Basis hat jetzt eine Kavallerie, die keine Pferde braucht.</DNDM_CP_AppB_PowerArmorSquad.description>
-  <DNDM_CP_AppB_PowerArmorSquad.group>Powerrüstung</DNDM_CP_AppB_PowerArmorSquad.group>
+  <DNDM_CP_AppB_PowerArmorSquad.label>Marinerüstungstrupp</DNDM_CP_AppB_PowerArmorSquad.label>
+  <DNDM_CP_AppB_PowerArmorSquad.description>Marinerüstung und Helm pro Kolonist in Meisterwerk-Qualität, deine Basis hat jetzt eine Kavallerie, die keine Pferde braucht.</DNDM_CP_AppB_PowerArmorSquad.description>
+  <DNDM_CP_AppB_PowerArmorSquad.group>Marinerüstung</DNDM_CP_AppB_PowerArmorSquad.group>
 
   <DNDM_CP_AppB_ReconPrestige_Set.label>Prestige-Aufklärungsset</DNDM_CP_AppB_ReconPrestige_Set.label>
   <DNDM_CP_AppB_ReconPrestige_Set.description>Prestige-Aufklärungsrüstung und Helm in legendärer Qualität, vom Königshaus abgesegnet, und man sieht es.</DNDM_CP_AppB_ReconPrestige_Set.description>

@@ -121,6 +121,35 @@ namespace DNDM
             return a == null || Works(a);
         }
 
+        /// <summary>Doors, walls, storage and batteries keep working in a stopped area (stopping them could trap pawns or drop items).</summary>
+        public static bool NeverStops(Thing t)
+        {
+            var d = t?.def;
+            if (d == null) return false;
+            return d.IsDoor || d.GetModExtension<DNDMWallExt>() != null || t is Building_Storage || d.HasComp(typeof(CompPowerBattery))
+                   || (d.building != null && d.building.isWall);
+        }
+
+        /// <summary>This thing of DNDM does nothing right now: its area is off, "also stop" is on, and it is not one that never stops.</summary>
+        public static bool Stopped(Thing t)
+        {
+            if (t?.def == null || t.def.GetModExtension<DNDMDefExtension>() == null) return false;
+            return !DefWorks(t.def) && !NeverStops(t);
+        }
+
+        /// <summary>After an area switch or the "also stop" setting changed: lights re-check whether they should glow.</summary>
+        public static void RefreshStanding()
+        {
+            if (Current.ProgramState != ProgramState.Playing || Find.Maps == null) return;
+            foreach (var map in Find.Maps)
+                foreach (var t in map.listerThings.AllThings.ToList())
+                {
+                    if (t.def.GetModExtension<DNDMDefExtension>() == null) continue;
+                    var g = (t as ThingWithComps)?.GetComp<CompGlower>();
+                    if (g != null && t.Spawned) g.UpdateLit(map);
+                }
+        }
+
         /// <summary>
         /// Gizmo gate of a standing Devil's building: while its area is off and "switched-off areas also stop what already stands"
         /// is on, its own commands are disabled with the reason (the inspect pane says the same). Returns the command.

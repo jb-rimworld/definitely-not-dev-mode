@@ -296,4 +296,12 @@
   <DNDM_Console_JustNow>just now</DNDM_Console_JustNow>
   <DNDM_Console_Ago>{0} ago</DNDM_Console_Ago>
   <DNDM_Console_Wild>wild</DNDM_Console_Wild>
+  <DNDM_Console_DeadRefused>{0} is dead: the console only edits the living (a corpse has its own page).</DNDM_Console_DeadRefused>
+  <DNDM_Console_UndoStale>Cannot undo: {0} died or changed faction since. {1} undo step(s) of {0} dropped.</DNDM_Console_UndoStale>
+  <DNDM_Console_Newcomer>New colonist</DNDM_Console_Newcomer>
+  <DNDM_Console_Newcomer_Desc>A fresh adult colonist walks up next to the console and joins you. No letter, no quest, no family drama attached.</DNDM_Console_Newcomer_Desc>
+  <DNDM_Console_Newcomer_Done>{0} joined the colony.</DNDM_Console_Newcomer_Done>
+  <DNDM_Console_ClearSkies>Clear skies</DNDM_Console_ClearSkies>
+  <DNDM_Console_ClearSkies_Desc>The weather turns clear and every bad condition on this map ends at once: toxic fallout, flashstorm, cold snap, heat wave, volcanic winter and the like.</DNDM_Console_ClearSkies_Desc>
+  <DNDM_Console_ClearSkies_Done>Clear skies. {0} bad condition(s) ended.</DNDM_Console_ClearSkies_Done>
 </LanguageData>

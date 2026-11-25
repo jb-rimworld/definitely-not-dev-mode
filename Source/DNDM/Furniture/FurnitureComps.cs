@@ -91,8 +91,9 @@ namespace DNDM
             var m = FurnitureModule.Instance;
             if (m == null) return null;
             int i = Tier - 1;
-            return "DNDM_Furn_EmInspect".Translate(FurnitureModule.RadiusText(Tier), m.emMood[i].ToString("0"),
-                m.emPsyfocusPctPerDay[i].ToString("0"), m.emHeatPerSecond[i].ToString("0.#")).Resolve();
+            float heat = m.emHeatPerSecond[i];
+            return (heat > 0.05f ? "DNDM_Furn_EmInspect" : "DNDM_Furn_EmInspectNoHeat").Translate(FurnitureModule.RadiusText(Tier), m.emMood[i].ToString("0"),
+                m.emPsyfocusPctPerDay[i].ToString("0"), DNDMText.Dec(heat, "0.#")).Resolve();
         }
     }
 

@@ -68,4 +68,5 @@
   <DNDM_Ideology_Off_AlreadyFull>A reform is already ready.</DNDM_Ideology_Off_AlreadyFull>
   <DNDM_Ideology_Off_CostLowest>The next reform already costs the least.</DNDM_Ideology_Off_CostLowest>
   <DNDM_Ideology_Off_NoRelicMissing>Every relic of the colony's ideoligion is already in your hands.</DNDM_Ideology_Off_NoRelicMissing>
+  <DNDM_Ideology_Off_RelicHunt>A relic hunt is under way: the relics nobody has found yet are left to it (it brings its own copy). Relics found once and lost again are delivered.</DNDM_Ideology_Off_RelicHunt>
 </LanguageData>

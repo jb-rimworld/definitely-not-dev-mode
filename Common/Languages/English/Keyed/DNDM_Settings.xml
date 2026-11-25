@@ -55,17 +55,17 @@
   <DNDM.Section.androids>Androids</DNDM.Section.androids>
   <DNDM.Section.androids.Desc>Devil's Android Bay: power, memory and repairs for your androids (Vanilla Races Expanded - Android).</DNDM.Section.androids.Desc>
   <DNDM.Setting.dndm.tierFactor1>Mk. I factor</DNDM.Setting.dndm.tierFactor1>
-  <DNDM.Setting.dndm.tierFactor1.Desc>Every building that comes in three strengths multiplies its vanilla numbers by this factor at Mk. I.</DNDM.Setting.dndm.tierFactor1.Desc>
+  <DNDM.Setting.dndm.tierFactor1.Desc>Most buildings that come in three strengths multiply their vanilla numbers by this factor at Mk. I. Reactors and the Genes &amp; Mechs, Gravship and The Unknown areas keep their own numbers (set on their area pages).</DNDM.Setting.dndm.tierFactor1.Desc>
   <DNDM.Setting.dndm.tierFactor2>Mk. II factor</DNDM.Setting.dndm.tierFactor2>
-  <DNDM.Setting.dndm.tierFactor2.Desc>Every building that comes in three strengths multiplies its vanilla numbers by this factor at Mk. II.</DNDM.Setting.dndm.tierFactor2.Desc>
+  <DNDM.Setting.dndm.tierFactor2.Desc>Most buildings that come in three strengths multiply their vanilla numbers by this factor at Mk. II. Reactors and the Genes &amp; Mechs, Gravship and The Unknown areas keep their own numbers (set on their area pages).</DNDM.Setting.dndm.tierFactor2.Desc>
   <DNDM.Setting.dndm.tierFactor3>Mk. III factor</DNDM.Setting.dndm.tierFactor3>
-  <DNDM.Setting.dndm.tierFactor3.Desc>Every building that comes in three strengths multiplies its vanilla numbers by this factor at Mk. III.</DNDM.Setting.dndm.tierFactor3.Desc>
+  <DNDM.Setting.dndm.tierFactor3.Desc>Most buildings that come in three strengths multiply their vanilla numbers by this factor at Mk. III. Reactors and the Genes &amp; Mechs, Gravship and The Unknown areas keep their own numbers (set on their area pages).</DNDM.Setting.dndm.tierFactor3.Desc>
   <DNDM.Setting.dndm.useDevilsTab>Own architect tab "Devil's"</DNDM.Setting.dndm.useDevilsTab>
   <DNDM.Setting.dndm.useDevilsTab.Desc>All Devil's things sit in one tab, one entry per family; off puts them back into the vanilla tabs they came from.</DNDM.Setting.dndm.useDevilsTab.Desc>
   <DNDM.Setting.dndm.alsoInVanillaTabs>Also list them in the vanilla tabs</DNDM.Setting.dndm.alsoInVanillaTabs>
   <DNDM.Setting.dndm.alsoInVanillaTabs.Desc>Shows the same entries a second time in Structure, Furniture, Power and the other vanilla tabs (clutter on request).</DNDM.Setting.dndm.alsoInVanillaTabs.Desc>
   <DNDM.Setting.dndm.offStopsStanding>Switched-off areas also stop what already stands</DNDM.Setting.dndm.offStopsStanding>
-  <DNDM.Setting.dndm.offStopsStanding.Desc>Off (default): switching an area or family off only hides it from the architect menu and what stands keeps working; on: it also stops working until you switch it on again.</DNDM.Setting.dndm.offStopsStanding.Desc>
+  <DNDM.Setting.dndm.offStopsStanding.Desc>Off (default): switching an area or family off only hides it from the architect menu and what stands keeps working; on: it also stops working until you switch it on again (power plants give 0 W, lights go dark, heaters and thermostats pause). Doors, walls, storage and batteries never stop.</DNDM.Setting.dndm.offStopsStanding.Desc>
   <DNDM.Setting.dndm.wealthCountDndmThings>Devil's things count for wealth and raid points</DNDM.Setting.dndm.wealthCountDndmThings>
   <DNDM.Setting.dndm.wealthCountDndmThings.Desc>Off (default): everything of this mod has a market value of 0, so it never makes raids bigger; on: it is priced like anything else.</DNDM.Setting.dndm.wealthCountDndmThings.Desc>
   <DNDM.Setting.dndm.showFlavor>Jokes in descriptions and messages</DNDM.Setting.dndm.showFlavor>
@@ -339,7 +339,7 @@
   <DNDM.Setting.dndm.extrasHealRadiusIII>Healing radius Mk. III</DNDM.Setting.dndm.extrasHealRadiusIII>
   <DNDM.Setting.dndm.extrasHealRadiusIII.Desc>Cells around the Healing Station Mk. III in which pawns heal.</DNDM.Setting.dndm.extrasHealRadiusIII.Desc>
   <DNDM.Setting.dndm.extrasHealBase>Wound HP healed per day at x1</DNDM.Setting.dndm.extrasHealBase>
-  <DNDM.Setting.dndm.extrasHealBase.Desc>Hit points of wounds healed per day at factor x1 (times the tier factor).</DNDM.Setting.dndm.extrasHealBase.Desc>
+  <DNDM.Setting.dndm.extrasHealBase.Desc>Hit points of wounds healed per day at factor x1, times the tier factor (default 240 gives 720 / 2,400 / 24,000 HP a day, i.e. 30 / 100 / 1,000 an hour).</DNDM.Setting.dndm.extrasHealBase.Desc>
   <DNDM.Setting.dndm.extrasHealDiseaseBase>Illness severity removed per day at x1</DNDM.Setting.dndm.extrasHealDiseaseBase>
   <DNDM.Setting.dndm.extrasHealDiseaseBase.Desc>Severity of illnesses removed per day at factor x1 (times the tier factor).</DNDM.Setting.dndm.extrasHealDiseaseBase.Desc>
   <DNDM.Setting.dndm.extrasHealScarsFromTier>Also scars and chronic conditions from Mk.</DNDM.Setting.dndm.extrasHealScarsFromTier>

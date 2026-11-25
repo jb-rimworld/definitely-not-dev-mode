@@ -6,9 +6,9 @@
   <DNDM_Reactor_MkII.description>Das größere Geschwisterchen. Konstant 500.000 W und ein leichter Geruch nach Konsolenbefehlen (in den Mod-Einstellungen änderbar).</DNDM_Reactor_MkII.description>
   <DNDM_Reactor_MkIII.label>Teufels-Reaktor Mk. III</DNDM_Reactor_MkIII.label>
   <DNDM_Reactor_MkIII.description>Konstant 5.000.000 W. Reicht für eine Kolonie, eine größere Kolonie und dein Gewissen (in den Mod-Einstellungen änderbar).</DNDM_Reactor_MkIII.description>
-  <DNDM_WindTurbine.label>Teufels-Windrad</DNDM_WindTurbine.label>
-  <DNDM_WindTurbine.description>Ein Windrad mit gesundem Selbstvertrauen: Vanilla-Windmechanik, zehnfache Leistung (in den Mod-Einstellungen änderbar). Es will trotzdem freie Bahn, denn auch Teufels-Luft hat Ansprüche.</DNDM_WindTurbine.description>
-  <DNDM_SolarPanel.label>Teufels-Solarpanel</DNDM_SolarPanel.label>
+  <DNDM_WindTurbine.label>Teufels-Windturbine</DNDM_WindTurbine.label>
+  <DNDM_WindTurbine.description>Eine Windturbine mit gesundem Selbstvertrauen: Vanilla-Windmechanik, zehnfache Leistung (in den Mod-Einstellungen änderbar). Sie will trotzdem freie Bahn, denn auch Teufels-Luft hat Ansprüche.</DNDM_WindTurbine.description>
+  <DNDM_SolarPanel.label>Teufels-Solargenerator</DNDM_SolarPanel.label>
   <DNDM_SolarPanel.description>Vanilla-Solarmechanik mit zehnfachem Eifer (in den Mod-Einstellungen änderbar). Nachts geht trotzdem nichts, Physik stand nicht im Cheat-Menü.</DNDM_SolarPanel.description>
   <DNDM_Battery_MkI.label>Teufels-Batterie Mk. I</DNDM_Battery_MkI.label>
   <DNDM_Battery_MkI.description>Eine Batterie, die nie ausläuft, nie brennt und im Regen nicht explodiert. Speichert etwa 1.800 Wd (in den Mod-Einstellungen änderbar).</DNDM_Battery_MkI.description>

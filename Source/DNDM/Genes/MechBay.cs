@@ -69,7 +69,8 @@ namespace DNDM
         {
             var m = GenesModule.Instance;
             int sum = 0;
-            if (m != null && GenesModule.FamWorks(GenesModule.Fam.BandNode))
+            // only the player's own mechanitors (a kidnapped or departed one loses the band: G13d)
+            if (m != null && pawn.Faction != null && pawn.Faction.IsPlayer && GenesModule.FamWorks(GenesModule.Fam.BandNode))
             {
                 List<Map> maps = Find.Maps;
                 for (int i = 0; i < maps.Count; i++)
@@ -77,7 +78,9 @@ namespace DNDM
                     {
                         ThingDef d = m.bands[t];
                         if (d == null) continue;
-                        int n = maps[i].listerBuildings.AllBuildingsColonistOfDef(d).Count();
+                        List<Thing> list = maps[i].listerThings.ThingsOfDef(d);   // no LINQ: runs every 60 ticks per mechanitor
+                        int n = 0;
+                        for (int k = 0; k < list.Count; k++) if (list[k].Faction == Faction.OfPlayer) n++;
                         sum += n * m.BandBonus(t + 1);
                     }
             }

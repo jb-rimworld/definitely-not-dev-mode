@@ -23,16 +23,16 @@
   <DNDM_Group_Battery.label>Teufels-Batterie</DNDM_Group_Battery.label>
   <DNDM_Group_Battery.description>Mk. I bis III. Speichert viel, explodiert nie.</DNDM_Group_Battery.description>
   <DNDM_Group_Renewables.label>Teufels-Wind und -Sonne</DNDM_Group_Renewables.label>
-  <DNDM_Group_Renewables.description>Windrad und Solarpaneel mit Vanilla-Mechanik und mehr Leistung.</DNDM_Group_Renewables.description>
+  <DNDM_Group_Renewables.description>Windturbine und Solargenerator mit Vanilla-Mechanik und mehr Leistung.</DNDM_Group_Renewables.description>
   <DNDM_Group_Climate.label>Teufels-Klima</DNDM_Group_Climate.label>
-  <DNDM_Group_Climate.description>Lagerfeuer, Kühler, Höllenfeuer, Weltraum-Tiefkühler und die Ultimative Temperatureinheit. Sie heizen und kühlen nicht. Sie bestimmen.</DNDM_Group_Climate.description>
+  <DNDM_Group_Climate.description>Lagerfeuer, Kühlung, Höllenfeuer, Weltraum-Tiefkühler und die Ultimative Temperatureinheit. Sie heizen und kühlen nicht. Sie bestimmen.</DNDM_Group_Climate.description>
   <DNDM_Group_Lights.label>Teufels-Licht</DNDM_Group_Lights.label>
   <DNDM_Group_Lights.description>Fackeln, Lampen, Flutlicht und Sonnenlampen. Kein Strom, kein Brennstoff.</DNDM_Group_Lights.description>
   <DNDM_Group_Beds.label>Teufels-Betten</DNDM_Group_Beds.label>
   <DNDM_Group_Beds.description>Bed und Double Bed. Schlaf heilt mehr, als er sollte.</DNDM_Group_Beds.description>
   <DNDM_Group_RoomFurniture.label>Teufels-Raummöbel</DNDM_Group_RoomFurniture.label>
   <DNDM_Group_RoomFurniture.description>End Table, Dresser und Noble Bureau.</DNDM_Group_RoomFurniture.description>
-  <DNDM_Group_Emanator.label>Teufels-Psychoemitter</DNDM_Group_Emanator.label>
+  <DNDM_Group_Emanator.label>Teufels-Psycho-Emanator</DNDM_Group_Emanator.label>
   <DNDM_Group_Emanator.description>Mk. I bis III. Stimmung und Psyfokus für die eigenen Leute.</DNDM_Group_Emanator.description>
   <DNDM_Group_Creator.label>Teufels-Schöpfer</DNDM_Group_Creator.label>
   <DNDM_Group_Creator.description>Mk. I bis III. Macht Dinge aus nichts.</DNDM_Group_Creator.description>

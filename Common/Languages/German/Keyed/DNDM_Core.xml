@@ -4,5 +4,8 @@
   <DNDM_ZeroWealth>Definitely Not Dev Mode: zählt nichts für Kolonie-Wert.</DNDM_ZeroWealth>
   <DNDM_AreaOff>Dieser Teufels-Bereich ist in den Mod-Einstellungen ausgeschaltet.</DNDM_AreaOff>
   <DNDM_AreaOffKeeps>Dieser Teufels-Bereich ist ausgeschaltet: Er arbeitet weiter, aber neue lassen sich nicht bauen (Mod-Einstellungen).</DNDM_AreaOffKeeps>
+  <DNDM_AreaOffKeepsAlways>Dieser Teufels-Bereich ist ausgeschaltet: Neue lassen sich nicht bauen. Türen, Wände, Lager und Batterien arbeiten weiter, auch wenn ausgeschaltete Bereiche stoppen (Mod-Einstellungen).</DNDM_AreaOffKeepsAlways>
   <DNDM_AreaOffStopped>Dieser Teufels-Bereich ist ausgeschaltet und arbeitet nicht mehr (Mod-Einstellungen, „Ausgeschaltete Bereiche stoppen auch, was schon steht“).</DNDM_AreaOffStopped>
+  <DNDM_Tick1>1 Tick</DNDM_Tick1>
+  <DNDM_TickN>{0} Ticks</DNDM_TickN>
 </LanguageData>

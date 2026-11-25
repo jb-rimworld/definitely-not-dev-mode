@@ -21,4 +21,5 @@
   <DNDM_Furn_Desc_Emanator1>A psychic emanator you didn't have to beg a quest for. Field: {0}, +{1} mood, +{2}% psyfocus a day. Works through walls, and through your conscience.</DNDM_Furn_Desc_Emanator1>
   <DNDM_Furn_Desc_Emanator2>Louder vibes. Field: {0}, +{1} mood, +{2}% psyfocus a day, and {3} neural heat per second quietly evaporates.</DNDM_Furn_Desc_Emanator2>
   <DNDM_Furn_Desc_Emanator3>Suspiciously good feelings for everyone in range ({0}): +{1} mood, +{2}% psyfocus a day, {3} neural heat per second simply gone.</DNDM_Furn_Desc_Emanator3>
+  <DNDM_Furn_EmInspectNoHeat>Field: {0}, mood +{1}, psyfocus +{2}% per day</DNDM_Furn_EmInspectNoHeat>
 </LanguageData>

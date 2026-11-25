@@ -70,7 +70,7 @@ namespace DNDM
         internal void ActFreed(bool on)
         {
             Pawn p = pawn;
-            Run(on ? "DNDM_Console_L_Freed".Translate() : "DNDM_Console_L_Unfreed".Translate(), ConsoleAspect.Freed, () => GameComponent_DNDMConsole.SetFreed(p, on));
+            Run(on ? "DNDM_Console_L_Freed".Translate() : "DNDM_Console_L_Unfreed".Translate(), ConsoleAspect.Freed, () => ConsoleState.SetFreed(p, on));
         }
 
         // ---------------- status (final) ----------------
@@ -132,7 +132,7 @@ namespace DNDM
         internal void ActFreezeAll()
         {
             Pawn p = pawn;
-            var comp = GameComponent_DNDMConsole.Get();
+            var comp = ConsoleState.Get();
             if (comp == null) return;
             Run("DNDM_Console_L_FreezeAll".Translate(), ConsoleAspect.Frozen | ConsoleAspect.Needs, () =>
             {
@@ -143,7 +143,7 @@ namespace DNDM
         internal void ActFreeze(Need n, bool on)
         {
             Pawn p = pawn;
-            var comp = GameComponent_DNDMConsole.Get();
+            var comp = ConsoleState.Get();
             if (comp == null) return;
             Run((on ? "DNDM_Console_L_Freeze" : "DNDM_Console_L_Unfreeze").Translate(n.LabelCap), ConsoleAspect.Frozen | ConsoleAspect.Needs, () =>
             {

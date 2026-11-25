@@ -132,7 +132,7 @@ namespace DNDM
             LabelMid(c[0], "DNDM_Console_Inspiration".Translate());
             InspirationDef cur = p.mindState.inspirationHandler.CurStateDef;
             if (Btn(c[1], cur != null ? (string)cur.LabelCap : "DNDM_Console_Grant".Translate().ToString())) pick = Pick.Inspiration;
-            bool freed = GameComponent_DNDMConsole.Freed.Contains(p.thingIDNumber), was = freed;
+            bool freed = ConsoleState.Freed.Contains(p.thingIDNumber), was = freed;
             Rect fr = l.Next();
             Widgets.CheckboxLabeled(fr, "DNDM_Console_Freed".Translate(), ref freed);
             TooltipHandler.TipRegion(fr, "DNDM_Console_FreedNote".Translate());
@@ -221,7 +221,7 @@ namespace DNDM
         /// <summary>This pawn's ledger lines, newest first, with how long ago.</summary>
         void DrawPawnLedger(Lay l, Pawn p)
         {
-            var comp = GameComponent_DNDMConsole.Get();
+            var comp = ConsoleState.Get();
             int n = 0;
             if (comp != null && p != null)
             {
@@ -404,7 +404,7 @@ namespace DNDM
         void PageNeeds(Rect r)
         {
             Pawn p = pawn;
-            var comp = GameComponent_DNDMConsole.Get();
+            var comp = ConsoleState.Get();
             bool hasMood = p.needs.mood?.thoughts?.memories != null;
             float lw = hasMood ? r.width * 0.5f : r.width;
             Rect left = new Rect(r.x, r.y, lw, r.height);

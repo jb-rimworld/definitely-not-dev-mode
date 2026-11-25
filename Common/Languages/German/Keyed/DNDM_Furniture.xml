@@ -18,7 +18,8 @@
   <DNDM_Furn_Desc_EndTable>Ein Nachttisch mit Ego. +{0} Eindruck für seinen Raum (zählt bis zu {1}-mal pro Raum) und verwöhnt jedes Bett im Umkreis von 8 Feldern, ohne am Kopfende kleben zu müssen.</DNDM_Furn_Desc_EndTable>
   <DNDM_Furn_Desc_Dresser>Enthält keine Kleidung, nur Selbstbewusstsein. +{0} Eindruck für seinen Raum (zählt bis zu {1}-mal pro Raum) und verwöhnt jedes Bett im Umkreis von 8 Feldern.</DNDM_Furn_Desc_Dresser>
   <DNDM_Furn_Desc_Bureau>Erledigt den ganzen Papierkram, damit niemand einen echten Thronsaal bauen muss. Jede royale (und ideologische) Raumanforderung in seinem Raum gilt als erfüllt: Größe, Boden, Schönheit, Möbel, alles. Der Raum gilt außerdem als mindestens {0} beeindruckend, weil es so im Formular steht.</DNDM_Furn_Desc_Bureau>
-  <DNDM_Furn_Desc_Emanator1>Ein Psychic Emanator, für den du nicht um eine Quest betteln musstest. Feld: {0}, +{1} Stimmung, +{2}% Psyfokus pro Tag. Wirkt durch Wände und durch dein Gewissen.</DNDM_Furn_Desc_Emanator1>
+  <DNDM_Furn_Desc_Emanator1>Ein Psycho-Emanator, für den du nicht um eine Quest betteln musstest. Feld: {0}, +{1} Stimmung, +{2}% Psyfokus pro Tag. Wirkt durch Wände und durch dein Gewissen.</DNDM_Furn_Desc_Emanator1>
   <DNDM_Furn_Desc_Emanator2>Lautere Schwingungen. Feld: {0}, +{1} Stimmung, +{2}% Psyfokus pro Tag, und {3} neurale Hitze pro Sekunde verdunsten still und leise.</DNDM_Furn_Desc_Emanator2>
   <DNDM_Furn_Desc_Emanator3>Verdächtig gute Gefühle für alle in Reichweite ({0}): +{1} Stimmung, +{2}% Psyfokus pro Tag, {3} neurale Hitze pro Sekunde einfach weg.</DNDM_Furn_Desc_Emanator3>
+  <DNDM_Furn_EmInspectNoHeat>Feld: {0}, Stimmung +{1}, Psyfokus +{2}% pro Tag</DNDM_Furn_EmInspectNoHeat>
 </LanguageData>

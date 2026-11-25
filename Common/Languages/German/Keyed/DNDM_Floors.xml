@@ -9,15 +9,15 @@
 
 
 
-  <DNDM_Floors_MudWho_Hostile>alles Feindliche, während deine Kolonisten unbehelligt drüberlaufen</DNDM_Floors_MudWho_Hostile>
-  <DNDM_Floors_MudWho_All>alle, auch deine eigenen Kolonisten</DNDM_Floors_MudWho_All>
-  <DNDM_Floors_Desc_Mud1>Ganz normaler Schlamm. Bremst {1} um das {0}-Fache. Das ist kein Cheat, das ist Gelände.</DNDM_Floors_Desc_Mud1>
-  <DNDM_Floors_Desc_Mud2>Schlamm, nur gemeiner. Bremst {1} um das {0}-Fache. Garantiert ein Feature des Basisspiels, vermutlich.</DNDM_Floors_Desc_Mud2>
-  <DNDM_Floors_Desc_Mud3>Das ist weniger „Schlamm“ und mehr „der Boden hat aufgegeben“. Bremst {1} um das {0}-Fache (eine Zelle dauert nie länger als 7,5 Sekunden, Vanillas eigene Grenze).</DNDM_Floors_Desc_Mud3>
+  <DNDM_Floors_MudWho_Hostile>Alles Feindliche watet {0}-mal langsamer hindurch, während deine Kolonisten unbehelligt drüberlaufen.</DNDM_Floors_MudWho_Hostile>
+  <DNDM_Floors_MudWho_All>Alle waten {0}-mal langsamer hindurch, auch deine eigenen Kolonisten.</DNDM_Floors_MudWho_All>
+  <DNDM_Floors_Desc_Mud1>Ganz normaler Schlamm. {1} Das ist kein Cheat, das ist Gelände.</DNDM_Floors_Desc_Mud1>
+  <DNDM_Floors_Desc_Mud2>Schlamm, nur gemeiner. {1} Garantiert ein Feature des Basisspiels, vermutlich.</DNDM_Floors_Desc_Mud2>
+  <DNDM_Floors_Desc_Mud3>Das ist weniger „Schlamm“ und mehr „der Boden hat aufgegeben“. {1} Eine Zelle dauert nie länger als 7,5 Sekunden (Vanillas eigene Grenze).</DNDM_Floors_Desc_Mud3>
 
-  <DNDM_Floors_Desc_Plasteel1>Plasteel-verkleidete Fliese, reine Atmosphäre, kein Plasteel. Alle laufen {0}x schneller. Schönheit {1}, Sauberkeit {2}, und sie zählt als feiner Boden, weil wir es so sagen.</DNDM_Floors_Desc_Plasteel1>
-  <DNDM_Floors_Desc_Plasteel2>Plasteel-Fliese mit aufgedrehten Zahlen. Alle laufen {0}x schneller. Schönheit {1}, Sauberkeit {2}; Royalty nennt sie gerne feinen Boden.</DNDM_Floors_Desc_Plasteel2>
-  <DNDM_Floors_Desc_Plasteel3>Die Fliese, neben der normales Plasteel billig aussieht. Alle laufen {0}x schneller. Schönheit {1}, Sauberkeit {2}, und der Schönheitswert hat das Gebäude verlassen.</DNDM_Floors_Desc_Plasteel3>
+  <DNDM_Floors_Desc_Plasteel1>Plastahlverkleidete Fliese, reine Atmosphäre, kein Plastahl. Alle laufen {0}x schneller. Schönheit {1}, Sauberkeit {2}, und sie zählt als feiner Boden, weil wir es so sagen.</DNDM_Floors_Desc_Plasteel1>
+  <DNDM_Floors_Desc_Plasteel2>Plastahlfliese mit aufgedrehten Zahlen. Alle laufen {0}x schneller. Schönheit {1}, Sauberkeit {2}; Royalty nennt sie gerne feinen Boden.</DNDM_Floors_Desc_Plasteel2>
+  <DNDM_Floors_Desc_Plasteel3>Die Fliese, neben der normales Plastahl billig aussieht. Alle laufen {0}x schneller. Schönheit {1}, Sauberkeit {2}, und der Schönheitswert hat das Gebäude verlassen.</DNDM_Floors_Desc_Plasteel3>
 
   <DNDM_Floors_Desc_Reality>Die Physik hat Beschwerde eingelegt. Alle bewegen sich {0}x schneller, nichts bleibt haften, und er ist unvernünftig schön (Schönheit {1}, Sauberkeit {2}). Zählt natürlich als feiner Boden.</DNDM_Floors_Desc_Reality>
 

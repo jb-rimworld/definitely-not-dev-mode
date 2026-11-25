@@ -31,6 +31,11 @@ namespace DNDM
             public string label;
             public ConsoleSnapshot snap;
             public Action extra;
+            /// <summary>The pawn's state right after the step: an undo only makes sense while it is still the same.</summary>
+            public bool dead;
+            public Faction faction;
+
+            public bool StillValid => pawn != null && !pawn.Destroyed && pawn.Dead == dead && pawn.Faction == faction;
         }
         readonly List<Step> undo = new List<Step>();
         internal int UndoCount => undo.Count;
@@ -80,7 +85,8 @@ namespace DNDM
             pawnsOn = console.PawnsOn();
             pawnsNear = console.PawnsInRange();
             corpses = console.CorpsesOn();
-            if (pawn != null && (pawn.Destroyed || pawn.Dead) && !corpses.Any(c => c.InnerPawn == pawn)) Select(null);
+            // a pawn that died while selected: its corpse (if it lies on the console) is the target now, else nothing
+            if (pawn != null && (pawn.Destroyed || pawn.Dead)) Select(corpses.FirstOrDefault(c => c.InnerPawn == pawn));
             if (corpse != null && (corpse.Destroyed || corpse.InnerPawn == null)) Select(pawn != null && !pawn.Dead ? pawn : null);
         }
 
@@ -93,6 +99,12 @@ namespace DNDM
         {
             Pawn p = pawn;
             if (p == null || p.Destroyed) return;
+            if (p.Dead)
+            {
+                Messages.Message("DNDM_Console_DeadRefused".Translate(p.LabelShort), MessageTypeDefOf.RejectInput, false);
+                RefreshTargets(true);
+                return;
+            }
             var snap = new ConsoleSnapshot(p, a);
             Action extra;
             try { extra = op(); }
@@ -103,7 +115,7 @@ namespace DNDM
                 try { snap.Restore(); } catch { }
                 return;
             }
-            undo.Add(new Step { pawn = p, label = label, snap = snap, extra = extra });
+            undo.Add(new Step { pawn = p, label = label, snap = snap, extra = extra, dead = p.Dead, faction = p.Faction });
             int depth = M?.undoDepth ?? 60;
             if (undo.Count > depth) undo.RemoveRange(0, undo.Count - depth);
             Done(p, label, false);
@@ -135,7 +147,7 @@ namespace DNDM
         void Done(Pawn p, string label, bool final)
         {
             lastLine = (final ? "DNDM_Console_FinalMark".Translate().ToString() + " " : "") + label;
-            GameComponent_DNDMConsole.Get()?.Log(p, console.thingIDNumber, label, final);
+            ConsoleState.Get()?.Log(p, console.thingIDNumber, label, final);
             ResetFields();
             if (p != null && p.Spawned) DebugActionsUtility.DustPuffFrom(p);
         }
@@ -145,11 +157,22 @@ namespace DNDM
             if (undo.Count == 0) return;
             Step s = undo[undo.Count - 1];
             undo.RemoveAt(undo.Count - 1);
+            if (!s.StillValid)
+            {
+                // the pawn died, was destroyed or changed faction since: putting old health or genes back would make no sense
+                // (a dead pawn with a healthy heart); every older step of that pawn goes too
+                int dropped = 1 + undo.RemoveAll(x => x.pawn == s.pawn);
+                string why = "DNDM_Console_UndoStale".Translate(s.pawn?.LabelShort ?? "?", dropped);
+                lastLine = why;
+                Messages.Message(why, MessageTypeDefOf.RejectInput, false);
+                ResetFields();
+                return;
+            }
             try { s.extra?.Invoke(); } catch (Exception e) { DNDMLog.Warn("Console undo extra: " + e.Message); }
             s.snap.Restore();
             string line = "DNDM_Console_Undone".Translate(s.label);
             lastLine = line;
-            GameComponent_DNDMConsole.Get()?.Log(s.pawn, console.thingIDNumber, line, false);
+            ConsoleState.Get()?.Log(s.pawn, console.thingIDNumber, line, false);
             ResetFields();
         }
 

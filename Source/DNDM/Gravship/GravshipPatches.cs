@@ -162,8 +162,9 @@ namespace DNDM
         static void Postfix(Room __instance, ref float __result)
         {
             if (__result <= 0f || BreachProofRooms.Count == 0) return;
+            if (!BreachProofRooms.Has(__instance)) return;              // cheap lookup first; the area check builds a string
             if (!GravshipModule.FamWorks("LifeSupport")) return;
-            if (BreachProofRooms.Has(__instance) && !__instance.TouchesMapEdge) __result = 0f;
+            if (!__instance.TouchesMapEdge) __result = 0f;
         }
     }
 

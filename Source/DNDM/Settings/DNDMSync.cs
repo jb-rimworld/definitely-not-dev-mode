@@ -104,7 +104,8 @@ namespace DNDM
                     if (key == "dndm.useDevilsTab" || key == "dndm.alsoInVanillaTabs") dirtyTabs = true;
                     else if (b.Owner == typeof(WealthModule)) dirty.Add(DNDMRegistry.Get<WealthModule>());
                     else if (key.StartsWith("dndm.tierFactor")) dirtyAll = true;
-                    // offStopsStanding / showFlavor are read live
+                    else if (key == "dndm.offStopsStanding") dirtyTabs = true;   // lights re-check at the flush
+                    // showFlavor is read live
                 }
                 else if (OwnerOf(b.Owner) is DNDMModule m) dirty.Add(m);
             }
@@ -133,6 +134,7 @@ namespace DNDM
             dirty.Clear(); dirtyAll = false; dirtyTabs = false;
             foreach (var m in todo) DNDMApply.One(m);
             if (tabs) DNDMArchitect.RefreshTabs();
+            DNDMAreas.RefreshStanding();
         }
 
         /// <summary>Re-apply one module at the next flush (window closed).</summary>

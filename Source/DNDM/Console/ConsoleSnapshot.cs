@@ -99,10 +99,10 @@ namespace DNDM
                 titles = p.royalty.AllTitlesForReading.Select(t => (t.faction, t.def)).ToList();
             if (Has(ConsoleAspect.Abilities) && p.abilities != null)
                 abilities = p.abilities.abilities.Select(x => x.def).ToList();
-            if (Has(ConsoleAspect.Freed)) freed = GameComponent_DNDMConsole.Freed.Contains(p.thingIDNumber);
+            if (Has(ConsoleAspect.Freed)) freed = ConsoleState.Freed.Contains(p.thingIDNumber);
             if (Has(ConsoleAspect.Frozen))
             {
-                var comp = GameComponent_DNDMConsole.Get();
+                var comp = ConsoleState.Get();
                 frozenNeeds = comp == null ? new List<NeedDef>() : comp.frozen.Where(f => f.pawnId == p.thingIDNumber).Select(f => f.need).ToList();
             }
             if (Has(ConsoleAspect.Inspiration)) inspiration = p.mindState?.inspirationHandler?.CurState;
@@ -153,11 +153,11 @@ namespace DNDM
                 foreach (var t in titles)
                     if (p.royalty.GetCurrentTitle(t.f) != t.t) p.royalty.SetTitle(t.f, t.t, false, false, false);
             });
-            Guard(() => { if (Has(ConsoleAspect.Freed)) GameComponent_DNDMConsole.SetFreed(p, freed); });
+            Guard(() => { if (Has(ConsoleAspect.Freed)) ConsoleState.SetFreed(p, freed); });
             Guard(() =>
             {
                 if (frozenNeeds == null) return;
-                var comp = GameComponent_DNDMConsole.Get();
+                var comp = ConsoleState.Get();
                 if (comp == null) return;
                 comp.frozen.RemoveAll(f => f.pawnId == p.thingIDNumber);
                 foreach (NeedDef d in frozenNeeds) comp.SetFrozen(p, d, true);
@@ -229,6 +229,9 @@ namespace DNDM
                 if (!m.Memories.Contains(t)) m.TryGainMemory(t, t.otherPawn);
         }
 
+        static readonly System.Reflection.MethodInfo addGeneObject =
+            HarmonyLib.AccessTools.Method(typeof(Pawn_GeneTracker), "AddGene", new[] { typeof(Gene), typeof(bool) });
+
         void RestoreGenes()
         {
             if (genes == null) return;
@@ -236,7 +239,17 @@ namespace DNDM
             foreach (Gene x in g.GenesListForReading.ToList())
                 if (!genes.Any(o => o.gene == x)) g.RemoveGene(x);
             foreach (var o in genes)
-                if (!g.GenesListForReading.Contains(o.gene)) g.AddGene(o.gene.def, o.xeno);
+            {
+                if (g.GenesListForReading.Contains(o.gene)) continue;
+                // the same Gene object back (hemogen level, deathrest capacity and other gene state stay); def as the fallback
+                bool same = false;
+                if (addGeneObject != null)
+                {
+                    try { addGeneObject.Invoke(g, new object[] { o.gene, o.xeno }); same = g.GenesListForReading.Contains(o.gene); }
+                    catch { same = false; }
+                }
+                if (!same) g.AddGene(o.gene.def, o.xeno);
+            }
             g.SetXenotypeDirect(xenotype);
             g.xenotypeName = xenotypeName;
             g.iconDef = xenoIcon;

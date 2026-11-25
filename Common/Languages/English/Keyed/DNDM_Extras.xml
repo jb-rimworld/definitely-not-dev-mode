@@ -74,5 +74,9 @@
   <DNDM_Extras_Desc_MoodAura>Everyone within {0} tiles gets +{1} mood, walls or not, and auras never stack. Mood is a social construct anyway.</DNDM_Extras_Desc_MoodAura>
   <DNDM_Extras_Desc_HealingStation>Heals {1} HP of wounds and {2} points of illness per day within {0} tiles. Medical school sold separately.</DNDM_Extras_Desc_HealingStation>
   <DNDM_Extras_Desc_HealingStationScars>Heals {1} HP of wounds and {2} points of illness per day within {0} tiles, scars and chronic conditions included. Do not ask where they go.</DNDM_Extras_Desc_HealingStationScars>
-  <DNDM_Extras_Desc_InstantDoor>Opens in {0} ticks instead of 45 and closes {1} ticks after the last person, no power needed. {2} hit points before the material has its say. Built from 1 unit of anything; pathing is deeply unimpressed.</DNDM_Extras_Desc_InstantDoor>
+  <DNDM_Extras_Desc_InstantDoor>Opens in {0} instead of 45 ticks and closes {1} after the last person, no power needed. {2} hit points before the material has its say. Built from 1 unit of anything; pathing is deeply unimpressed.</DNDM_Extras_Desc_InstantDoor>
+  <DNDM_Extras_FinishResearch>Finish research</DNDM_Extras_FinishResearch>
+  <DNDM_Extras_FinishResearch_Proj>Finish {0}</DNDM_Extras_FinishResearch_Proj>
+  <DNDM_Extras_FinishResearch_Desc>The current research project is done right now. Nobody has to sit at a bench for it.</DNDM_Extras_FinishResearch_Desc>
+  <DNDM_Extras_FinishResearch_None>No research project is selected (Research tab).</DNDM_Extras_FinishResearch_None>
 </LanguageData>

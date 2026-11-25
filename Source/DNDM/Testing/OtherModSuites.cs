@@ -77,7 +77,8 @@ namespace DNDM.Testing
         public static bool Absent(TestContext t, DNDMModule m, string mod)
         {
             if (m != null && m.Available) return false;
-            t.Check(m == null || !m.Available, mod + " not loaded: the area is absent (" + (m == null ? "no module" : "module unavailable") + ")");
+            // an explicit suite of another mod runs only when that mod is in the run: missing = a wrong run, never a green one
+            t.Check(false, mod + " must be loaded for this suite (pass its packageId as an extra): the area is " + (m == null ? "not built" : "unavailable"));
             return true;
         }
     }

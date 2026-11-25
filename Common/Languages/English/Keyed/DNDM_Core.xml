@@ -4,5 +4,8 @@
   <DNDM_ZeroWealth>Definitely Not Dev Mode: counts for nothing in colony wealth.</DNDM_ZeroWealth>
   <DNDM_AreaOff>This Devil's area is switched off in the mod settings.</DNDM_AreaOff>
   <DNDM_AreaOffKeeps>This Devil's area is switched off: it keeps working, but no new ones can be built (Mod settings).</DNDM_AreaOffKeeps>
+  <DNDM_AreaOffKeepsAlways>This Devil's area is switched off: no new ones can be built. Doors, walls, storage and batteries keep working even when switched-off areas stop (Mod settings).</DNDM_AreaOffKeepsAlways>
   <DNDM_AreaOffStopped>This Devil's area is switched off and stopped working (Mod settings, "Switched-off areas also stop what already stands").</DNDM_AreaOffStopped>
+  <DNDM_Tick1>1 tick</DNDM_Tick1>
+  <DNDM_TickN>{0} ticks</DNDM_TickN>
 </LanguageData>

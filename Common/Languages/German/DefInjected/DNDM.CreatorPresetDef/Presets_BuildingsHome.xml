@@ -93,7 +93,7 @@
   <DNDM_CP_BldA_Lamp_Bundle.group>Wärme und Licht</DNDM_CP_BldA_Lamp_Bundle.group>
 
   <!-- Group: Werkstätten -->
-  <DNDM_CP_BldA_Basic_Workshop.label>einfache werkstatt</DNDM_CP_BldA_Basic_Workshop.label>
+  <DNDM_CP_BldA_Basic_Workshop.label>Einfache Werkstatt</DNDM_CP_BldA_Basic_Workshop.label>
   <DNDM_CP_BldA_Basic_Workshop.description>Handschneiderbank, Bearbeitungstisch, Steinmetztisch, Brennstoffschmiede und Brennstoffherd; der alte Weg, dafür mit weniger Stromrechnung.</DNDM_CP_BldA_Basic_Workshop.description>
   <DNDM_CP_BldA_Basic_Workshop.group>Werkstätten</DNDM_CP_BldA_Basic_Workshop.group>
 

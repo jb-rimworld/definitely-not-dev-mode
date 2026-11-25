@@ -70,7 +70,7 @@ namespace DNDM.Testing
         public static HediffDef Hd(string n) => DefDatabase<HediffDef>.GetNamed(n);
         public static ThoughtDef Th(string n) => DefDatabase<ThoughtDef>.GetNamed(n);
         public static int Letters() => Find.LetterStack.LettersListForReading.Count;
-        public static GameComponent_DNDMConsole Comp => GameComponent_DNDMConsole.Get();
+        public static ConsoleState Comp => ConsoleState.Get();
         public static ConsoleLedgerEntry LastEntry => Comp?.ledger.LastOrDefault();
     }
 
@@ -665,9 +665,13 @@ namespace DNDM.Testing
         // ---------------------------------------------------------------- 73 + unverified: mutant hediff
         IEnumerable<int> AnomalyPage(TestContext t, Dialog_DNDMConsole dlg, Map map, IntVec3 cell)
         {
-            if (!ModsConfig.AnomalyActive) yield break;
             var p = Keep(Colonist(map, cell));
             dlg.Select(p);
+            if (!ModsConfig.AnomalyActive)
+            {
+                t.Check(!dlg.Pages().Contains("Anomaly"), "73: no Anomaly page without the DLC (rest of test 73 needs Anomaly)");
+                yield break;
+            }
             t.Check(dlg.Pages().Contains("Anomaly"), "73: Anomaly page shown");
             dlg.ActGhoul();
             t.Check(p.IsMutant && p.mutant.Def == MutantDefOf.Ghoul, "73: made a ghoul");

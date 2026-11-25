@@ -100,7 +100,7 @@ namespace DNDM
 
 
         string SummaryLine(int i)
-            => "DNDM_Defense_SummaryLine".Translate(Roman[i], Damage(i + 1).ToString(), Cooldown(i + 1).ToString("0.##"), range[i].ToString("0")).ToString();
+            => "DNDM_Defense_SummaryLine".Translate(Roman[i], Damage(i + 1).ToString(), DNDMText.Dec(Cooldown(i + 1), "0.##"), range[i].ToString("0")).ToString();
 
         // =====================================================================================
         public override void OnDefsLoaded()
@@ -153,7 +153,6 @@ namespace DNDM
                 precision[i] = Mathf.Clamp01(precision[i]);
             }
 
-            bool hiddenChanged = false;
 
             // ---- turrets ----
             for (int i = 0; i < 3; i++)
@@ -172,9 +171,8 @@ namespace DNDM
                     try { damageAmountBaseField.SetValue(b.projectile, dmg); }
                     catch (Exception e) { DNDMLog.Warn("Defense: could not set bullet damage: " + e.Message); }
                 }
-                SetDescription(t, "DNDM_Defense_Desc_TurretMk" + tier, range[i].ToString("0"), dmg.ToString(), cd.ToString("0.##"), precision[i].ToStringPercent());
+                SetDescription(t, "DNDM_Defense_Desc_TurretMk" + tier, range[i].ToString("0"), dmg.ToString(), DNDMText.Dec(cd, "0.##"), precision[i].ToStringPercent());
                 t.building.ai_combatDangerous = range[i] <= AvoidGridMaxRange;
-                hiddenChanged |= HideIf(t, !turrets);
             }
 
             // ---- spike traps ----
@@ -187,7 +185,6 @@ namespace DNDM
                 if (d.building != null) d.building.trapDestroyOnSpring = trapSingleUse;
                 SetDescription(d, "DNDM_Defense_Desc_SpikeTrapMk" + (i + 1), dmg.ToString("0"),
                     (trapSingleUse ? "DNDM_Defense_TrapModeSingle" : "DNDM_Defense_TrapModeRearm").Translate().ToString());
-                hiddenChanged |= HideIf(d, !traps);
             }
 
             // ---- cover ----
@@ -195,20 +192,8 @@ namespace DNDM
             {
                 if (d == null) continue;
                 SetDescription(d, "DNDM_Defense_Desc_" + d.defName.Substring("DNDM_Defense_".Length), coverBlock.ToStringPercent());
-                hiddenChanged |= HideIf(d, !cover);
             }
 
-            if (hiddenChanged)
-                DefDatabase<DesignationCategoryDef>.AllDefs.ToList().ForEach(c => c.ResolveReferences());
-        }
-
-        /// <summary>Sub-category switch: hides the def from the architect menu (the core already restored the original
-        /// designationCategory for an enabled module right before Apply).</summary>
-        static bool HideIf(ThingDef d, bool hide)
-        {
-            if (!hide || d.designationCategory == null) return false;
-            d.designationCategory = null;
-            return true;
         }
 
         static readonly FieldInfo descCacheField = AccessTools.Field(typeof(ThingDef), "descriptionDetailedCached");

@@ -58,9 +58,9 @@ group("Tier strength", "Stufenstärke")
 for i in range(3):
     row("L", "tierFactor[%d]" % i, "tierFactor%d" % (i + 1), (1, 1000),
         "Mk. %s factor" % R[i],
-        "Every building that comes in three strengths multiplies its vanilla numbers by this factor at Mk. %s." % R[i],
+        "Most buildings that come in three strengths multiply their vanilla numbers by this factor at Mk. %s. Reactors and the Genes & Mechs, Gravship and The Unknown areas keep their own numbers (set on their area pages)." % R[i],
         "Faktor Mk. %s" % R[i],
-        "Jedes Gebäude, das es in drei Stärken gibt, multipliziert seine Vanilla-Werte bei Mk. %s mit diesem Faktor." % R[i],
+        "Die meisten Gebäude, die es in drei Stärken gibt, multiplizieren ihre Vanilla-Werte bei Mk. %s mit diesem Faktor. Reaktoren und die Bereiche Gene & Mechs, Gravschiff und Das Unbekannte haben eigene Werte (auf ihren Bereichsseiten)." % R[i],
         "hard=0.1,100000")
 group("Architect menu", "Architektenmenü")
 b("useDevilsTab", "useDevilsTab", "Own architect tab \"Devil's\"",
@@ -75,9 +75,9 @@ b("alsoInVanillaTabs", "alsoInVanillaTabs", "Also list them in the vanilla tabs"
   "global")
 group("Switched-off areas", "Ausgeschaltete Bereiche")
 b("offStopsStanding", None, "Switched-off areas also stop what already stands",
-  "Off (default): switching an area or family off only hides it from the architect menu and what stands keeps working; on: it also stops working until you switch it on again.",
+  "Off (default): switching an area or family off only hides it from the architect menu and what stands keeps working; on: it also stops working until you switch it on again (power plants give 0 W, lights go dark, heaters and thermostats pause). Doors, walls, storage and batteries never stop.",
   "Ausgeschaltete Bereiche stoppen auch, was schon steht",
-  "Aus (Standard): Ein ausgeschalteter Bereich oder eine Familie verschwindet nur aus dem Architektenmenü und Gebautes arbeitet weiter; an: Es hört auch auf zu arbeiten, bis du es wieder einschaltest.",
+  "Aus (Standard): Ein ausgeschalteter Bereich oder eine Familie verschwindet nur aus dem Architektenmenü und Gebautes arbeitet weiter; an: Es hört auch auf zu arbeiten, bis du es wieder einschaltest (Kraftwerke liefern 0 W, Lichter gehen aus, Heizer und Thermostate pausieren). Türen, Wände, Lager und Batterien stoppen nie.",
   "key=dndm.offStopsStanding")
 group("Wealth and texts", "Wohlstand und Texte")
 owner("WealthModule")
@@ -128,12 +128,12 @@ b("sunSchedule", "Light_sunSchedule", "Sun lamps switch off at night",
 # =====================================================================================================================
 section("floors", "FloorsModule", "Floors",
         "Mud, Plasteel Tile, Reality-Breaking, Healing, Fertile, Light and Prison floors.",
-        "Böden", "Schlamm, Plasteel-Fliese, Realitätsbruch-, Heil-, Frucht-, Licht- und Gefängnisboden.",
+        "Böden", "Schlamm, Plastahlfliese, Realitätsbruch-, Heil-, Frucht-, Licht- und Gefängnisboden.",
         "Terrain/DNDM/DevilHealFloor_MkII", legacy="Floors_enabled")
 group("Strength", "Stärke")
 b("followGlobalTiers", "Floors_followGlobalTiers", "Use the general tier factors",
   "Mud, healing, fertility and plasteel beauty follow the Mk. factors of the General page; off uses the three floor factors below.",
-  "Allgemeine Stufenfaktoren verwenden", "Schlamm, Heilung, Fruchtbarkeit und Plasteel-Schönheit folgen den Mk.-Faktoren der Seite Allgemein; aus nimmt die drei Boden-Faktoren unten.")
+  "Allgemeine Stufenfaktoren verwenden", "Schlamm, Heilung, Fruchtbarkeit und Plastahl-Schönheit folgen den Mk.-Faktoren der Seite Allgemein; aus nimmt die drei Boden-Faktoren unten.")
 for i in range(3):
     row("L", "ownTier[%d]" % i, "Floors_ownTier%d" % (i + 1), (1, 1000), "Floor factor Mk. %s" % R[i],
         "Own factor for Mk. %s floors, used only while \"Use the general tier factors\" is off." % R[i],
@@ -143,11 +143,11 @@ group("Mud Floor", "Schlammboden")
 b("mudAffectsEveryone", "Floors_mudAffectsEveryone", "Mud slows everyone, not just enemies",
   "Off (default): only pawns hostile to you bog down; on: the classic mud where everybody suffers.",
   "Schlamm bremst alle, nicht nur Feinde", "Aus (Standard): Nur Feinde bleiben stecken; an: der klassische Schlamm, unter dem alle leiden.")
-group("Plasteel Tile", "Plasteel-Fliese")
+group("Plasteel Tile", "Plastahlfliese")
 for i in range(3):
     row("F", "plasteelSpeed[%d]" % i, "Floors_plasteelSpeed%d" % (i + 1), (1, 100), "Speed Mk. %s" % R[i],
         "Everyone walks this many times faster on Plasteel Tile Mk. %s." % R[i],
-        "Tempo Mk. %s" % R[i], "Alle laufen auf der Plasteel-Fliese Mk. %s so viel schneller." % R[i], "step=0.5")
+        "Tempo Mk. %s" % R[i], "Alle laufen auf der Plastahlfliese Mk. %s so viel schneller." % R[i], "step=0.5")
 row("F", "plasteelBeautyBase", "Floors_plasteelBeautyBase", (0, 30), "Beauty per tier unit",
     "Beauty of the tile = this value times the tier factor (default 3 gives 9 / 30 / 300).",
     "Schönheit je Stufeneinheit", "Schönheit der Fliese = dieser Wert mal Stufenfaktor (Standard 3 ergibt 9 / 30 / 300).", "step=0.5")
@@ -324,7 +324,7 @@ for i in range(3):
 # =====================================================================================================================
 section("power", "PowerModule", "Power",
         "Reactors without fuel, wind turbine and solar panel at x10, batteries that never explode.",
-        "Strom", "Reaktoren ohne Brennstoff, Windrad und Solarpanel mal 10, Batterien, die nie explodieren.",
+        "Strom", "Reaktoren ohne Brennstoff, Windturbine und Solargenerator mal 10, Batterien, die nie explodieren.",
         "Things/DNDM/Power/DevilReactor_MkIII", legacy="Power_enabled")
 group("Generators", "Erzeuger")
 for i in range(3):
@@ -333,10 +333,10 @@ for i in range(3):
         "Reaktor Mk. %s Leistung (W)" % R[i], "Konstante Leistung des Teufels-Reaktors Mk. %s in Watt." % R[i])
 row("F", "windFactor", "Power_windFactor", (0.1, 1000), "Wind turbine output factor",
     "Multiplies the output of the Devil's Wind Turbine (vanilla 2,300 W).",
-    "Windrad-Faktor", "Multipliziert die Leistung des Teufels-Windrads (Vanilla 2.300 W).")
+    "Windturbinen-Faktor", "Multipliziert die Leistung der Teufels-Windturbine (Vanilla 2.300 W).")
 row("F", "solarFactor", "Power_solarFactor", (0.1, 1000), "Solar panel output factor",
     "Multiplies the output of the Devil's Solar Panel (vanilla 1,700 W).",
-    "Solarpanel-Faktor", "Multipliziert die Leistung des Teufels-Solarpanels (Vanilla 1.700 W).")
+    "Solargenerator-Faktor", "Multipliziert die Leistung des Teufels-Solargenerators (Vanilla 1.700 W).")
 group("Batteries", "Batterien")
 b("batteryUseTierFactors", "Power_batteryUseTierFactors", "Battery capacity from the tier factors",
   "On: capacity = vanilla battery (600 Wd) times the Mk. factor; off: the three capacities below.",
@@ -356,34 +356,34 @@ b("noShortCircuit", "Power_noShortCircuit", "Short circuits fizzle on Devil's gr
 # =====================================================================================================================
 section("temperature", "TemperatureModule", "Temperature",
         "Campfire, coolers, Hellfire, Space Freezer and the Ultimate unit: they set the room temperature instead of heating or cooling.",
-        "Temperatur", "Lagerfeuer, Kühler, Höllenfeuer, Weltraum-Tiefkühler und die Ultimative Einheit: Sie setzen die Raumtemperatur, statt zu heizen oder zu kühlen.",
+        "Temperatur", "Lagerfeuer, Kühlung, Höllenfeuer, Weltraum-Tiefkühler und die Ultimative Einheit: Sie setzen die Raumtemperatur, statt zu heizen oder zu kühlen.",
         "Things/DNDM/Temperature/DevilCooler_MkII", legacy="Temperature_enabled")
 group("Target temperatures (°C)", "Zieltemperaturen (°C)")
 for f, leg, en, de in [("campfire", "campfire", "Devil's Campfire", "Teufels-Lagerfeuer"),
-                       ("cooler1", "cooler1", "Devil's Cooler Mk. I", "Teufels-Kühler Mk. I"),
-                       ("cooler2", "cooler2", "Devil's Cooler Mk. II", "Teufels-Kühler Mk. II"),
-                       ("cooler3", "cooler3", "Devil's Cooler Mk. III", "Teufels-Kühler Mk. III"),
+                       ("cooler1", "cooler1", "Devil's Cooler Mk. I", "Teufels-Kühlung Mk. I"),
+                       ("cooler2", "cooler2", "Devil's Cooler Mk. II", "Teufels-Kühlung Mk. II"),
+                       ("cooler3", "cooler3", "Devil's Cooler Mk. III", "Teufels-Kühlung Mk. III"),
                        ("hellfire", "hellfire", "Devil's Hellfire", "Teufels-Höllenfeuer"),
                        ("freezer", "freezer", "Devil's Space Freezer", "Teufels-Weltraum-Tiefkühler")]:
     row("F", f, "Temperature_" + leg, (-273, 1000), en,
         "Temperature in °C that the %s holds in its room." % en,
-        de, "Temperatur in °C, die %s in seinem Raum hält." % ("das " + de if de.endswith("feuer") else "der " + de), "step=1")
+        de, "Temperatur in °C, die %s in %s Raum hält." % (("die " + de, "ihrem") if "Kühlung" in de else ("das " + de, "seinem") if de.endswith("feuer") else ("der " + de, "seinem")), "step=1")
 row("F", "ultimateDefault", "Temperature_ultimateDefault", (-273, 1000), "Ultimate Temperature Unit: starting target",
     "Target temperature in °C of newly built Ultimate units; built ones are adjusted on the unit itself.",
     "Ultimative Einheit: Startwert", "Zieltemperatur in °C neu gebauter Ultimativer Einheiten; gebaute stellst du am Gerät selbst ein.", "step=1")
 group("Behaviour", "Verhalten")
 b("strict", "Temperature_strict", "Strict thermostats",
   "On: every device forces its exact temperature, so the campfire also cools a hot room; off: heaters only heat and coolers only cool.",
-  "Strenge Thermostate", "An: Jedes Gerät erzwingt seine genaue Temperatur, das Lagerfeuer kühlt also auch einen heißen Raum; aus: Heizer heizen nur, Kühler kühlen nur.")
+  "Strenge Thermostate", "An: Jedes Gerät erzwingt seine genaue Temperatur, das Lagerfeuer kühlt also auch einen heißen Raum; aus: Heizer heizen nur, Kühlungen kühlen nur.")
 row("BI", "reach", "Temperature_reach", None, "Also set the rooms behind the doors",
     "Off: only the device's own room; on: also every room directly behind its doors (up to 32 rooms).",
     "Auch die Räume hinter den Türen einstellen", "Aus: nur der eigene Raum des Geräts; an: auch jeder Raum direkt hinter seinen Türen (bis zu 32 Räume).")
 b("requirePower", "Temperature_requirePower", "Devices need power",
   "Off (default): no power, no cable, no excuses; on: coolers, Hellfire, Space Freezer and Ultimate units only work on a powered grid.",
-  "Geräte brauchen Strom", "Aus (Standard): kein Strom, kein Kabel, keine Ausreden; an: Kühler, Höllenfeuer, Tiefkühler und Ultimative Einheit arbeiten nur an einem versorgten Netz.")
+  "Geräte brauchen Strom", "Aus (Standard): kein Strom, kein Kabel, keine Ausreden; an: Kühlung, Höllenfeuer, Tiefkühler und Ultimative Einheit arbeiten nur an einem versorgten Netz.")
 row("F", "watts", "Temperature_watts", (0, 5000), "Power per device (W)",
     "Power a device draws while \"Devices need power\" is on (Cooler Mk. I = 1x, Mk. II = 2x, Mk. III = 4x, Hellfire and Freezer 8x, Ultimate 12x).",
-    "Strom pro Gerät (W)", "Strom, den ein Gerät zieht, solange „Geräte brauchen Strom“ an ist (Kühler Mk. I = 1x, Mk. II = 2x, Mk. III = 4x, Höllenfeuer und Tiefkühler 8x, Ultimative 12x).",
+    "Strom pro Gerät (W)", "Strom, den ein Gerät zieht, solange „Geräte brauchen Strom“ an ist (Kühlung Mk. I = 1x, Mk. II = 2x, Mk. III = 4x, Höllenfeuer und Tiefkühler 8x, Ultimative 12x).",
     "step=10", "requires=dndm.temperatureRequirePower")
 row("I", "interval", "Temperature_interval", (30, 600), "Thermostat interval (ticks)",
     "How often the devices set the temperature; 120 ticks matches the game's own room equalisation.",
@@ -490,9 +490,9 @@ for i in range(3):
     row("F", "healRadius[%d]" % i, "Extras_healRadius" + R[i], (2, 20), "Healing radius Mk. %s" % R[i],
         "Cells around the Healing Station Mk. %s in which pawns heal." % R[i],
         "Heilradius Mk. %s" % R[i], "Felder um die Heilstation Mk. %s, in denen geheilt wird." % R[i], "step=0.5")
-row("F", "healBase", "Extras_healBase", (1, 50), "Wound HP healed per day at x1",
-    "Hit points of wounds healed per day at factor x1 (times the tier factor).",
-    "Geheilte Wund-TP pro Tag bei x1", "Trefferpunkte von Wunden, die pro Tag bei Faktor x1 heilen (mal Stufenfaktor).", "step=1")
+row("F", "healBase", "Extras_healBase", (1, 2000), "Wound HP healed per day at x1",
+    "Hit points of wounds healed per day at factor x1, times the tier factor (default 240 gives 720 / 2,400 / 24,000 HP a day, i.e. 30 / 100 / 1,000 an hour).",
+    "Geheilte Wund-TP pro Tag bei x1", "Trefferpunkte von Wunden, die pro Tag bei Faktor x1 heilen, mal Stufenfaktor (Standard 240 ergibt 720 / 2.400 / 24.000 TP am Tag, also 30 / 100 / 1.000 pro Stunde).", "step=10")
 row("F", "healDiseaseBase", "Extras_healDiseaseBase", (0.05, 5), "Illness severity removed per day at x1",
     "Severity of illnesses removed per day at factor x1 (times the tier factor).",
     "Krankheitsgrad weniger pro Tag bei x1", "Schweregrad von Krankheiten, der pro Tag bei Faktor x1 abgebaut wird (mal Stufenfaktor).", "step=0.05")
@@ -629,7 +629,7 @@ row("F", "croupierLoseFactor", "Hospitality_croupierLoseFactor", (1, 20), "\"Hou
 # =====================================================================================================================
 section("console", "ConsoleModule", "Console",
         "The Devil's Console and Pocket Console: stand on it and edit pawns (skills, passions, traits, needs, healing, genes, faith).",
-        "Konsole", "Die Teufels-Konsole und die Taschenkonsole: draufstellen und Personen bearbeiten (Fertigkeiten, Leidenschaften, Merkmale, Bedürfnisse, Heilung, Gene, Glaube).",
+        "Konsole", "Die Teufels-Konsole und die Taschenkonsole: draufstellen und Personen bearbeiten (Fertigkeiten, Hingaben, Merkmale, Bedürfnisse, Heilung, Gene, Glaube).",
         "Things/DNDM/Console/DevilConsole", legacy="Console_enabled")
 group("Pages", "Seiten")
 for i, (sub, en, de, en_d, de_d) in enumerate([

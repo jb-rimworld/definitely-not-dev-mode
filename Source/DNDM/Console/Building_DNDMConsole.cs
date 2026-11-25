@@ -9,7 +9,7 @@ namespace DNDM
     /// <summary>
     /// The Devil's Console (2x2 dais) and the Pocket Console (1x1 plate). Pawns can stand on it. Its gizmo opens the
     /// console window for whoever stands on it (or anyone in range, or the whole map when the setting says so).
-    /// The building itself holds no state; the ledger lives in <see cref="GameComponent_DNDMConsole"/>.
+    /// The building itself holds no state; the ledger lives in <see cref="ConsoleState"/>.
     /// </summary>
     public class Building_DNDMConsole : Building
     {
@@ -82,6 +82,25 @@ namespace DNDM
             };
             if (!DNDMAreas.Works("Console")) cmd.Disable("DNDM_AreaOff".Translate());
             yield return cmd;
+            // the world desk: things a cheat player looks for that are not about one pawn
+            var join = new Command_Action
+            {
+                defaultLabel = "DNDM_Console_Newcomer".Translate(),
+                defaultDesc = "DNDM_Console_Newcomer_Desc".Translate(),
+                icon = ContentFinder<Texture2D>.Get("UI/Icons/QuestionMark", false) ?? def.uiIcon,
+                action = () => { var p = ConsoleWorld.Newcomer(this); if (p != null) Messages.Message("DNDM_Console_Newcomer_Done".Translate(p.LabelShortCap), p, MessageTypeDefOf.PositiveEvent, false); },
+            };
+            if (!DNDMAreas.Works("Console")) join.Disable("DNDM_AreaOff".Translate());
+            yield return join;
+            var sky = new Command_Action
+            {
+                defaultLabel = "DNDM_Console_ClearSkies".Translate(),
+                defaultDesc = "DNDM_Console_ClearSkies_Desc".Translate(),
+                icon = def.uiIcon,
+                action = () => { int n = ConsoleWorld.ClearSkies(Map); Messages.Message("DNDM_Console_ClearSkies_Done".Translate(n), this, MessageTypeDefOf.PositiveEvent, false); },
+            };
+            if (!DNDMAreas.Works("Console")) sky.Disable("DNDM_AreaOff".Translate());
+            yield return sky;
         }
 
         public override string GetInspectString()
@@ -117,7 +136,7 @@ namespace DNDM
         protected override void FillTab()
         {
             Rect r = new Rect(0f, 0f, size.x, size.y).ContractedBy(10f);
-            var comp = GameComponent_DNDMConsole.Get();
+            var comp = ConsoleState.Get();
             Text.Font = GameFont.Medium;
             Widgets.Label(new Rect(r.x, r.y, r.width, 32f), "DNDM_Console_LedgerTitle".Translate());
             Text.Font = GameFont.Small;
@@ -152,6 +171,43 @@ namespace DNDM
             Text.Font = GameFont.Small;
             viewH = y + 4f;
             Widgets.EndScrollView();
+        }
+    }
+
+    /// <summary>The Console's world desk: a new colonist on request, and clear skies (weather plus every bad map condition).</summary>
+    public static class ConsoleWorld
+    {
+        /// <summary>A fresh adult colonist of the player's kind walks up next to the console (no letter, no quest, no strings).</summary>
+        public static Pawn Newcomer(Thing near)
+        {
+            if (near?.Map == null) return null;
+            var kind = Faction.OfPlayer.def.basicMemberKind ?? PawnKindDefOf.Colonist;
+            var req = new PawnGenerationRequest(kind, Faction.OfPlayer, PawnGenerationContext.NonPlayer, forceGenerateNewPawn: true,
+                mustBeCapableOfViolence: false, developmentalStages: DevelopmentalStage.Adult);
+            var p = PawnGenerator.GeneratePawn(req);
+            var cell = CellFinder.StandableCellNear(near.Position, near.Map, 6f);
+            if (!cell.IsValid) cell = near.Position;
+            GenSpawn.Spawn(p, cell, near.Map);
+            FleckMaker.ThrowSmoke(p.DrawPos, near.Map, 1.5f);
+            ConsoleState.Get()?.Log(p, near.thingIDNumber, "DNDM_Console_Newcomer_Done".Translate(p.LabelShortCap), false);
+            return p;
+        }
+
+        /// <summary>Clear weather now, and every bad condition of this map (toxic fallout, flashstorm, cold snap, ...) ends. Returns how many ended.</summary>
+        public static int ClearSkies(Map map)
+        {
+            if (map == null) return 0;
+            int n = 0;
+            foreach (var c in map.gameConditionManager.ActiveConditions.ToList())
+            {
+                var l = c.def.letterDef;
+                bool bad = l == LetterDefOf.NegativeEvent || l == LetterDefOf.ThreatSmall || l == LetterDefOf.ThreatBig;
+                if (!bad || c.quest != null) continue;   // quest conditions belong to their quest
+                c.End();
+                n++;
+            }
+            map.weatherManager.TransitionTo(WeatherDefOf.Clear);
+            return n;
         }
     }
 }

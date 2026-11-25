@@ -20,7 +20,7 @@ namespace DNDM
         public static ConsoleModule Instance;
         public override string Id => "Console";
         public override int Order => 1200;
-        public override int ArchitectSection => 12;
+        public override int ArchitectSection => 8;   // next to the Creator: the two "editor" tools sit together
 
         public const string DefConsole = "DNDM_Console_Devil";
         public const string DefPocket = "DNDM_Console_Pocket";

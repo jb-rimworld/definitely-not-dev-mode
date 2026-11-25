@@ -83,7 +83,7 @@ TIERED = [
 SINGLE = [
     ("Youth", "Devil's youth", "Teufelsjugend", "ageless",
      "Ages normally until adulthood, then stops. No archites, no capsules, no questions.",
-     "Altert bis zum Erwachsenenalter normal, dann nicht mehr. Ohne Architen, ohne Kapseln, ohne Fragen.",
+     "Altert normal, bis die Person erwachsen ist, dann nicht mehr. Ohne Architen, ohne Kapseln, ohne Fragen.",
      "<biologicalAgeTickFactorFromAgeCurve><points><li>(13, 1)</li><li>(18.5, 0)</li></points></biologicalAgeTickFactorFromAgeCurve>"),
     ("Immortal", "Devil's deal", "Teufelspakt", "deathless",
      "Can only die when the brain is destroyed. The free version of deathless, minus the archites.",

@@ -9,11 +9,11 @@
 
 
 
-  <DNDM_Floors_MudWho_Hostile>anything hostile, while your colonists walk on unbothered</DNDM_Floors_MudWho_Hostile>
-  <DNDM_Floors_MudWho_All>everyone, your own colonists included</DNDM_Floors_MudWho_All>
-  <DNDM_Floors_Desc_Mud1>Plain old mud. Slows {1} down {0}x. It's not cheating, it's terrain.</DNDM_Floors_Desc_Mud1>
-  <DNDM_Floors_Desc_Mud2>Mud, but meaner. Slows {1} down {0}x. Totally a feature of the base game, probably.</DNDM_Floors_Desc_Mud2>
-  <DNDM_Floors_Desc_Mud3>At this point it is less "mud" and more "the ground has given up". Slows {1} down {0}x (one cell never takes longer than 7.5 seconds, vanilla's own cap).</DNDM_Floors_Desc_Mud3>
+  <DNDM_Floors_MudWho_Hostile>Anything hostile wades through it {0}x slower, while your colonists walk on unbothered.</DNDM_Floors_MudWho_Hostile>
+  <DNDM_Floors_MudWho_All>Everyone wades through it {0}x slower, your own colonists included.</DNDM_Floors_MudWho_All>
+  <DNDM_Floors_Desc_Mud1>Plain old mud. {1} It's not cheating, it's terrain.</DNDM_Floors_Desc_Mud1>
+  <DNDM_Floors_Desc_Mud2>Mud, but meaner. {1} Totally a feature of the base game, probably.</DNDM_Floors_Desc_Mud2>
+  <DNDM_Floors_Desc_Mud3>At this point it is less "mud" and more "the ground has given up". {1} One cell never takes longer than 7.5 seconds (vanilla's own cap).</DNDM_Floors_Desc_Mud3>
 
   <DNDM_Floors_Desc_Plasteel1>Plasteel-clad tile, pure vibes, no plasteel. Everyone walks {0}x faster. Beauty {1}, cleanliness {2}, and it counts as a fine floor because we said so.</DNDM_Floors_Desc_Plasteel1>
   <DNDM_Floors_Desc_Plasteel2>Plasteel tile with the numbers turned up. Everyone walks {0}x faster. Beauty {1}, cleanliness {2}; Royalty will happily call it a fine floor.</DNDM_Floors_Desc_Plasteel2>

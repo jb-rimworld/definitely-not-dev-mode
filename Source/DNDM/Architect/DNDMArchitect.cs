@@ -288,6 +288,17 @@ namespace DNDM
             }
         }
 
+        /// <summary>The family's own summary (its group description) until a tier was picked; vanilla shows the first member's text.</summary>
+        public override string Desc
+        {
+            get
+            {
+                if (Elements.Count > 1 && !Chosen && (Elements[0] as Designator_Place)?.PlacingDef?.designatorDropdown is DesignatorDropdownGroupDef g && !g.description.NullOrEmpty())
+                    return g.description;
+                return base.Desc;
+            }
+        }
+
         bool Chosen
         {
             get

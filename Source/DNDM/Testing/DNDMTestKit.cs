@@ -68,6 +68,25 @@ namespace DNDM.Testing
             return p;
         }
 
+        /// <summary>Everything that can keep a builder from working: downed/dead, hediffs, capacities, temperature, vacuum, gas, mental state, hostiles.</summary>
+        public static string BuilderState(Pawn p, Map map)
+        {
+            if (p == null) return "no builder";
+            var parts = new List<string> { "dead " + p.Dead, "downed " + p.Downed, "spawned " + p.Spawned, "job " + p.CurJobDef?.defName, "at " + p.Position };
+            try
+            {
+                parts.Add("hediffs " + string.Join("/", p.health.hediffSet.hediffs.Select(h => h.def.defName + (h.Part != null ? "@" + h.Part.def.defName : "") + "=" + h.Severity.ToString("0.##"))));
+                parts.Add("consciousness " + p.health.capacities.GetLevel(PawnCapacityDefOf.Consciousness).ToString("0.##") + ", moving " + p.health.capacities.GetLevel(PawnCapacityDefOf.Moving).ToString("0.##"));
+                parts.Add("pain " + p.health.hediffSet.PainTotal.ToString("0.##") + ", forced downed " + p.health.forceDowned);
+                if (p.Spawned) parts.Add("temperature " + p.AmbientTemperature.ToString("0") + " °C, vacuum " + p.Position.GetVacuum(p.Map).ToString("0.##") + ", gas " + (p.Position.AnyGas(p.Map, GasType.ToxGas) ? "tox" : "-"));
+                parts.Add("mental " + p.MentalStateDef?.defName);
+                if (map != null) parts.Add("hostiles " + string.Join("/", map.mapPawns.AllPawnsSpawned.Where(x => x.HostileTo(Faction.OfPlayer)).Select(x => x.def.defName + "@" + x.Position)));
+                if (map != null) parts.Add("conditions " + string.Join("/", map.gameConditionManager.ActiveConditions.Select(x => x.def.defName)));
+            }
+            catch (Exception e) { parts.Add("(diagnosis failed: " + e.Message + ")"); }
+            return string.Join("; ", parts);
+        }
+
         /// <summary>A free, reachable rectangle near the map anchor (ring around it free too).</summary>
         public static bool Rect(Map map, int w, int h, out CellRect r) => TestCells.TryFindFreeRect(map, w, h, out r);
 

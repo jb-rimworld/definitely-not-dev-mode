@@ -54,7 +54,7 @@
   <DNDM_Extras_DoorClose>Faktor für die Offenhaltezeit (1 = Vanilla 110 Ticks)</DNDM_Extras_DoorClose>
   <DNDM_Extras_DoorPreview>Öffnungszeit: Mk. I = {0} Ticks, Mk. II = {1}, Mk. III = {2} (nie unter 1). Schließt {3} Ticks nachdem die letzte Person durch ist.</DNDM_Extras_DoorPreview>
   <DNDM_Extras_DoorHp>Max. Trefferpunkte bei x1, vor dem Material (Vanilla-Tür: 160)</DNDM_Extras_DoorHp>
-  <DNDM_Extras_DoorHpPreview>Trefferpunkte: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}, danach mal Material (Stahl x1, Plasteel x2,8, Holz weniger).</DNDM_Extras_DoorHpPreview>
+  <DNDM_Extras_DoorHpPreview>Trefferpunkte: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}, danach mal Material (Stahl x1, Plastahl x2,8, Holz weniger).</DNDM_Extras_DoorHpPreview>
 
   <!-- labels (Mk.-Zahl wird im Code angehängt) -->
   <DNDM_Extras_Label_InfiniteShelf>Teufels-Endlos-Regal</DNDM_Extras_Label_InfiniteShelf>
@@ -74,5 +74,9 @@
   <DNDM_Extras_Desc_MoodAura>Alle im Umkreis von {0} Feldern bekommen +{1} Stimmung, Wände hin oder her, und Auren stapeln sich nie. Stimmung ist ohnehin ein soziales Konstrukt.</DNDM_Extras_Desc_MoodAura>
   <DNDM_Extras_Desc_HealingStation>Heilt pro Tag {1} TP an Wunden und {2} Punkte Krankheitsgrad im Umkreis von {0} Feldern. Medizinstudium separat erhältlich.</DNDM_Extras_Desc_HealingStation>
   <DNDM_Extras_Desc_HealingStationScars>Heilt pro Tag {1} TP an Wunden und {2} Punkte Krankheitsgrad im Umkreis von {0} Feldern, Narben und chronische Leiden inklusive. Fragt nicht, wohin sie gehen.</DNDM_Extras_Desc_HealingStationScars>
-  <DNDM_Extras_Desc_InstantDoor>Öffnet in {0} statt 45 Ticks und schließt {1} Ticks nach der letzten Person, ganz ohne Strom. {2} Trefferpunkte, bevor das Material mitredet. Aus 1 Einheit beliebigen Materials gebaut; die Wegfindung ist zutiefst unbeeindruckt.</DNDM_Extras_Desc_InstantDoor>
+  <DNDM_Extras_Desc_InstantDoor>Öffnet in {0} statt 45 Ticks und schließt {1} nach der letzten Person, ganz ohne Strom. {2} Trefferpunkte, bevor das Material mitredet. Aus 1 Einheit beliebigen Materials gebaut; die Wegfindung ist zutiefst unbeeindruckt.</DNDM_Extras_Desc_InstantDoor>
+  <DNDM_Extras_FinishResearch>Forschung abschließen</DNDM_Extras_FinishResearch>
+  <DNDM_Extras_FinishResearch_Proj>{0} abschließen</DNDM_Extras_FinishResearch_Proj>
+  <DNDM_Extras_FinishResearch_Desc>Das laufende Forschungsprojekt ist sofort fertig. Niemand muss dafür an einem Tisch sitzen.</DNDM_Extras_FinishResearch_Desc>
+  <DNDM_Extras_FinishResearch_None>Kein Forschungsprojekt gewählt (Reiter Forschung).</DNDM_Extras_FinishResearch_None>
 </LanguageData>
