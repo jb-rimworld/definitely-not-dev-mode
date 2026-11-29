@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_AngelBody_Fragility.label>Engels-Zerbrechlichkeitsfeld</DNDM_Group_AngelBody_Fragility.label>
+  <DNDM_Group_AngelBody_Fragility.description>Mk. I bis III. Kolonisten in der Nähe erleiden mehr Schaden und heilen langsamer. Charakterbildend.</DNDM_Group_AngelBody_Fragility.description>
+  <DNDM_Group_AngelBody_Clumsy.label>Engels-Tollpatsch-Totem</DNDM_Group_AngelBody_Clumsy.label>
+  <DNDM_Group_AngelBody_Clumsy.description>Mk. I bis III. Kolonisten in der Nähe arbeiten langsamer, sind fingerlahmer und fertigen Schlechteres. Übung macht den Meister, irgendwann.</DNDM_Group_AngelBody_Clumsy.description>
+  <DNDM_Group_AngelBody_Plague.label>Engels-Seuchen-Räucherfass</DNDM_Group_AngelBody_Plague.label>
+  <DNDM_Group_AngelBody_Plague.description>Mk. I bis III. Die Immunität baut sich träge auf, und alle paar Tage erwischt es jemanden. Abwehrkräfte brauchen Training.</DNDM_Group_AngelBody_Plague.description>
+  <DNDM_Group_AngelBody_StubbingStone.label>Engels-Stolperpflaster</DNDM_Group_AngelBody_StubbingStone.label>
+  <DNDM_Group_AngelBody_StubbingStone.description>Mk. I bis III. Bodenplatten, die Kolonisten die Zehen stoßen. Gehen will gelernt sein.</DNDM_Group_AngelBody_StubbingStone.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelBody_Fragility.label>Engels-Zerbrechlichkeit</DNDM_AngelBody_Fragility.label>
+  <DNDM_AngelBody_Fragility.description>Ein Engels-Zerbrechlichkeitsfeld ist in der Nähe. Schläge treffen härter und Wunden schließen sich langsamer. Das ist zu deinem Besten.</DNDM_AngelBody_Fragility.description>
+  <DNDM_AngelBody_Clumsy.label>Engels-Tollpatschigkeit</DNDM_AngelBody_Clumsy.label>
+  <DNDM_AngelBody_Clumsy.description>Ein Engels-Tollpatsch-Totem ist in der Nähe. Die Hände sind langsamer, die Arbeit ist langsamer, und die Ergebnisse sind, wie sie sind.</DNDM_AngelBody_Clumsy.description>
+  <DNDM_AngelBody_PlagueImmunity.label>Engels-Weihrauch</DNDM_AngelBody_PlagueImmunity.label>
+  <DNDM_AngelBody_PlagueImmunity.description>Ein Engels-Seuchen-Räucherfass ist in der Nähe. Die Luft riecht heilig, und das Immunsystem ist nicht beeindruckt.</DNDM_AngelBody_PlagueImmunity.description>
+</LanguageData>

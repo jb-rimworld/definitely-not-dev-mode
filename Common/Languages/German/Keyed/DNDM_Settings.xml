@@ -703,17 +703,186 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelbodyOnFragility>Engels-Zerbrechlichkeitsfeld</DNDM.Setting.dndm.angelbodyOnFragility>
+  <DNDM.Setting.dndm.angelbodyOnFragility.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnFragility.Desc>
+  <DNDM.Setting.dndm.angelbodyOnClumsy>Engels-Tollpatsch-Totem</DNDM.Setting.dndm.angelbodyOnClumsy>
+  <DNDM.Setting.dndm.angelbodyOnClumsy.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnClumsy.Desc>
+  <DNDM.Setting.dndm.angelbodyOnPlague>Engels-Seuchen-Räucherfass</DNDM.Setting.dndm.angelbodyOnPlague>
+  <DNDM.Setting.dndm.angelbodyOnPlague.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnPlague.Desc>
+  <DNDM.Setting.dndm.angelbodyOnStubbingStone>Engels-Stolperpflaster</DNDM.Setting.dndm.angelbodyOnStubbingStone>
+  <DNDM.Setting.dndm.angelbodyOnStubbingStone.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnStubbingStone.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageI>Erlittener Schaden Mk. I</DNDM.Setting.dndm.angelbodyFragDamageI>
+  <DNDM.Setting.dndm.angelbodyFragDamageI.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. I erleiden so viel mal den Schaden (Standard 1,5 / 2,5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageII>Erlittener Schaden Mk. II</DNDM.Setting.dndm.angelbodyFragDamageII>
+  <DNDM.Setting.dndm.angelbodyFragDamageII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. II erleiden so viel mal den Schaden (Standard 1,5 / 2,5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageIII>Erlittener Schaden Mk. III</DNDM.Setting.dndm.angelbodyFragDamageIII>
+  <DNDM.Setting.dndm.angelbodyFragDamageIII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. III erleiden so viel mal den Schaden (Standard 1,5 / 2,5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageIII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingI>Heilungstempo Mk. I</DNDM.Setting.dndm.angelbodyFragHealingI>
+  <DNDM.Setting.dndm.angelbodyFragHealingI.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. I heilen Wunden mit diesem Anteil ihres normalen Tempos (Standard 0,5 / 0,25 / 0,1).</DNDM.Setting.dndm.angelbodyFragHealingI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingII>Heilungstempo Mk. II</DNDM.Setting.dndm.angelbodyFragHealingII>
+  <DNDM.Setting.dndm.angelbodyFragHealingII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. II heilen Wunden mit diesem Anteil ihres normalen Tempos (Standard 0,5 / 0,25 / 0,1).</DNDM.Setting.dndm.angelbodyFragHealingII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingIII>Heilungstempo Mk. III</DNDM.Setting.dndm.angelbodyFragHealingIII>
+  <DNDM.Setting.dndm.angelbodyFragHealingIII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. III heilen Wunden mit diesem Anteil ihres normalen Tempos (Standard 0,5 / 0,25 / 0,1).</DNDM.Setting.dndm.angelbodyFragHealingIII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyFragRadiusI>
+  <DNDM.Setting.dndm.angelbodyFragRadiusI.Desc>Felder um das Zerbrechlichkeitsfeld Mk. I, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyFragRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyFragRadiusII>
+  <DNDM.Setting.dndm.angelbodyFragRadiusII.Desc>Felder um das Zerbrechlichkeitsfeld Mk. II, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyFragRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyFragRadiusIII>
+  <DNDM.Setting.dndm.angelbodyFragRadiusIII.Desc>Felder um das Zerbrechlichkeitsfeld Mk. III, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyFragRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkI>Arbeitstempo Mk. I</DNDM.Setting.dndm.angelbodyClumsyWorkI>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkI.Desc>Kolonisten in Reichweite des Tollpatsch-Totems Mk. I arbeiten mit diesem Anteil ihres Tempos (Standard 0,75 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyClumsyWorkI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkII>Arbeitstempo Mk. II</DNDM.Setting.dndm.angelbodyClumsyWorkII>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkII.Desc>Kolonisten in Reichweite des Tollpatsch-Totems Mk. II arbeiten mit diesem Anteil ihres Tempos (Standard 0,75 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyClumsyWorkII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkIII>Arbeitstempo Mk. III</DNDM.Setting.dndm.angelbodyClumsyWorkIII>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkIII.Desc>Kolonisten in Reichweite des Tollpatsch-Totems Mk. III arbeiten mit diesem Anteil ihres Tempos (Standard 0,75 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyClumsyWorkIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipI>Verlorene Fingerfertigkeit Mk. I</DNDM.Setting.dndm.angelbodyClumsyManipI>
+  <DNDM.Setting.dndm.angelbodyClumsyManipI.Desc>Anteil der Fingerfertigkeit, den Kolonisten in Reichweite des Tollpatsch-Totems Mk. I verlieren (Standard 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipII>Verlorene Fingerfertigkeit Mk. II</DNDM.Setting.dndm.angelbodyClumsyManipII>
+  <DNDM.Setting.dndm.angelbodyClumsyManipII.Desc>Anteil der Fingerfertigkeit, den Kolonisten in Reichweite des Tollpatsch-Totems Mk. II verlieren (Standard 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipIII>Verlorene Fingerfertigkeit Mk. III</DNDM.Setting.dndm.angelbodyClumsyManipIII>
+  <DNDM.Setting.dndm.angelbodyClumsyManipIII.Desc>Anteil der Fingerfertigkeit, den Kolonisten in Reichweite des Tollpatsch-Totems Mk. III verlieren (Standard 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityI>Verlorene Qualitätsstufen Mk. I</DNDM.Setting.dndm.angelbodyClumsyQualityI>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityI.Desc>Alles, was Kolonisten in Reichweite des Tollpatsch-Totems Mk. I herstellen oder bauen, wird so viele Qualitätsstufen schlechter (Standard 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityII>Verlorene Qualitätsstufen Mk. II</DNDM.Setting.dndm.angelbodyClumsyQualityII>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityII.Desc>Alles, was Kolonisten in Reichweite des Tollpatsch-Totems Mk. II herstellen oder bauen, wird so viele Qualitätsstufen schlechter (Standard 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityIII>Verlorene Qualitätsstufen Mk. III</DNDM.Setting.dndm.angelbodyClumsyQualityIII>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityIII.Desc>Alles, was Kolonisten in Reichweite des Tollpatsch-Totems Mk. III herstellen oder bauen, wird so viele Qualitätsstufen schlechter (Standard 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyClumsyRadiusI>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusI.Desc>Felder um das Tollpatsch-Totem Mk. I, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyClumsyRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyClumsyRadiusII>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusII.Desc>Felder um das Tollpatsch-Totem Mk. II, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyClumsyRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyClumsyRadiusIII>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusIII.Desc>Felder um das Tollpatsch-Totem Mk. III, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyClumsyRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityI>Immunitätsaufbau Mk. I</DNDM.Setting.dndm.angelbodyPlagueImmunityI>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityI.Desc>Kolonisten in Reichweite des Seuchen-Räucherfasses Mk. I bauen Immunität mit diesem Anteil ihres Tempos auf (Standard 0,7 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyPlagueImmunityI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityII>Immunitätsaufbau Mk. II</DNDM.Setting.dndm.angelbodyPlagueImmunityII>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityII.Desc>Kolonisten in Reichweite des Seuchen-Räucherfasses Mk. II bauen Immunität mit diesem Anteil ihres Tempos auf (Standard 0,7 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyPlagueImmunityII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityIII>Immunitätsaufbau Mk. III</DNDM.Setting.dndm.angelbodyPlagueImmunityIII>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityIII.Desc>Kolonisten in Reichweite des Seuchen-Räucherfasses Mk. III bauen Immunität mit diesem Anteil ihres Tempos auf (Standard 0,7 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyPlagueImmunityIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysI>Tage zwischen Krankheiten Mk. I</DNDM.Setting.dndm.angelbodyPlagueDaysI>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysI.Desc>Alle so viele Tage fängt sich ein Kolonist in Reichweite des Seuchen-Räucherfasses Mk. I eine Krankheit ein (Standard 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysII>Tage zwischen Krankheiten Mk. II</DNDM.Setting.dndm.angelbodyPlagueDaysII>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysII.Desc>Alle so viele Tage fängt sich ein Kolonist in Reichweite des Seuchen-Räucherfasses Mk. II eine Krankheit ein (Standard 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysIII>Tage zwischen Krankheiten Mk. III</DNDM.Setting.dndm.angelbodyPlagueDaysIII>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysIII.Desc>Alle so viele Tage fängt sich ein Kolonist in Reichweite des Seuchen-Räucherfasses Mk. III eine Krankheit ein (Standard 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyPlagueRadiusI>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusI.Desc>Felder um das Seuchen-Räucherfass Mk. I, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyPlagueRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyPlagueRadiusII>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusII.Desc>Felder um das Seuchen-Räucherfass Mk. II, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyPlagueRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyPlagueRadiusIII>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusIII.Desc>Felder um das Seuchen-Räucherfass Mk. III, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyPlagueRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier>Tödliche Krankheiten ab Mk.</DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier>
+  <DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier.Desc>Ab dieser Mk. kann das Räucherfass auch Pest und Malaria verteilen (4 = nie; Standard 3). Darunter: Grippe, Darmwürmer, Muskelparasiten, Schlafkrankheit und was Mods sonst hinzufügen.</DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageI>Schaden pro Stoß Mk. I</DNDM.Setting.dndm.angelbodyStubDamageI>
+  <DNDM.Setting.dndm.angelbodyStubDamageI.Desc>Wuchtschaden an Fuß oder Zeh, wenn sich ein Kolonist am Stolperpflaster Mk. I stößt (Standard 0,5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageI.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageII>Schaden pro Stoß Mk. II</DNDM.Setting.dndm.angelbodyStubDamageII>
+  <DNDM.Setting.dndm.angelbodyStubDamageII.Desc>Wuchtschaden an Fuß oder Zeh, wenn sich ein Kolonist am Stolperpflaster Mk. II stößt (Standard 0,5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageIII>Schaden pro Stoß Mk. III</DNDM.Setting.dndm.angelbodyStubDamageIII>
+  <DNDM.Setting.dndm.angelbodyStubDamageIII.Desc>Wuchtschaden an Fuß oder Zeh, wenn sich ein Kolonist am Stolperpflaster Mk. III stößt (Standard 0,5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageIII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceI>Chance pro Feld Mk. I</DNDM.Setting.dndm.angelbodyStubChanceI>
+  <DNDM.Setting.dndm.angelbodyStubChanceI.Desc>Chance, dass sich ein Kolonist bei jedem Schritt auf ein Feld Stolperpflaster Mk. I den Zeh stößt (Standard 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceI.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceII>Chance pro Feld Mk. II</DNDM.Setting.dndm.angelbodyStubChanceII>
+  <DNDM.Setting.dndm.angelbodyStubChanceII.Desc>Chance, dass sich ein Kolonist bei jedem Schritt auf ein Feld Stolperpflaster Mk. II den Zeh stößt (Standard 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceIII>Chance pro Feld Mk. III</DNDM.Setting.dndm.angelbodyStubChanceIII>
+  <DNDM.Setting.dndm.angelbodyStubChanceIII.Desc>Chance, dass sich ein Kolonist bei jedem Schritt auf ein Feld Stolperpflaster Mk. III den Zeh stößt (Standard 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceIII.Desc>
+  <DNDM.Setting.dndm.angeldecayOnRust>Engels-Rostnimbus</DNDM.Setting.dndm.angeldecayOnRust>
+  <DNDM.Setting.dndm.angeldecayOnRust.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnRust.Desc>
+  <DNDM.Setting.dndm.angeldecayOnBlight>Engels-Mehltaulampe</DNDM.Setting.dndm.angeldecayOnBlight>
+  <DNDM.Setting.dndm.angeldecayOnBlight.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnBlight.Desc>
+  <DNDM.Setting.dndm.angeldecayOnSpark>Engels-Funkenbrunnen</DNDM.Setting.dndm.angeldecayOnSpark>
+  <DNDM.Setting.dndm.angeldecayOnSpark.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnSpark.Desc>
+  <DNDM.Setting.dndm.angeldecayOnWildness>Engels-Wildnispfeife</DNDM.Setting.dndm.angeldecayOnWildness>
+  <DNDM.Setting.dndm.angeldecayOnWildness.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnWildness.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayRustRadiusI>
+  <DNDM.Setting.dndm.angeldecayRustRadiusI.Desc>Felder um den Rostnimbus Mk. I, in denen Dinge rosten; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayRustRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayRustRadiusII>
+  <DNDM.Setting.dndm.angeldecayRustRadiusII.Desc>Felder um den Rostnimbus Mk. II, in denen Dinge rosten; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayRustRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayRustRadiusIII>
+  <DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>Felder um den Rostnimbus Mk. III, in denen Dinge rosten; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI>Verfall x Mk. I</DNDM.Setting.dndm.angeldecayRustDeteriorationI>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>Gegenstände in Reichweite des Rostnimbus Mk. I verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII>Verfall x Mk. II</DNDM.Setting.dndm.angeldecayRustDeteriorationII>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. II verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII>Verfall x Mk. III</DNDM.Setting.dndm.angeldecayRustDeteriorationIII>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. III verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotI>Fäulnis x Mk. I</DNDM.Setting.dndm.angeldecayRustRotI>
+  <DNDM.Setting.dndm.angeldecayRustRotI.Desc>Essen und Leichen in Reichweite des Rostnimbus Mk. I verderben so viel mal schneller (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotII>Fäulnis x Mk. II</DNDM.Setting.dndm.angeldecayRustRotII>
+  <DNDM.Setting.dndm.angeldecayRustRotII.Desc>Essen und Leichen in Reichweite des Rostnimbus Mk. II verderben so viel mal schneller (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotIII>Fäulnis x Mk. III</DNDM.Setting.dndm.angeldecayRustRotIII>
+  <DNDM.Setting.dndm.angeldecayRustRotIII.Desc>Essen und Leichen in Reichweite des Rostnimbus Mk. III verderben so viel mal schneller (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustBuildings>Gebäude rosten auch</DNDM.Setting.dndm.angeldecayRustBuildings>
+  <DNDM.Setting.dndm.angeldecayRustBuildings.Desc>Vanilla-Gebäude verfallen nie; mit dieser Einstellung verliert jedes deiner Gebäude in Reichweite langsam Trefferpunkte. Aus: Nur Gegenstände und Essen sind betroffen.</DNDM.Setting.dndm.angeldecayRustBuildings.Desc>
+  <DNDM.Setting.dndm.angeldecayRustBuildingBase>Gebäudeverschleiß bei x1 (TP pro Tag)</DNDM.Setting.dndm.angeldecayRustBuildingBase>
+  <DNDM.Setting.dndm.angeldecayRustBuildingBase.Desc>Trefferpunkte pro Tag, die ein Gebäude in Reichweite bei Faktor x1 verliert, mal Verfallsfaktor der Stufe (Standard 0,5 ergibt 1,5 / 5 / 15 pro Tag).</DNDM.Setting.dndm.angeldecayRustBuildingBase.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayBlightRadiusI>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusI.Desc>Felder um die Mehltaulampe Mk. I, in denen Pflanzen leiden; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayBlightRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayBlightRadiusII>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusII.Desc>Felder um die Mehltaulampe Mk. II, in denen Pflanzen leiden; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayBlightRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayBlightRadiusIII>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusIII.Desc>Felder um die Mehltaulampe Mk. III, in denen Pflanzen leiden; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayBlightRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthI>Wachstumstempo Mk. I</DNDM.Setting.dndm.angeldecayBlightGrowthI>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthI.Desc>Pflanzen in Reichweite der Mehltaulampe Mk. I wachsen mit diesem Anteil ihres Tempos (Standard 0,6 / 0,3 / 0,1).</DNDM.Setting.dndm.angeldecayBlightGrowthI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthII>Wachstumstempo Mk. II</DNDM.Setting.dndm.angeldecayBlightGrowthII>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthII.Desc>Pflanzen in Reichweite der Mehltaulampe Mk. II wachsen mit diesem Anteil ihres Tempos (Standard 0,6 / 0,3 / 0,1).</DNDM.Setting.dndm.angeldecayBlightGrowthII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthIII>Wachstumstempo Mk. III</DNDM.Setting.dndm.angeldecayBlightGrowthIII>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthIII.Desc>Pflanzen in Reichweite der Mehltaulampe Mk. III wachsen mit diesem Anteil ihres Tempos (Standard 0,6 / 0,3 / 0,1).</DNDM.Setting.dndm.angeldecayBlightGrowthIII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysI>Tage zwischen Mehltau Mk. I</DNDM.Setting.dndm.angeldecayBlightDaysI>
+  <DNDM.Setting.dndm.angeldecayBlightDaysI.Desc>Alle so viele Tage bekommt eine gesäte Pflanze in Reichweite der Mehltaulampe Mk. I Mehltau (Standard 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysII>Tage zwischen Mehltau Mk. II</DNDM.Setting.dndm.angeldecayBlightDaysII>
+  <DNDM.Setting.dndm.angeldecayBlightDaysII.Desc>Alle so viele Tage bekommt eine gesäte Pflanze in Reichweite der Mehltaulampe Mk. II Mehltau (Standard 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysIII>Tage zwischen Mehltau Mk. III</DNDM.Setting.dndm.angeldecayBlightDaysIII>
+  <DNDM.Setting.dndm.angeldecayBlightDaysIII.Desc>Alle so viele Tage bekommt eine gesäte Pflanze in Reichweite der Mehltaulampe Mk. III Mehltau (Standard 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysI>Tage zwischen Kurzschlüssen Mk. I</DNDM.Setting.dndm.angeldecaySparkDaysI>
+  <DNDM.Setting.dndm.angeldecaySparkDaysI.Desc>Alle so viele Tage löst der Funkenbrunnen Mk. I einen Kurzschluss an einer unter Strom stehenden Leitung der Karte aus (Standard 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysI.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysII>Tage zwischen Kurzschlüssen Mk. II</DNDM.Setting.dndm.angeldecaySparkDaysII>
+  <DNDM.Setting.dndm.angeldecaySparkDaysII.Desc>Alle so viele Tage löst der Funkenbrunnen Mk. II einen Kurzschluss an einer unter Strom stehenden Leitung der Karte aus (Standard 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysIII>Tage zwischen Kurzschlüssen Mk. III</DNDM.Setting.dndm.angeldecaySparkDaysIII>
+  <DNDM.Setting.dndm.angeldecaySparkDaysIII.Desc>Alle so viele Tage löst der Funkenbrunnen Mk. III einen Kurzschluss an einer unter Strom stehenden Leitung der Karte aus (Standard 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusI>Brandreichweite Mk. I</DNDM.Setting.dndm.angeldecaySparkRadiusI>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusI.Desc>Felder um den Funkenbrunnen Mk. I, in denen seine kleinen Brände entstehen (Standard 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusII>Brandreichweite Mk. II</DNDM.Setting.dndm.angeldecaySparkRadiusII>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusII.Desc>Felder um den Funkenbrunnen Mk. II, in denen seine kleinen Brände entstehen (Standard 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusIII>Brandreichweite Mk. III</DNDM.Setting.dndm.angeldecaySparkRadiusIII>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusIII.Desc>Felder um den Funkenbrunnen Mk. III, in denen seine kleinen Brände entstehen (Standard 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkFireDays>Tage zwischen kleinen Bränden (0 = keine)</DNDM.Setting.dndm.angeldecaySparkFireDays>
+  <DNDM.Setting.dndm.angeldecaySparkFireDays.Desc>Ab der Stufe unten entfacht der Funkenbrunnen außerdem so oft ein kleines Feuer auf einem brennbaren Feld in Reichweite (Standard 1 Tag).</DNDM.Setting.dndm.angeldecaySparkFireDays.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkFireFromTier>Brände ab Mk.</DNDM.Setting.dndm.angeldecaySparkFireFromTier>
+  <DNDM.Setting.dndm.angeldecaySparkFireFromTier.Desc>Ab dieser Mk. entfacht der Funkenbrunnen auch kleine Brände (4 = nie; Standard 3).</DNDM.Setting.dndm.angeldecaySparkFireFromTier.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayWildRadiusI>
+  <DNDM.Setting.dndm.angeldecayWildRadiusI.Desc>Felder um die Wildnispfeife Mk. I, in denen zahme Tiere vergessen; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayWildRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayWildRadiusII>
+  <DNDM.Setting.dndm.angeldecayWildRadiusII.Desc>Felder um die Wildnispfeife Mk. II, in denen zahme Tiere vergessen; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayWildRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayWildRadiusIII>
+  <DNDM.Setting.dndm.angeldecayWildRadiusIII.Desc>Felder um die Wildnispfeife Mk. III, in denen zahme Tiere vergessen; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayWildRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildForgetDays>Tage zwischen dem Vergessen</DNDM.Setting.dndm.angeldecayWildForgetDays>
+  <DNDM.Setting.dndm.angeldecayWildForgetDays.Desc>Alle so viele Tage vergisst jedes zahme Tier in Reichweite einen Dressurschritt (Standard 1).</DNDM.Setting.dndm.angeldecayWildForgetDays.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeI>Rachechance x Mk. I</DNDM.Setting.dndm.angeldecayWildRevengeI>
+  <DNDM.Setting.dndm.angeldecayWildRevengeI.Desc>Die Chance, dass ein verletztes Wildtier durchdreht, wird auf der ganzen Karte damit malgenommen, solange eine Wildnispfeife Mk. I steht (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeI.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeII>Rachechance x Mk. II</DNDM.Setting.dndm.angeldecayWildRevengeII>
+  <DNDM.Setting.dndm.angeldecayWildRevengeII.Desc>Die Chance, dass ein verletztes Wildtier durchdreht, wird auf der ganzen Karte damit malgenommen, solange eine Wildnispfeife Mk. II steht (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeIII>Rachechance x Mk. III</DNDM.Setting.dndm.angeldecayWildRevengeIII>
+  <DNDM.Setting.dndm.angeldecayWildRevengeIII.Desc>Die Chance, dass ein verletztes Wildtier durchdreht, wird auf der ganzen Karte damit malgenommen, solange eine Wildnispfeife Mk. III steht (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeIII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildManhunterChance>Menschenjäger-Chance pro Tier</DNDM.Setting.dndm.angeldecayWildManhunterChance>
+  <DNDM.Setting.dndm.angeldecayWildManhunterChance.Desc>Jedes Mal, wenn Tiere vergessen, besteht für jedes zahme Tier in Reichweite diese Chance, zum Menschenjäger zu werden (Standard 2 %).</DNDM.Setting.dndm.angeldecayWildManhunterChance.Desc>
+  <DNDM.Setting.dndm.angeldecayWildManhunterFromTier>Menschenjäger ab Mk.</DNDM.Setting.dndm.angeldecayWildManhunterFromTier>
+  <DNDM.Setting.dndm.angeldecayWildManhunterFromTier.Desc>Ab dieser Mk. können zahme Tiere zu Menschenjägern werden (4 = nie; Standard 3).</DNDM.Setting.dndm.angeldecayWildManhunterFromTier.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
   <DNDM.SettingCat.Beds>Betten</DNDM.SettingCat.Beds>
   <DNDM.SettingCat.Behaviour>Verhalten</DNDM.SettingCat.Behaviour>
+  <DNDM.SettingCat.BlightLamp>Mehltaulampe</DNDM.SettingCat.BlightLamp>
+  <DNDM.SettingCat.Bodybuildings>Körper-Gebäude</DNDM.SettingCat.Bodybuildings>
   <DNDM.SettingCat.Buildings>Gebäude</DNDM.SettingCat.Buildings>
+  <DNDM.SettingCat.ClumsyTotem>Tollpatsch-Totem</DNDM.SettingCat.ClumsyTotem>
   <DNDM.SettingCat.Colourandschedule>Farbe und Zeitplan</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Deckung</DNDM.SettingCat.Cover>
+  <DNDM.SettingCat.Decaybuildings>Verfall-Gebäude</DNDM.SettingCat.Decaybuildings>
   <DNDM.SettingCat.FertileFloor>Fruchtboden</DNDM.SettingCat.FertileFloor>
   <DNDM.SettingCat.Flight>Flug</DNDM.SettingCat.Flight>
+  <DNDM.SettingCat.FragilityField>Zerbrechlichkeitsfeld</DNDM.SettingCat.FragilityField>
   <DNDM.SettingCat.GeneBank>Genbank</DNDM.SettingCat.GeneBank>
   <DNDM.SettingCat.GenePrinter>Gendrucker</DNDM.SettingCat.GenePrinter>
   <DNDM.SettingCat.Generators>Erzeuger</DNDM.SettingCat.Generators>
@@ -738,6 +907,7 @@
   <DNDM.SettingCat.Numbers>Werte</DNDM.SettingCat.Numbers>
   <DNDM.SettingCat.Oilrig>Ölanlage</DNDM.SettingCat.Oilrig>
   <DNDM.SettingCat.Pages>Seiten</DNDM.SettingCat.Pages>
+  <DNDM.SettingCat.PlagueCenser>Seuchen-Räucherfass</DNDM.SettingCat.PlagueCenser>
   <DNDM.SettingCat.PlasteelTile>Plastahlfliese</DNDM.SettingCat.PlasteelTile>
   <DNDM.SettingCat.PrisonFloor>Gefängnisboden</DNDM.SettingCat.PrisonFloor>
   <DNDM.SettingCat.PsycasterShrine>Psycasterschrein</DNDM.SettingCat.PsycasterShrine>
@@ -751,8 +921,11 @@
   <DNDM.SettingCat.RobotStation>Roboterstation</DNDM.SettingCat.RobotStation>
   <DNDM.SettingCat.Roomfurniture>Raummöbel</DNDM.SettingCat.Roomfurniture>
   <DNDM.SettingCat.Rules>Regeln</DNDM.SettingCat.Rules>
+  <DNDM.SettingCat.RustHalo>Rostnimbus</DNDM.SettingCat.RustHalo>
+  <DNDM.SettingCat.SparkFont>Funkenbrunnen</DNDM.SettingCat.SparkFont>
   <DNDM.SettingCat.Spiketraps>Stachelfallen</DNDM.SettingCat.Spiketraps>
   <DNDM.SettingCat.Strength>Stärke</DNDM.SettingCat.Strength>
+  <DNDM.SettingCat.StubbingStones>Stolperpflaster</DNDM.SettingCat.StubbingStones>
   <DNDM.SettingCat.Switchedoffareas>Ausgeschaltete Bereiche</DNDM.SettingCat.Switchedoffareas>
   <DNDM.SettingCat.Tap>Zapfhahn</DNDM.SettingCat.Tap>
   <DNDM.SettingCat.TargettemperaturesC>Zieltemperaturen (°C)</DNDM.SettingCat.TargettemperaturesC>
@@ -760,6 +933,7 @@
   <DNDM.SettingCat.Turrets>Geschütze</DNDM.SettingCat.Turrets>
   <DNDM.SettingCat.WaterTower>Wasserturm</DNDM.SettingCat.WaterTower>
   <DNDM.SettingCat.Wealthandtexts>Wohlstand und Texte</DNDM.SettingCat.Wealthandtexts>
+  <DNDM.SettingCat.WildnessWhistle>Wildnispfeife</DNDM.SettingCat.WildnessWhistle>
   <DNDM.SettingCat.Window>Fenster</DNDM.SettingCat.Window>
   <DNDM.SettingCat.Workandpower>Arbeit und Strom</DNDM.SettingCat.Workandpower>
   <DNDM.Preset.subtle>Dezent</DNDM.Preset.subtle>

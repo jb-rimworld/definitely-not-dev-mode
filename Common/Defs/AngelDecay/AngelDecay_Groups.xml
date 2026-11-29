@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelDecay_Rust</defName>
+    <label>Angel's Rust Halo</label>
+    <description>Mk. I to III. Items and buildings rust, food rots faster. Everything is temporary.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelDecay_Blight</defName>
+    <label>Angel's Blight Lamp</label>
+    <description>Mk. I to III. Plants nearby grow slower and catch blight. Nature finds a way, just not a quick one.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelDecay_Spark</defName>
+    <label>Angel's Spark Font</label>
+    <description>Mk. I to III. Short circuits in your power grid, and from Mk. III small fires. Free light show.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelDecay_Wildness</defName>
+    <label>Angel's Wildness Whistle</label>
+    <description>Mk. I to III. Tame animals forget their training and wild ones hold grudges. Nature, unfiltered.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+</Defs>

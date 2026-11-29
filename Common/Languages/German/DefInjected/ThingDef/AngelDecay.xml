@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelDecay_Rust_MkI.label>Engels-Rostnimbus Mk. I</DNDM_AngelDecay_Rust_MkI.label>
+  <DNDM_AngelDecay_Rust_MkI.description>Gegenstände im Umkreis von 10 Feldern verfallen x3 schneller (auch drinnen), Gebäude dort verlieren 1,5 TP pro Tag und Essen verdirbt x2 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkI.description>
+  <DNDM_AngelDecay_Rust_MkII.label>Engels-Rostnimbus Mk. II</DNDM_AngelDecay_Rust_MkII.label>
+  <DNDM_AngelDecay_Rust_MkII.description>Gegenstände im Umkreis von 16 Feldern verfallen x10 schneller (auch drinnen), Gebäude dort verlieren 5 TP pro Tag und Essen verdirbt x5 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkII.description>
+  <DNDM_AngelDecay_Rust_MkIII.label>Engels-Rostnimbus Mk. III</DNDM_AngelDecay_Rust_MkIII.label>
+  <DNDM_AngelDecay_Rust_MkIII.description>Gegenstände im Umkreis von 24 Feldern verfallen x30 schneller (auch drinnen), Gebäude dort verlieren 15 TP pro Tag und Essen verdirbt x10 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkIII.description>
+  <DNDM_AngelDecay_Blight_MkI.label>Engels-Mehltaulampe Mk. I</DNDM_AngelDecay_Blight_MkI.label>
+  <DNDM_AngelDecay_Blight_MkI.description>Pflanzen im Umkreis von 10 Feldern wachsen mit x0,6 Tempo, und alle 3 Tage bekommt eine deiner Nutzpflanzen Mehltau. Photosynthese, aber charakterbildend.</DNDM_AngelDecay_Blight_MkI.description>
+  <DNDM_AngelDecay_Blight_MkII.label>Engels-Mehltaulampe Mk. II</DNDM_AngelDecay_Blight_MkII.label>
+  <DNDM_AngelDecay_Blight_MkII.description>Pflanzen im Umkreis von 16 Feldern wachsen mit x0,3 Tempo, und alle 2 Tage bekommt eine deiner Nutzpflanzen Mehltau. Photosynthese, aber charakterbildend.</DNDM_AngelDecay_Blight_MkII.description>
+  <DNDM_AngelDecay_Blight_MkIII.label>Engels-Mehltaulampe Mk. III</DNDM_AngelDecay_Blight_MkIII.label>
+  <DNDM_AngelDecay_Blight_MkIII.description>Pflanzen im Umkreis von 24 Feldern wachsen mit x0,1 Tempo, und jeden Tag bekommt eine deiner Nutzpflanzen Mehltau. Photosynthese, aber charakterbildend.</DNDM_AngelDecay_Blight_MkIII.description>
+  <DNDM_AngelDecay_Spark_MkI.label>Engels-Funkenbrunnen Mk. I</DNDM_AngelDecay_Spark_MkI.label>
+  <DNDM_AngelDecay_Spark_MkI.description>Löst alle 5 Tage einen Kurzschluss in deinem Stromnetz aus. Lichtshow inklusive.</DNDM_AngelDecay_Spark_MkI.description>
+  <DNDM_AngelDecay_Spark_MkII.label>Engels-Funkenbrunnen Mk. II</DNDM_AngelDecay_Spark_MkII.label>
+  <DNDM_AngelDecay_Spark_MkII.description>Löst alle 2 Tage einen Kurzschluss in deinem Stromnetz aus. Lichtshow inklusive.</DNDM_AngelDecay_Spark_MkII.description>
+  <DNDM_AngelDecay_Spark_MkIII.label>Engels-Funkenbrunnen Mk. III</DNDM_AngelDecay_Spark_MkIII.label>
+  <DNDM_AngelDecay_Spark_MkIII.description>Löst jeden Tag einen Kurzschluss in deinem Stromnetz aus. Lichtshow inklusive. Entfacht außerdem jeden Tag ein kleines Feuer im Umkreis von 20 Feldern.</DNDM_AngelDecay_Spark_MkIII.description>
+  <DNDM_AngelDecay_Wildness_MkI.label>Engels-Wildnispfeife Mk. I</DNDM_AngelDecay_Wildness_MkI.label>
+  <DNDM_AngelDecay_Wildness_MkI.description>Zahme Tiere im Umkreis von 10 Feldern vergessen jeden Tag einen Dressurschritt, und die Rachechance verletzter Wildtiere ist überall x2.</DNDM_AngelDecay_Wildness_MkI.description>
+  <DNDM_AngelDecay_Wildness_MkII.label>Engels-Wildnispfeife Mk. II</DNDM_AngelDecay_Wildness_MkII.label>
+  <DNDM_AngelDecay_Wildness_MkII.description>Zahme Tiere im Umkreis von 16 Feldern vergessen jeden Tag einen Dressurschritt, und die Rachechance verletzter Wildtiere ist überall x5.</DNDM_AngelDecay_Wildness_MkII.description>
+  <DNDM_AngelDecay_Wildness_MkIII.label>Engels-Wildnispfeife Mk. III</DNDM_AngelDecay_Wildness_MkIII.label>
+  <DNDM_AngelDecay_Wildness_MkIII.description>Zahme Tiere im Umkreis von 24 Feldern vergessen jeden Tag einen Dressurschritt, und die Rachechance verletzter Wildtiere ist überall x10. Dabei besteht für jedes Tier eine Chance von 2 %, zum Menschenjäger zu werden.</DNDM_AngelDecay_Wildness_MkIII.description>
+</LanguageData>
