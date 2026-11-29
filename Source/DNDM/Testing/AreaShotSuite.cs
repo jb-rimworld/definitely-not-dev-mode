@@ -1,5 +1,6 @@
 #if JB_TESTS
 // dndm.shots: every building of the DLC areas placed on a test field, one screenshot per area at a close and at the normal game zoom.
+// (The Angel's gallery pictures: dndm.angelshots, AngelShotSuite.cs.)
 // Only with JB_UI_SHOTS (screenshots land in that folder):
 //   JB_UI_SHOTS=1 JBFramework/tools/jbmod DefinitelyNotDevMode test dndm.shots <label>
 using System.Collections.Generic;
