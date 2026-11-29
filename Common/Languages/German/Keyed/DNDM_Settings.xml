@@ -703,7 +703,88 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette>Engels-Etikettentafel</DNDM.Setting.dndm.angelcrownOnEtiquette>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>Im Architektenmenü sichtbar; aus blendet sie aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk1>Mk. I: nötige Eindrücklichkeit x</DNDM.Setting.dndm.angelcrownRoomMk1>
+  <DNDM.Setting.dndm.angelcrownRoomMk1.Desc>Die Anforderungen königlicher Titel an die Eindrücklichkeit von Thronsaal und Schlafzimmer auf der Karte der Tafel werden damit multipliziert (aufgerundet); Räume aus Geboten bleiben unberührt.</DNDM.Setting.dndm.angelcrownRoomMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk2>Mk. II: nötige Eindrücklichkeit x</DNDM.Setting.dndm.angelcrownRoomMk2>
+  <DNDM.Setting.dndm.angelcrownRoomMk2.Desc>Die Anforderungen königlicher Titel an die Eindrücklichkeit von Thronsaal und Schlafzimmer auf der Karte der Tafel werden damit multipliziert (aufgerundet); Räume aus Geboten bleiben unberührt.</DNDM.Setting.dndm.angelcrownRoomMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk3>Mk. III: nötige Eindrücklichkeit x</DNDM.Setting.dndm.angelcrownRoomMk3>
+  <DNDM.Setting.dndm.angelcrownRoomMk3.Desc>Die Anforderungen königlicher Titel an die Eindrücklichkeit von Thronsaal und Schlafzimmer auf der Karte der Tafel werden damit multipliziert (aufgerundet); Räume aus Geboten bleiben unberührt.</DNDM.Setting.dndm.angelcrownRoomMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodScale>Stimmungsabzüge der Titel: Anteil am Engels-Faktor</DNDM.Setting.dndm.angelcrownMoodScale>
+  <DNDM.Setting.dndm.angelcrownMoodScale.Desc>Negative Titel-Gedanken deiner Kolonisten (Kleidung, Thronsaal, Schlafzimmer, Essen, Erlasse) werden mit dem Engels-Faktor der Stufe mal diesem Wert multipliziert (1 = x3 / x5 / x10 mit den Standard-Faktoren; 0 = keine Änderung).</DNDM.Setting.dndm.angelcrownMoodScale.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodCap>Stimmungsabzüge der Titel: höchstens (pro Gedanke)</DNDM.Setting.dndm.angelcrownMoodCap>
+  <DNDM.Setting.dndm.angelcrownMoodCap.Desc>Kein einzelner Titel-Gedanke kostet durch die Tafel mehr Stimmung als das; ein Gedanke, der schon schlimmer war, bleibt, wie er war (0 = keine Grenze).</DNDM.Setting.dndm.angelcrownMoodCap.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk1>Mk. I: Abklingzeit der Ermächtigungen x</DNDM.Setting.dndm.angelcrownPermitMk1>
+  <DNDM.Setting.dndm.angelcrownPermitMk1.Desc>Solange eine Tafel dieser Stufe auf einer deiner Heimatkarten steht, braucht jede königliche Ermächtigung deiner Kolonisten so viel Mal länger, bis sie wieder bereit ist.</DNDM.Setting.dndm.angelcrownPermitMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk2>Mk. II: Abklingzeit der Ermächtigungen x</DNDM.Setting.dndm.angelcrownPermitMk2>
+  <DNDM.Setting.dndm.angelcrownPermitMk2.Desc>Solange eine Tafel dieser Stufe auf einer deiner Heimatkarten steht, braucht jede königliche Ermächtigung deiner Kolonisten so viel Mal länger, bis sie wieder bereit ist.</DNDM.Setting.dndm.angelcrownPermitMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk3>Mk. III: Abklingzeit der Ermächtigungen x</DNDM.Setting.dndm.angelcrownPermitMk3>
+  <DNDM.Setting.dndm.angelcrownPermitMk3.Desc>Solange eine Tafel dieser Stufe auf einer deiner Heimatkarten steht, braucht jede königliche Ermächtigung deiner Kolonisten so viel Mal länger, bis sie wieder bereit ist.</DNDM.Setting.dndm.angelcrownPermitMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownOnStatic>Engels-Psychorauschen</DNDM.Setting.dndm.angelcrownOnStatic>
+  <DNDM.Setting.dndm.angelcrownOnStatic.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelcrownOnStatic.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1>Mk. I: Psyfokus sinkt x</DNDM.Setting.dndm.angelcrownPsyfocusMk1>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>Der Psyfokus deiner Kolonisten auf der Karte des Pylons sinkt so viel Mal schneller (Meditation füllt ihn weiter wie gewohnt).</DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2>Mk. II: Psyfokus sinkt x</DNDM.Setting.dndm.angelcrownPsyfocusMk2>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>Der Psyfokus deiner Kolonisten auf der Karte des Pylons sinkt so viel Mal schneller (Meditation füllt ihn weiter wie gewohnt).</DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3>Mk. III: Psyfokus sinkt x</DNDM.Setting.dndm.angelcrownPsyfocusMk3>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>Der Psyfokus deiner Kolonisten auf der Karte des Pylons sinkt so viel Mal schneller (Meditation füllt ihn weiter wie gewohnt).</DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk1>Mk. I: Abbau der Neuralhitze</DNDM.Setting.dndm.angelcrownHeatMk1>
+  <DNDM.Setting.dndm.angelcrownHeatMk1.Desc>Anteil des üblichen Abbaus der Neuralhitze, den deine Kolonisten auf der Karte des Pylons behalten (100 % = keine Änderung).</DNDM.Setting.dndm.angelcrownHeatMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk2>Mk. II: Abbau der Neuralhitze</DNDM.Setting.dndm.angelcrownHeatMk2>
+  <DNDM.Setting.dndm.angelcrownHeatMk2.Desc>Anteil des üblichen Abbaus der Neuralhitze, den deine Kolonisten auf der Karte des Pylons behalten (100 % = keine Änderung).</DNDM.Setting.dndm.angelcrownHeatMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk3>Mk. III: Abbau der Neuralhitze</DNDM.Setting.dndm.angelcrownHeatMk3>
+  <DNDM.Setting.dndm.angelcrownHeatMk3.Desc>Anteil des üblichen Abbaus der Neuralhitze, den deine Kolonisten auf der Karte des Pylons behalten (100 % = keine Änderung).</DNDM.Setting.dndm.angelcrownHeatMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithOnHeresy>Engels-Ketzerkanzel</DNDM.Setting.dndm.angelfaithOnHeresy>
+  <DNDM.Setting.dndm.angelfaithOnHeresy.Desc>Im Architektenmenü sichtbar; aus blendet sie aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelfaithOnHeresy.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1>Mk. I: Gewissheit weniger pro Tag</DNDM.Setting.dndm.angelfaithCertaintyMk1>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>Gewissheit in die eigene Ideologie, die deine Kolonisten und Sklaven auf der Karte der Kanzel jeden Tag verlieren.</DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2>Mk. II: Gewissheit weniger pro Tag</DNDM.Setting.dndm.angelfaithCertaintyMk2>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>Gewissheit in die eigene Ideologie, die deine Kolonisten und Sklaven auf der Karte der Kanzel jeden Tag verlieren.</DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3>Mk. III: Gewissheit weniger pro Tag</DNDM.Setting.dndm.angelfaithCertaintyMk3>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>Gewissheit in die eigene Ideologie, die deine Kolonisten und Sklaven auf der Karte der Kanzel jeden Tag verlieren.</DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor>Untergrenze der Gewissheit</DNDM.Setting.dndm.angelfaithCertaintyFloor>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>Die Kanzel drückt die Gewissheit nie unter diesen Wert; Bekehrungen durch andere Gläubige können wie in Vanilla tiefer gehen.</DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertOften>Andere Gläubige bekehren öfter</DNDM.Setting.dndm.angelfaithConvertOften>
+  <DNDM.Setting.dndm.angelfaithConvertOften.Desc>Auf einer Karte mit Kanzel wählen Personen einer anderen Ideologie öfter einen Bekehrungsversuch bei deinen Kolonisten (Faktor je Stufe unten).</DNDM.Setting.dndm.angelfaithConvertOften.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk1>Mk. I: Bekehrungsversuche x</DNDM.Setting.dndm.angelfaithConvertMk1>
+  <DNDM.Setting.dndm.angelfaithConvertMk1.Desc>So viel Mal öfter versuchen andere Gläubige, deine Kolonisten auf der Karte der Kanzel zu bekehren.</DNDM.Setting.dndm.angelfaithConvertMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk2>Mk. II: Bekehrungsversuche x</DNDM.Setting.dndm.angelfaithConvertMk2>
+  <DNDM.Setting.dndm.angelfaithConvertMk2.Desc>So viel Mal öfter versuchen andere Gläubige, deine Kolonisten auf der Karte der Kanzel zu bekehren.</DNDM.Setting.dndm.angelfaithConvertMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk3>Mk. III: Bekehrungsversuche x</DNDM.Setting.dndm.angelfaithConvertMk3>
+  <DNDM.Setting.dndm.angelfaithConvertMk3.Desc>So viel Mal öfter versuchen andere Gläubige, deine Kolonisten auf der Karte der Kanzel zu bekehren.</DNDM.Setting.dndm.angelfaithConvertMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithOnSchism>Engels-Schismastein</DNDM.Setting.dndm.angelfaithOnSchism>
+  <DNDM.Setting.dndm.angelfaithOnSchism.Desc>Im Architektenmenü sichtbar; aus blendet ihn aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelfaithOnSchism.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodScale>Stimmungsabzüge der Gebote: Anteil am Engels-Faktor</DNDM.Setting.dndm.angelfaithMoodScale>
+  <DNDM.Setting.dndm.angelfaithMoodScale.Desc>Negative Gedanken aus Geboten der eigenen Ideologie deiner Kolonisten werden mit dem Engels-Faktor der Stufe mal diesem Wert multipliziert (1 = x3 / x5 / x10 mit den Standard-Faktoren; 0 = keine Änderung).</DNDM.Setting.dndm.angelfaithMoodScale.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodCap>Stimmungsabzüge der Gebote: höchstens (pro Gedanke)</DNDM.Setting.dndm.angelfaithMoodCap>
+  <DNDM.Setting.dndm.angelfaithMoodCap.Desc>Kein einzelner Gebots-Gedanke kostet durch den Stein mehr Stimmung als das; ein Gedanke, der schon schlimmer war, bleibt, wie er war (0 = keine Grenze).</DNDM.Setting.dndm.angelfaithMoodCap.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk1>Mk. I: Ritualqualität minus</DNDM.Setting.dndm.angelfaithRitualMk1>
+  <DNDM.Setting.dndm.angelfaithRitualMk1.Desc>Qualitätspunkte, die jedes Ritual auf der Karte des Steins am Ende verliert (nie unter das Minimum des Rituals); das Ritualfenster zeigt es an.</DNDM.Setting.dndm.angelfaithRitualMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk2>Mk. II: Ritualqualität minus</DNDM.Setting.dndm.angelfaithRitualMk2>
+  <DNDM.Setting.dndm.angelfaithRitualMk2.Desc>Qualitätspunkte, die jedes Ritual auf der Karte des Steins am Ende verliert (nie unter das Minimum des Rituals); das Ritualfenster zeigt es an.</DNDM.Setting.dndm.angelfaithRitualMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk3>Mk. III: Ritualqualität minus</DNDM.Setting.dndm.angelfaithRitualMk3>
+  <DNDM.Setting.dndm.angelfaithRitualMk3.Desc>Qualitätspunkte, die jedes Ritual auf der Karte des Steins am Ende verliert (nie unter das Minimum des Rituals); das Ritualfenster zeigt es an.</DNDM.Setting.dndm.angelfaithRitualMk3.Desc>
+  <DNDM.Setting.dndm.angelgravshipOnSnag>Engels-Schwerkrafthaken</DNDM.Setting.dndm.angelgravshipOnSnag>
+  <DNDM.Setting.dndm.angelgravshipOnSnag.Desc>Im Architektenmenü sichtbar; aus blendet ihn aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgravshipOnSnag.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1>Mk. I: Abklingzeit des Triebwerks x</DNDM.Setting.dndm.angelgravshipCooldownMk1>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>Nach einem Start von der Karte des Hakens braucht das Gravtriebwerk so viel Mal länger, bis es wieder starten kann.</DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2>Mk. II: Abklingzeit des Triebwerks x</DNDM.Setting.dndm.angelgravshipCooldownMk2>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>Nach einem Start von der Karte des Hakens braucht das Gravtriebwerk so viel Mal länger, bis es wieder starten kann.</DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3>Mk. III: Abklingzeit des Triebwerks x</DNDM.Setting.dndm.angelgravshipCooldownMk3>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>Nach einem Start von der Karte des Hakens braucht das Gravtriebwerk so viel Mal länger, bis es wieder starten kann.</DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1>Mk. I: Treibstoff pro Flug x</DNDM.Setting.dndm.angelgravshipFuelMk1>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>Ein Flug von der Karte des Hakens verbraucht so viel Mal den Treibstoff; Reichweite und Kosten in der Zielwahl ziehen mit.</DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2>Mk. II: Treibstoff pro Flug x</DNDM.Setting.dndm.angelgravshipFuelMk2>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>Ein Flug von der Karte des Hakens verbraucht so viel Mal den Treibstoff; Reichweite und Kosten in der Zielwahl ziehen mit.</DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3>Mk. III: Treibstoff pro Flug x</DNDM.Setting.dndm.angelgravshipFuelMk3>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>Ein Flug von der Karte des Hakens verbraucht so viel Mal den Treibstoff; Reichweite und Kosten in der Zielwahl ziehen mit.</DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsEtiquetteBoard>Engels-Etikettentafel</DNDM.SettingCat.AngelsEtiquetteBoard>
+  <DNDM.SettingCat.AngelsGravitySnag>Engels-Schwerkrafthaken</DNDM.SettingCat.AngelsGravitySnag>
+  <DNDM.SettingCat.AngelsHeresyPulpit>Engels-Ketzerkanzel</DNDM.SettingCat.AngelsHeresyPulpit>
+  <DNDM.SettingCat.AngelsPsychicStatic>Engels-Psychorauschen</DNDM.SettingCat.AngelsPsychicStatic>
+  <DNDM.SettingCat.AngelsSchismStone>Engels-Schismastein</DNDM.SettingCat.AngelsSchismStone>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelCrown_Label_Etiquette>Angel's Etiquette Board</DNDM_AngelCrown_Label_Etiquette>
+  <DNDM_AngelCrown_Desc_Etiquette>A board of court etiquette, revised upward. While it stands, every royal title on this map expects more: throne room and bedroom impressiveness needs count x{0}, title mood penalties (apparel, rooms, food, decrees) hit x{1} (at most -{2} per thought), and every royal permit of your colonists takes x{3} as long to be ready again. Whole map, the strongest board counts. The Empire calls this "setting standards".</DNDM_AngelCrown_Desc_Etiquette>
+  <DNDM_AngelCrown_Label_Static>Angel's Psychic Static</DNDM_AngelCrown_Label_Static>
+  <DNDM_AngelCrown_Desc_Static>A humming pylon that fills the psychic field with well-meant noise. Psyfocus of your colonists on this map falls x{0} as fast and their neural heat recovers at {1} of its usual speed. Whole map, the strongest pylon counts. Meditation still works; it just has more to undo.</DNDM_AngelCrown_Desc_Static>
+  <DNDM_AngelCrown_Inspect>Whole map; the strongest one counts (here: Mk. {0}).</DNDM_AngelCrown_Inspect>
+  <DNDM_AngelCrown_InspectOff>Switched off. Flick it on to make things harder again.</DNDM_AngelCrown_InspectOff>
+  <DNDM_AngelCrown_StatStatic>Angel's Psychic Static</DNDM_AngelCrown_StatStatic>
+</LanguageData>

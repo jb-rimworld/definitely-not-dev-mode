@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelFaith_Label_Heresy>Angel's Heresy Pulpit</DNDM_AngelFaith_Label_Heresy>
+  <DNDM_AngelFaith_Desc_Heresy>A pulpit that preaches doubt, sincerely and for your own good. Your colonists on this map lose {0} certainty a day (never below {1} through the pulpit){2}. Whole map, the strongest pulpit counts. Faith that has never been tested is barely faith at all.</DNDM_AngelFaith_Desc_Heresy>
+  <DNDM_AngelFaith_Label_Schism>Angel's Schism Stone</DNDM_AngelFaith_Label_Schism>
+  <DNDM_AngelFaith_Desc_Schism>A stone with a crack down the middle that nobody remembers making. Negative thoughts from your colonists' own precepts hit x{0} as hard (at most -{1} per thought), and rituals on this map end {2} points lower in quality. Whole map, the strongest stone counts. Orthodoxy has never been this strict.</DNDM_AngelFaith_Desc_Schism>
+  <DNDM_AngelFaith_Inspect>Whole map; the strongest one counts (here: Mk. {0}).</DNDM_AngelFaith_Inspect>
+  <DNDM_AngelFaith_InspectOff>Switched off. Flick it on to make things harder again.</DNDM_AngelFaith_InspectOff>
+  <DNDM_AngelFaith_Factor_Schism>Angel's Schism Stone Mk. {0}</DNDM_AngelFaith_Factor_Schism>
+  <DNDM_AngelFaith_Factor_SchismTip>A Schism Stone on this map takes {0} off the ritual's quality. As intended.</DNDM_AngelFaith_Factor_SchismTip>
+  <DNDM_AngelFaith_Desc_HeresyConvert>, and believers of other ideoligions try to convert them x{0} as often</DNDM_AngelFaith_Desc_HeresyConvert>
+</LanguageData>

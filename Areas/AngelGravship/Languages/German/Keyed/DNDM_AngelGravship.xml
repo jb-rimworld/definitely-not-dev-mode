@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelGravship_Label_Snag>Engels-Schwerkrafthaken</DNDM_AngelGravship_Label_Snag>
+  <DNDM_AngelGravship_Desc_Snag>Ein Greifhaken, der den Boden fest und fürsorglich umklammert. Ein Gravtriebwerk auf dieser Karte braucht nach einem Start x{0} so lange zum Abkühlen, und seine Flüge verbrauchen x{1} so viel Treibstoff (Reichweite und Kosten in der Zielwahl eingeschlossen). Ganze Karte, der stärkste Haken zählt. Der Weltraum ist morgen auch noch da. Oder übermorgen.</DNDM_AngelGravship_Desc_Snag>
+  <DNDM_AngelGravship_Inspect>Ganze Karte; das stärkste zählt (hier: Mk. {0}).</DNDM_AngelGravship_Inspect>
+  <DNDM_AngelGravship_InspectOff>Ausgeschaltet. Einschalten, damit es wieder schwerer wird.</DNDM_AngelGravship_InspectOff>
+</LanguageData>

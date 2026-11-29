@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelCrown_Label_Etiquette>Engels-Etikettentafel</DNDM_AngelCrown_Label_Etiquette>
+  <DNDM_AngelCrown_Desc_Etiquette>Eine Tafel der Hofetikette, nach oben überarbeitet. Solange sie steht, erwartet jeder königliche Titel auf dieser Karte mehr: Die Anforderungen an die Eindrücklichkeit von Thronsaal und Schlafzimmer zählen x{0}, Stimmungsabzüge der Titel (Kleidung, Räume, Essen, Erlasse) wirken x{1} (höchstens -{2} pro Gedanke), und jede königliche Ermächtigung deiner Kolonisten braucht x{3} so lange, bis sie wieder bereit ist. Ganze Karte, die stärkste Tafel zählt. Das Imperium nennt das „Maßstäbe setzen“.</DNDM_AngelCrown_Desc_Etiquette>
+  <DNDM_AngelCrown_Label_Static>Engels-Psychorauschen</DNDM_AngelCrown_Label_Static>
+  <DNDM_AngelCrown_Desc_Static>Ein summender Pylon, der das psychische Feld mit gut gemeintem Rauschen füllt. Der Psyfokus deiner Kolonisten auf dieser Karte sinkt x{0} so schnell, und ihre Neuralhitze baut sich nur mit {1} der üblichen Geschwindigkeit ab. Ganze Karte, der stärkste Pylon zählt. Meditation hilft noch; sie hat nur mehr aufzuholen.</DNDM_AngelCrown_Desc_Static>
+  <DNDM_AngelCrown_Inspect>Ganze Karte; das stärkste zählt (hier: Mk. {0}).</DNDM_AngelCrown_Inspect>
+  <DNDM_AngelCrown_InspectOff>Ausgeschaltet. Einschalten, damit es wieder schwerer wird.</DNDM_AngelCrown_InspectOff>
+  <DNDM_AngelCrown_StatStatic>Engels-Psychorauschen</DNDM_AngelCrown_StatStatic>
+</LanguageData>

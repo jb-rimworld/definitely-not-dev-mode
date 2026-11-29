@@ -1,3 +1,169 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+
+  <!-- ===== Angel's faith area (needs Ideology; this folder loads only with it, see LoadFolders). Cheap, no power, an off switch. Labels and descriptions are rewritten at startup from Keyed DNDM_AngelFaith_Label_* / _Desc_* with the numbers from the settings (AngelFaithModule.Apply). ===== -->
+
+  <ThingDef Name="DNDM_AngelFaithBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <tradeability>None</tradeability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <tickerType>Rare</tickerType>
+    <uiIconScale>0.9</uiIconScale>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>12</Mass>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="DNDM.CompProperties_AngelDlcA" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelFaithBase">
+    <defName>DNDM_AngelFaith_Heresy_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelFaith_Heresy</designatorDropdown>
+    <label>Angel's Heresy Pulpit Mk. I</label>
+    <description>A pulpit that preaches doubt, sincerely and for your own good. Your colonists on this map lose 2 % certainty a day (never below 10 % through the pulpit), and believers of other ideoligions try to convert them x2 as often. Whole map, the strongest pulpit counts. Faith that has never been tested is barely faith at all.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Faith/HeresyPulpit_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5211</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelFaith</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelFaithBase">
+    <defName>DNDM_AngelFaith_Heresy_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelFaith_Heresy</designatorDropdown>
+    <label>Angel's Heresy Pulpit Mk. II</label>
+    <description>A pulpit that preaches doubt, sincerely and for your own good. Your colonists on this map lose 5 % certainty a day (never below 10 % through the pulpit), and believers of other ideoligions try to convert them x3 as often. Whole map, the strongest pulpit counts. Faith that has never been tested is barely faith at all.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Faith/HeresyPulpit_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5212</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelFaith</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelFaithBase">
+    <defName>DNDM_AngelFaith_Heresy_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelFaith_Heresy</designatorDropdown>
+    <label>Angel's Heresy Pulpit Mk. III</label>
+    <description>A pulpit that preaches doubt, sincerely and for your own good. Your colonists on this map lose 12 % certainty a day (never below 10 % through the pulpit), and believers of other ideoligions try to convert them x5 as often. Whole map, the strongest pulpit counts. Faith that has never been tested is barely faith at all.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Faith/HeresyPulpit_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5213</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelFaith</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelFaithBase">
+    <defName>DNDM_AngelFaith_Schism_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelFaith_Schism</designatorDropdown>
+    <label>Angel's Schism Stone Mk. I</label>
+    <description>A stone with a crack down the middle that nobody remembers making. Negative thoughts from your colonists' own precepts hit x3 as hard (at most -30 per thought), and rituals on this map end 10 points lower in quality. Whole map, the strongest stone counts. Orthodoxy has never been this strict.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Faith/SchismStone_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5221</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelFaith</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelFaithBase">
+    <defName>DNDM_AngelFaith_Schism_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelFaith_Schism</designatorDropdown>
+    <label>Angel's Schism Stone Mk. II</label>
+    <description>A stone with a crack down the middle that nobody remembers making. Negative thoughts from your colonists' own precepts hit x5 as hard (at most -30 per thought), and rituals on this map end 25 points lower in quality. Whole map, the strongest stone counts. Orthodoxy has never been this strict.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Faith/SchismStone_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5222</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelFaith</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelFaithBase">
+    <defName>DNDM_AngelFaith_Schism_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelFaith_Schism</designatorDropdown>
+    <label>Angel's Schism Stone Mk. III</label>
+    <description>A stone with a crack down the middle that nobody remembers making. Negative thoughts from your colonists' own precepts hit x10 as hard (at most -30 per thought), and rituals on this map end 50 points lower in quality. Whole map, the strongest stone counts. Orthodoxy has never been this strict.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Faith/SchismStone_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5223</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelFaith</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelFaith_Heresy</defName>
+    <label>Angel's Heresy Pulpit</label>
+    <description>Mk. I to III. Certainty falls every day; other ideoligions try to convert your colonists more often. Whole map. Only with Ideology.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelFaith_Schism</defName>
+    <label>Angel's Schism Stone</label>
+    <description>Mk. I to III. Your own precepts hurt more, rituals end worse. Whole map. Only with Ideology.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
 </Defs>

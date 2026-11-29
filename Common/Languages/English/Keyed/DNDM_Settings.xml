@@ -703,7 +703,88 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroloss is removed.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Repair per pulse</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wound severity healed per android every 250 ticks.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette>Angel's Etiquette Board</DNDM.Setting.dndm.angelcrownOnEtiquette>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk1>Mk. I: room impressiveness needed x</DNDM.Setting.dndm.angelcrownRoomMk1>
+  <DNDM.Setting.dndm.angelcrownRoomMk1.Desc>Royal throne room and bedroom impressiveness requirements on the board's map are multiplied by this (rounded up); precept rooms are not touched.</DNDM.Setting.dndm.angelcrownRoomMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk2>Mk. II: room impressiveness needed x</DNDM.Setting.dndm.angelcrownRoomMk2>
+  <DNDM.Setting.dndm.angelcrownRoomMk2.Desc>Royal throne room and bedroom impressiveness requirements on the board's map are multiplied by this (rounded up); precept rooms are not touched.</DNDM.Setting.dndm.angelcrownRoomMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk3>Mk. III: room impressiveness needed x</DNDM.Setting.dndm.angelcrownRoomMk3>
+  <DNDM.Setting.dndm.angelcrownRoomMk3.Desc>Royal throne room and bedroom impressiveness requirements on the board's map are multiplied by this (rounded up); precept rooms are not touched.</DNDM.Setting.dndm.angelcrownRoomMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodScale>Title mood penalties: share of the Angel's factor</DNDM.Setting.dndm.angelcrownMoodScale>
+  <DNDM.Setting.dndm.angelcrownMoodScale.Desc>Negative title thoughts (apparel, throne room, bedroom, food, decrees) of your colonists are multiplied by the Angel's factor of the board's tier times this (1 = x3 / x5 / x10 with the default factors; 0 = no change).</DNDM.Setting.dndm.angelcrownMoodScale.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodCap>Title mood penalties: at most (per thought)</DNDM.Setting.dndm.angelcrownMoodCap>
+  <DNDM.Setting.dndm.angelcrownMoodCap.Desc>No single title thought costs more mood than this through the board; a thought that was already worse stays as it was (0 = no limit).</DNDM.Setting.dndm.angelcrownMoodCap.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk1>Mk. I: permit cooldowns x</DNDM.Setting.dndm.angelcrownPermitMk1>
+  <DNDM.Setting.dndm.angelcrownPermitMk1.Desc>While a board of this tier stands on one of your home maps, every royal permit of your colonists takes this many times as long to be ready again.</DNDM.Setting.dndm.angelcrownPermitMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk2>Mk. II: permit cooldowns x</DNDM.Setting.dndm.angelcrownPermitMk2>
+  <DNDM.Setting.dndm.angelcrownPermitMk2.Desc>While a board of this tier stands on one of your home maps, every royal permit of your colonists takes this many times as long to be ready again.</DNDM.Setting.dndm.angelcrownPermitMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk3>Mk. III: permit cooldowns x</DNDM.Setting.dndm.angelcrownPermitMk3>
+  <DNDM.Setting.dndm.angelcrownPermitMk3.Desc>While a board of this tier stands on one of your home maps, every royal permit of your colonists takes this many times as long to be ready again.</DNDM.Setting.dndm.angelcrownPermitMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownOnStatic>Angel's Psychic Static</DNDM.Setting.dndm.angelcrownOnStatic>
+  <DNDM.Setting.dndm.angelcrownOnStatic.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelcrownOnStatic.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1>Mk. I: psyfocus falls x</DNDM.Setting.dndm.angelcrownPsyfocusMk1>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>Psyfocus of your colonists on the pylon's map falls this many times as fast (meditation still fills it as usual).</DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2>Mk. II: psyfocus falls x</DNDM.Setting.dndm.angelcrownPsyfocusMk2>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>Psyfocus of your colonists on the pylon's map falls this many times as fast (meditation still fills it as usual).</DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3>Mk. III: psyfocus falls x</DNDM.Setting.dndm.angelcrownPsyfocusMk3>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>Psyfocus of your colonists on the pylon's map falls this many times as fast (meditation still fills it as usual).</DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk1>Mk. I: neural heat recovery</DNDM.Setting.dndm.angelcrownHeatMk1>
+  <DNDM.Setting.dndm.angelcrownHeatMk1.Desc>Share of the usual neural heat recovery your colonists keep on the pylon's map (100 % = no change).</DNDM.Setting.dndm.angelcrownHeatMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk2>Mk. II: neural heat recovery</DNDM.Setting.dndm.angelcrownHeatMk2>
+  <DNDM.Setting.dndm.angelcrownHeatMk2.Desc>Share of the usual neural heat recovery your colonists keep on the pylon's map (100 % = no change).</DNDM.Setting.dndm.angelcrownHeatMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk3>Mk. III: neural heat recovery</DNDM.Setting.dndm.angelcrownHeatMk3>
+  <DNDM.Setting.dndm.angelcrownHeatMk3.Desc>Share of the usual neural heat recovery your colonists keep on the pylon's map (100 % = no change).</DNDM.Setting.dndm.angelcrownHeatMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithOnHeresy>Angel's Heresy Pulpit</DNDM.Setting.dndm.angelfaithOnHeresy>
+  <DNDM.Setting.dndm.angelfaithOnHeresy.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelfaithOnHeresy.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1>Mk. I: certainty lost per day</DNDM.Setting.dndm.angelfaithCertaintyMk1>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>Certainty in their own ideoligion your colonists and slaves on the pulpit's map lose every day.</DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2>Mk. II: certainty lost per day</DNDM.Setting.dndm.angelfaithCertaintyMk2>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>Certainty in their own ideoligion your colonists and slaves on the pulpit's map lose every day.</DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3>Mk. III: certainty lost per day</DNDM.Setting.dndm.angelfaithCertaintyMk3>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>Certainty in their own ideoligion your colonists and slaves on the pulpit's map lose every day.</DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor>Certainty floor</DNDM.Setting.dndm.angelfaithCertaintyFloor>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>The pulpit never takes certainty below this; conversions by other believers can still go lower, as in vanilla.</DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertOften>Other believers try to convert more often</DNDM.Setting.dndm.angelfaithConvertOften>
+  <DNDM.Setting.dndm.angelfaithConvertOften.Desc>On a map with a pulpit, pawns of another ideoligion pick a conversion attempt on your colonists more often (factor per tier below).</DNDM.Setting.dndm.angelfaithConvertOften.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk1>Mk. I: conversion attempts x</DNDM.Setting.dndm.angelfaithConvertMk1>
+  <DNDM.Setting.dndm.angelfaithConvertMk1.Desc>How many times as often other believers try to convert your colonists on the pulpit's map.</DNDM.Setting.dndm.angelfaithConvertMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk2>Mk. II: conversion attempts x</DNDM.Setting.dndm.angelfaithConvertMk2>
+  <DNDM.Setting.dndm.angelfaithConvertMk2.Desc>How many times as often other believers try to convert your colonists on the pulpit's map.</DNDM.Setting.dndm.angelfaithConvertMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk3>Mk. III: conversion attempts x</DNDM.Setting.dndm.angelfaithConvertMk3>
+  <DNDM.Setting.dndm.angelfaithConvertMk3.Desc>How many times as often other believers try to convert your colonists on the pulpit's map.</DNDM.Setting.dndm.angelfaithConvertMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithOnSchism>Angel's Schism Stone</DNDM.Setting.dndm.angelfaithOnSchism>
+  <DNDM.Setting.dndm.angelfaithOnSchism.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelfaithOnSchism.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodScale>Precept mood penalties: share of the Angel's factor</DNDM.Setting.dndm.angelfaithMoodScale>
+  <DNDM.Setting.dndm.angelfaithMoodScale.Desc>Negative thoughts from precepts of your colonists' own ideoligion are multiplied by the Angel's factor of the stone's tier times this (1 = x3 / x5 / x10 with the default factors; 0 = no change).</DNDM.Setting.dndm.angelfaithMoodScale.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodCap>Precept mood penalties: at most (per thought)</DNDM.Setting.dndm.angelfaithMoodCap>
+  <DNDM.Setting.dndm.angelfaithMoodCap.Desc>No single precept thought costs more mood than this through the stone; a thought that was already worse stays as it was (0 = no limit).</DNDM.Setting.dndm.angelfaithMoodCap.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk1>Mk. I: ritual quality minus</DNDM.Setting.dndm.angelfaithRitualMk1>
+  <DNDM.Setting.dndm.angelfaithRitualMk1.Desc>Points of quality every ritual on the stone's map loses at the end (never below the ritual's minimum); the ritual window shows it.</DNDM.Setting.dndm.angelfaithRitualMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk2>Mk. II: ritual quality minus</DNDM.Setting.dndm.angelfaithRitualMk2>
+  <DNDM.Setting.dndm.angelfaithRitualMk2.Desc>Points of quality every ritual on the stone's map loses at the end (never below the ritual's minimum); the ritual window shows it.</DNDM.Setting.dndm.angelfaithRitualMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk3>Mk. III: ritual quality minus</DNDM.Setting.dndm.angelfaithRitualMk3>
+  <DNDM.Setting.dndm.angelfaithRitualMk3.Desc>Points of quality every ritual on the stone's map loses at the end (never below the ritual's minimum); the ritual window shows it.</DNDM.Setting.dndm.angelfaithRitualMk3.Desc>
+  <DNDM.Setting.dndm.angelgravshipOnSnag>Angel's Gravity Snag</DNDM.Setting.dndm.angelgravshipOnSnag>
+  <DNDM.Setting.dndm.angelgravshipOnSnag.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgravshipOnSnag.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1>Mk. I: engine cooldown x</DNDM.Setting.dndm.angelgravshipCooldownMk1>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>After a launch from the snag's map the grav engine needs this many times as long before it can launch again.</DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2>Mk. II: engine cooldown x</DNDM.Setting.dndm.angelgravshipCooldownMk2>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>After a launch from the snag's map the grav engine needs this many times as long before it can launch again.</DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3>Mk. III: engine cooldown x</DNDM.Setting.dndm.angelgravshipCooldownMk3>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>After a launch from the snag's map the grav engine needs this many times as long before it can launch again.</DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1>Mk. I: fuel per flight x</DNDM.Setting.dndm.angelgravshipFuelMk1>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>A flight from the snag's map burns this many times the fuel; range and cost in the destination picker follow.</DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2>Mk. II: fuel per flight x</DNDM.Setting.dndm.angelgravshipFuelMk2>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>A flight from the snag's map burns this many times the fuel; range and cost in the destination picker follow.</DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3>Mk. III: fuel per flight x</DNDM.Setting.dndm.angelgravshipFuelMk3>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>A flight from the snag's map burns this many times the fuel; range and cost in the destination picker follow.</DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>
   <DNDM.SettingCat.AndroidBay>Android Bay</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsEtiquetteBoard>Angel's Etiquette Board</DNDM.SettingCat.AngelsEtiquetteBoard>
+  <DNDM.SettingCat.AngelsGravitySnag>Angel's Gravity Snag</DNDM.SettingCat.AngelsGravitySnag>
+  <DNDM.SettingCat.AngelsHeresyPulpit>Angel's Heresy Pulpit</DNDM.SettingCat.AngelsHeresyPulpit>
+  <DNDM.SettingCat.AngelsPsychicStatic>Angel's Psychic Static</DNDM.SettingCat.AngelsPsychicStatic>
+  <DNDM.SettingCat.AngelsSchismStone>Angel's Schism Stone</DNDM.SettingCat.AngelsSchismStone>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>

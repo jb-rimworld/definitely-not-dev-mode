@@ -1,3 +1,169 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+
+  <!-- ===== Angel's crown area (needs Royalty; this folder loads only with it, see LoadFolders). Cheap, no power, an off switch. Labels and descriptions are rewritten at startup from Keyed DNDM_AngelCrown_Label_* / _Desc_* with the numbers from the settings (AngelCrownModule.Apply). ===== -->
+
+  <ThingDef Name="DNDM_AngelCrownBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <tradeability>None</tradeability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <tickerType>Rare</tickerType>
+    <uiIconScale>0.9</uiIconScale>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>12</Mass>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="DNDM.CompProperties_AngelDlcA" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelCrownBase">
+    <defName>DNDM_AngelCrown_Etiquette_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelCrown_Etiquette</designatorDropdown>
+    <label>Angel's Etiquette Board Mk. I</label>
+    <description>A board of court etiquette, revised upward. While it stands, every royal title on this map expects more: throne room and bedroom impressiveness needs count x1.5, title mood penalties (apparel, rooms, food, decrees) hit x3 (at most -30 per thought), and every royal permit of your colonists takes x2 as long to be ready again. Whole map, the strongest board counts. The Empire calls this "setting standards".</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Crown/EtiquetteBoard_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5111</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelCrown</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelCrownBase">
+    <defName>DNDM_AngelCrown_Etiquette_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelCrown_Etiquette</designatorDropdown>
+    <label>Angel's Etiquette Board Mk. II</label>
+    <description>A board of court etiquette, revised upward. While it stands, every royal title on this map expects more: throne room and bedroom impressiveness needs count x2, title mood penalties (apparel, rooms, food, decrees) hit x5 (at most -30 per thought), and every royal permit of your colonists takes x3 as long to be ready again. Whole map, the strongest board counts. The Empire calls this "setting standards".</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Crown/EtiquetteBoard_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5112</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelCrown</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelCrownBase">
+    <defName>DNDM_AngelCrown_Etiquette_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelCrown_Etiquette</designatorDropdown>
+    <label>Angel's Etiquette Board Mk. III</label>
+    <description>A board of court etiquette, revised upward. While it stands, every royal title on this map expects more: throne room and bedroom impressiveness needs count x3, title mood penalties (apparel, rooms, food, decrees) hit x10 (at most -30 per thought), and every royal permit of your colonists takes x5 as long to be ready again. Whole map, the strongest board counts. The Empire calls this "setting standards".</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Crown/EtiquetteBoard_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5113</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelCrown</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelCrownBase">
+    <defName>DNDM_AngelCrown_Static_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelCrown_Static</designatorDropdown>
+    <label>Angel's Psychic Static Mk. I</label>
+    <description>A humming pylon that fills the psychic field with well-meant noise. Psyfocus of your colonists on this map falls x2 as fast and their neural heat recovers at 50 % of its usual speed. Whole map, the strongest pylon counts. Meditation still works; it just has more to undo.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Crown/PsychicStatic_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5121</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelCrown</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelCrownBase">
+    <defName>DNDM_AngelCrown_Static_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelCrown_Static</designatorDropdown>
+    <label>Angel's Psychic Static Mk. II</label>
+    <description>A humming pylon that fills the psychic field with well-meant noise. Psyfocus of your colonists on this map falls x3 as fast and their neural heat recovers at 30 % of its usual speed. Whole map, the strongest pylon counts. Meditation still works; it just has more to undo.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Crown/PsychicStatic_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5122</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelCrown</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelCrownBase">
+    <defName>DNDM_AngelCrown_Static_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelCrown_Static</designatorDropdown>
+    <label>Angel's Psychic Static Mk. III</label>
+    <description>A humming pylon that fills the psychic field with well-meant noise. Psyfocus of your colonists on this map falls x5 as fast and their neural heat recovers at 10 % of its usual speed. Whole map, the strongest pylon counts. Meditation still works; it just has more to undo.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Crown/PsychicStatic_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5123</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelCrown</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelCrown_Etiquette</defName>
+    <label>Angel's Etiquette Board</label>
+    <description>Mk. I to III. Nobles demand more: room impressiveness, title mood penalties, permit cooldowns. Whole map. Only with Royalty.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelCrown_Static</defName>
+    <label>Angel's Psychic Static</label>
+    <description>Mk. I to III. Psyfocus falls faster and neural heat recovers slower for your colonists. Whole map. Only with Royalty.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
 </Defs>
