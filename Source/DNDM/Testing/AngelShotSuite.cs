@@ -192,7 +192,7 @@ namespace DNDM.Testing
             foreach (var (d, row, lx, top) in plan)
             {
                 var size = d.Size;
-                var rot = d.rotatable ? Rot4.South : Rot4.North;
+                var rot = d.defaultPlacingRot;
                 var cell = new IntVec3(ox + lx + (size.x - 1) / 2, 0, oz - top - size.z / 2);
                 try { placed.Add((Keep(Put(map, d, cell, rot)), row)); } catch (Exception e) { t.Note(d.defName + ": " + e.Message); }
             }

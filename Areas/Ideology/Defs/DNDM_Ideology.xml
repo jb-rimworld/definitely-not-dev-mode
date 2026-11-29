@@ -33,6 +33,7 @@
 
   <ThingDef ParentName="DNDM_IdeologyBase">
     <defName>DNDM_Ideology_Altar_MkI</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Ideology_Altar</designatorDropdown>
     <label>Devil's Altar Mk. I</label>
     <description>An altar that skips the sermon. Believers in range grow certain, and anyone nearby can be converted on the spot.</description>
@@ -58,6 +59,7 @@
 
   <ThingDef ParentName="DNDM_IdeologyBase">
     <defName>DNDM_Ideology_Altar_MkII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Ideology_Altar</designatorDropdown>
     <label>Devil's Altar Mk. II</label>
     <description>An altar that skips the sermon. Believers in range grow certain, and anyone nearby can be converted on the spot.</description>
@@ -83,6 +85,7 @@
 
   <ThingDef ParentName="DNDM_IdeologyBase">
     <defName>DNDM_Ideology_Altar_MkIII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Ideology_Altar</designatorDropdown>
     <label>Devil's Altar Mk. III</label>
     <description>An altar that skips the sermon. Believers in range grow certain, and anyone nearby can be converted on the spot.</description>

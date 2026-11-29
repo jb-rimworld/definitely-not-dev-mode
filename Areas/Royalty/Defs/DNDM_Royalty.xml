@@ -58,6 +58,7 @@
 
   <ThingDef ParentName="DNDM_RoyaltyBase">
     <defName>DNDM_Royalty_Font_MkI</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Royalty_Font</designatorDropdown>
     <label>Devil's Psylink Font Mk. I</label>
     <description>A font that raises psylink levels without a neuroformer or an anima tree, and cools neural heat in range.</description>
@@ -83,6 +84,7 @@
 
   <ThingDef ParentName="DNDM_RoyaltyBase">
     <defName>DNDM_Royalty_Font_MkII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Royalty_Font</designatorDropdown>
     <label>Devil's Psylink Font Mk. II</label>
     <description>A font that raises psylink levels without a neuroformer or an anima tree, and cools neural heat in range.</description>
@@ -108,6 +110,7 @@
 
   <ThingDef ParentName="DNDM_RoyaltyBase">
     <defName>DNDM_Royalty_Font_MkIII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Royalty_Font</designatorDropdown>
     <label>Devil's Psylink Font Mk. III</label>
     <description>A font that raises psylink levels without a neuroformer or an anima tree, and cools neural heat in range.</description>

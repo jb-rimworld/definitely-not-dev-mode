@@ -224,6 +224,57 @@ for (t, n), d in defs.items():
         if pct + "%" not in d.findtext("description") or pct + " %" not in (de_txt.get(n + ".description") or ""): bad.append(f"{n}: quality {pct} % not in the descriptions")
 print(f"[areas] {nchecked} description numbers checked against def data")
 
+# [rotation] (2.2) every non-square DNDM building can turn, a rotating single sprite never starts upside down, Graphic_Multi art has its three views
+import struct
+named = {}
+for f, r in trees.items():
+    if "Defs" not in f.parts: continue
+    for d in r:
+        if d.get("Name"): named[d.get("Name")] = d
+def _res(d, tag, depth=0):
+    """value of a child tag with ParentName inheritance through our own abstract bases; None when it ends in a vanilla parent"""
+    while d is not None and depth < 12:
+        v = d.find(tag)
+        if v is not None: return v
+        pn = d.get("ParentName")
+        if not pn: return None
+        d = named.get(pn); depth += 1
+    return None
+def _png_size(p):
+    try:
+        with open(p, "rb") as fh: h = fh.read(24)
+        return struct.unpack(">II", h[16:24])
+    except OSError: return None
+texroots = [R / "Common/Textures"] + sorted((R / "Areas").glob("*/Textures"))
+def _tex(rel):
+    for tr in texroots:
+        if (tr / (rel + ".png")).exists(): return tr / (rel + ".png")
+nrot = nmulti = 0
+for (t, n), d in defs.items():
+    if t != "ThingDef" or not n.startswith("DNDM_") or d.get("Abstract") == "True": continue
+    if d.findtext("designationCategory") is None and _res(d, "designationCategory") is None: continue
+    if d.find(".//li[@Class='DNDM.DNDMDefExtension']") is None: continue
+    rot = _res(d, "rotatable"); rot = None if rot is None else (rot.text or "").strip() == "true"
+    sz = _res(d, "size"); sx, sz_ = (1, 1) if sz is None else [int(x) for x in re.findall(r"\d+", sz.text)[:2]]
+    gc = d.findtext("graphicData/graphicClass") or ""
+    if rot is False and sx != sz_ and not (d.get("ParentName") or "").endswith(("DoorBase", "Wall")):
+        bad.append(f"{n}: non-square ({sx}x{sz_}) but not rotatable"); nrot += 1
+    if rot is True:
+        nrot += 1
+        if gc == "Graphic_Single" and d.findtext("defaultPlacingRot") == "South" and d.findtext("graphicData/drawRotated") != "false":
+            bad.append(f"{n}: rotating Graphic_Single with defaultPlacingRot South (the sprite would start upside down)")
+    if gc == "Graphic_Multi":
+        tp = d.findtext("graphicData/texPath")
+        nmulti += 1
+        sizes = {}
+        for v in ("south", "east", "north"):
+            f = _tex(tp + "_" + v)
+            if f is None: bad.append(f"{n}: Graphic_Multi texture {tp}_{v} is missing"); continue
+            sizes[v] = _png_size(f)
+        if len(sizes) == 3 and sizes["east"] != (sizes["south"][1], sizes["south"][0]) and sx != sz_:
+            bad.append(f"{n}: east view {sizes['east']} is not the swapped south view {sizes['south']}")
+print(f"[rotation] {nrot} rotation facts and {nmulti} Graphic_Multi defs checked")
+
 # [kit adoption] the generated settings table and its EN/DE texts are current (tools/settings/gen.py)
 p = subprocess.run([sys.executable, "-I", str(R / "tools/settings/gen.py"), "--check"], capture_output=True, text=True)
 print("[settings] " + (p.stdout.strip().splitlines() or ["?"])[0])

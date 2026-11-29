@@ -31,6 +31,7 @@
   </ThingDef>
   <ThingDef ParentName="HoldingPlatformBase">
     <defName>DNDM_Anomaly_HoldingPlatform_MkI</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_AnoPlatform</designatorDropdown>
     <label>Devil's Holding Platform Mk. I</label>
     <description>A holding platform with 50 extra containment strength on top of the room's. The entity is still allowed to have hopes.</description>
@@ -73,6 +74,7 @@
 
   <ThingDef ParentName="HoldingPlatformBase">
     <defName>DNDM_Anomaly_HoldingPlatform_MkII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_AnoPlatform</designatorDropdown>
     <label>Devil's Holding Platform Mk. II</label>
     <description>A holding platform with 150 extra containment strength on top of the room's. Escapes become a rumour.</description>
@@ -115,6 +117,7 @@
 
   <ThingDef ParentName="HoldingPlatformBase">
     <defName>DNDM_Anomaly_HoldingPlatform_MkIII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_AnoPlatform</designatorDropdown>
     <label>Devil's Holding Platform Mk. III</label>
     <description>A holding platform with 1,000 extra containment strength. Absolute: nothing held here ever tries to escape, and its activity stays at zero (switchable in the mod settings). It cannot be damaged, so no raid or explosion frees what it holds. Releasing it is still your call.</description>
@@ -526,11 +529,13 @@
 
   <ThingDef ParentName="DNDM_AnomalyBase">
     <defName>DNDM_Anomaly_GhoulTrough</defName>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
     <label>Devil's Ghoul Trough</label>
     <description>Every ghoul of yours on this map is always fed. The trough is empty. It has always been empty.</description>
     <graphicData>
       <texPath>DNDM/Anomaly/DevilGhoulTrough</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
+      <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
     </graphicData>
     <size>(2,1)</size>

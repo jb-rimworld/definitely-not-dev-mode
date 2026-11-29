@@ -68,17 +68,32 @@ def note(c, x, y, s, col=None):
 
 def choir(tier):
     def fn(view, cells, masked):
-        c = Canvas(2, 1)
-        marble(c, 18, 82, 220, 30, r=8, veins=4, seed=tier)
+        c = view_canvas((2, 1), view)
         cols = [A["lilac"], A["mar"], A["rose"]]
-        for i, x in enumerate((70, 128, 186)):
+        east = view == "east"
+
+        def figure(i, x, dy):
             big = i == 1
-            wings(c, x, 60, 22 + (4 if big else 0), 7, tier)
-            robe(c, x, 86, 34 if big else 30, 40 if big else 34, cols[i])
-            hy = 40 if big else 47
+            wings(c, x, 60 + dy, 22 + (4 if big else 0), 7, tier)
+            robe(c, x, 86 + dy, 34 if big else 30, 40 if big else 34, cols[i])
+            hy = (40 if big else 47) + dy
             head(c, x, hy, 9)
             c.circle(x, hy + 3, 2.6, dark(A["rose_d"], .2), sw=0, hl=False, sh=False)   # singing mouth
             halo(c, x, hy - 13, 10, tier if big else min(tier, 2))
+
+        if east:
+            # seen from the side the bench runs away from the viewer: choristers in a column, the first one in front
+            marble(c, 26, 14, 76, 214, r=8, veins=4, seed=tier)
+            c.glow(64, 120, 60, A["sky_l"], 0.18)
+            for i, dy in ((2, -4), (1, 66), (0, 132)):
+                figure(i, 64, dy)
+            for k in range(tier + 1):
+                note(c, 34 + (k % 2) * 60, 50 + k * 50, 8, A["sky_d"] if k % 2 == 0 else A["gold_d"])
+            aplate(c, 64, 242, tier)
+            return c
+        marble(c, 18, 82, 220, 30, r=8, veins=4, seed=tier)
+        for i, x in enumerate((70, 128, 186)):
+            figure(i, x, 0)
         for k in range(tier + 1):
             note(c, 30 + k * 18, 52 - (k % 2) * 14, 8, A["sky_d"] if k % 2 == 0 else A["gold_d"])
             note(c, 214 - k * 16, 46 - (k % 2) * 12, 7, A["sky_d"])
@@ -184,7 +199,7 @@ def trumpet(tier):
 for _t in (1, 2, 3):
     _m = TIER_NAME[_t]
     reg(P + "Herald_" + _m, herald(_t))
-    reg(P + "Choir_" + _m, choir(_t), cells=(2, 1))
+    reg(P + "Choir_" + _m, choir(_t), kind="multi", cells=(2, 1))
     reg(P + "DoomAltar_" + _m, doom(_t), cells=(2, 2))
     reg(P + "Summoning_" + _m, summoning(_t), cells=(3, 3))
     reg(P + "Trumpet_" + _m, trumpet(_t))
