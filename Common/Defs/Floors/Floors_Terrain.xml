@@ -18,7 +18,9 @@
     <defName>DNDM_Floor_MudI</defName>
     <label>Devil's Mud Floor Mk. I</label>
     <description>Plain old mud. Slows anything hostile down 3x while your colonists walk on unbothered. It's not cheating, it's terrain.</description>
-    <texturePath>Terrain/DNDM/DevilMud_MkI</texturePath>
+    <texturePath>Terrain/DNDM/DevilMud</texturePath>
+    <uiIconPath>Things/DNDM/Floors/MudFloor_MkI_MenuIcon</uiIconPath>
+    <color>(104,80,60)</color>
     <edgeType>FadeRough</edgeType>
     <renderPrecedence>323</renderPrecedence>
     <constructEffect>ConstructDirt</constructEffect>
@@ -38,7 +40,9 @@
     <defName>DNDM_Floor_MudII</defName>
     <label>Devil's Mud Floor Mk. II</label>
     <description>Mud, but meaner. Hostiles move 10x slower, colonists notice nothing. Totally a feature of the base game, probably.</description>
-    <texturePath>Terrain/DNDM/DevilMud_MkII</texturePath>
+    <texturePath>Terrain/DNDM/DevilMud</texturePath>
+    <uiIconPath>Things/DNDM/Floors/MudFloor_MkII_MenuIcon</uiIconPath>
+    <color>(100,68,54)</color>
     <edgeType>FadeRough</edgeType>
     <renderPrecedence>324</renderPrecedence>
     <constructEffect>ConstructDirt</constructEffect>
@@ -58,7 +62,9 @@
     <defName>DNDM_Floor_MudIII</defName>
     <label>Devil's Mud Floor Mk. III</label>
     <description>At this point it is less 'mud' and more 'the ground has given up on your enemies'. Hostiles move 100x slower (one cell takes at most 7.5 seconds).</description>
-    <texturePath>Terrain/DNDM/DevilMud_MkIII</texturePath>
+    <texturePath>Terrain/DNDM/DevilMud</texturePath>
+    <uiIconPath>Things/DNDM/Floors/MudFloor_MkIII_MenuIcon</uiIconPath>
+    <color>(86,62,74)</color>
     <edgeType>FadeRough</edgeType>
     <renderPrecedence>325</renderPrecedence>
     <constructEffect>ConstructDirt</constructEffect>
@@ -79,7 +85,9 @@
     <defName>DNDM_Floor_PlasteelI</defName>
     <label>Devil's Plasteel Tile Mk. I</label>
     <description>Plasteel-clad tile, pure vibes, no plasteel. Everyone walks 2x faster, it stays clean and counts as a fine floor because we said so.</description>
-    <texturePath>Terrain/DNDM/DevilPlasteel_MkI</texturePath>
+    <texturePath>Terrain/DNDM/DevilPlate</texturePath>
+    <uiIconPath>Things/DNDM/Floors/PlasteelFloor_MkI_MenuIcon</uiIconPath>
+    <color>(130,136,142)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>251</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -103,7 +111,9 @@
     <defName>DNDM_Floor_PlasteelII</defName>
     <label>Devil's Plasteel Tile Mk. II</label>
     <description>Plasteel tile with the numbers turned up. Everyone walks 4x faster; Royalty will happily call it a fine floor.</description>
-    <texturePath>Terrain/DNDM/DevilPlasteel_MkII</texturePath>
+    <texturePath>Terrain/DNDM/DevilPlate</texturePath>
+    <uiIconPath>Things/DNDM/Floors/PlasteelFloor_MkII_MenuIcon</uiIconPath>
+    <color>(124,136,152)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>252</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -127,7 +137,9 @@
     <defName>DNDM_Floor_PlasteelIII</defName>
     <label>Devil's Plasteel Tile Mk. III</label>
     <description>The tile that makes ordinary plasteel look cheap. Everyone walks 6x faster, and the beauty stat has left the building.</description>
-    <texturePath>Terrain/DNDM/DevilPlasteel_MkIII</texturePath>
+    <texturePath>Terrain/DNDM/DevilPlate</texturePath>
+    <uiIconPath>Things/DNDM/Floors/PlasteelFloor_MkIII_MenuIcon</uiIconPath>
+    <color>(132,150,170)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>253</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -152,7 +164,9 @@
     <defName>DNDM_Floor_Reality</defName>
     <label>Devil's Reality-Breaking Floor</label>
     <description>Physics filed a complaint. Everyone moves 10x faster, nothing sticks to it, and it is beautiful beyond reason.</description>
-    <texturePath>Terrain/DNDM/DevilRealityFloor</texturePath>
+    <texturePath>Terrain/DNDM/DevilPlate</texturePath>
+    <uiIconPath>Things/DNDM/Floors/RealityFloor_MenuIcon</uiIconPath>
+    <color>(88,78,112)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>260</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -179,7 +193,9 @@
     <defName>DNDM_Floor_HealI</defName>
     <label>Devil's Healing Floor Mk. I</label>
     <description>Standing here heals injuries. It is not a hospital. Definitely not a hospital.</description>
-    <texturePath>Terrain/DNDM/DevilHealFloor_MkI</texturePath>
+    <texturePath>Terrain/DNDM/DevilTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/HealFloor_MkI_MenuIcon</uiIconPath>
+    <color>(128,150,134)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>261</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -199,7 +215,9 @@
     <defName>DNDM_Floor_HealII</defName>
     <label>Devil's Healing Floor Mk. II</label>
     <description>Standing here heals injuries faster. Still not a hospital, whatever the surgeons say.</description>
-    <texturePath>Terrain/DNDM/DevilHealFloor_MkII</texturePath>
+    <texturePath>Terrain/DNDM/DevilTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/HealFloor_MkII_MenuIcon</uiIconPath>
+    <color>(118,152,130)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>262</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -219,7 +237,9 @@
     <defName>DNDM_Floor_HealIII</defName>
     <label>Devil's Healing Floor Mk. III</label>
     <description>Standing here closes wounds before they finish being wounds. Medicine would like a word.</description>
-    <texturePath>Terrain/DNDM/DevilHealFloor_MkIII</texturePath>
+    <texturePath>Terrain/DNDM/DevilTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/HealFloor_MkIII_MenuIcon</uiIconPath>
+    <color>(108,154,124)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>263</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -240,7 +260,9 @@
     <defName>DNDM_Floor_LightI</defName>
     <label>Devil's Light Floor Mk. I</label>
     <description>A floor that glows. Every tile is its own lamp, which the frame rate has noticed.</description>
-    <texturePath>Terrain/DNDM/DevilLightFloor_MkI</texturePath>
+    <texturePath>Terrain/DNDM/DevilTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/LightFloor_MkI_MenuIcon</uiIconPath>
+    <color>(186,178,158)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>271</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -261,7 +283,9 @@
     <defName>DNDM_Floor_LightII</defName>
     <label>Devil's Light Floor Mk. II</label>
     <description>A floor that glows harder. Every tile is its own bigger lamp.</description>
-    <texturePath>Terrain/DNDM/DevilLightFloor_MkII</texturePath>
+    <texturePath>Terrain/DNDM/DevilTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/LightFloor_MkII_MenuIcon</uiIconPath>
+    <color>(196,184,150)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>272</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -282,7 +306,9 @@
     <defName>DNDM_Floor_LightIII</defName>
     <label>Devil's Light Floor Mk. III</label>
     <description>A floor that glows like it has something to prove. Please do not tile a whole map with it.</description>
-    <texturePath>Terrain/DNDM/DevilLightFloor_MkIII</texturePath>
+    <texturePath>Terrain/DNDM/DevilTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/LightFloor_MkIII_MenuIcon</uiIconPath>
+    <color>(206,190,140)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>273</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -304,7 +330,9 @@
     <defName>DNDM_Floor_FertileI</defName>
     <label>Devil's Fertile Floor Mk. I</label>
     <description>Soil that isn't there. Fertility 300%, so your corn has opinions.</description>
-    <texturePath>Terrain/DNDM/DevilFertileSoil_MkI</texturePath>
+    <texturePath>Terrain/DNDM/DevilSoil</texturePath>
+    <uiIconPath>Things/DNDM/Floors/FertileFloor_MkI_MenuIcon</uiIconPath>
+    <color>(90,72,54)</color>
     <edgeType>FadeRough</edgeType>
     <renderPrecedence>326</renderPrecedence>
     <constructEffect>ConstructDirt</constructEffect>
@@ -324,7 +352,9 @@
     <defName>DNDM_Floor_FertileII</defName>
     <label>Devil's Fertile Floor Mk. II</label>
     <description>Soil that is extra not there. Fertility 1000%, so your corn has become unreasonable.</description>
-    <texturePath>Terrain/DNDM/DevilFertileSoil_MkII</texturePath>
+    <texturePath>Terrain/DNDM/DevilSoil</texturePath>
+    <uiIconPath>Things/DNDM/Floors/FertileFloor_MkII_MenuIcon</uiIconPath>
+    <color>(82,64,46)</color>
     <edgeType>FadeRough</edgeType>
     <renderPrecedence>327</renderPrecedence>
     <constructEffect>ConstructDirt</constructEffect>
@@ -344,7 +374,9 @@
     <defName>DNDM_Floor_FertileIII</defName>
     <label>Devil's Fertile Floor Mk. III</label>
     <description>Soil that left reality behind. Fertility 10000%, so please sow and stand back.</description>
-    <texturePath>Terrain/DNDM/DevilFertileSoil_MkIII</texturePath>
+    <texturePath>Terrain/DNDM/DevilSoil</texturePath>
+    <uiIconPath>Things/DNDM/Floors/FertileFloor_MkIII_MenuIcon</uiIconPath>
+    <color>(74,56,38)</color>
     <edgeType>FadeRough</edgeType>
     <renderPrecedence>328</renderPrecedence>
     <constructEffect>ConstructDirt</constructEffect>
@@ -365,7 +397,9 @@
     <defName>DNDM_Floor_PrisonI</defName>
     <label>Devil's Prison Floor Mk. I</label>
     <description>Bright orange tiles. Prisoners shuffle, soften up and heal. Just good old-fashioned hospitality.</description>
-    <texturePath>Terrain/DNDM/DevilPrisonFloor_MkI</texturePath>
+    <texturePath>Terrain/DNDM/DevilPrisonTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/PrisonFloor_MkI_MenuIcon</uiIconPath>
+    <color>(148,122,102)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>281</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -386,7 +420,9 @@
     <defName>DNDM_Floor_PrisonII</defName>
     <label>Devil's Prison Floor Mk. II</label>
     <description>Brighter orange tiles. Prisoners shuffle slower and soften faster. The warden calls it 'rehabilitation'.</description>
-    <texturePath>Terrain/DNDM/DevilPrisonFloor_MkII</texturePath>
+    <texturePath>Terrain/DNDM/DevilPrisonTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/PrisonFloor_MkII_MenuIcon</uiIconPath>
+    <color>(156,116,92)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>282</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -407,7 +443,9 @@
     <defName>DNDM_Floor_PrisonIII</defName>
     <label>Devil's Prison Floor Mk. III</label>
     <description>Blinding orange tiles. Prisoners barely move and their convictions melt away. Ethics committee pending.</description>
-    <texturePath>Terrain/DNDM/DevilPrisonFloor_MkIII</texturePath>
+    <texturePath>Terrain/DNDM/DevilPrisonTile</texturePath>
+    <uiIconPath>Things/DNDM/Floors/PrisonFloor_MkIII_MenuIcon</uiIconPath>
+    <color>(164,110,80)</color>
     <edgeType>Hard</edgeType>
     <renderPrecedence>283</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>

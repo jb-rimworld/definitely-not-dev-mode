@@ -114,15 +114,17 @@ for t in (1, 2, 3):
 edit("Extras/Extras_MoodAuras.xml", "DNDM_ExtrasAuraBase", {"drawSize": "(1.5,1.5)"})
 edit("Extras/Extras_Shelves.xml", "DNDM_ExtrasShelfBase", {"drawSize": "(2,1)"})
 
-# ---- floors
-p = DEFS / "Floors/Floors_Terrain.xml"
-FL = {"MudI": "DevilMud_MkI", "MudII": "DevilMud_MkII", "MudIII": "DevilMud_MkIII", "PlasteelI": "DevilPlasteel_MkI", "PlasteelII": "DevilPlasteel_MkII",
-      "PlasteelIII": "DevilPlasteel_MkIII", "Reality": "DevilRealityFloor", "HealI": "DevilHealFloor_MkI", "HealII": "DevilHealFloor_MkII",
-      "HealIII": "DevilHealFloor_MkIII", "LightI": "DevilLightFloor_MkI", "LightII": "DevilLightFloor_MkII", "LightIII": "DevilLightFloor_MkIII",
-      "FertileI": "DevilFertileSoil_MkI", "FertileII": "DevilFertileSoil_MkII", "FertileIII": "DevilFertileSoil_MkIII",
-      "PrisonI": "DevilPrisonFloor_MkI", "PrisonII": "DevilPrisonFloor_MkII", "PrisonIII": "DevilPrisonFloor_MkIII"}
-for k, v in FL.items():
-    edit("Floors/Floors_Terrain.xml", "DNDM_Floor_" + k, None, (), {"texturePath": "Terrain/DNDM/" + v}, ("color",))
+# ---- floors (2.2): one gray texture per family, the tier is the tint, a painted menu icon; all three come from dndmart/floors.py
+# (needs numpy/pillow/resvg like build.py: uv run --with resvg-py --with pillow --with numpy python3 tools/art/apply_defs.py)
+import sys  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dndmart import floors as FLOORS  # noqa: E402
+for d, col in FLOORS.FLOOR_COLORS.items():
+    if d.startswith("DNDM_Floor_"):
+        edit("Floors/Floors_Terrain.xml", d, None, (), {"texturePath": FLOORS.floor_texture(d), "color": "(%d,%d,%d)" % col, "uiIconPath": FLOORS.icon_path(d)})
+    elif d.startswith("DNDM_AngelHome_"):
+        edit("AngelHome/AngelHome_FeatherFloor.xml", d, None, (), {"texturePath": FLOORS.floor_texture(d), "color": "(%d,%d,%d)" % col, "uiIconPath": FLOORS.icon_path(d)})
+    # DNDM_AngelBody_* (Stubbing Stones): tools/defgen/angel_body_decay.py writes them
 
 # ---- furniture
 edit("Furniture/Furniture_Beds.xml", "DNDM_Bed", {"texPath": T + "Furniture/DevilBed", "drawSize": "(1,2)", "color": "(255,255,255)"})

@@ -1,217 +1,268 @@
-"""Floors: seamless 1024 px terrain textures (16 x 16 cells at 64 px; one tile = one cell, like vanilla tile floors)."""
-import io, math, random
-import numpy as np
-import resvg_py
+"""Floors (2.2): calm, vanilla-like terrain textures + one menu icon per floor.
+
+How vanilla floors are made (1.7 shaders TerrainHard / TerrainFadeRough): ONE texture covers 16 x 16 cells and is MULTIPLIED by
+TerrainDef.color. The textures are bright, low-contrast grayscale (GenericFloorTile: 16 x 16 plain tiles, a soft darker grout, mean
+211 / std 14); the hue is the def's <color>. The Devil's floors work the same way now ("less is more", Julius 29.11.2026):
+
+  * one grayscale texture per FAMILY, shared by Mk. I/II/III; the tier is only the colour (FLOOR_COLORS, written into the defs),
+  * one soft seam per tile, no icons, studs, hazard slashes or seam grids in the texture (the identity lives in the menu icon),
+  * 1024 px like vanilla (64 px per cell; 512 px mud looked soft next to vanilla Mud in game).
+
+Textures (gray, RGB; floortex.py builds them, every one tiles exactly):
+  Terrain/DNDM/DevilTile        healing and light floors: 1-cell tiles, grout like vanilla GenericFloorTile
+  Terrain/DNDM/DevilPlate       plasteel and reality floors: 2 x 2-cell plates, thin seam, faintly brushed
+  Terrain/DNDM/DevilPrisonTile  prison floors: small half-cell tiles (institutional)
+  Terrain/DNDM/DevilMud, DevilSoil   mud and fertile floors (FadeRough edges)
+  Things/DNDM/Angel/Home/FeatherFloor, Things/DNDM/Angel/Body/StubbingStone   the two Angel's floors
+Menu icons (128 px, tinted crop + the family's motif + tier slashes): Things/DNDM/Floors/<Family>_Mk<I..III>_MenuIcon and
+Things/DNDM/Angel/<Home|Body>/<Family>_Mk<I..III>_MenuIcon. A TerrainDef with uiIconPath draws its icon as painted (uiIconColor stays
+white), so the icons carry the colour themselves.
+"""
+import base64
+import io
+import math
 from PIL import Image
-from .kit import *  # noqa: F401,F403
-from .kit import D, TIER, OUT, light, dark, mix, Canvas, sigil
+from . import floortex as ft
+from .kit import D, TIER, OUT, light, dark, Canvas, sigil
 from .reg import reg
 
-N = 16          # cells per texture side
+N = 16          # cells per texture side (kept for older imports)
 C = 128         # design units per cell
 W = N * C
 
+# ---------------------------------------------------------------- colours: <color> of every floor def (apply_defs.py writes them)
+FLOOR_COLORS = {
+    "DNDM_Floor_MudI": (104, 80, 60), "DNDM_Floor_MudII": (100, 68, 54), "DNDM_Floor_MudIII": (86, 62, 74),
+    "DNDM_Floor_PlasteelI": (130, 136, 142), "DNDM_Floor_PlasteelII": (124, 136, 152), "DNDM_Floor_PlasteelIII": (132, 150, 170),
+    "DNDM_Floor_Reality": (88, 78, 112),
+    "DNDM_Floor_HealI": (128, 150, 134), "DNDM_Floor_HealII": (118, 152, 130), "DNDM_Floor_HealIII": (108, 154, 124),
+    "DNDM_Floor_LightI": (186, 178, 158), "DNDM_Floor_LightII": (196, 184, 150), "DNDM_Floor_LightIII": (206, 190, 140),
+    "DNDM_Floor_FertileI": (90, 72, 54), "DNDM_Floor_FertileII": (82, 64, 46), "DNDM_Floor_FertileIII": (74, 56, 38),
+    "DNDM_Floor_PrisonI": (148, 122, 102), "DNDM_Floor_PrisonII": (156, 116, 92), "DNDM_Floor_PrisonIII": (164, 110, 80),
+    "DNDM_AngelHome_FeatherFloor_MkI": (206, 200, 190), "DNDM_AngelHome_FeatherFloor_MkII": (194, 200, 212),
+    "DNDM_AngelHome_FeatherFloor_MkIII": (214, 202, 170),
+    "DNDM_AngelBody_StubbingStone_MkI": (150, 142, 128), "DNDM_AngelBody_StubbingStone_MkII": (140, 132, 120),
+    "DNDM_AngelBody_StubbingStone_MkIII": (128, 120, 110),
+}
 
-def render(c, noise=3, seed=1):
-    b = resvg_py.svg_to_bytes(svg_string=c.svg(), width=1024, height=1024)
-    im = Image.open(io.BytesIO(bytes(b))).convert("RGBA")
-    a = np.array(im).astype(np.int16)
-    rng = np.random.default_rng(seed)
-    if noise:
-        # low-frequency mottling (tileable: built from a 16x16 grid with wrap) + fine grain
-        g = rng.normal(0, 1, (16, 16))
-        big = np.array(Image.fromarray(((g - g.min()) / (np.ptp(g) + 1e-6) * 255).astype(np.uint8)).resize((1024, 1024), Image.BICUBIC)).astype(np.int16) - 128
-        d = big * noise // 40 + rng.integers(-noise, noise + 1, size=a.shape[:2])
-        for ch in range(3):
-            a[..., ch] = np.clip(a[..., ch] + d, 0, 255)
-    a[..., 3] = 255
-    return Image.fromarray(a.astype(np.uint8), "RGBA")
-
-
-def wrap(fn, x, y, *a, **k):
-    """draw at (x, y) and at the wrapped copies so the texture tiles seamlessly"""
-    for dx in (-W, 0, W):
-        for dy in (-W, 0, W):
-            if -200 < x + dx < W + 200 and -200 < y + dy < W + 200:
-                fn(x + dx, y + dy, *a, **k)
+# texture of every floor def (path below Textures, no extension)
+T_TILE, T_PLATE, T_PRISON = "Terrain/DNDM/DevilTile", "Terrain/DNDM/DevilPlate", "Terrain/DNDM/DevilPrisonTile"
+T_MUD, T_SOIL = "Terrain/DNDM/DevilMud", "Terrain/DNDM/DevilSoil"
+T_FEATHER, T_STUB = "Things/DNDM/Angel/Home/FeatherFloor", "Things/DNDM/Angel/Body/StubbingStone"
+ROM = ("I", "II", "III")
 
 
-# ---------------------------------------------------------------- tile floors
-def tier_slashes(c, x, y, tier, col, s=1.0):
-    """Mk. I/II/III marker shared by every tiered floor: 1-3 ember slashes in a tile's bottom-left corner"""
-    for k in range(tier):
-        c.raw('<path d="M%.0f %.0f l%.0f %.0f h%.0f l%.0f %.0f z" fill="%s" stroke="%s" stroke-width="1.5"/>' % (
-            x + 8 + k * 16 * s, y, 14 * s, -14 * s, 10 * s, -14 * s, 14 * s, col, D["bas_d"]))
+def floor_texture(defname):
+    for key, tex in (("_Mud", T_MUD), ("_Plasteel", T_PLATE), ("_Reality", T_PLATE), ("_Heal", T_TILE), ("_Light", T_TILE),
+                     ("_Fertile", T_SOIL), ("_Prison", T_PRISON), ("FeatherFloor", T_FEATHER), ("StubbingStone", T_STUB)):
+        if key in defname:
+            return tex
+    raise KeyError(defname)
 
 
-def tile_floor(base, grout, var=0.06, inset=5, r=10, motif=None, motif_every=4, seam=None, seed=1, bevel=True, tier=0, mark=None):
-    def fn():
-        rnd = random.Random(seed)
-        c = Canvas(N, N)
-        c.raw('<rect width="%d" height="%d" fill="%s"/>' % (W, W, grout))
-        for i in range(N):
-            for j in range(N):
-                t = rnd.uniform(-var, var)
-                col = light(base, t) if t > 0 else dark(base, -t)
-                x, y = i * C + inset, j * C + inset
-                c.raw('<rect x="%d" y="%d" width="%d" height="%d" rx="%d" fill="%s"/>' % (x, y, C - 2 * inset, C - 2 * inset, r, col))
-                if bevel:
-                    c.raw('<path d="M%d %d H%d M%d %d V%d" stroke="%s" stroke-width="3" fill="none"/>' % (x + r, y + 3, x + C - 2 * inset - r, x + 3, y + r, y + C - 2 * inset - r, light(col, .18)))
-                    c.raw('<path d="M%d %d H%d M%d %d V%d" stroke="%s" stroke-width="3" fill="none"/>' % (x + r, y + C - 2 * inset - 3, x + C - 2 * inset - r, x + C - 2 * inset - 3, y + r, y + C - 2 * inset - r, dark(col, .18)))
-                if tier and (i + j) % 2 == 1:
-                    tier_slashes(c, x, y + C - 2 * inset - 8, tier, mark or D["ember"])
-                if motif and (i % motif_every == 1 and j % motif_every == 1):
-                    motif(c, i * C + C / 2, j * C + C / 2)
-        if seam:
-            for k in range(0, N + 1, 2):
-                c.raw('<line x1="%d" y1="0" x2="%d" y2="%d" stroke="%s" stroke-width="3" opacity="0.8"/>' % (k * C, k * C, W, seam))
-                c.raw('<line x1="0" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="3" opacity="0.8"/>' % (k * C, W, k * C, seam))
-        return render(c, 2, seed)
-    return fn
+def icon_path(defname):
+    if defname.startswith("DNDM_AngelHome_"):
+        return "Things/DNDM/Angel/Home/" + defname[len("DNDM_AngelHome_"):] + "_MenuIcon"
+    if defname.startswith("DNDM_AngelBody_"):
+        return "Things/DNDM/Angel/Body/" + defname[len("DNDM_AngelBody_"):] + "_MenuIcon"
+    fam, tier = _family(defname)
+    return "Things/DNDM/Floors/%sFloor%s_MenuIcon" % (fam, "" if tier == 0 else "_Mk" + ROM[tier - 1])
 
 
-def plasteel(tier):
-    base = {1: "#8e969a", 2: "#7f95aa", 3: "#9fb2c2"}[tier]
-    rim = TIER[tier]
-
-    def motif(c, x, y):
-        sigil(c, x, y + 4, 18, dark(base, .35))
-
-    def fn():
-        rnd = random.Random(tier)
-        c = Canvas(N, N)
-        c.raw('<rect width="%d" height="%d" fill="%s"/>' % (W, W, dark(base, .45)))
-        for i in range(N):
-            for j in range(N):
-                t = rnd.uniform(-.05, .05)
-                col = light(base, t) if t > 0 else dark(base, -t)
-                x, y = i * C + 3, j * C + 3
-                c.raw('<rect x="%d" y="%d" width="%d" height="%d" rx="4" fill="%s"/>' % (x, y, C - 6, C - 6, col))
-                c.raw('<path d="M%d %d H%d M%d %d V%d" stroke="%s" stroke-width="3"/>' % (x + 4, y + 3, x + C - 10, x + 3, y + 4, y + C - 10, light(col, .2)))
-                for dx, dy in ((12, 12), (C - 18, 12), (12, C - 18), (C - 18, C - 18)):
-                    c.raw('<circle cx="%d" cy="%d" r="4" fill="%s"/>' % (x + dx, y + dy, dark(col, .25)))
-                if (i + j) % 2 == 0:
-                    for k in range(3):
-                        c.raw('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="2"/>' % (x + 34, y + 44 + k * 18, x + C - 40, y + 44 + k * 18, dark(col, .1)))
-                if (i + j) % 2 == 1:
-                    tier_slashes(c, x, y + C - 14, tier, D["ember"])
-                if i % 4 == 1 and j % 4 == 1:
-                    motif(c, i * C + C / 2, j * C + C / 2)
-        for k in range(0, N + 1, 4):
-            c.raw('<line x1="%d" y1="0" x2="%d" y2="%d" stroke="%s" stroke-width="5"/>' % (k * C, k * C, W, rim))
-            c.raw('<line x1="0" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="5"/>' % (k * C, W, k * C, rim))
-        return render(c, 2, 10 + tier)
-    return fn
+def _family(defname):
+    """DNDM_Floor_MudII -> (Mud, 2); DNDM_Floor_Reality -> (Reality, 0); DNDM_AngelHome_FeatherFloor_MkIII -> (FeatherFloor, 3)"""
+    parts = defname.split("_")
+    if parts[-1].startswith("Mk"):
+        return parts[-2], len(parts[-1]) - 2
+    s = parts[-1]
+    for r in ("III", "II", "I"):
+        if s.endswith(r) and s[:-len(r)]:
+            return s[:-len(r)], len(r)
+    return s, 0
 
 
-# ---------------------------------------------------------------- organic floors (mud, soil)
-def organic(base, blob_cols, speck_cols, n_blobs=90, n_specks=900, seed=1, cracks=None, sprouts=0):
-    def fn():
-        rnd = random.Random(seed)
-        c = Canvas(N, N)
-        c.raw('<rect width="%d" height="%d" fill="%s"/>' % (W, W, base))
-        for _ in range(n_blobs):
-            x, y = rnd.uniform(0, W), rnd.uniform(0, W)
-            rx, ry, col = rnd.uniform(30, 120), rnd.uniform(20, 70), rnd.choice(blob_cols)
-            a = rnd.uniform(0, 180)
-            wrap(lambda X, Y: c.raw('<ellipse cx="%.0f" cy="%.0f" rx="%.0f" ry="%.0f" transform="rotate(%.0f %.0f %.0f)" fill="%s" opacity="0.55"/>' % (X, Y, rx, ry, a, X, Y, col)), x, y)
-        if cracks:
-            for _ in range(26):
-                x, y = rnd.uniform(0, W), rnd.uniform(0, W)
-                pts = [(0, 0)]
-                for _k in range(4):
-                    pts.append((pts[-1][0] + rnd.uniform(-40, 40), pts[-1][1] + rnd.uniform(-40, 40)))
-                col = cracks
-                wrap(lambda X, Y: c.raw('<path d="M%s" fill="none" stroke="%s" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>' % (
-                    " L".join("%.0f %.0f" % (X + px, Y + py) for px, py in pts), col)), x, y)
-        for _ in range(n_specks):
-            x, y = rnd.uniform(0, W), rnd.uniform(0, W)
-            r_, col = rnd.uniform(2, 6), rnd.choice(speck_cols)
-            wrap(lambda X, Y: c.raw('<circle cx="%.0f" cy="%.0f" r="%.1f" fill="%s"/>' % (X, Y, r_, col)), x, y)
-        for _ in range(sprouts):
-            x, y = rnd.uniform(0, W), rnd.uniform(0, W)
-
-            def sp(X, Y):
-                c.raw('<path d="M%.0f %.0f q-10 -14 -2 -24 q10 8 2 24 z M%.0f %.0f q12 -10 22 -4 q-8 10 -22 4 z" fill="%s" stroke="%s" stroke-width="2"/>' % (
-                    X, Y, X, Y, D["jade"], dark(D["jade_d"], .3)))
-            wrap(sp, x, y)
-        return render(c, 4, seed)
-    return fn
+# ---------------------------------------------------------------- gray textures (memoised: icons crop them)
+_CACHE = {}
 
 
-# ---------------------------------------------------------------- motifs
-def heart(col):
-    def m(c, x, y):
-        c.raw('<path d="M%.0f %.0f c-24 -18 -14 -38 0 -26 c14 -12 24 8 0 26 z" fill="%s" opacity="0.75"/>' % (x, y + 14, col))
-    return m
+def gray(path):
+    if path not in _CACHE:
+        _CACHE[path] = _BUILD[path]()
+    return _CACHE[path]
 
 
-def sun(col):
-    def m(c, x, y):
-        c.raw('<circle cx="%.0f" cy="%.0f" r="14" fill="%s" opacity="0.8"/>' % (x, y, col))
-        for k in range(8):
-            a = math.radians(k * 45)
-            c.raw('<line x1="%.0f" y1="%.0f" x2="%.0f" y2="%.0f" stroke="%s" stroke-width="5" stroke-linecap="round" opacity="0.8"/>' % (
-                x + math.cos(a) * 22, y + math.sin(a) * 22, x + math.cos(a) * 32, y + math.sin(a) * 32, col))
-    return m
+def devil_tile(seed=1):
+    """vanilla GenericFloorTile, a touch softer: 1-cell tiles, 6 px grout 9 % darker, faint tile-to-tile tone, soft mottling"""
+    n = 1024
+    off, _ = ft.tiles(n, 64, grout=6, depth=19, seed=seed, var=0.018, bevel=3)
+    lum = 216 + off + ft.fbm(n, [(70, 3.0), (10, 1.4)], seed) + ft.grain(n, 1.5, seed)
+    return ft.finish(lum, mean=210, std_max=13, name="DevilTile")
 
 
-def chains(col):
-    def m(c, x, y):
-        for k in range(-1, 2):
-            c.raw('<ellipse cx="%.0f" cy="%.0f" rx="14" ry="9" fill="none" stroke="%s" stroke-width="5" transform="rotate(%d %.0f %.0f)"/>' % (
-                x + k * 22, y, col, 0 if k % 2 == 0 else 90, x + k * 22, y))
-    return m
+def devil_plate(seed=2):
+    """plasteel: 2 x 2-cell plates, a thin dark seam with a light lip, faintly brushed metal (horizontal streaks)"""
+    n = 1024
+    off, _ = ft.tiles(n, 128, grout=3, depth=26, seed=seed, var=0.02, bevel=6)
+    brushed = ft.noise(n, 0.9, seed, aniso=60, angle=0) * 1.3
+    lum = 214 + off + brushed + ft.fbm(n, [(80, 2.5), (12, 1.0)], seed) + ft.grain(n, 1.0, seed)
+    return ft.finish(lum, mean=210, std_max=13, name="DevilPlate")
 
 
-def stars(col):
-    def m(c, x, y):
-        for dx, dy, r in ((-20, -14, 5), (18, 8, 7), (-6, 22, 4), (24, -22, 3)):
-            c.raw('<path d="M%.0f %.0f l%.1f %.1f l%.1f %.1f l%.1f %.1f l%.1f %.1f z" fill="%s"/>' % (
-                x + dx, y + dy - r * 2, r * .6, r * 1.4, r * 1.4, r * .6, -r * 1.4, r * .6, -r * .6, r * 1.4, col))
-    return m
+def prison_tile(seed=3):
+    """small half-cell tiles with a firm grout: the washable institutional floor"""
+    n = 1024
+    off, _ = ft.tiles(n, 32, grout=3, depth=17, seed=seed, var=0.02, bevel=2)
+    lum = 214 + off + ft.fbm(n, [(60, 3.5), (6, 1.2)], seed) + ft.grain(n, 1.5, seed)
+    return ft.finish(lum, mean=206, std_max=14, name="DevilPrisonTile")
 
 
-def hazard_tile(base, stripe, tier):
-    def fn():
-        rnd = random.Random(30 + tier)
-        c = Canvas(N, N)
-        c.raw('<rect width="%d" height="%d" fill="%s"/>' % (W, W, dark(base, .4)))
-        for i in range(N):
-            for j in range(N):
-                t = rnd.uniform(-.06, .06)
-                col = light(base, t) if t > 0 else dark(base, -t)
-                x, y = i * C + 5, j * C + 5
-                c.raw('<rect x="%d" y="%d" width="%d" height="%d" rx="6" fill="%s"/>' % (x, y, C - 10, C - 10, col))
-                c.raw('<path d="M%d %d H%d M%d %d V%d" stroke="%s" stroke-width="3"/>' % (x + 6, y + 3, x + C - 16, x + 3, y + 6, y + C - 16, light(col, .18)))
-                # drain grate every other cell, orange warning corner stripes
-                if (i + j) % 2 == 0:
-                    for k in range(4):
-                        c.raw('<rect x="%d" y="%d" width="%d" height="6" rx="2" fill="%s"/>' % (x + 34, y + 38 + k * 14, C - 78, dark(col, .45)))
-                tier_slashes(c, x, y + C - 16, tier, stripe)
-                if i % 4 == 2 and j % 4 == 2:
-                    chains(dark(base, .45))(c, i * C + C / 2, j * C + C / 2)
-        return render(c, 2, 30 + tier)
-    return fn
+def devil_mud(seed=4):
+    """soft trampled mud: clouds, a few soft ruts and wet patches, specks (no outlines, no shapes that repeat)"""
+    n = 1024
+    lum = 200 + ft.fbm(n, [(80, 11.0), (26, 9.0), (8, 7.0), (2.5, 6.0), (1.0, 4.0)], seed)
+    lum += ft.strokes(n, 10, 280, 16, -15, seed, curl=1.2, soft=6.0)
+    lum += ft.specks(n, 5000, 1.4, -24, seed) + ft.specks(n, 2600, 1.2, 16, seed + 5)
+    lum += ft.grain(n, 5, seed)
+    return ft.finish(lum, mean=200, std_max=24, name="DevilMud")
+
+
+def devil_soil(seed=5):
+    """loose dark soil: finer crumbs than the mud, no ruts"""
+    n = 1024
+    lum = 200 + ft.fbm(n, [(60, 10.0), (16, 8.0), (5, 7.0), (2.0, 5.0)], seed)
+    lum += ft.specks(n, 9000, 1.8, -26, seed) + ft.specks(n, 6000, 1.5, 20, seed + 5)
+    lum += ft.grain(n, 6, seed)
+    return ft.finish(lum, mean=200, std_max=24, name="DevilSoil")
+
+
+def feather_floor(seed=6):
+    """cloud-soft: fine fibre like vanilla carpet, quilted in soft 2 x 2-cell squares"""
+    n = 1024
+    q, _ = ft.lines(n, 128, 3.0, -11, edge_soft=1.8)
+    lum = 222 + q + ft.fbm(n, [(60, 3.0), (14, 1.6)], seed) + ft.noise(n, 0.7, seed + 9) * 3.5 + ft.specks(n, 500, 0.8, 9, seed)
+    return ft.finish(lum, mean=214, std_max=12, name="FeatherFloor")
+
+
+def stubbing_stone(seed=7):
+    """set stones (cobbles), about two per cell: dark joints, each stone its own tone, slightly domed"""
+    n = 1024
+    d1, d2, idm = ft.cells_voronoi(n, 32, seed, jitter=0.7)
+    edge = d2 - d1
+    joint = ft._band(edge, 1.6, 1.2)
+    rng = __import__("numpy").random.default_rng(seed)
+    tone = rng.uniform(-0.045, 0.045, idm.max() + 1)[idm] * 210
+    dome = -0.25 * __import__("numpy").clip(d1 - 6, 0, 30)
+    lum = 214 + (tone + dome) * (1 - joint) - 30 * joint + ft.fbm(n, [(40, 2.5), (1.5, 2.0)], seed)
+    return ft.finish(lum, mean=200, std_max=20, name="StubbingStone")
+
+
+_BUILD = {T_TILE: devil_tile, T_PLATE: devil_plate, T_PRISON: prison_tile, T_MUD: devil_mud, T_SOIL: devil_soil,
+          T_FEATHER: feather_floor, T_STUB: stubbing_stone}
+
+
+# ---------------------------------------------------------------- menu icons: the tinted floor + the family's motif
+def heart(c, x, y, s, col):
+    c.raw('<path d="M%.1f %.1f c%.1f %.1f %.1f %.1f 0 %.1f c%.1f %.1f %.1f %.1f 0 %.1f z" fill="%s" stroke="%s" stroke-width="3.5" stroke-linejoin="round"/>' % (
+        x, y + s * 0.62, -s * 1.05, -s * 0.72, -s * 0.62, -s * 1.62, -s * 1.1, s * 0.62, -s * 0.48, s * 1.05, s * 0.52, s * 1.1, col, OUT))
+
+
+def sun(c, x, y, s, col):
+    for k in range(8):
+        a = math.radians(k * 45 + 22.5)
+        c.raw('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="6" stroke-linecap="round"/>' % (
+            x + math.cos(a) * s * 0.62, y + math.sin(a) * s * 0.62, x + math.cos(a) * s * 0.95, y + math.sin(a) * s * 0.95, col))
+    c.raw('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" stroke="%s" stroke-width="3.5"/>' % (x, y, s * 0.45, col, OUT))
+
+
+def chain(c, x, y, s, col):
+    for k in (-1, 0, 1):
+        rot = 0 if k == 0 else 90
+        c.raw('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="none" stroke="%s" stroke-width="9" transform="rotate(%d %.1f %.1f)"/>' % (
+            x + k * s * 0.62, y, s * 0.42, s * 0.24, OUT, rot, x + k * s * 0.62, y))
+        c.raw('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="none" stroke="%s" stroke-width="5" transform="rotate(%d %.1f %.1f)"/>' % (
+            x + k * s * 0.62, y, s * 0.42, s * 0.24, col, rot, x + k * s * 0.62, y))
+
+
+def star4(c, x, y, r, col):
+    c.raw('<path d="M%.1f %.1f Q%.1f %.1f %.1f %.1f Q%.1f %.1f %.1f %.1f Q%.1f %.1f %.1f %.1f Q%.1f %.1f %.1f %.1f Z" fill="%s" stroke="%s" stroke-width="2.5" stroke-linejoin="round"/>' % (
+        x, y - r, x, y, x + r, y, x, y, x, y + r, x, y, x - r, y, x, y, x, y - r, col, OUT))
+
+
+def stars(c, x, y, s, col):
+    for dx, dy, r in ((-0.3, -0.25, 0.55), (0.45, 0.25, 0.4), (-0.25, 0.55, 0.28)):
+        star4(c, x + dx * s, y + dy * s, r * s, col)
+
+
+def sprout(c, x, y, s, col):
+    c.raw('<path d="M%.1f %.1f V%.1f" stroke="%s" stroke-width="9" stroke-linecap="round"/>' % (x, y + s * 0.7, y - s * 0.1, OUT))
+    c.raw('<path d="M%.1f %.1f V%.1f" stroke="%s" stroke-width="5" stroke-linecap="round"/>' % (x, y + s * 0.7, y - s * 0.1, col))
+    for side in (-1, 1):
+        c.raw('<path d="M%.1f %.1f q%.1f %.1f %.1f %.1f q%.1f %.1f %.1f %.1f z" fill="%s" stroke="%s" stroke-width="3.5" stroke-linejoin="round"/>' % (
+            x, y + s * 0.05, side * s * 0.25, -s * 0.6, side * s * 0.85, -s * 0.55, -side * s * 0.05, s * 0.5, -side * s * 0.85, s * 0.55, col, OUT))
+
+
+def boot(c, x, y, s, col):
+    """mud: two footprints, left and right, a step apart"""
+    for dx, dy, rot in ((-0.42, 0.25, -12), (0.42, -0.35, 12)):
+        fx, fy = x + dx * s, y + dy * s
+        c.raw('<g transform="rotate(%d %.1f %.1f)">' % (rot, fx, fy))
+        c.raw('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" stroke="%s" stroke-width="3"/>' % (fx, fy - s * 0.18, s * 0.24, s * 0.4, col, OUT))
+        c.raw('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" stroke="%s" stroke-width="3"/>' % (fx, fy + s * 0.48, s * 0.18, s * 0.2, col, OUT))
+        c.raw('</g>')
+
+
+def plasteel_mark(c, x, y, s, col):
+    sigil(c, x, y + s * 0.1, s * 0.8, col)
+
+
+def feather(c, x, y, s, col):
+    c.raw('<g transform="rotate(-38 %.1f %.1f)">' % (x, y))
+    c.raw('<path d="M%.1f %.1f Q%.1f %.1f %.1f %.1f Q%.1f %.1f %.1f %.1f Z" fill="%s" stroke="%s" stroke-width="3.5" stroke-linejoin="round"/>' % (
+        x, y - s, x + s * 0.55, y - s * 0.1, x, y + s * 0.8, x - s * 0.55, y - s * 0.1, x, y - s, col, OUT))
+    c.raw('<path d="M%.1f %.1f L%.1f %.1f" stroke="%s" stroke-width="3" stroke-linecap="round"/>' % (x, y - s * 0.85, x, y + s * 1.05, OUT))
+    c.raw('</g>')
+
+
+def spike(c, x, y, s, col):
+    c.raw('<path d="M%.1f %.1f L%.1f %.1f L%.1f %.1f Z" fill="%s" stroke="%s" stroke-width="3.5" stroke-linejoin="round"/>' % (
+        x, y - s * 0.75, x + s * 0.7, y + s * 0.55, x - s * 0.7, y + s * 0.55, col, OUT))
+    c.raw('<path d="M%.1f %.1f L%.1f %.1f L%.1f %.1f Z" fill="%s"/>' % (x, y - s * 0.75, x - s * 0.7, y + s * 0.55, x - s * 0.15, y + s * 0.55, light(col, .25)))
+
+
+MOTIF = {"Mud": (boot, D["bone_d"]), "Plasteel": (plasteel_mark, D["ember"]), "Reality": (stars, D["violet_l"]),
+         "Heal": (heart, "#c8443c"), "Light": (sun, D["sun"]), "Fertile": (sprout, D["jade"]), "Prison": (chain, "#c9c2b8"),
+         "FeatherFloor": (feather, "#fbfaf6"), "StubbingStone": (spike, "#d8d1c0")}
+
+
+def tinted_png_b64(path, color, cells=2):
+    g = gray(path)
+    px = g.width // 16 * cells
+    im = ft.tint(g.crop((0, 0, px, px)), color).resize((128, 128), Image.LANCZOS)
+    b = io.BytesIO()
+    im.save(b, "PNG")
+    return base64.b64encode(b.getvalue()).decode()
+
+
+def floor_icon(defname):
+    fam, tier = _family(defname)
+    fn, col = MOTIF[fam]
+
+    def make(view, cells, masked):
+        c = Canvas(1, 1)
+        c.raw('<defs><clipPath id="r"><rect x="3" y="3" width="122" height="122" rx="12"/></clipPath></defs>')
+        c.raw('<image x="0" y="0" width="128" height="128" clip-path="url(#r)" href="data:image/png;base64,%s"/>' %
+              tinted_png_b64(floor_texture(defname), FLOOR_COLORS[defname]))
+        fn(c, 64, 60, 30, col)
+        for k in range(tier):    # the tier, as on every Devil's machine: ember slashes bottom left
+            c.raw('<path d="M%.0f 112 l12 -16 h9 l-12 16 z" fill="%s" stroke="%s" stroke-width="2"/>' % (14 + k * 15, TIER[tier] if tier else D["ember"], OUT))
+        c.raw('<rect x="3" y="3" width="122" height="122" rx="12" fill="none" stroke="#1c1412" stroke-width="4"/>')
+        return c
+    return make
 
 
 # ---------------------------------------------------------------- registration
-P_ = "Terrain/DNDM/"
-reg(P_ + "DevilMud_MkI", organic("#6b4f3a", ["#5a4130", "#7c5d44", "#4c3727"], ["#3e2c20", "#8a6a50"], seed=1), kind="terrain")
-reg(P_ + "DevilMud_MkII", organic("#6a3d31", ["#55302a", "#7e4a3a", "#43241f"], ["#3a1e19", "#f07a2a", "#8a5240"], seed=2, cracks="#3a1e19"), kind="terrain")
-reg(P_ + "DevilMud_MkIII", organic("#4a3442", ["#3b2735", "#5d4255", "#2d1e29"], ["#e9d35a", "#2a1c26", "#f07a2a"], seed=3, cracks="#f07a2a"), kind="terrain")
-for t in (1, 2, 3):
-    reg(P_ + "DevilPlasteel_Mk%s" % ("I" * t), plasteel(t), kind="terrain")
-reg(P_ + "DevilRealityFloor", tile_floor("#3a2c52", "#1d1628", var=.12, motif=stars("#c49cf0"), motif_every=3, seed=7, seam="#9a62d8"), kind="terrain")
-for t, base in ((1, "#7fb894"), (2, "#5fae84"), (3, "#3fa274")):
-    reg(P_ + "DevilHealFloor_Mk%s" % ("I" * t), tile_floor(base, D["bas"], var=.07, inset=7, motif=heart("#b8322c"), motif_every=4, seed=20 + t,
-                                                          seam=D["ember_d"], tier=t), kind="terrain")
-for t, base in ((1, "#dccfae"), (2, "#e6d49a"), (3, "#f0d77c")):
-    reg(P_ + "DevilLightFloor_Mk%s" % ("I" * t), tile_floor(base, D["bas"], var=.05, inset=7, motif=sun("#e0781e"), motif_every=4, seed=40 + t,
-                                                           seam=D["ember_d"], tier=t), kind="terrain")
-for t in (1, 2, 3):
-    reg(P_ + "DevilFertileSoil_Mk%s" % ("I" * t),
-        organic(["#4c3a2a", "#43301f", "#3a2717"][t - 1], ["#3c2c1e", "#5a4430", "#2f2115"], ["#2a1d12", "#6b5238", "#f07a2a"] if t > 1 else ["#2a1d12", "#6b5238"],
-                seed=50 + t, sprouts=[20, 45, 80][t - 1]), kind="terrain")
-for t, stripe in ((1, "#e0903a"), (2, "#ea7a2a"), (3, "#f05a20")):
-    reg(P_ + "DevilPrisonFloor_Mk%s" % ("I" * t), hazard_tile("#57504c", stripe, t), kind="terrain")
+for _p in (T_TILE, T_PLATE, T_PRISON, T_MUD, T_SOIL):
+    reg(_p, (lambda p: lambda: gray(p))(_p), kind="terrain")
+for _d in FLOOR_COLORS:
+    if _d.startswith("DNDM_Floor_"):
+        reg(icon_path(_d), floor_icon(_d), cells=(1, 1), ppc=128, grain=0)

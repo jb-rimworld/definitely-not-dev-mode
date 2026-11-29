@@ -231,7 +231,9 @@ def terrain_xml(area, f, i):
     <designatorDropdown>DNDM_Group_%(area)s_%(id)s</designatorDropdown>
     <label>%(en)s Mk. %(r)s</label>
     <description>%(desc)s</description>
-    <texturePath>Things/DNDM/Angel/%(folder)s/%(id)s_Mk%(r)s</texturePath>
+    <texturePath>Things/DNDM/Angel/%(folder)s/%(id)s</texturePath>
+    <uiIconPath>Things/DNDM/Angel/%(folder)s/%(id)s_Mk%(r)s_MenuIcon</uiIconPath>
+    <color>%(color)s</color>
     <renderPrecedence>%(rp)d</renderPrecedence>
     <uiOrder>%(ui)d</uiOrder>
     <statBases>
@@ -244,7 +246,12 @@ def terrain_xml(area, f, i):
     </modExtensions>
   </TerrainDef>
 """ % dict(area=area, id=f["id"], en=esc(f["en"]), r=ROMAN[i], desc=esc(desc_of(f, i, False)), folder=area.replace("Angel", ""),
-           rp=326 + i, ui=f["ui"] + i, work=[40, 60, 100][i], beauty=[2, 4, 8][i], t=t)
+           rp=326 + i, ui=f["ui"] + i, work=[40, 60, 100][i], beauty=[2, 4, 8][i], t=t, color=TERRAIN_COLORS[f["id"]][i])
+
+
+# 2.2: one grayscale texture per floor family, the tier is the tint (= tools/art/dndmart/floors.py FLOOR_COLORS; that file draws the
+# texture and the menu icons)
+TERRAIN_COLORS = {"StubbingStone": ["(150,142,128)", "(140,132,120)", "(128,120,110)"]}
 
 
 def defs_file(area):
@@ -293,7 +300,7 @@ def defs_file(area):
     if area == "AngelBody":
         out.append("""  <TerrainDef Name="DNDM_AngelBody_FloorBase" ParentName="DNDM_FloorBase" Abstract="True">
     <designationCategory>DNDM_Angels</designationCategory>
-    <edgeType>FadeRough</edgeType>
+    <edgeType>Hard</edgeType>
     <constructEffect>ConstructDirt</constructEffect>
     <takeFootprints>false</takeFootprints>
   </TerrainDef>

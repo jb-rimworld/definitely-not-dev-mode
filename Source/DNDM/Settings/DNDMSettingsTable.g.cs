@@ -58,7 +58,7 @@ namespace DNDM
         internal static void Sections(KitRegistry r, Dictionary<string, KitSection> into)
         {
             into["light"] = r.Section("light", "Light", "Torches, lamps, floodlight and sun lamps without power or fuel, brighter than vanilla.").WithIcon("Things/DNDM/Light/DevilStandingLamp").InGroup("devil", "Devil's buildings", 20);
-            into["floors"] = r.Section("floors", "Floors", "Mud, Plasteel Tile, Reality-Breaking, Healing, Fertile, Light and Prison floors.").WithIcon("Terrain/DNDM/DevilHealFloor_MkII").InGroup("devil", "Devil's buildings", 20);
+            into["floors"] = r.Section("floors", "Floors", "Mud, Plasteel Tile, Reality-Breaking, Healing, Fertile, Light and Prison floors.").WithIcon("Things/DNDM/Floors/HealFloor_MkII_MenuIcon").InGroup("devil", "Devil's buildings", 20);
             into["walls"] = r.Section("walls", "Walls", "Devil's Wall Mk. I to III (1 unit of any material), Everlasting Wall and the optional Free Walls.").WithIcon("Things/DNDM/Walls/Icons/DevilWall_MkIII_Bricks_MenuIcon").InGroup("devil", "Devil's buildings", 20);
             into["furniture"] = r.Section("furniture", "Furniture", "Beds that heal everything, end table, dresser, noble bureau and the psychic emanator.").WithIcon("Things/DNDM/Furniture/DevilDoubleBed_south").InGroup("devil", "Devil's buildings", 20);
             into["power"] = r.Section("power", "Power", "Reactors without fuel, wind turbine and solar panel at x10, batteries that never explode.").WithIcon("Things/DNDM/Power/DevilReactor_MkIII").InGroup("devil", "Devil's buildings", 20);
