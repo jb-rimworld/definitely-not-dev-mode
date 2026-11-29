@@ -1,3 +1,106 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+
+  <!-- ===== Angel's gravship area (needs Odyssey; this folder loads only with it, see LoadFolders). Cheap, no power, an off switch. Labels and descriptions are rewritten at startup from Keyed DNDM_AngelGravship_Label_* / _Desc_* with the numbers from the settings (AngelGravshipModule.Apply). ===== -->
+
+  <ThingDef Name="DNDM_AngelGravshipBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <tradeability>None</tradeability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <tickerType>Rare</tickerType>
+    <uiIconScale>0.9</uiIconScale>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>12</Mass>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="DNDM.CompProperties_AngelDlcA" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelGravshipBase">
+    <defName>DNDM_AngelGravship_Snag_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelGravship_Snag</designatorDropdown>
+    <label>Angel's Gravity Snag Mk. I</label>
+    <description>A grapple that keeps a firm, caring grip on the ground. A grav engine on this map needs x2 as long to cool down after a launch, and its flights burn x1.5 the fuel (range and cost in the destination picker included). Whole map, the strongest snag counts. Space will still be there tomorrow. Or the day after.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Gravship/GravitySnag_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5511</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelGravship</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelGravshipBase">
+    <defName>DNDM_AngelGravship_Snag_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelGravship_Snag</designatorDropdown>
+    <label>Angel's Gravity Snag Mk. II</label>
+    <description>A grapple that keeps a firm, caring grip on the ground. A grav engine on this map needs x3 as long to cool down after a launch, and its flights burn x2 the fuel (range and cost in the destination picker included). Whole map, the strongest snag counts. Space will still be there tomorrow. Or the day after.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Gravship/GravitySnag_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5512</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelGravship</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelGravshipBase">
+    <defName>DNDM_AngelGravship_Snag_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelGravship_Snag</designatorDropdown>
+    <label>Angel's Gravity Snag Mk. III</label>
+    <description>A grapple that keeps a firm, caring grip on the ground. A grav engine on this map needs x5 as long to cool down after a launch, and its flights burn x3 the fuel (range and cost in the destination picker included). Whole map, the strongest snag counts. Space will still be there tomorrow. Or the day after.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Gravship/GravitySnag_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>5513</uiOrder>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelGravship</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelGravship_Snag</defName>
+    <label>Angel's Gravity Snag</label>
+    <description>Mk. I to III. Longer grav engine cooldown, more fuel per flight. Whole map. Only with Odyssey.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
 </Defs>

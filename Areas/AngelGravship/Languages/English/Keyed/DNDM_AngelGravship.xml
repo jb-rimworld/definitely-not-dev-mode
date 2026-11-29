@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelGravship_Label_Snag>Angel's Gravity Snag</DNDM_AngelGravship_Label_Snag>
+  <DNDM_AngelGravship_Desc_Snag>A grapple that keeps a firm, caring grip on the ground. A grav engine on this map needs x{0} as long to cool down after a launch, and its flights burn x{1} the fuel (range and cost in the destination picker included). Whole map, the strongest snag counts. Space will still be there tomorrow. Or the day after.</DNDM_AngelGravship_Desc_Snag>
+  <DNDM_AngelGravship_Inspect>Whole map; the strongest one counts (here: Mk. {0}).</DNDM_AngelGravship_Inspect>
+  <DNDM_AngelGravship_InspectOff>Switched off. Flick it on to make things harder again.</DNDM_AngelGravship_InspectOff>
+</LanguageData>
