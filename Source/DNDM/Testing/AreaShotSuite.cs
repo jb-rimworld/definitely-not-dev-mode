@@ -44,7 +44,7 @@ namespace DNDM.Testing
                     var size = d.Size;
                     if (x + size.x > r.maxX) { x = r.minX + 1; z -= rowH + 2; rowH = 0; }
                     if (z - size.z < r.minZ) { t.Note(area + ": field full, " + d.defName + " not placed"); break; }
-                    var rot = d.rotatable ? Rot4.South : Rot4.North;
+                    var rot = d.defaultPlacingRot;
                     var cell = new IntVec3(x + (size.x - 1) / 2, 0, z - size.z / 2);
                     try { made.Add(Put(map, d, cell, rot)); } catch (System.Exception e) { t.Note(d.defName + ": " + e.Message); }
                     x += size.x + 2;

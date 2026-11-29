@@ -185,6 +185,22 @@ def focus(tier):
 
 # ---------------------------------------------------------------- ghoul trough (2x1, empty)
 def trough(view, cells, masked):
+    if view == "east":
+        c = view_canvas((2, 1), view)
+        c.rect(30, 14, 84, 232, D["bas_d"], r=16, sw=3.6, hl=False)
+        c.rect(30, 6, 84, 232, D["bas"], r=16, sw=3.6)
+        c.rect(42, 22, 60, 190, D["obs_d"], r=12, sw=3, hl=False)
+        crack(c, [(62, 40), (70, 90), (60, 130), (68, 176), (64, 206)], D["hell_l"], 2)
+        c.rect(36, 14, 8, 204, D["bone"], r=4, sw=2.2, hl=False)
+        c.line(78, 150, 86, 180, OUT, w=8)
+        c.line(78, 150, 86, 180, D["bone"], w=5)
+        for x, y in ((78, 150), (86, 180)):
+            c.circle(x - 2, y, 4, D["bone"], sw=1.6, hl=False, sh=False)
+            c.circle(x + 3, y, 4, D["bone"], sw=1.6, hl=False, sh=False)
+        horn(c, 72, 16, 26, -1)
+        horn(c, 76, 16, 26, 1)
+        sigil(c, 72, 226, 9, D["ember"])
+        return c
     c = Canvas(2, 1)
     c.rect(14, 40, 228, 76, D["bas_d"], r=16, sw=3.6, hl=False)
     c.rect(14, 30, 228, 76, D["bas"], r=16, sw=3.6)
@@ -212,4 +228,4 @@ for t in (1, 2, 3):
     reg(AP + "DevilRitualFocus_" + tn, focus(t))
 reg(AP + "DevilWarden", warden)
 reg(AP + "DevilMonolithDial", dial)
-reg(AP + "DevilGhoulTrough", trough, cells=(2, 1))
+reg(AP + "DevilGhoulTrough", trough, kind="multi", cells=(2, 1))

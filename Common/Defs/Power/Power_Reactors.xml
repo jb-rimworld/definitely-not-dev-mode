@@ -3,6 +3,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Reactor_MkI</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Reactor</designatorDropdown>
     <label>Devil's Reactor Mk. I</label>
     <description>A small reactor that definitely runs on something. Constant 5,000 W, no fuel, no questions (the number is adjustable in the mod settings).</description>
@@ -17,7 +18,6 @@
     <passability>PassThroughOnly</passability>
     <fillPercent>0.9</fillPercent>
     <pathCost>50</pathCost>
-    <rotatable>false</rotatable>
     <blockWind>true</blockWind>
     <canOverlapZones>false</canOverlapZones>
     <tickerType>Normal</tickerType>
@@ -58,6 +58,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Reactor_MkII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Reactor</designatorDropdown>
     <label>Devil's Reactor Mk. II</label>
     <description>The bigger sibling. Constant 500,000 W and a faint smell of console commands (adjustable in the mod settings).</description>
@@ -72,7 +73,6 @@
     <passability>PassThroughOnly</passability>
     <fillPercent>0.9</fillPercent>
     <pathCost>50</pathCost>
-    <rotatable>false</rotatable>
     <blockWind>true</blockWind>
     <canOverlapZones>false</canOverlapZones>
     <tickerType>Normal</tickerType>
@@ -113,6 +113,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_Reactor_MkIII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Reactor</designatorDropdown>
     <label>Devil's Reactor Mk. III</label>
     <description>Constant 5,000,000 W. Enough for a colony, a bigger colony and your conscience (adjustable in the mod settings).</description>
@@ -127,7 +128,6 @@
     <passability>PassThroughOnly</passability>
     <fillPercent>0.9</fillPercent>
     <pathCost>50</pathCost>
-    <rotatable>false</rotatable>
     <blockWind>true</blockWind>
     <canOverlapZones>false</canOverlapZones>
     <tickerType>Normal</tickerType>

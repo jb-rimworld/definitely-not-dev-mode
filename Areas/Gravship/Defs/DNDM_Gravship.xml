@@ -251,6 +251,7 @@
 
   <ThingDef ParentName="DNDM_GravshipBase">
     <defName>DNDM_Gravship_FuelTank_MkI</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_GravFuelTank</designatorDropdown>
     <label>Devil's Fuel Tank Mk. I</label>
     <description>Holds 1,000 chemfuel for the grav engine and is full again a few seconds after every flight. Does not explode, which the vanilla tank cannot say.</description>
@@ -302,6 +303,7 @@
 
   <ThingDef ParentName="DNDM_GravshipBase">
     <defName>DNDM_Gravship_FuelTank_MkII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_GravFuelTank</designatorDropdown>
     <label>Devil's Fuel Tank Mk. II</label>
     <description>Holds 5,000 chemfuel and refills itself. The fuel comes from somewhere. Do not ask where.</description>
@@ -353,6 +355,7 @@
 
   <ThingDef ParentName="DNDM_GravshipBase">
     <defName>DNDM_Gravship_FuelTank_MkIII</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_GravFuelTank</designatorDropdown>
     <label>Devil's Fuel Tank Mk. III</label>
     <description>Holds 50,000 chemfuel and refills itself. Range is now a question of thrusters, never of fuel.</description>
@@ -624,6 +627,7 @@
 
   <ThingDef ParentName="DNDM_GravshipBase">
     <defName>DNDM_Gravship_GravAnchor</defName>
+    <rotatable>true</rotatable>
     <label>Devil's Grav Anchor</label>
     <description>Keeps the map you take off from, like the vanilla grav anchor, for free and in a fraction of the space. Build it beside the ship, not on it. Every anchored map stays in the game forever, and the game will run like it.</description>
     <graphicData>

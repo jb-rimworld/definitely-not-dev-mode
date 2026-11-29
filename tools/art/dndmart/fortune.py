@@ -1,7 +1,7 @@
 """2.1 area Fortune (Devil's): Fortune Altar (2x1), Sky Altar (2x2), Peace Pipe (1x1). Basalt, ember, brass, horns (kit)."""
 import math
 from .kit import *  # noqa: F401,F403
-from .kit import D, TIER, OUT, light, dark, Canvas, plate, horns, horn, sigil, glowdot, plinth, crack, rivets
+from .kit import view_canvas, D, TIER, OUT, light, dark, Canvas, plate, horns, horn, sigil, glowdot, plinth, crack, rivets
 from .reg import reg
 
 P = "Things/DNDM/Fortune/"
@@ -24,8 +24,21 @@ def coin(c, x, y, r):
 # ---------------------------------------------------------------- Fortune Altar (2x1)
 def fortune_altar(tier):
     def fn(view, cells, masked):
-        c = Canvas(2, 1)
+        c = view_canvas((2, 1), view)
         W, H = c.W, c.H
+        if view == "east":
+            c.rect(14, 22, W - 28, H - 36, dark(D["bas"], .3), r=10, sw=3.2, hl=False)
+            c.rect(14, 12, W - 28, H - 40, D["bas"], r=10, sw=3.2)
+            c.raw('<rect x="20" y="18" width="%.1f" height="%.1f" rx="7" fill="none" stroke="%s" stroke-width="2.2"/>' % (W - 40, H - 52, TIER[tier]))
+            for by in (H * 0.2, H * 0.8):
+                for i in range(2 + tier):
+                    coin(c, W / 2 + ((i * 7) % 15) - 7, by - i * 6, 9)
+            c.glow(W / 2, H / 2, 40, D["ember"], 0.35)
+            c.circle(W / 2, H / 2, 24, D["obs_d"], sw=2.4, hl=False, sh=False)
+            clover(c, W / 2 - 2, H / 2 - 4, 8)
+            horns(c, W / 2, 26, 22, 20, tier)
+            plate(c, W / 2, H - 12, tier, h=13)
+            return c
         c.rect(10, 26, W - 20, H - 40, dark(D["bas"], .3), r=10, sw=3.2, hl=False)
         c.rect(10, 16, W - 20, H - 44, D["bas"], r=10, sw=3.2)
         c.raw('<rect x="16" y="22" width="%.1f" height="%.1f" rx="7" fill="none" stroke="%s" stroke-width="2.2"/>' % (W - 32, H - 56, TIER[tier]))
@@ -103,6 +116,6 @@ def peace_pipe(tier):
 
 for t in (1, 2, 3):
     mk = "Mk" + ["I", "II", "III"][t - 1]
-    reg(P + "FortuneAltar_" + mk, fortune_altar(t), cells=(2, 1))
+    reg(P + "FortuneAltar_" + mk, fortune_altar(t), kind="multi", cells=(2, 1))
     reg(P + "SkyAltar_" + mk, sky_altar(t), cells=(2, 2))
     reg(P + "PeacePipe_" + mk, peace_pipe(t))

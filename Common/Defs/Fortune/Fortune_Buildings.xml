@@ -44,6 +44,8 @@
 
   <ThingDef ParentName="DNDM_FortuneBase">
     <defName>DNDM_Fortune_FortuneAltar_MkI</defName>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
     <label>Devil's Fortune Altar Mk. I</label>
     <description>Pick any good event that can happen right now and it happens now. Luck is a renewable resource; this one renews every 3 days.</description>
     <designatorDropdown>DNDM_Group_Fortune_FortuneAltar</designatorDropdown>
@@ -51,6 +53,7 @@
     <tickerType>Rare</tickerType>
     <graphicData>
       <texPath>Things/DNDM/Fortune/FortuneAltar_MkI</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
     </graphicData>
     <uiOrder>3701</uiOrder>
@@ -70,6 +73,8 @@
 
   <ThingDef ParentName="DNDM_FortuneBase">
     <defName>DNDM_Fortune_FortuneAltar_MkII</defName>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
     <label>Devil's Fortune Altar Mk. II</label>
     <description>Pick any good event that can happen right now and it happens now. Luck is a renewable resource; this one renews every 1 day.</description>
     <designatorDropdown>DNDM_Group_Fortune_FortuneAltar</designatorDropdown>
@@ -77,6 +82,7 @@
     <tickerType>Rare</tickerType>
     <graphicData>
       <texPath>Things/DNDM/Fortune/FortuneAltar_MkII</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
     </graphicData>
     <uiOrder>3702</uiOrder>
@@ -96,6 +102,8 @@
 
   <ThingDef ParentName="DNDM_FortuneBase">
     <defName>DNDM_Fortune_FortuneAltar_MkIII</defName>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
     <label>Devil's Fortune Altar Mk. III</label>
     <description>Pick any good event that can happen right now and it happens now. No cooldown. Luck is whatever you say it is.</description>
     <designatorDropdown>DNDM_Group_Fortune_FortuneAltar</designatorDropdown>
@@ -103,6 +111,7 @@
     <tickerType>Rare</tickerType>
     <graphicData>
       <texPath>Things/DNDM/Fortune/FortuneAltar_MkIII</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
     </graphicData>
     <uiOrder>3703</uiOrder>
@@ -122,6 +131,7 @@
 
   <ThingDef ParentName="DNDM_FortuneBase">
     <defName>DNDM_Fortune_SkyAltar_MkI</defName>
+    <rotatable>true</rotatable>
     <label>Devil's Sky Altar Mk. I</label>
     <description>Keeps a good condition of your choice (default: aurora) and clear weather for as long as it stands.</description>
     <designatorDropdown>DNDM_Group_Fortune_SkyAltar</designatorDropdown>
@@ -148,6 +158,7 @@
 
   <ThingDef ParentName="DNDM_FortuneBase">
     <defName>DNDM_Fortune_SkyAltar_MkII</defName>
+    <rotatable>true</rotatable>
     <label>Devil's Sky Altar Mk. II</label>
     <description>Keeps a good condition of your choice (default: aurora) and clear weather for as long as it stands. Ends harmful conditions on the map (not the ones of quests or of a ship part).</description>
     <designatorDropdown>DNDM_Group_Fortune_SkyAltar</designatorDropdown>
@@ -174,6 +185,7 @@
 
   <ThingDef ParentName="DNDM_FortuneBase">
     <defName>DNDM_Fortune_SkyAltar_MkIII</defName>
+    <rotatable>true</rotatable>
     <label>Devil's Sky Altar Mk. III</label>
     <description>Keeps a good condition of your choice (default: aurora) and clear weather for as long as it stands. Ends harmful conditions on the map (not the ones of quests or of a ship part). Harmful conditions that start are turned away at once.</description>
     <designatorDropdown>DNDM_Group_Fortune_SkyAltar</designatorDropdown>

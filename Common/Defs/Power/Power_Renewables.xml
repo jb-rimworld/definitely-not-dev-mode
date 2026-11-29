@@ -72,6 +72,7 @@
 
   <ThingDef ParentName="BuildingBase">
     <defName>DNDM_SolarPanel</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Renewables</designatorDropdown>
     <label>Devil's Solar Panel</label>
     <description>Vanilla solar mechanics with ten times the enthusiasm (adjustable in the mod settings). Still does not work in the dark, because physics were not part of the cheat menu.</description>
@@ -90,7 +91,6 @@
       </damageData>
     </graphicData>
     <castEdgeShadows>true</castEdgeShadows>
-    <rotatable>false</rotatable>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>

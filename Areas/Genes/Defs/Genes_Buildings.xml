@@ -309,12 +309,12 @@
   <!-- ===== Devil's Gestator: gizmo -> pick mechanitor -> pick mech -> mech spawns, bound to the mechanitor ===== -->
   <ThingDef ParentName="DNDM_GenesBuildingBase">
     <defName>DNDM_Mechs_Gestator</defName>
+    <rotatable>true</rotatable>
     <designatorDropdown>DNDM_Group_Gestator</designatorDropdown>
     <label>Devil's Gestator</label>
     <description>Makes the mech you pick, now, for free.</description>
     <thingClass>DNDM.Building_DNDMGestator</thingClass>
     <size>(2,2)</size>
-    <rotatable>false</rotatable>
     <graphicData>
       <texPath>DNDM/Genes/Buildings/DevilGestator</texPath>
       <graphicClass>Graphic_Single</graphicClass>

@@ -210,6 +210,8 @@
 
   <ThingDef ParentName="DNDM_AngelThreatsBase">
     <defName>DNDM_AngelThreats_Choir_MkI</defName>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
     <label>Angel's Choir Mk. I</label>
     <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 1 more raid of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
@@ -217,7 +219,7 @@
     <size>(2,1)</size>
     <graphicData>
       <texPath>Things/DNDM/Angel/Threats/Choir_MkI</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
+      <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
       <shadowData>
         <volume>(1.2, 0.5, 0.4)</volume>
@@ -253,6 +255,8 @@
 
   <ThingDef ParentName="DNDM_AngelThreatsBase">
     <defName>DNDM_AngelThreats_Choir_MkII</defName>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
     <label>Angel's Choir Mk. II</label>
     <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 2 more raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
@@ -260,7 +264,7 @@
     <size>(2,1)</size>
     <graphicData>
       <texPath>Things/DNDM/Angel/Threats/Choir_MkII</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
+      <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
       <shadowData>
         <volume>(1.2, 0.5, 0.4)</volume>
@@ -296,6 +300,8 @@
 
   <ThingDef ParentName="DNDM_AngelThreatsBase">
     <defName>DNDM_AngelThreats_Choir_MkIII</defName>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
     <label>Angel's Choir Mk. III</label>
     <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 4 more raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
@@ -303,7 +309,7 @@
     <size>(2,1)</size>
     <graphicData>
       <texPath>Things/DNDM/Angel/Threats/Choir_MkIII</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
+      <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,1)</drawSize>
       <shadowData>
         <volume>(1.2, 0.5, 0.4)</volume>
@@ -456,6 +462,7 @@
 
   <ThingDef ParentName="DNDM_AngelThreatsBase">
     <defName>DNDM_AngelThreats_Summoning_MkI</defName>
+    <rotatable>true</rotatable>
     <label>Angel's Summoning Circle Mk. I</label>
     <description>A ring of white stones that the local wildlife takes personally. Every 4 days a manhunter pack with 50 % of the map's threat points arrives at the edge of the map (mechanoids instead: settings). Has an off switch, for the faint of heart. Exercise, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Summoning</designatorDropdown>
@@ -494,6 +501,7 @@
 
   <ThingDef ParentName="DNDM_AngelThreatsBase">
     <defName>DNDM_AngelThreats_Summoning_MkII</defName>
+    <rotatable>true</rotatable>
     <label>Angel's Summoning Circle Mk. II</label>
     <description>A ring of white stones that the local wildlife takes personally. Every 2 days a manhunter pack with 100 % of the map's threat points arrives at the edge of the map (mechanoids instead: settings). Has an off switch, for the faint of heart. Exercise, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Summoning</designatorDropdown>
@@ -532,6 +540,7 @@
 
   <ThingDef ParentName="DNDM_AngelThreatsBase">
     <defName>DNDM_AngelThreats_Summoning_MkIII</defName>
+    <rotatable>true</rotatable>
     <label>Angel's Summoning Circle Mk. III</label>
     <description>A ring of white stones that the local wildlife takes personally. Every 1 day a manhunter pack with 200 % of the map's threat points arrives at the edge of the map (mechanoids instead: settings). Has an off switch, for the faint of heart. Exercise, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Summoning</designatorDropdown>
