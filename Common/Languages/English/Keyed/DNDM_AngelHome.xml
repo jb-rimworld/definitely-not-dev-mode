@@ -8,10 +8,11 @@
   <DNDM_AngelHome_Silver_Only>silver</DNDM_AngelHome_Silver_Only>
   <DNDM_AngelHome_Silver_Gold>silver and gold</DNDM_AngelHome_Silver_Gold>
   <DNDM_AngelHome_Revive_On> Downed enemies heal ten times faster until they can stand again. Everyone deserves a second chance, mostly at your expense.</DNDM_AngelHome_Revive_On>
-  <DNDM_AngelHome_Inspect_TurretCorrective>Corrective mode: stuns and bruises, cannot kill.</DNDM_AngelHome_Inspect_TurretCorrective>
+  <DNDM_AngelHome_Inspect_TurretCorrective>Corrective mode: always stuns, bruises only the healthy (above 60 % health, below 40 % pain). Not meant to kill.</DNDM_AngelHome_Inspect_TurretCorrective>
   <DNDM_AngelHome_Inspect_TurretReal>Real bullets. Nobody asked the colonists.</DNDM_AngelHome_Inspect_TurretReal>
   <DNDM_AngelHome_Inspect_Mercy>Heals hostile pawns within {1} cells: {0} HP an hour.</DNDM_AngelHome_Inspect_Mercy>
   <DNDM_AngelHome_Inspect_Tithe>At midnight {0} of the silver on the map goes to a good cause.</DNDM_AngelHome_Inspect_Tithe>
+  <DNDM_AngelHome_Inspect_TitheGold>At midnight {0} of the silver and the gold on the map goes to a good cause.</DNDM_AngelHome_Inspect_TitheGold>
   <DNDM_AngelHome_Inspect_Vanity>Beauty within {0} cells counts backwards.</DNDM_AngelHome_Inspect_Vanity>
   <DNDM_AngelHome_TitheMessage>The Angels collected {0} for a good cause.</DNDM_AngelHome_TitheMessage>
   <DNDM_AngelHome_Desc_FeatherFloor1>A cloud-soft tile that is lovely underfoot for everyone it was not built for. It slows only {1} to {0} of their normal speed; strangers, raiders and wildlife glide across it as if it were any floor. Character building, as intended.</DNDM_AngelHome_Desc_FeatherFloor1>

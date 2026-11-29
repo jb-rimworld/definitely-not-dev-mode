@@ -24,6 +24,8 @@ namespace DNDM
         public const int SweepTicks = 1000;
         /// <summary>A condition that failed to start (ended itself in Init, crashed) is not tried again for this long.</summary>
         public const int RetryTicks = 2500;
+        /// <summary>A condition whose building is being replaced (tier change, gravship) waits this long for the new one before the sweep ends it.</summary>
+        public const int GraceTicks = 750;
 
         public enum Result { None, Kept, Started, Waiting, Blocked, Failed }
 
@@ -32,6 +34,8 @@ namespace DNDM
             public GameCondition cond;
             public string key;
             public readonly Dictionary<Thing, int> sources = new Dictionary<Thing, int>();
+            /// <summary>Until this tick a kept condition without sources is not ended (its building is being replaced).</summary>
+            public int graceUntil = -1;
         }
 
         sealed class PerMap
@@ -45,6 +49,17 @@ namespace DNDM
 
         /// <summary>The condition the keeper is registering right now (the Devil's Sky Altar must not turn it away).</summary>
         public static GameCondition Starting { get; private set; }
+
+        // nothing of a game that was left stays known (its maps are never despawned)
+        static DNDMConditionKeeper() { DNDMAngel.GameReset += Reset; }
+
+        /// <summary>Forgets every map (a new game or a load; tests use it to stand for a load: the sources then adopt their saved ids).</summary>
+        public static void Reset()
+        {
+            maps.Clear();
+            known.Clear();
+            Starting = null;
+        }
 
         static PerMap Of(Map map)
         {
@@ -120,8 +135,43 @@ namespace DNDM
             }
             try { k.cond.TicksLeft = KeepTicksFor(k.cond); } catch (Exception) { }
             k.sources[source] = now;
+            k.graceUntil = -1;
             cond = k.cond;
             return res;
+        }
+
+        /// <summary>
+        /// A source that saved the uniqueIDs of its conditions takes them back at once: after a load (from PostSpawnSetup, before any
+        /// building of the map pulses) or as the new building of a tier change. Conditions that are no longer active are skipped; one that
+        /// matches none of <paramref name="keys"/> is adopted under its own key, so the source's next pulse ends it like any dropped pick.
+        /// From then on the keeper owns them (the Devil's Sky Altar leaves them alone) and its sweep and release work from the first tick.
+        /// </summary>
+        public static int Adopt(Map map, Thing source, IEnumerable<string> keys, IList<int> ids)
+        {
+            if (map == null || source == null || ids == null || ids.Count == 0) return 0;
+            var pm = Of(map);
+            int now = Find.TickManager?.TicksGame ?? 0;
+            var keyList = keys?.Where(k => !k.NullOrEmpty()).ToList() ?? new List<string>();
+            int n = 0;
+            foreach (int id in ids)
+            {
+                var c = map.gameConditionManager.ActiveConditions.FirstOrDefault(x => x.uniqueID == id);
+                if (c == null) continue;
+                var k = pm.kept.FirstOrDefault(x => x.cond == c);
+                if (k == null)
+                {
+                    string key = keyList.FirstOrDefault(x => DNDMSkyLore.Matches(x, c)) ?? DNDMSkyLore.KeyOf(c);
+                    if (key == null) continue;
+                    if (pm.kept.Any(x => x.key == key && x.cond != c && Active(map, x.cond))) continue;   // that key is kept by another condition already
+                    pm.kept.RemoveAll(x => x.key == key);
+                    k = new Kept { cond = c, key = key };
+                    pm.kept.Add(k);
+                }
+                k.sources[source] = now;
+                k.graceUntil = -1;
+                n++;
+            }
+            return n;
         }
 
         static IEnumerable<GameCondition> ActiveOn(Map map)
@@ -142,17 +192,21 @@ namespace DNDM
 
         /// <summary>
         /// <paramref name="source"/> no longer keeps anything except <paramref name="keep"/> (null = nothing). Conditions without any
-        /// source left end now, unless <paramref name="endNow"/> is false (a tier change: the new building adopts them within a pulse).
+        /// source left end now, unless <paramref name="endNow"/> is false (a tier change: the new building adopts them at once in
+        /// CopyTierStateFrom; until then, for <see cref="GraceTicks"/>, the sweep leaves them alone).
         /// </summary>
         public static void Release(Map map, Thing source, ICollection<string> keep = null, bool endNow = true)
         {
             if (!TryOf(map, out var pm)) return;
+            int now = Find.TickManager?.TicksGame ?? 0;
             for (int i = pm.kept.Count - 1; i >= 0; i--)
             {
                 var k = pm.kept[i];
                 if (keep != null && keep.Contains(k.key)) continue;
                 if (!k.sources.Remove(source)) continue;
-                if (k.sources.Count == 0 && endNow) { pm.kept.RemoveAt(i); End(map, k.cond); }
+                if (k.sources.Count > 0) continue;
+                if (endNow) { pm.kept.RemoveAt(i); End(map, k.cond); }
+                else k.graceUntil = now + GraceTicks;
             }
         }
 
@@ -170,7 +224,11 @@ namespace DNDM
                     int last = k.sources[s];
                     if (s == null || s.Destroyed || !s.Spawned || s.Map != map || last > now || now - last > SweepTicks) k.sources.Remove(s);
                 }
-                if (k.sources.Count == 0) { pm.kept.RemoveAt(i); End(map, k.cond); }
+                if (k.sources.Count == 0)
+                {
+                    if (k.graceUntil >= 0 && now < k.graceUntil && k.graceUntil - now <= GraceTicks) continue;   // its building is being replaced
+                    pm.kept.RemoveAt(i); End(map, k.cond);
+                }
             }
         }
 
@@ -293,6 +351,25 @@ namespace DNDM
         }
 
         public static GameConditionDef DefOf(string key) => DefOf(key, out _);
+
+        static Gender GenderOf(GameCondition c)
+            => c is GameCondition_PsychicEmanation e ? e.gender : c is GameCondition_PsychicSuppression s ? s.gender : Gender.None;
+
+        /// <summary>The key of a running condition ("ToxicFallout", "PsychicDrone|Female"); null for none.</summary>
+        public static string KeyOf(GameCondition c)
+        {
+            if (c?.def == null) return null;
+            if (!NeedsGender(c.def)) return c.def.defName;
+            var g = GenderOf(c);
+            return g == Gender.None ? c.def.defName : c.def.defName + "|" + g;
+        }
+
+        /// <summary>True when the running condition is what the key names (def, and the gender where the key has one).</summary>
+        public static bool Matches(string key, GameCondition c)
+        {
+            if (c?.def == null || DefOf(key, out Gender g) != c.def) return false;
+            return g == Gender.None || GenderOf(c) == g;
+        }
 
         public static string Label(string key)
         {

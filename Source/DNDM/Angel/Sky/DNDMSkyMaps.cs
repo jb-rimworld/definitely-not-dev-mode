@@ -40,6 +40,17 @@ namespace DNDM
         static Map lastMap;
         static DNDMSkyMaps lastState;
 
+        // the maps of a game that was left must not stay referenced
+        static DNDMSkyMaps() { DNDMAngel.GameReset += Reset; }
+
+        /// <summary>Forgets every map (a new game or a load).</summary>
+        public static void Reset()
+        {
+            table.Clear();
+            lastMap = null;
+            lastState = null;
+        }
+
         /// <summary>The state object of a map, without refreshing it.</summary>
         public static DNDMSkyMaps Of(Map map)
         {

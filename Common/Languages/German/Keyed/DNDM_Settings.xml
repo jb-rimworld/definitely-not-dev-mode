@@ -856,11 +856,11 @@
   <DNDM.Setting.dndm.angeldecayRustRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayRustRadiusIII>
   <DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>Felder um den Rostnimbus Mk. III, in denen Dinge rosten; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>
   <DNDM.Setting.dndm.angeldecayRustDeteriorationI>Verfall x Mk. I</DNDM.Setting.dndm.angeldecayRustDeteriorationI>
-  <DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>Gegenstände in Reichweite des Rostnimbus Mk. I verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>Gegenstände in Reichweite des Rostnimbus Mk. I verfallen so viel mal schneller, auch drinnen unter einem Dach; Dinge im Regal behalten dessen Schutz (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>
   <DNDM.Setting.dndm.angeldecayRustDeteriorationII>Verfall x Mk. II</DNDM.Setting.dndm.angeldecayRustDeteriorationII>
-  <DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. II verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. II verfallen so viel mal schneller, auch drinnen unter einem Dach; Dinge im Regal behalten dessen Schutz (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>
   <DNDM.Setting.dndm.angeldecayRustDeteriorationIII>Verfall x Mk. III</DNDM.Setting.dndm.angeldecayRustDeteriorationIII>
-  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. III verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. III verfallen so viel mal schneller, auch drinnen unter einem Dach; Dinge im Regal behalten dessen Schutz (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>
   <DNDM.Setting.dndm.angeldecayRustRotI>Fäulnis x Mk. I</DNDM.Setting.dndm.angeldecayRustRotI>
   <DNDM.Setting.dndm.angeldecayRustRotI.Desc>Essen und Leichen in Reichweite des Rostnimbus Mk. I verderben so viel mal schneller (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotI.Desc>
   <DNDM.Setting.dndm.angeldecayRustRotII>Fäulnis x Mk. II</DNDM.Setting.dndm.angeldecayRustRotII>
@@ -1036,13 +1036,13 @@
   <DNDM.Setting.dndm.angelhomeTurretCooldownIII>Salvenpause Mk. III (s)</DNDM.Setting.dndm.angelhomeTurretCooldownIII>
   <DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>Sekunden zwischen den Salven des Mahngeschützes Mk. III (Standard 2 / 1,6 / 1,2).</DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>
   <DNDM.Setting.dndm.angelhomeTurretBruiseI>Mahnschaden Mk. I</DNDM.Setting.dndm.angelhomeTurretBruiseI>
-  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Die Betäubung trifft immer; die Prellung gibt es nur, solange die Person über 60 % Gesundheit und unter 40 % Schmerz liegt. Gebäude, die eingehenden Schaden erhöhen (Engels-Zerbrechlichkeitsfeld), machen die Prellung größer.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
   <DNDM.Setting.dndm.angelhomeTurretBruiseII>Mahnschaden Mk. II</DNDM.Setting.dndm.angelhomeTurretBruiseII>
-  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Die Betäubung trifft immer; die Prellung gibt es nur, solange die Person über 60 % Gesundheit und unter 40 % Schmerz liegt. Gebäude, die eingehenden Schaden erhöhen (Engels-Zerbrechlichkeitsfeld), machen die Prellung größer.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
   <DNDM.Setting.dndm.angelhomeTurretBruiseIII>Mahnschaden Mk. III</DNDM.Setting.dndm.angelhomeTurretBruiseIII>
-  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Die Betäubung trifft immer; die Prellung gibt es nur, solange die Person über 60 % Gesundheit und unter 40 % Schmerz liegt. Gebäude, die eingehenden Schaden erhöhen (Engels-Zerbrechlichkeitsfeld), machen die Prellung größer.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
   <DNDM.Setting.dndm.angelhomeTurretRealBullets>Echte Kugeln</DNDM.Setting.dndm.angelhomeTurretRealBullets>
-  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Aus (Standard): Mahnschüsse betäuben und prellen nur und können nie töten. An: gewöhnliche Kugeln mit dem Schaden darunter. Deine Kolonist:innen werden es dir nicht danken.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Aus (Standard): Mahnschüsse betäuben und prellen nur, und geprellt werden nur Gesunde, also bringt das Geschütz allein niemanden zu Fall oder um. An: gewöhnliche Kugeln mit dem Schaden darunter. Deine Kolonist:innen werden es dir nicht danken.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
   <DNDM.Setting.dndm.angelhomeTurretRealI>Kugelschaden Mk. I</DNDM.Setting.dndm.angelhomeTurretRealI>
   <DNDM.Setting.dndm.angelhomeTurretRealI.Desc>Schaden einer echten Kugel des Geschützes Mk. I (Standard 10 / 20 / 40); nur mit „Echte Kugeln“.</DNDM.Setting.dndm.angelhomeTurretRealI.Desc>
   <DNDM.Setting.dndm.angelhomeTurretRealII>Kugelschaden Mk. II</DNDM.Setting.dndm.angelhomeTurretRealII>
@@ -1262,7 +1262,7 @@
   <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>Herold Mk. III: Faktor Bedrohungspunkte</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>
   <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>Alle Bedrohungspunkte der Karte werden damit multipliziert, solange ein Herold Mk. III steht (nur mit eigenen Faktoren).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>
   <DNDM.Setting.dndm.angelthreatsMaxPoints>Höchstens so viele Bedrohungspunkte</DNDM.Setting.dndm.angelthreatsMaxPoints>
-  <DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>Herolde, Verhängnisaltäre, Beschwörungskreise und der Chor treiben eine Bedrohung nie über so viele Punkte (die eigenen Punkte von Vanilla können trotzdem höher sein); Standard 20.000.</DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>
+  <DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>Herolde, Verhängnisaltäre, Beschwörungskreise und der Chor treiben eine Bedrohung nie über so viele Punkte (die eigenen Punkte von Vanilla können trotzdem höher sein), und die zusätzlichen Raids des Chors zu einem Raid teilen sich so viele. Unterhalb der Grenze multiplizieren sich die Faktoren: Verhängnisaltar und Beschwörungskreis gehen von den Punkten der Karte aus, in denen der Faktor eines Herolds schon steckt. Standard 20.000.</DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirExtraMkI>Chor Mk. I: zusätzliche Raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkI>
   <DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>Jeder feindliche Raid auf der Karte kommt mit so vielen weiteren Raids derselben Fraktion, jeder von einer eigenen Seite (Standard 1).</DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirExtraMkII>Chor Mk. II: zusätzliche Raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkII>
@@ -1272,7 +1272,9 @@
   <DNDM.Setting.dndm.angelthreatsChoirShare>Punkte jedes zusätzlichen Raids</DNDM.Setting.dndm.angelthreatsChoirShare>
   <DNDM.Setting.dndm.angelthreatsChoirShare.Desc>Anteil an den Punkten des ursprünglichen Raids, den jeder zusätzliche Raid bekommt (100 % = genauso stark).</DNDM.Setting.dndm.angelthreatsChoirShare.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirQuests>Auch Quest-Raids bringen Begleitung</DNDM.Setting.dndm.angelthreatsChoirQuests>
-  <DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>Aus (Standard): Nur Raids des Erzählers und des Verhängnisaltars werden vervielfacht; an: auch Quest-Raids.</DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>Aus (Standard): Nur Raids des Erzählers und des Verhängnisaltars werden vervielfacht (Beschwörungskreis und Posaune haben unten einen eigenen Schalter); an: auch Quest-Raids.</DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirOwnThreats>Auch Raids von Beschwörungskreis und Posaune bringen Begleitung</DNDM.Setting.dndm.angelthreatsChoirOwnThreats>
+  <DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>Aus (Standard): Raids, die Beschwörungskreis und Posaune rufen, kommen allein, mit genau den Punkten, die diese Gebäude versprechen; an: Der Chor vervielfacht auch sie. Die Raids des Verhängnisaltars bekommen immer Begleitung.</DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters>Ein Brief pro zusätzlichem Raid</DNDM.Setting.dndm.angelthreatsChoirAllLetters>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>Aus (Standard): Der Brief des ersten Raids sagt, wie viele noch kommen; an: Jeder zusätzliche Raid schickt einen eigenen Brief.</DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>Verhängnisaltar Mk. I: Abklingzeit (Tage)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>

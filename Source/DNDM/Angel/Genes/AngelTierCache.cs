@@ -16,6 +16,9 @@ namespace DNDM
         static readonly Dictionary<(int, string), Entry> cache = new Dictionary<(int, string), Entry>();
         public const int StaleTicks = 250;
 
+        // map ids repeat between games (usually 0): forget the old game's tiers when the next one starts
+        static AngelDlcbTiers() { DNDMAngel.GameReset += Clear; }
+
         /// <summary>The three tier defs of a family (looked up once).</summary>
         public static ThingDef[] Defs(string area, string family)
         {

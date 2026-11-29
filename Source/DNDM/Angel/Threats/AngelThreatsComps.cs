@@ -245,14 +245,14 @@ namespace DNDM
                     raidStrategy = RaidStrategyDefOf.ImmediateAttack, raidArrivalMode = PawnsArrivalModeDefOf.EdgeWalkIn,
                 };
                 AngelThreatsFire.Sign(parms, line);
-                if (AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, parms)) return true;
+                if (AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, parms, choirJoins: false)) return true;
             }
             // a manhunter pack; too few points for any animal of the biome: double them (up to 4 times, within the cap)
             for (int i = 0; i < 5; i++)
             {
                 var parms = new IncidentParms { target = map, points = pts, forced = true };
                 AngelThreatsFire.Sign(parms, line);
-                if (AngelThreatsFire.Fire(IncidentDefOf.ManhunterPack, parms)) return true;
+                if (AngelThreatsFire.Fire(IncidentDefOf.ManhunterPack, parms, choirJoins: false)) return true;
                 float more = AngelThreatsModule.Capped(Mathf.Max(pts * 2f, 100f), 0f);
                 if (more <= pts) break;
                 pts = more;
@@ -278,7 +278,7 @@ namespace DNDM
             if (!parent.Spawned) return false;
             if (!AngelThreatsFire.TrumpetPick(parent.Map, M.trumpetBigChance, out var def, out var parms)) return false;
             AngelThreatsFire.Sign(parms, "DNDM_AngelThreats_TrumpetLetter".Translate(parent.LabelShort));
-            bool ok = AngelThreatsFire.Fire(def, parms);
+            bool ok = AngelThreatsFire.Fire(def, parms, choirJoins: false);
             if (ok) last = def;
             return ok;
         }
@@ -418,11 +418,23 @@ namespace DNDM
             parms.customLetterText = (parms.customLetterText.NullOrEmpty() ? "{BASETEXT}" : parms.customLetterText) + "\n\n" + line;
         }
 
-        /// <summary>Fires through the storyteller (forced parms: no effect on its own schedule).</summary>
-        public static bool Fire(IncidentDef def, IncidentParms parms)
+        [ThreadStatic] static int quiet;
+
+        /// <summary>True while the Summoning Circle or the Trumpet fires: the Choir leaves these raids alone (unless its setting says otherwise).</summary>
+        public static bool OwnFiring => quiet > 0;
+
+        /// <summary>
+        /// Fires through the storyteller (forced parms: no effect on its own schedule). <paramref name="choirJoins"/> false (Summoning
+        /// Circle, Trumpet): a Choir on the map does not multiply the raid, so the building's own points are what arrives. The Doom
+        /// Altar keeps the Choir (the contract: storyteller raids and the Doom Altar).
+        /// </summary>
+        public static bool Fire(IncidentDef def, IncidentParms parms, bool choirJoins = true)
         {
             if (def == null || parms == null) return false;
-            return Find.Storyteller.TryFire(new FiringIncident(def, null, parms));
+            if (choirJoins) return Find.Storyteller.TryFire(new FiringIncident(def, null, parms));
+            quiet++;
+            try { return Find.Storyteller.TryFire(new FiringIncident(def, null, parms)); }
+            finally { quiet--; }
         }
     }
 }

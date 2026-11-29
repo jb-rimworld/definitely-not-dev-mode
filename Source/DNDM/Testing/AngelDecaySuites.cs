@@ -190,10 +190,36 @@ namespace DNDM.Testing
             S(g, "dndm.angeldecayRustDeteriorationI", 30f);
             hpIn = wallIn.HitPoints;
             int pulses0 = rc.Pulses, worn0 = rc.Worn;
+            bool homeIn = map.areaManager.Home[wallIn.Position];
+            map.areaManager.Home[wallIn.Position] = false;   // colonists repair damaged walls in the home area (that made this check flaky)
             yield return 2500;
+            map.areaManager.Home[wallIn.Position] = homeIn;
             t.Check(rc.Worn - worn0 >= 40 && hpIn - wallIn.HitPoints >= 25 && wallOut.HitPoints >= hpOut - 1 && wallOut.HitPoints <= hpOut, "the building's own pulses wear the wall down (" + (rc.Worn - worn0) + " HP taken, " + (hpIn - wallIn.HitPoints) + " HP lost net of repairs, in 2,500 ticks and " + (rc.Pulses - pulses0) + " pulses at 1,500 a day; wall " + wallIn.HitPoints + "/" + wallIn.MaxHitPoints + ", " + wallIn.Stuff?.defName + ", halo working " + rc.Working + ", radius " + rc.Radius + ", base " + m.rustBuildingBase + ", x" + m.RustDeterioration(1) + ", hp/day " + m.RustBuildingHp(1) + ")");
             S(g, "dndm.angeldecayRustBuildingBase", 0.5f);
             S(g, "dndm.angeldecayRustDeteriorationI", 3f);
+
+            // a shelf keeps protecting what lies on it (review 2.1: the rust floor used to bypass it)
+            var shelfDef = DefDatabase<ThingDef>.GetNamedSilentFail("Shelf");
+            if (shelfDef != null)
+            {
+                IntVec3 shelfCell = center + new IntVec3(-3, 0, 0);   // in reach, clear of the two sealed rooms and the test walls
+                var shelf = Put(map, shelfDef, shelfCell, ThingDefOf.WoodLog);
+                var onShelf = Put(map, itemDef, shelf.Position);
+                bool prot = SteadyEnvironmentEffects.ProtectedByEdifice(onShelf.Position, map);
+                yield return 2;
+                t.Check(prot && det(onShelf) < plainRate * 0.5f && AngelSources.TierAt(map, AngelDecayModule.RustFamily, onShelf.Position) == 1,
+                    "a " + itemDef.label + " on a shelf in range keeps the shelf's protection (" + det(onShelf).ToString("0.00") + ", plain rate " + plainRate.ToString("0.00") + ", protected " + prot + ")");
+                Gone(onShelf); Gone(shelf);
+            }
+            else t.Note("no vanilla shelf def: shelf protection not checked");
+
+            // a game that is left keeps its things spawned: the reset at the next game start must drop every source of the old one
+            int resets0 = DNDMAngel.Resets;
+            t.Check(AngelSources.Any(AngelDecayModule.RustFamily) && AngelSources.TierAt(map, AngelDecayModule.RustFamily, inItem.Position) == 1, "before the reset the halo is registered");
+            DNDMAngel.ResetGameStatics();
+            t.Check(DNDMAngel.Resets == resets0 + 1 && !AngelSources.Any(AngelDecayModule.RustFamily) && AngelSources.BestAnywhere(AngelDecayModule.RustFamily) == 0,
+                "the game reset (new game / load) forgets every registered source: nothing of an old game counts on the new one's maps");
+            t.Check(Mathf.Abs(det(inItem) - bIn) < 0.001f, "after the reset the item deteriorates like any other (" + det(inItem).ToString("0.00") + ")");
             rust.Destroy(DestroyMode.Vanish);
             yield return 40;
             t.Check(Mathf.Abs(det(inItem) - bIn) < 0.001f, "halo gone: the item is back to " + bIn.ToString("0.00"));

@@ -103,6 +103,32 @@ namespace DNDM.Testing
             t.Check(Mathf.Abs(sBack - s0) < 0.01f && Mathf.Abs(mtbBack - mtb0) < 0.001f * mtb0, "breaches gone: strength " + sBack.ToString("0.0") + ", MTB " + mtbBack.ToString("0.00") + " back");
             Gone(ent); Gone(plat);
 
+            // a vanilla platform (no strength of its own) in a walled, roofed room: the walls, the light and the roof are what the breach
+            // scales too (review 2.1 thought a stat part would only see the base value; parts run in FinalizeValue, after the room's sum)
+            var vdef = ThingDef.Named("HoldingPlatform");
+            var inner = CellRect.CenteredOn(r.Min + new IntVec3(4, 0, 6), 3, 3);
+            Clear(map, inner.ExpandedBy(1));
+            BuildRoom(map, inner, made);
+            var vplat = Keep(Put(map, vdef, inner.CenterCell)) as Building_HoldingPlatform;
+            map.regionAndRoomUpdater.TryRebuildDirtyRegionsAndRooms();
+            yield return 20;   // the stat is cached for 15 ticks
+            AngelDlcbTiers.Clear();
+            float v0 = vplat.GetStatValue(StatDefOf.ContainmentStrength);
+            float vBase = vdef.statBases?.GetStatValueFromList(StatDefOf.ContainmentStrength, 0f) ?? 0f;
+            var vb = Keep(Put(map, U("Breach", 3), r.Min + new IntVec3(12, 0, 6)));
+            AngelDlcbTiers.Clear();
+            yield return 20;
+            float v3 = vplat.GetStatValue(StatDefOf.ContainmentStrength);
+            t.Check(v0 > vBase + 5f && Mathf.Abs(v3 - v0 * 0.25f) < 0.05f + v0 * 0.002f,
+                "Breach Mk. III on a vanilla platform in a walled room: " + v0.ToString("0.0") + " (own base " + vBase.ToString("0") + ", the rest from walls, light and roof) → " + v3.ToString("0.0") + " (x0.25 of all of it)");
+            Gone(vb);
+            AngelDlcbTiers.Clear();
+            yield return 20;
+            t.Check(Mathf.Abs(vplat.GetStatValue(StatDefOf.ContainmentStrength) - v0) < 0.05f, "breach gone: the room's strength is back (" + vplat.GetStatValue(StatDefOf.ContainmentStrength).ToString("0.0") + ")");
+            Gone(vplat);
+            foreach (var x in made.Where(x => x.def == ThingDefOf.Wall).ToList()) { Gone(x); made.Remove(x); }
+            foreach (var c in inner.ExpandedBy(1)) map.roofGrid.SetRoof(c, null);
+
             // ---------------- Void Lure -----------------------------------------------------------------------------------------------
             var pool = AngelUnknownLure.Pool;
             t.Check(pool.Count >= 8 && pool.Any(x => x.defName == "ShamblerSwarm") && pool.All(x => x.IsAnomalyIncident), "lure pool: " + pool.Count + " Anomaly threats (" + string.Join(", ", pool.Take(6).Select(x => x.defName)) + " ...)");

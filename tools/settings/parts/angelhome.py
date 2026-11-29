@@ -38,12 +38,12 @@ for i in range(3):
          "Salvenpause Mk. %s (s)" % R[i], "Sekunden zwischen den Salven des Mahngeschützes Mk. %s (Standard 2 / 1,6 / 1,2)." % R[i], "step=0.05")
 for i in range(3):
     nrow("IF", "turretBruise[%d]" % i, "dndm.angelhomeTurretBruise" + R[i], (1, 50), "Corrective damage Mk. %s" % R[i],
-         "Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.",
+         "Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. The stun always lands; the bruise is only dealt while the pawn is above 60 % health and below 40 % pain. Other buildings that raise incoming damage (Angel's Fragility Field) make the bruise bigger.",
          "Mahnschaden Mk. %s" % R[i],
-         "Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.")
+         "Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Die Betäubung trifft immer; die Prellung gibt es nur, solange die Person über 60 % Gesundheit und unter 40 % Schmerz liegt. Gebäude, die eingehenden Schaden erhöhen (Engels-Zerbrechlichkeitsfeld), machen die Prellung größer.")
 nb("turretRealBullets", "dndm.angelhomeTurretRealBullets", "Real bullets",
-   "Off (default): corrective shots only stun and bruise and can never kill. On: ordinary bullets with the damage below. Your colonists will not thank you.",
-   "Echte Kugeln", "Aus (Standard): Mahnschüsse betäuben und prellen nur und können nie töten. An: gewöhnliche Kugeln mit dem Schaden darunter. Deine Kolonist:innen werden es dir nicht danken.")
+   "Off (default): corrective shots only stun and bruise, and only healthy pawns get bruised, so the turret alone does not down or kill anybody. On: ordinary bullets with the damage below. Your colonists will not thank you.",
+   "Echte Kugeln", "Aus (Standard): Mahnschüsse betäuben und prellen nur, und geprellt werden nur Gesunde, also bringt das Geschütz allein niemanden zu Fall oder um. An: gewöhnliche Kugeln mit dem Schaden darunter. Deine Kolonist:innen werden es dir nicht danken.")
 for i in range(3):
     nrow("IF", "turretReal[%d]" % i, "dndm.angelhomeTurretReal" + R[i], (1, 500), "Bullet damage Mk. %s" % R[i],
          "Damage of one real bullet of the Mk. %s turret (default 10 / 20 / 40); only with \"Real bullets\"." % R[i],

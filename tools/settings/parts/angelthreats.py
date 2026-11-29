@@ -26,9 +26,9 @@ for _i in range(3):
          "Alle Bedrohungspunkte der Karte werden damit multipliziert, solange ein Herold Mk. %s steht (nur mit eigenen Faktoren)." % R[_i],
          "requires=" + _AT + "HeraldOwn:on")
 nrow("F", "maxPoints", _AT + "MaxPoints", (500, 100000), "Most threat points the Angels allow",
-     "Heralds, Doom Altars, Summoning Circles and the Choir never push one threat above this many points (vanilla's own points can still be higher); default 20,000.",
+     "Heralds, Doom Altars, Summoning Circles and the Choir never push one threat above this many points (vanilla's own points can still be higher), and the Choir's extra raids of one raid share this many between them. Factors stack below the cap: a Doom Altar's or Summoning Circle's points start from the map's points, which already carry a Herald's factor. Default 20,000.",
      "Höchstens so viele Bedrohungspunkte",
-     "Herolde, Verhängnisaltäre, Beschwörungskreise und der Chor treiben eine Bedrohung nie über so viele Punkte (die eigenen Punkte von Vanilla können trotzdem höher sein); Standard 20.000.",
+     "Herolde, Verhängnisaltäre, Beschwörungskreise und der Chor treiben eine Bedrohung nie über so viele Punkte (die eigenen Punkte von Vanilla können trotzdem höher sein), und die zusätzlichen Raids des Chors zu einem Raid teilen sich so viele. Unterhalb der Grenze multiplizieren sich die Faktoren: Verhängnisaltar und Beschwörungskreis gehen von den Punkten der Karte aus, in denen der Faktor eines Herolds schon steckt. Standard 20.000.",
      "step=500")
 
 group("Angel's Choir", "Engels-Chor")
@@ -41,8 +41,12 @@ nrow("P", "choirShare", _AT + "ChoirShare", (0.1, 2), "Points of every extra rai
      "Share of the original raid's points every extra raid gets (100 % = just as strong).",
      "Punkte jedes zusätzlichen Raids", "Anteil an den Punkten des ursprünglichen Raids, den jeder zusätzliche Raid bekommt (100 % = genauso stark).", "step=0.05")
 nb("choirQuests", _AT + "ChoirQuests", "Quest raids bring company too",
-   "Off (default): only raids of the storyteller and the Doom Altar are multiplied; on: quest raids as well.",
-   "Auch Quest-Raids bringen Begleitung", "Aus (Standard): Nur Raids des Erzählers und des Verhängnisaltars werden vervielfacht; an: auch Quest-Raids.")
+   "Off (default): only raids of the storyteller and the Doom Altar are multiplied (the Summoning Circle and the Trumpet have their own switch below); on: quest raids as well.",
+   "Auch Quest-Raids bringen Begleitung", "Aus (Standard): Nur Raids des Erzählers und des Verhängnisaltars werden vervielfacht (Beschwörungskreis und Posaune haben unten einen eigenen Schalter); an: auch Quest-Raids.")
+nb("choirOwnThreats", _AT + "ChoirOwnThreats", "Summoning Circle and Trumpet raids bring company too",
+   "Off (default): raids called by the Summoning Circle and the Trumpet come alone, with exactly the points those buildings promise; on: the Choir multiplies them as well. The Doom Altar's raids always get company.",
+   "Auch Raids von Beschwörungskreis und Posaune bringen Begleitung",
+   "Aus (Standard): Raids, die Beschwörungskreis und Posaune rufen, kommen allein, mit genau den Punkten, die diese Gebäude versprechen; an: Der Chor vervielfacht auch sie. Die Raids des Verhängnisaltars bekommen immer Begleitung.")
 nb("choirAllLetters", _AT + "ChoirAllLetters", "One letter per extra raid",
    "Off (default): the first raid's letter says how many more are coming; on: every extra raid sends its own letter.",
    "Ein Brief pro zusätzlichem Raid", "Aus (Standard): Der Brief des ersten Raids sagt, wie viele noch kommen; an: Jeder zusätzliche Raid schickt einen eigenen Brief.")

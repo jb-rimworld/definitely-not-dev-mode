@@ -10,8 +10,10 @@ namespace DNDM
     /// <summary>
     /// Angel's Choir: every enemy raid on a map with a working Choir arrives with +1 / +2 / +4 more raids of the same faction, strategy
     /// and arrival mode at once, each from its own spawn point (a copy of the parms with spawn centre, groups and lord reset; like the
-    /// old "Multiple Raids" mod). Quest raids only with the setting. One combined line in the first letter (setting: every raid its own
-    /// letter). Re-entrancy guard: the extra raids never bring company themselves.
+    /// old "Multiple Raids" mod). Quest raids only with the setting, the raids of the Summoning Circle and the Trumpet only with their
+    /// setting (the Doom Altar's always). The extras of one raid share the points cap (<see cref="DNDMThreatPoints.MaxPoints"/>) between
+    /// them. One combined line in the first letter (setting: every raid its own letter). Re-entrancy guard: the extra raids never bring
+    /// company themselves.
     /// Patched on IncidentWorker_RaidEnemy.TryExecuteWorker (it calls IncidentWorker_Raid.TryExecuteWorker and then counts the raid).
     /// </summary>
     [HarmonyPatch(typeof(IncidentWorker_RaidEnemy), "TryExecuteWorker")]
@@ -23,6 +25,8 @@ namespace DNDM
         public static int ExtraRaids;
         /// <summary>How many extra raids the last choir call launched (tests).</summary>
         public static int LastExtras;
+        /// <summary>The points every extra raid of the last choir call asked for (tests).</summary>
+        public static float LastExtraPoints;
 
         public struct State
         {
@@ -44,6 +48,7 @@ namespace DNDM
                 int tier = AngelThreatsCache.Best(map, AngelThreatsModule.Fam.Choir);
                 if (tier <= 0) return;
                 if (!m.choirQuests && (parms.quest != null || !parms.questTag.NullOrEmpty())) return;
+                if (!m.choirOwnThreats && AngelThreatsFire.OwnFiring) return;   // Summoning Circle and Trumpet: their own points, no company
                 int n = m.ChoirExtra(tier);
                 if (n <= 0) return;
                 __state.active = true;
@@ -67,6 +72,10 @@ namespace DNDM
             var m = AngelThreatsModule.Instance;
             float basePts = __state.points > 0f ? __state.points : parms.points;
             float pts = AngelThreatsModule.Capped(basePts * (m?.choirShare ?? 1f), basePts);
+            // the extras of one raid share the Angel's cap between them (a raid that is already above it may bring one more of its size)
+            float total = Mathf.Max(DNDMThreatPoints.MaxPoints, basePts);
+            if (pts * __state.extra > total) pts = total / __state.extra;
+            LastExtraPoints = pts;
             int ok = 0;
             depth++;
             try

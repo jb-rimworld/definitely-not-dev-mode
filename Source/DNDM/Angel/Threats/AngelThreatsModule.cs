@@ -48,6 +48,8 @@ namespace DNDM
         public bool choirQuests = false;
         /// <summary>Choir: every extra raid sends its own letter (default off: one combined line in the first letter).</summary>
         public bool choirAllLetters = false;
+        /// <summary>Choir: also the raids of the Summoning Circle and the Trumpet get company (default off: their points are what arrives).</summary>
+        public bool choirOwnThreats = false;
 
         /// <summary>Doom Altar: cooldown in days per tier.</summary>
         public float[] doomCooldown = { 3f, 1f, 0f };
@@ -176,7 +178,13 @@ namespace DNDM
         static readonly Dictionary<Map, (int tick, int version, int[] masks)> cache = new Dictionary<Map, (int, int, int[])>();
         static int version;
 
+        // the maps of a game that was left must not stay in the cache
+        static AngelThreatsCache() { DNDMAngel.GameReset += Clear; }
+
         public static void Invalidate() { version++; }
+
+        /// <summary>Forgets every map (a new game or a load).</summary>
+        public static void Clear() { cache.Clear(); version++; }
 
         /// <summary>Bit t (1..3) set = a working building of that tier of the family stands on the map.</summary>
         public static int Tiers(Map map, AngelThreatsModule.Fam fam)

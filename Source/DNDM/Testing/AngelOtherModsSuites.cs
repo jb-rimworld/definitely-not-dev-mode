@@ -1,7 +1,9 @@
 #if JB_TESTS
 // In-game suites of the Angel's areas for other mods (2.1, W7). Every suite is explicit: it needs its mod as an extra of the run
 // (lowercase packageIds!), e.g.
-//   jbmod <worktree> test dndm.angeldbh,dndm.angelvpe,dndm.angelce <label> dubwise.dubsbadhygiene vanillaexpanded.vpsycastse cetream.combatextended
+//   jbmod <worktree> test dndm.angeldbh,dndm.angelvpe,dndm.angelce <label> dubwise.dubsbadhygiene oskarpotocki.vanillafactionsexpanded.core
+//         vanillaexpanded.vpsycastse brrainz.harmony ceteam.combatextended
+// (VPE needs VFE Core in the run, else the game hangs while it starts the new game; CE's packageId is ceteam.combatextended.)
 // Combat Extended has no 1.7 build yet (it loads on 1.7 without content): its suite uses a stand-in stat and stand-in ammunition for what
 // only CE itself can provide, and says so in the check texts.
 using System;
@@ -261,9 +263,12 @@ namespace DNDM.Testing
                 var a2 = Keep(Drop(map, ThingDefOf.Steel, 75, r.Min + new IntVec3(6, 0, 4)));
                 var other = Keep(Drop(map, ThingDefOf.Silver, 100, r.Min + new IntVec3(8, 0, 4)));
                 int total0 = map.listerThings.ThingsOfDef(ThingDefOf.Steel).Sum(x => x.stackCount);
+                // every stack is rounded at random (the map's own steel too): allow 2 sigma of that rounding
+                int stacks0 = map.listerThings.ThingsOfDef(ThingDefOf.Steel).Count;
+                int tol = 2 + Mathf.CeilToInt(Mathf.Sqrt(stacks0));
                 int gone = DNDMQuartermaster.Audit(map, 0.08f, qm);
                 int total1 = map.listerThings.ThingsOfDef(ThingDefOf.Steel).Sum(x => x.stackCount);
-                t.Check(gone == total0 - total1 && gone >= (int)(total0 * 0.08f) - 2 && gone <= (int)(total0 * 0.08f) + 2 && gone > 0, "audit of 8 %: " + total0 + " ammunition -> " + total1 + " (" + gone + " gone, expected about " + (total0 * 0.08f).ToString("0.#") + ")");
+                t.Check(gone == total0 - total1 && gone >= (int)(total0 * 0.08f) - tol && gone <= (int)(total0 * 0.08f) + tol && gone > 0, "audit of 8 %: " + total0 + " ammunition in " + stacks0 + " stacks -> " + total1 + " (" + gone + " gone, expected about " + (total0 * 0.08f).ToString("0.#") + " ± " + tol + ")");
                 t.Check(other.stackCount == 100, "things that are not ammunition keep every unit");
                 var tiny = Keep(Drop(map, ThingDefOf.Steel, 1, r.Min + new IntVec3(10, 0, 4)));
                 for (int i = 0; i < 400; i++) { var one = ThingMaker.MakeThing(ThingDefOf.Steel); one.stackCount = 1; GenPlace.TryPlaceThing(one, r.Min + new IntVec3(12, 0, 6), map, ThingPlaceMode.Near); }
@@ -279,6 +284,9 @@ namespace DNDM.Testing
                 int p1 = DNDMQuartermaster.Pulse(map, 0, qm);
                 t.Check(p1 >= 0, "at midnight the audit runs (" + p1 + " taken)");
                 t.Check(DNDMQuartermaster.Pulse(map, 0, qm) == -1, "a second pulse in the same night does nothing");
+                DNDMQuartermaster.Forget();   // what a load (or another game) does to the per-session table
+                t.Check(DNDMQuartermaster.Pulse(map, 0, qm) == -1 && qm.TryGetComp<CompDNDMQuartermaster>()?.auditedDay >= 0,
+                    "a load in the same night: the day saved on the quartermaster stops a second audit");
                 // settings: Mk. II share
                 DNDMQuartermaster.ResetForTests();
                 g.Set("dndm.angelceAuditShare2", 0.5f); Apply();

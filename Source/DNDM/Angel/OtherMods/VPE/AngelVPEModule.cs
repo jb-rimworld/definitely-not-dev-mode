@@ -67,19 +67,29 @@ namespace DNDM
     {
         public static void Init()
         {
+            // each hook on its own: one that breaks after a VPE update must not take the other one with it
+            Type tHediff = null, tExt = null;
             try
             {
-                var tHediff = AccessTools.TypeByName("VanillaPsycastsExpanded.Hediff_PsycastAbilities");
-                var tExt = AccessTools.TypeByName("VanillaPsycastsExpanded.AbilityExtension_Psycast");
+                tHediff = AccessTools.TypeByName("VanillaPsycastsExpanded.Hediff_PsycastAbilities");
+                tExt = AccessTools.TypeByName("VanillaPsycastsExpanded.AbilityExtension_Psycast");
+            }
+            catch (Exception e) { OtherMods.Once("angelvpe.types", "Angel's Psychic Censor could not look up VPE's types: " + e.Message); }
+            var h = DNDMMod.Harmony;
+            try
+            {
                 var gain = tHediff == null ? null : AccessTools.Method(tHediff, "GainExperience", new[] { typeof(float), typeof(bool) });
-                var heat = tExt == null ? null : AccessTools.Method(tExt, "GetEntropyUsedByPawn", new[] { typeof(Pawn) });
-                var h = DNDMMod.Harmony;
                 if (gain != null)
                 {
                     h.Patch(gain, prefix: new HarmonyMethod(typeof(AngelVPEHooks), nameof(XpPrefix)));
                     AngelVPEModule.XpHooked = true;
                 }
                 else OtherMods.Once("angelvpe.xp", "Angel's Psychic Censor: Hediff_PsycastAbilities.GainExperience not found (a VPE update?): experience is not slowed down.");
+            }
+            catch (Exception e) { OtherMods.Once("angelvpe.xp", "Angel's Psychic Censor could not hook VPE's experience gain (" + e.Message + "): experience is not slowed down, neural heat still is."); }
+            try
+            {
+                var heat = tExt == null ? null : AccessTools.Method(tExt, "GetEntropyUsedByPawn", new[] { typeof(Pawn) });
                 if (heat != null)
                 {
                     h.Patch(heat, postfix: new HarmonyMethod(typeof(AngelVPEHooks), nameof(HeatPostfix)));
@@ -87,20 +97,21 @@ namespace DNDM
                 }
                 else OtherMods.Once("angelvpe.heat", "Angel's Psychic Censor: AbilityExtension_Psycast.GetEntropyUsedByPawn not found (a VPE update?): psycasts do not run hotter.");
             }
-            catch (Exception e) { OtherMods.Once("angelvpe.init", "Angel's Psychic Censor could not hook into VPE: " + e.Message); }
+            catch (Exception e) { OtherMods.Once("angelvpe.heat", "Angel's Psychic Censor could not hook VPE's neural heat (" + e.Message + "): psycasts do not run hotter, experience is still slowed."); }
         }
 
-        static void XpPrefix(Hediff __instance, ref float experienceGain)
+        // parameters by position (__0): a renamed parameter in a VPE update must not break the patch
+        static void XpPrefix(Hediff __instance, ref float __0)
         {
-            if (experienceGain <= 0f) return;
+            if (__0 <= 0f) return;
             float f = AngelVPEModule.XpFactorFor(__instance?.pawn);
-            if (f != 1f) experienceGain *= f;
+            if (f != 1f) __0 *= f;
         }
 
-        static void HeatPostfix(Pawn pawn, ref float __result)
+        static void HeatPostfix(Pawn __0, ref float __result)
         {
             if (__result <= 0f) return;
-            float f = AngelVPEModule.HeatFactorFor(pawn);
+            float f = AngelVPEModule.HeatFactorFor(__0);
             if (f != 1f) __result *= f;
         }
     }

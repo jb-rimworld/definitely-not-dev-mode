@@ -104,7 +104,15 @@ namespace DNDM.Testing
             // a tier change (and a load: the same adoption by uniqueID) keeps the running condition instead of restarting it
             var swapped = KitTiers.Swap(alt1, S("WeatherAltar", 2));
             Keep(swapped);
+            DNDMConditionKeeper.Sweep(map);   // the map's sweep may come before the new altar's first rare tick (review 2.1)
+            t.Check(swapped != null && SkyTestKit.Active(map, snap) && DNDMConditionKeeper.Owned(snap),
+                "tier change: the new altar takes the cold snap over at once, a sweep before its first pulse does not end it");
             if (swapped != null) { alt1 = swapped; ac1 = swapped.TryGetComp<CompDNDMWeatherAltar>(); SkyTestKit.Tick(swapped); }
+            // a building being replaced: its conditions wait out the grace time without a source
+            DNDMConditionKeeper.Release(map, alt1, null, endNow: false);
+            DNDMConditionKeeper.Sweep(map);
+            t.Check(SkyTestKit.Active(map, snap) && DNDMConditionKeeper.Owned(snap), "released for a replacement: the sweep leaves the cold snap alone during the grace time");
+            SkyTestKit.Tick(alt1);
             t.Check(swapped != null && SkyTestKit.Active(map, snap) && DNDMConditionKeeper.Owned(snap) && map.gameConditionManager.ActiveConditions.Count(c => c.def == GameConditionDefOf.ColdSnap) == 1,
                 "tier change Mk. I → II: the new altar adopts the running cold snap (same condition, no restart)");
             t.Check(map.gameConditionManager.GetActiveCondition(GameConditionDefOf.Eclipse) is GameCondition e2 && DNDMConditionKeeper.Owned(e2), "Mk. II opens its second slot (default: eclipse)");
@@ -145,6 +153,10 @@ namespace DNDM.Testing
             int mark = t.Mark();
             var probe = Keep(Put(map, S("WeatherAltar", 3), r.Min + new IntVec3(8, 0, 1)));
             probe.TryGetComp<CompFlickable>().DoFlick();   // no pulses of its own while probing
+            bool eclBefore = map.gameConditionManager.GetActiveCondition(GameConditionDefOf.Eclipse) != null;
+            probe.TryGetComp<CompDNDMWeatherAltar>().SetPick(0, "Eclipse");
+            t.Check(!eclBefore && map.gameConditionManager.GetActiveCondition(GameConditionDefOf.Eclipse) == null,
+                "a switched-off altar: picking a condition starts nothing (switch-off rule)");
             var skip = new HashSet<string> { "Flashstorm", "VolcanicDebris", "DeathPall", "BloodRain" };
             int started = 0, waited = 0, blocked = 0, failed = 0;
             var keys = DNDMSkyLore.Keys(d => true).Where(k => !skip.Contains(DNDMSkyLore.DefOf(k).defName)).ToList();
