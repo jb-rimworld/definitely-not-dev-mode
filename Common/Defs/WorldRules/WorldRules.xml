@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== World rules (area "WorldRules"): no buildings. The one def of the area is the mood thought. =====
+       Situational (so it is recomputed and never saved), one stage; the number comes from the setting itself (Thought_DNDMWorldMood overrides
+       the mood offset), and the thought exists only while the area is on and the offset is not 0. -->
+  <ThoughtDef>
+    <defName>DNDM_WorldRules_Mood</defName>
+    <label>world rules</label>
+    <thoughtClass>DNDM.Thought_DNDMWorldMood</thoughtClass>
+    <workerClass>DNDM.ThoughtWorker_DNDMWorldMood</workerClass>
+    <stages>
+      <li>
+        <label>world rules</label>
+        <description>That is just how the world is set up here. Somebody picked the number and I was not consulted.</description>
+        <baseMoodEffect>0</baseMoodEffect>
+      </li>
+    </stages>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>WorldRules</category>
+        <tier>0</tier>
+      </li>
+    </modExtensions>
+  </ThoughtDef>
+
+</Defs>
