@@ -703,7 +703,92 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroloss is removed.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Repair per pulse</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wound severity healed per android every 250 ticks.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare1>Mk. I: ammunition taken a day</DNDM.Setting.dndm.angelceAuditShare1>
+  <DNDM.Setting.dndm.angelceAuditShare1.Desc>Share of every ammunition stack on the map that vanishes "for audit" at midnight while a Quartermaster Mk. I works (default 3 %).</DNDM.Setting.dndm.angelceAuditShare1.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare2>Mk. II: ammunition taken a day</DNDM.Setting.dndm.angelceAuditShare2>
+  <DNDM.Setting.dndm.angelceAuditShare2.Desc>Share of every ammunition stack on the map that vanishes "for audit" at midnight while a Quartermaster Mk. II works (default 8 %).</DNDM.Setting.dndm.angelceAuditShare2.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare3>Mk. III: ammunition taken a day</DNDM.Setting.dndm.angelceAuditShare3>
+  <DNDM.Setting.dndm.angelceAuditShare3.Desc>Share of every ammunition stack on the map that vanishes "for audit" at midnight while a Quartermaster Mk. III works (default 20 %).</DNDM.Setting.dndm.angelceAuditShare3.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower1>Mk. I: reloading takes x</DNDM.Setting.dndm.angelceReloadSlower1>
+  <DNDM.Setting.dndm.angelceReloadSlower1.Desc>How many times longer your colonists need to reload while a Quartermaster Mk. I works on the map (default 1.5).</DNDM.Setting.dndm.angelceReloadSlower1.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower2>Mk. II: reloading takes x</DNDM.Setting.dndm.angelceReloadSlower2>
+  <DNDM.Setting.dndm.angelceReloadSlower2.Desc>How many times longer your colonists need to reload while a Quartermaster Mk. II works on the map (default 2).</DNDM.Setting.dndm.angelceReloadSlower2.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower3>Mk. III: reloading takes x</DNDM.Setting.dndm.angelceReloadSlower3>
+  <DNDM.Setting.dndm.angelceReloadSlower3.Desc>How many times longer your colonists need to reload while a Quartermaster Mk. III works on the map (default 3).</DNDM.Setting.dndm.angelceReloadSlower3.Desc>
+  <DNDM.Setting.dndm.angelceAuditCarried>Audit what colonists carry</DNDM.Setting.dndm.angelceAuditCarried>
+  <DNDM.Setting.dndm.angelceAuditCarried.Desc>Off (default): only ammunition lying around or in storage vanishes; on: what your colonists carry in their inventory is audited too.</DNDM.Setting.dndm.angelceAuditCarried.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1>Mk. I: bladder and hygiene fall x</DNDM.Setting.dndm.angeldbhLeakFactor1>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>How many times faster the bladder and hygiene of your colonists fall while a Leaky Pipe Mk. I works on the map (default 1.5). The strongest pipe counts, pipes never add up.</DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2>Mk. II: bladder and hygiene fall x</DNDM.Setting.dndm.angeldbhLeakFactor2>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>How many times faster the bladder and hygiene of your colonists fall while a Leaky Pipe Mk. II works on the map (default 2.5). The strongest pipe counts, pipes never add up.</DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3>Mk. III: bladder and hygiene fall x</DNDM.Setting.dndm.angeldbhLeakFactor3>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>How many times faster the bladder and hygiene of your colonists fall while a Leaky Pipe Mk. III works on the map (default 4). The strongest pipe counts, pipes never add up.</DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakBladder>Affects the bladder</DNDM.Setting.dndm.angeldbhLeakBladder>
+  <DNDM.Setting.dndm.angeldbhLeakBladder.Desc>The pipe speeds up the bladder need; off leaves it to Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakBladder.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene>Affects hygiene</DNDM.Setting.dndm.angeldbhLeakHygiene>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>The pipe speeds up the hygiene need; off leaves it to Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor1>Mk. I: psycaster experience x</DNDM.Setting.dndm.angelvpeXpFactor1>
+  <DNDM.Setting.dndm.angelvpeXpFactor1.Desc>How much of the psycaster experience your colonists gain is left while a Psychic Censor Mk. I works on the map (default 0.5). The strongest censor counts.</DNDM.Setting.dndm.angelvpeXpFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor2>Mk. II: psycaster experience x</DNDM.Setting.dndm.angelvpeXpFactor2>
+  <DNDM.Setting.dndm.angelvpeXpFactor2.Desc>How much of the psycaster experience your colonists gain is left while a Psychic Censor Mk. II works on the map (default 0.25). The strongest censor counts.</DNDM.Setting.dndm.angelvpeXpFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor3>Mk. III: psycaster experience x</DNDM.Setting.dndm.angelvpeXpFactor3>
+  <DNDM.Setting.dndm.angelvpeXpFactor3.Desc>How much of the psycaster experience your colonists gain is left while a Psychic Censor Mk. III works on the map (default 0.1). The strongest censor counts.</DNDM.Setting.dndm.angelvpeXpFactor3.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1>Mk. I: neural heat per psycast x</DNDM.Setting.dndm.angelvpeHeatFactor1>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. I works on the map (default 1.5).</DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2>Mk. II: neural heat per psycast x</DNDM.Setting.dndm.angelvpeHeatFactor2>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. II works on the map (default 2).</DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3>Mk. III: neural heat per psycast x</DNDM.Setting.dndm.angelvpeHeatFactor3>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. III works on the map (default 3).</DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed>Work speed</DNDM.Setting.dndm.worldrulesWorkSpeed>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>How fast your colonists and slaves work at everything (the global work speed stat). 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed>Research speed</DNDM.Setting.dndm.worldrulesResearchSpeed>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>How fast your colonists research. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed>Learning speed</DNDM.Setting.dndm.worldrulesLearningSpeed>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>How fast your colonists gain skill experience (the global learning factor). 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMiningYield>Mining yield</DNDM.Setting.dndm.worldrulesMiningYield>
+  <DNDM.Setting.dndm.worldrulesMiningYield.Desc>How much ore your colonists get out of the rock. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesMiningYield.Desc>
+  <DNDM.Setting.dndm.worldrulesHarvestYield>Plant harvest yield</DNDM.Setting.dndm.worldrulesHarvestYield>
+  <DNDM.Setting.dndm.worldrulesHarvestYield.Desc>How much your colonists get from every harvest. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesHarvestYield.Desc>
+  <DNDM.Setting.dndm.worldrulesButcheryYield>Butchery yield</DNDM.Setting.dndm.worldrulesButcheryYield>
+  <DNDM.Setting.dndm.worldrulesButcheryYield.Desc>How much meat and material your colonists get from butchering (flesh and mechanoids). 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesButcheryYield.Desc>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed>Construction speed</DNDM.Setting.dndm.worldrulesBuildSpeed>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>How fast your colonists build and deconstruct. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed>Move speed</DNDM.Setting.dndm.worldrulesMoveSpeed>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>How fast your colonists walk. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageColonists>Damage taken by colonists</DNDM.Setting.dndm.worldrulesDamageColonists>
+  <DNDM.Setting.dndm.worldrulesDamageColonists.Desc>How much damage your colonists take from every hit. Below 1 they are tougher, above 1 more fragile.</DNDM.Setting.dndm.worldrulesDamageColonists.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies>Damage taken by enemies</DNDM.Setting.dndm.worldrulesDamageEnemies>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>How much damage hostile pawns take from every hit (raiders, manhunters, mechanoids). Above 1 they fall faster, below 1 they stay up.</DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>
+  <DNDM.Setting.dndm.worldrulesHealSpeed>Healing speed</DNDM.Setting.dndm.worldrulesHealSpeed>
+  <DNDM.Setting.dndm.worldrulesHealSpeed.Desc>How fast your colonists' wounds heal on their own. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesHealSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesImmunityGain>Immunity gain</DNDM.Setting.dndm.worldrulesImmunityGain>
+  <DNDM.Setting.dndm.worldrulesImmunityGain.Desc>How fast your colonists build up immunity against diseases. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesImmunityGain.Desc>
+  <DNDM.Setting.dndm.worldrulesPainTolerance>Pain tolerance</DNDM.Setting.dndm.worldrulesPainTolerance>
+  <DNDM.Setting.dndm.worldrulesPainTolerance.Desc>How much pain your colonists can take before they go down (the pain shock threshold). Below 1 they fold earlier.</DNDM.Setting.dndm.worldrulesPainTolerance.Desc>
+  <DNDM.Setting.dndm.worldrulesHungerRate>Hunger rate</DNDM.Setting.dndm.worldrulesHungerRate>
+  <DNDM.Setting.dndm.worldrulesHungerRate.Desc>How fast your colonists get hungry. Above 1 they eat more, below 1 less.</DNDM.Setting.dndm.worldrulesHungerRate.Desc>
+  <DNDM.Setting.dndm.worldrulesRestFallRate>Tiredness rate</DNDM.Setting.dndm.worldrulesRestFallRate>
+  <DNDM.Setting.dndm.worldrulesRestFallRate.Desc>How fast your colonists get tired. Above 1 they need more sleep, below 1 less.</DNDM.Setting.dndm.worldrulesRestFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate>Boredom rate</DNDM.Setting.dndm.worldrulesJoyFallRate>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>How fast your colonists' recreation runs out. Above 1 they need more fun, below 1 less.</DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesMoodOffset>Mood offset</DNDM.Setting.dndm.worldrulesMoodOffset>
+  <DNDM.Setting.dndm.worldrulesMoodOffset.Desc>A flat mood bonus (or malus) for every colonist, shown as one thought called "World rules". 10 means +10 mood points, 0 does nothing.</DNDM.Setting.dndm.worldrulesMoodOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesBreakOffset>Mental break threshold offset</DNDM.Setting.dndm.worldrulesBreakOffset>
+  <DNDM.Setting.dndm.worldrulesBreakOffset.Desc>Added to the mood at which a colonist breaks down (0.05 = 5 mood points). Negative: they hold out longer; positive: they snap earlier. 0 does nothing.</DNDM.Setting.dndm.worldrulesBreakOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesThreatPoints>Threat points</DNDM.Setting.dndm.worldrulesThreatPoints>
+  <DNDM.Setting.dndm.worldrulesThreatPoints.Desc>Multiplies the points of every raid and other threat on every map. Above 1 bigger raids, below 1 smaller ones; the Angel's Herald and the Devil's Peace Pipe multiply on top.</DNDM.Setting.dndm.worldrulesThreatPoints.Desc>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth>Plant growth speed</DNDM.Setting.dndm.worldrulesPlantGrowth>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>How fast every plant grows, wild and sown. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>
+  <DNDM.Setting.dndm.worldrulesBuyPrice>Buy price</DNDM.Setting.dndm.worldrulesBuyPrice>
+  <DNDM.Setting.dndm.worldrulesBuyPrice.Desc>What traders charge you (silver itself never changes). Below 1 cheaper, above 1 dearer.</DNDM.Setting.dndm.worldrulesBuyPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesSellPrice>Sell price</DNDM.Setting.dndm.worldrulesSellPrice>
+  <DNDM.Setting.dndm.worldrulesSellPrice.Desc>What traders pay you (silver itself never changes). Above 1 you earn more, below 1 less.</DNDM.Setting.dndm.worldrulesSellPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesFoodRot>Food rot speed</DNDM.Setting.dndm.worldrulesFoodRot>
+  <DNDM.Setting.dndm.worldrulesFoodRot.Desc>How fast meals, raw food and eggs spoil (corpses are not affected). Above 1 they rot sooner, below 1 later.</DNDM.Setting.dndm.worldrulesFoodRot.Desc>
   <DNDM.SettingCat.AndroidBay>Android Bay</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsLeakyPipe>Angel's Leaky Pipe</DNDM.SettingCat.AngelsLeakyPipe>
+  <DNDM.SettingCat.AngelsPsychicCensor>Angel's Psychic Censor</DNDM.SettingCat.AngelsPsychicCensor>
+  <DNDM.SettingCat.AngelsQuartermaster>Angel's Quartermaster</DNDM.SettingCat.AngelsQuartermaster>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>
@@ -762,12 +847,25 @@
   <DNDM.SettingCat.Wealthandtexts>Wealth and texts</DNDM.SettingCat.Wealthandtexts>
   <DNDM.SettingCat.Window>Window</DNDM.SettingCat.Window>
   <DNDM.SettingCat.Workandpower>Work and power</DNDM.SettingCat.Workandpower>
+  <DNDM.SettingCat.Worldrulesbodyandhealth>World rules: body and health</DNDM.SettingCat.Worldrulesbodyandhealth>
+  <DNDM.SettingCat.Worldrulesmind>World rules: mind</DNDM.SettingCat.Worldrulesmind>
+  <DNDM.SettingCat.Worldrulesneeds>World rules: needs</DNDM.SettingCat.Worldrulesneeds>
+  <DNDM.SettingCat.Worldrulesworkandoutput>World rules: work and output</DNDM.SettingCat.Worldrulesworkandoutput>
+  <DNDM.SettingCat.Worldrulesworldandtrade>World rules: world and trade</DNDM.SettingCat.Worldrulesworldandtrade>
   <DNDM.Preset.subtle>Subtle</DNDM.Preset.subtle>
   <DNDM.Preset.subtle.Desc>Mk. I / II / III at x1.5 / x3 / x10: still cheating, but you can look people in the eye.</DNDM.Preset.subtle.Desc>
   <DNDM.Preset.generous>Generous</DNDM.Preset.generous>
   <DNDM.Preset.generous.Desc>Mk. I / II / III at x3 / x10 / x100: the default.</DNDM.Preset.generous.Desc>
   <DNDM.Preset.absurd>Absurd</DNDM.Preset.absurd>
   <DNDM.Preset.absurd.Desc>Mk. I / II / III at x10 / x100 / x1000: physics files a complaint.</DNDM.Preset.absurd.Desc>
+  <DNDM.Preset.worldeasier>World rules: easier</DNDM.Preset.worldeasier>
+  <DNDM.Preset.worldeasier.Desc>Everything a colony gets runs about 1.5 times better, everything that bites about a third less (only the world rule values; the switch itself stays as it is).</DNDM.Preset.worldeasier.Desc>
+  <DNDM.Preset.worldintended>World rules: as intended</DNDM.Preset.worldintended>
+  <DNDM.Preset.worldintended.Desc>Every world rule back to 1 (offsets to 0): the game as it ships.</DNDM.Preset.worldintended.Desc>
+  <DNDM.Preset.worldharder>World rules: harder</DNDM.Preset.worldharder>
+  <DNDM.Preset.worldharder.Desc>Everything a colony gets runs about a third worse, everything that bites about 1.5 times more.</DNDM.Preset.worldharder.Desc>
+  <DNDM.Preset.worldbrutal>World rules: brutal</DNDM.Preset.worldbrutal>
+  <DNDM.Preset.worldbrutal.Desc>Half the output, double the damage, double the hunger, 2.5 times the raids. The Angels call it a pleasant afternoon.</DNDM.Preset.worldbrutal.Desc>
   <DNDM.Compat.HearthHarbor.What>Adds the Hospitality area: Devil's Concierge, ATM, Croupier and Critic.</DNDM.Compat.HearthHarbor.What>
   <DNDM.Compat.VanillaExpandedFramework.What>Adds the Devil's Tap (every VE pipe network) and the War Totem.</DNDM.Compat.VanillaExpandedFramework.What>
   <DNDM.Compat.MiscRobots.What>Adds the Devil's Robot Station (Misc. Robots++ bots included).</DNDM.Compat.MiscRobots.What>

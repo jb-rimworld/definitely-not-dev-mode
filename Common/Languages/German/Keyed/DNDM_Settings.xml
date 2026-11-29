@@ -703,7 +703,92 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare1>Mk. I: Munition pro Tag</DNDM.Setting.dndm.angelceAuditShare1>
+  <DNDM.Setting.dndm.angelceAuditShare1.Desc>Anteil jedes Munitionsstapels auf der Karte, der um Mitternacht „zur Prüfung“ verschwindet, solange ein Quartiermeister Mk. I arbeitet (Standard 3 %).</DNDM.Setting.dndm.angelceAuditShare1.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare2>Mk. II: Munition pro Tag</DNDM.Setting.dndm.angelceAuditShare2>
+  <DNDM.Setting.dndm.angelceAuditShare2.Desc>Anteil jedes Munitionsstapels auf der Karte, der um Mitternacht „zur Prüfung“ verschwindet, solange ein Quartiermeister Mk. II arbeitet (Standard 8 %).</DNDM.Setting.dndm.angelceAuditShare2.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare3>Mk. III: Munition pro Tag</DNDM.Setting.dndm.angelceAuditShare3>
+  <DNDM.Setting.dndm.angelceAuditShare3.Desc>Anteil jedes Munitionsstapels auf der Karte, der um Mitternacht „zur Prüfung“ verschwindet, solange ein Quartiermeister Mk. III arbeitet (Standard 20 %).</DNDM.Setting.dndm.angelceAuditShare3.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower1>Mk. I: Nachladen dauert x</DNDM.Setting.dndm.angelceReloadSlower1>
+  <DNDM.Setting.dndm.angelceReloadSlower1.Desc>Wie viel länger deine Kolonisten zum Nachladen brauchen, solange ein Quartiermeister Mk. I auf der Karte arbeitet (Standard 1,5).</DNDM.Setting.dndm.angelceReloadSlower1.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower2>Mk. II: Nachladen dauert x</DNDM.Setting.dndm.angelceReloadSlower2>
+  <DNDM.Setting.dndm.angelceReloadSlower2.Desc>Wie viel länger deine Kolonisten zum Nachladen brauchen, solange ein Quartiermeister Mk. II auf der Karte arbeitet (Standard 2).</DNDM.Setting.dndm.angelceReloadSlower2.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower3>Mk. III: Nachladen dauert x</DNDM.Setting.dndm.angelceReloadSlower3>
+  <DNDM.Setting.dndm.angelceReloadSlower3.Desc>Wie viel länger deine Kolonisten zum Nachladen brauchen, solange ein Quartiermeister Mk. III auf der Karte arbeitet (Standard 3).</DNDM.Setting.dndm.angelceReloadSlower3.Desc>
+  <DNDM.Setting.dndm.angelceAuditCarried>Auch Getragenes prüfen</DNDM.Setting.dndm.angelceAuditCarried>
+  <DNDM.Setting.dndm.angelceAuditCarried.Desc>Aus (Standard): Nur Munition, die herumliegt oder im Lager ist, verschwindet; an: Auch was deine Kolonisten im Inventar tragen, wird geprüft.</DNDM.Setting.dndm.angelceAuditCarried.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1>Mk. I: Blase und Hygiene fallen x</DNDM.Setting.dndm.angeldbhLeakFactor1>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>Wie viel schneller Blase und Hygiene deiner Kolonisten fallen, solange ein Leckrohr Mk. I auf der Karte arbeitet (Standard 1,5). Das stärkste Rohr zählt, Rohre addieren sich nie.</DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2>Mk. II: Blase und Hygiene fallen x</DNDM.Setting.dndm.angeldbhLeakFactor2>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>Wie viel schneller Blase und Hygiene deiner Kolonisten fallen, solange ein Leckrohr Mk. II auf der Karte arbeitet (Standard 2,5). Das stärkste Rohr zählt, Rohre addieren sich nie.</DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3>Mk. III: Blase und Hygiene fallen x</DNDM.Setting.dndm.angeldbhLeakFactor3>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>Wie viel schneller Blase und Hygiene deiner Kolonisten fallen, solange ein Leckrohr Mk. III auf der Karte arbeitet (Standard 4). Das stärkste Rohr zählt, Rohre addieren sich nie.</DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakBladder>Betrifft die Blase</DNDM.Setting.dndm.angeldbhLeakBladder>
+  <DNDM.Setting.dndm.angeldbhLeakBladder.Desc>Das Rohr beschleunigt das Bedürfnis Blase; aus überlässt es Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakBladder.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene>Betrifft die Hygiene</DNDM.Setting.dndm.angeldbhLeakHygiene>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>Das Rohr beschleunigt das Bedürfnis Hygiene; aus überlässt es Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor1>Mk. I: Psycaster-Erfahrung x</DNDM.Setting.dndm.angelvpeXpFactor1>
+  <DNDM.Setting.dndm.angelvpeXpFactor1.Desc>Wie viel der Psycaster-Erfahrung, die deine Kolonisten sammeln, übrig bleibt, solange ein Psychozensor Mk. I auf der Karte arbeitet (Standard 0,5). Der stärkste Zensor zählt.</DNDM.Setting.dndm.angelvpeXpFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor2>Mk. II: Psycaster-Erfahrung x</DNDM.Setting.dndm.angelvpeXpFactor2>
+  <DNDM.Setting.dndm.angelvpeXpFactor2.Desc>Wie viel der Psycaster-Erfahrung, die deine Kolonisten sammeln, übrig bleibt, solange ein Psychozensor Mk. II auf der Karte arbeitet (Standard 0,25). Der stärkste Zensor zählt.</DNDM.Setting.dndm.angelvpeXpFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor3>Mk. III: Psycaster-Erfahrung x</DNDM.Setting.dndm.angelvpeXpFactor3>
+  <DNDM.Setting.dndm.angelvpeXpFactor3.Desc>Wie viel der Psycaster-Erfahrung, die deine Kolonisten sammeln, übrig bleibt, solange ein Psychozensor Mk. III auf der Karte arbeitet (Standard 0,1). Der stärkste Zensor zählt.</DNDM.Setting.dndm.angelvpeXpFactor3.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1>Mk. I: Neuralhitze je Psycast x</DNDM.Setting.dndm.angelvpeHeatFactor1>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. I auf der Karte arbeitet (Standard 1,5).</DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2>Mk. II: Neuralhitze je Psycast x</DNDM.Setting.dndm.angelvpeHeatFactor2>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. II auf der Karte arbeitet (Standard 2).</DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3>Mk. III: Neuralhitze je Psycast x</DNDM.Setting.dndm.angelvpeHeatFactor3>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. III auf der Karte arbeitet (Standard 3).</DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed>Arbeitstempo</DNDM.Setting.dndm.worldrulesWorkSpeed>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>Wie schnell deine Kolonisten und Sklaven bei allem arbeiten (der globale Arbeitstempo-Wert). 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed>Forschungstempo</DNDM.Setting.dndm.worldrulesResearchSpeed>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>Wie schnell deine Kolonisten forschen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed>Lerntempo</DNDM.Setting.dndm.worldrulesLearningSpeed>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>Wie schnell deine Kolonisten Fertigkeitserfahrung sammeln (der globale Lernfaktor). 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMiningYield>Bergbau-Ertrag</DNDM.Setting.dndm.worldrulesMiningYield>
+  <DNDM.Setting.dndm.worldrulesMiningYield.Desc>Wie viel Erz deine Kolonisten aus dem Fels holen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesMiningYield.Desc>
+  <DNDM.Setting.dndm.worldrulesHarvestYield>Ernte-Ertrag</DNDM.Setting.dndm.worldrulesHarvestYield>
+  <DNDM.Setting.dndm.worldrulesHarvestYield.Desc>Wie viel deine Kolonisten bei jeder Ernte bekommen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesHarvestYield.Desc>
+  <DNDM.Setting.dndm.worldrulesButcheryYield>Schlacht-Ertrag</DNDM.Setting.dndm.worldrulesButcheryYield>
+  <DNDM.Setting.dndm.worldrulesButcheryYield.Desc>Wie viel Fleisch und Material deine Kolonisten beim Schlachten bekommen (Fleisch und Mechanoiden). 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesButcheryYield.Desc>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed>Baugeschwindigkeit</DNDM.Setting.dndm.worldrulesBuildSpeed>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>Wie schnell deine Kolonisten bauen und abbauen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed>Lauftempo</DNDM.Setting.dndm.worldrulesMoveSpeed>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>Wie schnell deine Kolonisten laufen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageColonists>Schaden an Kolonisten</DNDM.Setting.dndm.worldrulesDamageColonists>
+  <DNDM.Setting.dndm.worldrulesDamageColonists.Desc>Wie viel Schaden deine Kolonisten bei jedem Treffer nehmen. Unter 1 sind sie zäher, über 1 zerbrechlicher.</DNDM.Setting.dndm.worldrulesDamageColonists.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies>Schaden an Feinden</DNDM.Setting.dndm.worldrulesDamageEnemies>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>Wie viel Schaden feindliche Wesen bei jedem Treffer nehmen (Plünderer, Rasende, Mechanoiden). Über 1 fallen sie schneller, unter 1 bleiben sie stehen.</DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>
+  <DNDM.Setting.dndm.worldrulesHealSpeed>Heiltempo</DNDM.Setting.dndm.worldrulesHealSpeed>
+  <DNDM.Setting.dndm.worldrulesHealSpeed.Desc>Wie schnell die Wunden deiner Kolonisten von selbst heilen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesHealSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesImmunityGain>Immunitätsaufbau</DNDM.Setting.dndm.worldrulesImmunityGain>
+  <DNDM.Setting.dndm.worldrulesImmunityGain.Desc>Wie schnell deine Kolonisten Immunität gegen Krankheiten aufbauen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesImmunityGain.Desc>
+  <DNDM.Setting.dndm.worldrulesPainTolerance>Schmerztoleranz</DNDM.Setting.dndm.worldrulesPainTolerance>
+  <DNDM.Setting.dndm.worldrulesPainTolerance.Desc>Wie viel Schmerz deine Kolonisten aushalten, bevor sie umkippen (die Schmerzschock-Schwelle). Unter 1 klappen sie früher zusammen.</DNDM.Setting.dndm.worldrulesPainTolerance.Desc>
+  <DNDM.Setting.dndm.worldrulesHungerRate>Hungerrate</DNDM.Setting.dndm.worldrulesHungerRate>
+  <DNDM.Setting.dndm.worldrulesHungerRate.Desc>Wie schnell deine Kolonisten hungrig werden. Über 1 essen sie mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesHungerRate.Desc>
+  <DNDM.Setting.dndm.worldrulesRestFallRate>Müdigkeitsrate</DNDM.Setting.dndm.worldrulesRestFallRate>
+  <DNDM.Setting.dndm.worldrulesRestFallRate.Desc>Wie schnell deine Kolonisten müde werden. Über 1 brauchen sie mehr Schlaf, unter 1 weniger.</DNDM.Setting.dndm.worldrulesRestFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate>Langeweile-Rate</DNDM.Setting.dndm.worldrulesJoyFallRate>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>Wie schnell die Erholung deiner Kolonisten zur Neige geht. Über 1 brauchen sie mehr Spaß, unter 1 weniger.</DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesMoodOffset>Stimmungs-Zuschlag</DNDM.Setting.dndm.worldrulesMoodOffset>
+  <DNDM.Setting.dndm.worldrulesMoodOffset.Desc>Ein fester Stimmungs-Bonus (oder -Malus) für jeden Kolonisten, als ein Gedanke namens „Weltregeln“ sichtbar. 10 heißt +10 Stimmungspunkte, 0 tut nichts.</DNDM.Setting.dndm.worldrulesMoodOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesBreakOffset>Zusammenbruch-Schwelle verschieben</DNDM.Setting.dndm.worldrulesBreakOffset>
+  <DNDM.Setting.dndm.worldrulesBreakOffset.Desc>Wird zu der Stimmung addiert, bei der ein Kolonist zusammenbricht (0,05 = 5 Stimmungspunkte). Negativ: Sie halten länger durch; positiv: Sie platzen früher. 0 tut nichts.</DNDM.Setting.dndm.worldrulesBreakOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesThreatPoints>Bedrohungspunkte</DNDM.Setting.dndm.worldrulesThreatPoints>
+  <DNDM.Setting.dndm.worldrulesThreatPoints.Desc>Multipliziert die Punkte jedes Raids und jeder anderen Bedrohung auf jeder Karte. Über 1 größere Raids, unter 1 kleinere; der Engels-Herold und die Teufels-Friedenspfeife multiplizieren obendrauf.</DNDM.Setting.dndm.worldrulesThreatPoints.Desc>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth>Pflanzenwachstum</DNDM.Setting.dndm.worldrulesPlantGrowth>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>Wie schnell jede Pflanze wächst, wilde und gesäte. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>
+  <DNDM.Setting.dndm.worldrulesBuyPrice>Kaufpreis</DNDM.Setting.dndm.worldrulesBuyPrice>
+  <DNDM.Setting.dndm.worldrulesBuyPrice.Desc>Was Händler dir berechnen (Silber selbst ändert sich nie). Unter 1 billiger, über 1 teurer.</DNDM.Setting.dndm.worldrulesBuyPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesSellPrice>Verkaufspreis</DNDM.Setting.dndm.worldrulesSellPrice>
+  <DNDM.Setting.dndm.worldrulesSellPrice.Desc>Was Händler dir zahlen (Silber selbst ändert sich nie). Über 1 verdienst du mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesSellPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesFoodRot>Verderb-Tempo</DNDM.Setting.dndm.worldrulesFoodRot>
+  <DNDM.Setting.dndm.worldrulesFoodRot.Desc>Wie schnell Mahlzeiten, rohes Essen und Eier verderben (Leichen nicht). Über 1 faulen sie früher, unter 1 später.</DNDM.Setting.dndm.worldrulesFoodRot.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsLeakyPipe>Engels-Leckrohr</DNDM.SettingCat.AngelsLeakyPipe>
+  <DNDM.SettingCat.AngelsPsychicCensor>Engels-Psychozensor</DNDM.SettingCat.AngelsPsychicCensor>
+  <DNDM.SettingCat.AngelsQuartermaster>Engels-Quartiermeister</DNDM.SettingCat.AngelsQuartermaster>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
@@ -762,12 +847,25 @@
   <DNDM.SettingCat.Wealthandtexts>Wohlstand und Texte</DNDM.SettingCat.Wealthandtexts>
   <DNDM.SettingCat.Window>Fenster</DNDM.SettingCat.Window>
   <DNDM.SettingCat.Workandpower>Arbeit und Strom</DNDM.SettingCat.Workandpower>
+  <DNDM.SettingCat.Worldrulesbodyandhealth>Weltregeln: Körper und Gesundheit</DNDM.SettingCat.Worldrulesbodyandhealth>
+  <DNDM.SettingCat.Worldrulesmind>Weltregeln: Psyche</DNDM.SettingCat.Worldrulesmind>
+  <DNDM.SettingCat.Worldrulesneeds>Weltregeln: Bedürfnisse</DNDM.SettingCat.Worldrulesneeds>
+  <DNDM.SettingCat.Worldrulesworkandoutput>Weltregeln: Arbeit und Ertrag</DNDM.SettingCat.Worldrulesworkandoutput>
+  <DNDM.SettingCat.Worldrulesworldandtrade>Weltregeln: Welt und Handel</DNDM.SettingCat.Worldrulesworldandtrade>
   <DNDM.Preset.subtle>Dezent</DNDM.Preset.subtle>
   <DNDM.Preset.subtle.Desc>Mk. I / II / III mal 1,5 / 3 / 10: immer noch geschummelt, aber man kann den Leuten in die Augen sehen.</DNDM.Preset.subtle.Desc>
   <DNDM.Preset.generous>Großzügig</DNDM.Preset.generous>
   <DNDM.Preset.generous.Desc>Mk. I / II / III mal 3 / 10 / 100: der Standard.</DNDM.Preset.generous.Desc>
   <DNDM.Preset.absurd>Absurd</DNDM.Preset.absurd>
   <DNDM.Preset.absurd.Desc>Mk. I / II / III mal 10 / 100 / 1000: Die Physik reicht Beschwerde ein.</DNDM.Preset.absurd.Desc>
+  <DNDM.Preset.worldeasier>Weltregeln: leichter</DNDM.Preset.worldeasier>
+  <DNDM.Preset.worldeasier.Desc>Alles, was eine Kolonie bekommt, läuft etwa 1,5-mal besser, alles, was beißt, etwa ein Drittel weniger (nur die Weltregel-Werte; der Schalter selbst bleibt, wie er ist).</DNDM.Preset.worldeasier.Desc>
+  <DNDM.Preset.worldintended>Weltregeln: wie gedacht</DNDM.Preset.worldintended>
+  <DNDM.Preset.worldintended.Desc>Jede Weltregel zurück auf 1 (Verschiebungen auf 0): das Spiel, wie es ausgeliefert wird.</DNDM.Preset.worldintended.Desc>
+  <DNDM.Preset.worldharder>Weltregeln: schwerer</DNDM.Preset.worldharder>
+  <DNDM.Preset.worldharder.Desc>Alles, was eine Kolonie bekommt, läuft etwa ein Drittel schlechter, alles, was beißt, etwa 1,5-mal stärker.</DNDM.Preset.worldharder.Desc>
+  <DNDM.Preset.worldbrutal>Weltregeln: brutal</DNDM.Preset.worldbrutal>
+  <DNDM.Preset.worldbrutal.Desc>Halber Ertrag, doppelter Schaden, doppelter Hunger, 2,5-fache Raids. Die Engel nennen das einen netten Nachmittag.</DNDM.Preset.worldbrutal.Desc>
   <DNDM.Compat.HearthHarbor.What>Fügt den Bereich Gastlichkeit hinzu: Teufels-Concierge, -Geldautomat, -Croupier und -Kritiker.</DNDM.Compat.HearthHarbor.What>
   <DNDM.Compat.VanillaExpandedFramework.What>Fügt den Teufels-Zapfhahn (jedes VE-Rohrnetz) und das Kriegstotem hinzu.</DNDM.Compat.VanillaExpandedFramework.What>
   <DNDM.Compat.MiscRobots.What>Fügt die Teufels-Roboterstation hinzu (auch für Bots aus Misc. Robots++).</DNDM.Compat.MiscRobots.What>
