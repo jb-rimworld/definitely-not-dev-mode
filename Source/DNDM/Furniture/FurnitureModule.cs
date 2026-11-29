@@ -31,6 +31,9 @@ namespace DNDM
         public bool bedCureScars = true;
         public bool bedCureDiseases = true;
         public bool bedCureChronic = true;
+        public bool bedCureParasites = true;
+        public bool bedCureModded = true;
+        public bool bedCureSubstances = false;
         public float bedCurePerDay = 24f;
         public bool bedRegrowLimbs = true;
         public float bedImmunity = 50f;

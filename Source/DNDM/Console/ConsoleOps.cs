@@ -74,8 +74,18 @@ namespace DNDM
             if (h == null || h is Hediff_MissingPart) return false;
             if (!h.def.isBad || h is Hediff_AddedPart || h is Hediff_Implant || h.def.countsAsAddedPartOrImplant) return false;
             if (p.IsMutant && p.mutant.Hediff == h) return false;
+            if (IsLifeSupport(h.def)) return false;
             if (ModsConfig.AnomalyActive && h.def == HediffDefOf.Inhumanized) return false;
             return true;
+        }
+
+        /// <summary>More Injuries: Organ Failure's ventilator, dialysis and ECMO hediffs are bad by default but are the treatment: "heal all" keeps them.</summary>
+        static bool IsLifeSupport(HediffDef d)
+        {
+            if (d.comps == null) return false;
+            for (int i = 0; i < d.comps.Count; i++)
+                if (d.comps[i]?.GetType().Name.Contains("ExternalOrganSupport") == true) return true;
+            return false;
         }
 
         public static int HealAll(Pawn p)

@@ -165,6 +165,10 @@
   <DNDM.Setting.dndm.floorsHealScars.Desc>The Healing Floor also removes scars and other permanent wounds.</DNDM.Setting.dndm.floorsHealScars.Desc>
   <DNDM.Setting.dndm.floorsHealIllness>Also fight illnesses</DNDM.Setting.dndm.floorsHealIllness>
   <DNDM.Setting.dndm.floorsHealIllness.Desc>Lowers the severity of acute illnesses (flu, plague, malaria and friends) and blood loss; chronic conditions are left alone.</DNDM.Setting.dndm.floorsHealIllness.Desc>
+  <DNDM.Setting.dndm.floorsHealParasites>Also evict parasites</DNDM.Setting.dndm.floorsHealParasites>
+  <DNDM.Setting.dndm.floorsHealParasites.Desc>Gut worms, muscle parasites and their modded cousins leave the pawn now and then while it stands on the floor (needs 'Also fight illnesses').</DNDM.Setting.dndm.floorsHealParasites.Desc>
+  <DNDM.Setting.dndm.floorsHealModded>Also fight modded conditions</DNDM.Setting.dndm.floorsHealModded>
+  <DNDM.Setting.dndm.floorsHealModded.Desc>Acute and temporary conditions from other mods (More Injuries and friends) are treated like vanilla illnesses. Anesthesia, addictions, implants and life support are never touched.</DNDM.Setting.dndm.floorsHealModded.Desc>
   <DNDM.Setting.dndm.floorsHealAllFactions>Heal everyone, enemies included</DNDM.Setting.dndm.floorsHealAllFactions>
   <DNDM.Setting.dndm.floorsHealAllFactions.Desc>Off (default): only your colonists, prisoners, slaves, animals and friendly guests heal; on: everybody standing on it.</DNDM.Setting.dndm.floorsHealAllFactions.Desc>
   <DNDM.Setting.dndm.floorsFertilityBase>Fertility per tier unit</DNDM.Setting.dndm.floorsFertilityBase>
@@ -206,9 +210,15 @@
   <DNDM.Setting.dndm.furnitureBedCureScars>Also heal scars and old wounds</DNDM.Setting.dndm.furnitureBedCureScars>
   <DNDM.Setting.dndm.furnitureBedCureScars.Desc>The bed also removes scars and other permanent wounds.</DNDM.Setting.dndm.furnitureBedCureScars.Desc>
   <DNDM.Setting.dndm.furnitureBedCureDiseases>Also cure diseases and infections</DNDM.Setting.dndm.furnitureBedCureDiseases>
-  <DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>The bed lowers diseases and infections at the speed set below.</DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>The bed wears down diseases, infections and acute conditions (heart attack, blood loss, shocks) at the speed set below.</DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>
   <DNDM.Setting.dndm.furnitureBedCureChronic>Also cure chronic conditions</DNDM.Setting.dndm.furnitureBedCureChronic>
   <DNDM.Setting.dndm.furnitureBedCureChronic.Desc>Bad back, dementia, cataracts, carcinoma and everything else a removal surgery exists for; sterilisation and contraception are respected.</DNDM.Setting.dndm.furnitureBedCureChronic.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureParasites>Also evict parasites</DNDM.Setting.dndm.furnitureBedCureParasites>
+  <DNDM.Setting.dndm.furnitureBedCureParasites.Desc>Gut worms, muscle parasites and modded ones of that kind are removed outright: at once at 24 or more per day, otherwise by chance at the speed below.</DNDM.Setting.dndm.furnitureBedCureParasites.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureModded>Also cure modded conditions</DNDM.Setting.dndm.furnitureBedCureModded>
+  <DNDM.Setting.dndm.furnitureBedCureModded.Desc>Acute and temporary conditions from other mods (More Injuries fractures, strokes, shocks and friends) are cured like vanilla illnesses. Anesthesia, addictions, implants and life support never are.</DNDM.Setting.dndm.furnitureBedCureModded.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureSubstances>Also cure drug and food side effects</DNDM.Setting.dndm.furnitureBedCureSubstances>
+  <DNDM.Setting.dndm.furnitureBedCureSubstances.Desc>Overdose, food poisoning, hangover and other substance leftovers. Off by default: anesthesia stays untouched either way.</DNDM.Setting.dndm.furnitureBedCureSubstances.Desc>
   <DNDM.Setting.dndm.furnitureBedCurePerDay>Cure speed (severity per day)</DNDM.Setting.dndm.furnitureBedCurePerDay>
   <DNDM.Setting.dndm.furnitureBedCurePerDay.Desc>How much severity of a disease or condition the bed removes per day.</DNDM.Setting.dndm.furnitureBedCurePerDay.Desc>
   <DNDM.Setting.dndm.furnitureBedRegrowLimbs>Regrow missing limbs and organs</DNDM.Setting.dndm.furnitureBedRegrowLimbs>
@@ -389,6 +399,14 @@
   <DNDM.Setting.dndm.extrasHealDiseaseBase.Desc>Severity of illnesses removed per day at factor x1 (times the tier factor).</DNDM.Setting.dndm.extrasHealDiseaseBase.Desc>
   <DNDM.Setting.dndm.extrasHealScarsFromTier>Also scars and chronic conditions from Mk.</DNDM.Setting.dndm.extrasHealScarsFromTier>
   <DNDM.Setting.dndm.extrasHealScarsFromTier.Desc>From this Mk. on the station also fixes scars and chronic conditions (4 = never).</DNDM.Setting.dndm.extrasHealScarsFromTier.Desc>
+  <DNDM.Setting.dndm.extrasHealDiseases>Also cure diseases and acute conditions</DNDM.Setting.dndm.extrasHealDiseases>
+  <DNDM.Setting.dndm.extrasHealDiseases.Desc>Flu, plague, infections, heart attacks, blood loss and the like get worn down at the speed above.</DNDM.Setting.dndm.extrasHealDiseases.Desc>
+  <DNDM.Setting.dndm.extrasHealParasites>Also evict parasites</DNDM.Setting.dndm.extrasHealParasites>
+  <DNDM.Setting.dndm.extrasHealParasites.Desc>Gut worms, muscle parasites and modded ones of that kind are removed outright, by chance at the same speed.</DNDM.Setting.dndm.extrasHealParasites.Desc>
+  <DNDM.Setting.dndm.extrasHealModded>Also cure modded conditions</DNDM.Setting.dndm.extrasHealModded>
+  <DNDM.Setting.dndm.extrasHealModded.Desc>Acute and temporary conditions from other mods (More Injuries and friends) are cured like vanilla illnesses. Anesthesia, addictions, implants and life support never are.</DNDM.Setting.dndm.extrasHealModded.Desc>
+  <DNDM.Setting.dndm.extrasHealSubstances>Also cure drug and food side effects</DNDM.Setting.dndm.extrasHealSubstances>
+  <DNDM.Setting.dndm.extrasHealSubstances.Desc>Overdose, food poisoning, hangover and other substance leftovers. Off by default: anesthesia stays untouched either way.</DNDM.Setting.dndm.extrasHealSubstances.Desc>
   <DNDM.Setting.dndm.extrasHealGuests>Also guests, prisoners and slaves</DNDM.Setting.dndm.extrasHealGuests>
   <DNDM.Setting.dndm.extrasHealGuests.Desc>Off: only your colonists are healed by the station.</DNDM.Setting.dndm.extrasHealGuests.Desc>
   <DNDM.Setting.dndm.extrasHealAnimals>Also pets and livestock</DNDM.Setting.dndm.extrasHealAnimals>
