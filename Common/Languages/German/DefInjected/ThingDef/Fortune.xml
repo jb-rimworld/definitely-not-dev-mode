@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Fortune_FortuneAltar_MkI.label>Teufels-Glücksaltar Mk. I</DNDM_Fortune_FortuneAltar_MkI.label>
+  <DNDM_Fortune_FortuneAltar_MkI.description>Wähle ein gutes Ereignis, das gerade passieren kann, und es passiert jetzt. Glück ist eine erneuerbare Ressource; diese erneuert sich alle 3 Tage.</DNDM_Fortune_FortuneAltar_MkI.description>
+  <DNDM_Fortune_FortuneAltar_MkII.label>Teufels-Glücksaltar Mk. II</DNDM_Fortune_FortuneAltar_MkII.label>
+  <DNDM_Fortune_FortuneAltar_MkII.description>Wähle ein gutes Ereignis, das gerade passieren kann, und es passiert jetzt. Glück ist eine erneuerbare Ressource; diese erneuert sich jeden Tag.</DNDM_Fortune_FortuneAltar_MkII.description>
+  <DNDM_Fortune_FortuneAltar_MkIII.label>Teufels-Glücksaltar Mk. III</DNDM_Fortune_FortuneAltar_MkIII.label>
+  <DNDM_Fortune_FortuneAltar_MkIII.description>Wähle ein gutes Ereignis, das gerade passieren kann, und es passiert jetzt. Keine Abklingzeit. Glück ist, was du sagst.</DNDM_Fortune_FortuneAltar_MkIII.description>
+  <DNDM_Fortune_SkyAltar_MkI.label>Teufels-Himmelsaltar Mk. I</DNDM_Fortune_SkyAltar_MkI.label>
+  <DNDM_Fortune_SkyAltar_MkI.description>Hält einen guten Zustand deiner Wahl (Standard: Polarlicht) und klares Wetter, solange er steht.</DNDM_Fortune_SkyAltar_MkI.description>
+  <DNDM_Fortune_SkyAltar_MkII.label>Teufels-Himmelsaltar Mk. II</DNDM_Fortune_SkyAltar_MkII.label>
+  <DNDM_Fortune_SkyAltar_MkII.description>Hält einen guten Zustand deiner Wahl (Standard: Polarlicht) und klares Wetter, solange er steht. Beendet schädliche Zustände auf der Karte (nicht die von Aufträgen oder einem Schiffsteil).</DNDM_Fortune_SkyAltar_MkII.description>
+  <DNDM_Fortune_SkyAltar_MkIII.label>Teufels-Himmelsaltar Mk. III</DNDM_Fortune_SkyAltar_MkIII.label>
+  <DNDM_Fortune_SkyAltar_MkIII.description>Hält einen guten Zustand deiner Wahl (Standard: Polarlicht) und klares Wetter, solange er steht. Beendet schädliche Zustände auf der Karte (nicht die von Aufträgen oder einem Schiffsteil). Schädliche Zustände, die beginnen, werden sofort abgewiesen.</DNDM_Fortune_SkyAltar_MkIII.description>
+  <DNDM_Fortune_PeacePipe_MkI.label>Teufels-Friedenspfeife Mk. I</DNDM_Fortune_PeacePipe_MkI.label>
+  <DNDM_Fortune_PeacePipe_MkI.description>Jede Bedrohung auf dieser Karte kommt mit x0,5 der Punkte. Raider riechen es aus dem Orbit und bringen weniger Freunde mit.</DNDM_Fortune_PeacePipe_MkI.description>
+  <DNDM_Fortune_PeacePipe_MkII.label>Teufels-Friedenspfeife Mk. II</DNDM_Fortune_PeacePipe_MkII.label>
+  <DNDM_Fortune_PeacePipe_MkII.description>Jede Bedrohung auf dieser Karte kommt mit x0,25 der Punkte. Raider riechen es aus dem Orbit und bringen weniger Freunde mit.</DNDM_Fortune_PeacePipe_MkII.description>
+  <DNDM_Fortune_PeacePipe_MkIII.label>Teufels-Friedenspfeife Mk. III</DNDM_Fortune_PeacePipe_MkIII.label>
+  <DNDM_Fortune_PeacePipe_MkIII.description>Jede Bedrohung auf dieser Karte kommt mit x0,1 der Punkte. Raider riechen es aus dem Orbit und bringen weniger Freunde mit.</DNDM_Fortune_PeacePipe_MkIII.description>
+</LanguageData>

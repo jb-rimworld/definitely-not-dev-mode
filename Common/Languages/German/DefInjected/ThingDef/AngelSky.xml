@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelSky_WeatherAltar_MkI.label>Engels-Wetteraltar Mk. I</DNDM_AngelSky_WeatherAltar_MkI.label>
+  <DNDM_AngelSky_WeatherAltar_MkI.description>Hält einen Kartenzustand deiner Wahl am Laufen, solange er steht (Auswahl über die Schaltfläche). Die Engel nennen das Klimapflege. Die Zustände enden, wenn der Altar geht.</DNDM_AngelSky_WeatherAltar_MkI.description>
+  <DNDM_AngelSky_WeatherAltar_MkII.label>Engels-Wetteraltar Mk. II</DNDM_AngelSky_WeatherAltar_MkII.label>
+  <DNDM_AngelSky_WeatherAltar_MkII.description>Hält zwei Kartenzustande deiner Wahl am Laufen, solange er steht (Auswahl über die Schaltflächen). Die Engel nennen das Klimapflege. Die Zustände enden, wenn der Altar geht.</DNDM_AngelSky_WeatherAltar_MkII.description>
+  <DNDM_AngelSky_WeatherAltar_MkIII.label>Engels-Wetteraltar Mk. III</DNDM_AngelSky_WeatherAltar_MkIII.label>
+  <DNDM_AngelSky_WeatherAltar_MkIII.description>Hält drei Kartenzustande deiner Wahl am Laufen, solange er steht (Auswahl über die Schaltflächen). Die Engel nennen das Klimapflege. Die Zustände enden, wenn der Altar geht.</DNDM_AngelSky_WeatherAltar_MkIII.description>
+  <DNDM_AngelSky_StormBell_MkI.label>Engels-Sturmglocke Mk. I</DNDM_AngelSky_StormBell_MkI.label>
+  <DNDM_AngelSky_StormBell_MkI.description>Läutet das Wetter deiner Wahl herbei (Standard: Gewitter mit Regen) und hält es. Zustände, die ihr eigenes Wetter mitbringen, gewinnen trotzdem.</DNDM_AngelSky_StormBell_MkI.description>
+  <DNDM_AngelSky_StormBell_MkII.label>Engels-Sturmglocke Mk. II</DNDM_AngelSky_StormBell_MkII.label>
+  <DNDM_AngelSky_StormBell_MkII.description>Läutet das Wetter deiner Wahl herbei (Standard: Gewitter mit Regen) und hält es. Zustände, die ihr eigenes Wetter mitbringen, gewinnen trotzdem. Bei Gewitter schlagen Blitze in der Nähe deiner Gebäude 2-mal so oft ein, wie es das Gewitter allein schaffen würde. Charakterbildung, wörtlich.</DNDM_AngelSky_StormBell_MkII.description>
+  <DNDM_AngelSky_StormBell_MkIII.label>Engels-Sturmglocke Mk. III</DNDM_AngelSky_StormBell_MkIII.label>
+  <DNDM_AngelSky_StormBell_MkIII.description>Läutet das Wetter deiner Wahl herbei (Standard: Gewitter mit Regen) und hält es. Zustände, die ihr eigenes Wetter mitbringen, gewinnen trotzdem. Bei Gewitter schlagen Blitze in der Nähe deiner Gebäude 5-mal so oft ein, wie es das Gewitter allein schaffen würde. Charakterbildung, wörtlich.</DNDM_AngelSky_StormBell_MkIII.description>
+  <DNDM_AngelSky_ThermalSeal_MkI.label>Engels-Wärmesiegel Mk. I</DNDM_AngelSky_ThermalSeal_MkI.label>
+  <DNDM_AngelSky_ThermalSeal_MkI.description>Versiegelt das Klima der Karte so, wie es gedacht war: Die Außentemperatur liegt 10 °C tiefer, oder 10 °C höher, wenn auf heiß gestellt. Mehrere Siegel: Es zählen das stärkste kalte und das stärkste heiße.</DNDM_AngelSky_ThermalSeal_MkI.description>
+  <DNDM_AngelSky_ThermalSeal_MkII.label>Engels-Wärmesiegel Mk. II</DNDM_AngelSky_ThermalSeal_MkII.label>
+  <DNDM_AngelSky_ThermalSeal_MkII.description>Versiegelt das Klima der Karte so, wie es gedacht war: Die Außentemperatur liegt 25 °C tiefer, oder 20 °C höher, wenn auf heiß gestellt. Mehrere Siegel: Es zählen das stärkste kalte und das stärkste heiße.</DNDM_AngelSky_ThermalSeal_MkII.description>
+  <DNDM_AngelSky_ThermalSeal_MkIII.label>Engels-Wärmesiegel Mk. III</DNDM_AngelSky_ThermalSeal_MkIII.label>
+  <DNDM_AngelSky_ThermalSeal_MkIII.description>Versiegelt das Klima der Karte so, wie es gedacht war: Die Außentemperatur liegt 50 °C tiefer, oder 40 °C höher, wenn auf heiß gestellt. Mehrere Siegel: Es zählen das stärkste kalte und das stärkste heiße.</DNDM_AngelSky_ThermalSeal_MkIII.description>
+  <DNDM_AngelSky_LightningRod_MkI.label>Engels-Blitzableiter Mk. I</DNDM_AngelSky_LightningRod_MkI.label>
+  <DNDM_AngelSky_LightningRod_MkI.description>Zieht Blitze an, statt sie abzuleiten: Bei jedem Regen und Gewitter schlägt alle 2 Stunden ein Blitz in deinen Heimbereich ein, nie in den Ableiter selbst. Er meidet höflich Felder, neben denen jemand steht.</DNDM_AngelSky_LightningRod_MkI.description>
+  <DNDM_AngelSky_LightningRod_MkII.label>Engels-Blitzableiter Mk. II</DNDM_AngelSky_LightningRod_MkII.label>
+  <DNDM_AngelSky_LightningRod_MkII.description>Zieht Blitze an, statt sie abzuleiten: Bei jedem Regen und Gewitter schlägt alle 1 Stunden ein Blitz in deinen Heimbereich ein, nie in den Ableiter selbst. Wer dort steht, prüft er nicht mehr.</DNDM_AngelSky_LightningRod_MkII.description>
+  <DNDM_AngelSky_LightningRod_MkIII.label>Engels-Blitzableiter Mk. III</DNDM_AngelSky_LightningRod_MkIII.label>
+  <DNDM_AngelSky_LightningRod_MkIII.description>Zieht Blitze an, statt sie abzuleiten: Bei jedem Regen und Gewitter schlägt alle 0,25 Stunden ein Blitz in deinen Heimbereich ein, nie in den Ableiter selbst. Wer dort steht, prüft er nicht mehr.</DNDM_AngelSky_LightningRod_MkIII.description>
+</LanguageData>

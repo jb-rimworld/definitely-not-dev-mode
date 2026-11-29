@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_AngelSky_WeatherAltar.label>Engels-Wetteraltar</DNDM_Group_AngelSky_WeatherAltar.label>
+  <DNDM_Group_AngelSky_WeatherAltar.description>Mk. I bis III. Hält einen, zwei oder drei Kartenzustände deiner Wahl am Laufen, solange er steht: toxischer Niederschlag, Sonnenfinsternis, vulkanischer Winter, Blitzsturm, psychisches Dröhnen, alles, was der Himmel (und deine DLCs und Mods) hergibt.</DNDM_Group_AngelSky_WeatherAltar.description>
+  <DNDM_Group_AngelSky_StormBell.label>Engels-Sturmglocke</DNDM_Group_AngelSky_StormBell.label>
+  <DNDM_Group_AngelSky_StormBell.description>Mk. I bis III. Das Wetter auf der Karte ist das, was du wählst (Standard: Gewitter mit Regen), solange sie läutet. Mk. II und III bringen bei Gewitter zusätzliche Blitze in die Nähe deiner Gebäude.</DNDM_Group_AngelSky_StormBell.description>
+  <DNDM_Group_AngelSky_ThermalSeal.label>Engels-Wärmesiegel</DNDM_Group_AngelSky_ThermalSeal.label>
+  <DNDM_Group_AngelSky_ThermalSeal.description>Mk. I bis III. Die Außentemperatur der ganzen Karte liegt um 10 / 25 / 50 °C tiefer (oder, auf heiß gestellt, um 10 / 20 / 40 °C höher).</DNDM_Group_AngelSky_ThermalSeal.description>
+  <DNDM_Group_AngelSky_LightningRod.label>Engels-Blitzableiter</DNDM_Group_AngelSky_LightningRod.label>
+  <DNDM_Group_AngelSky_LightningRod.description>Mk. I bis III. Ein Blitzableiter, der andersherum funktioniert: Bei Regen und Gewitter schlägt alle 2 / 1 / 0,25 Stunden ein Blitz in deinen Heimbereich ein. Nie in den Ableiter selbst.</DNDM_Group_AngelSky_LightningRod.description>
+</LanguageData>

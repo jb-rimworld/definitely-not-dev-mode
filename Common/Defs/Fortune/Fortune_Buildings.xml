@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 2.1 Fortune. Generated once from a table; edit freely. Behaviour: Source/DNDM/Fortune. -->
+  <ThingDef Name="DNDM_FortuneBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>DNDM_Devils</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <tradeability>None</tradeability>
+    <uiIconScale>0.9</uiIconScale>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>250</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.4, 0.5, 0.4)</volume>
+      </shadowData>
+      <damageData>
+        <rect>(0.1,0.1,0.8,0.8)</rect>
+      </damageData>
+    </graphicData>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_FortuneAltar_MkI</defName>
+    <label>Devil's Fortune Altar Mk. I</label>
+    <description>Pick any good event that can happen right now and it happens now. Luck is a renewable resource; this one renews every 3 days.</description>
+    <designatorDropdown>DNDM_Group_Fortune_FortuneAltar</designatorDropdown>
+    <size>(2,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/FortuneAltar_MkI</texPath>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <uiOrder>3701</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMFortuneAltar</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_FortuneAltar_MkII</defName>
+    <label>Devil's Fortune Altar Mk. II</label>
+    <description>Pick any good event that can happen right now and it happens now. Luck is a renewable resource; this one renews every 1 day.</description>
+    <designatorDropdown>DNDM_Group_Fortune_FortuneAltar</designatorDropdown>
+    <size>(2,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/FortuneAltar_MkII</texPath>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <uiOrder>3702</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMFortuneAltar</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_FortuneAltar_MkIII</defName>
+    <label>Devil's Fortune Altar Mk. III</label>
+    <description>Pick any good event that can happen right now and it happens now. No cooldown. Luck is whatever you say it is.</description>
+    <designatorDropdown>DNDM_Group_Fortune_FortuneAltar</designatorDropdown>
+    <size>(2,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/FortuneAltar_MkIII</texPath>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <uiOrder>3703</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMFortuneAltar</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_SkyAltar_MkI</defName>
+    <label>Devil's Sky Altar Mk. I</label>
+    <description>Keeps a good condition of your choice (default: aurora) and clear weather for as long as it stands.</description>
+    <designatorDropdown>DNDM_Group_Fortune_SkyAltar</designatorDropdown>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/SkyAltar_MkI</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>3811</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMSkyAltar</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_SkyAltar_MkII</defName>
+    <label>Devil's Sky Altar Mk. II</label>
+    <description>Keeps a good condition of your choice (default: aurora) and clear weather for as long as it stands. Ends harmful conditions on the map (not the ones of quests or of a ship part).</description>
+    <designatorDropdown>DNDM_Group_Fortune_SkyAltar</designatorDropdown>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/SkyAltar_MkII</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>3812</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMSkyAltar</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_SkyAltar_MkIII</defName>
+    <label>Devil's Sky Altar Mk. III</label>
+    <description>Keeps a good condition of your choice (default: aurora) and clear weather for as long as it stands. Ends harmful conditions on the map (not the ones of quests or of a ship part). Harmful conditions that start are turned away at once.</description>
+    <designatorDropdown>DNDM_Group_Fortune_SkyAltar</designatorDropdown>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/SkyAltar_MkIII</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>3813</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMSkyAltar</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_PeacePipe_MkI</defName>
+    <label>Devil's Peace Pipe Mk. I</label>
+    <description>Every threat on this map comes with x0.5 the points. Raiders smell it from orbit and send fewer friends.</description>
+    <designatorDropdown>DNDM_Group_Fortune_PeacePipe</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/PeacePipe_MkI</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3821</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMPeacePipe</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_PeacePipe_MkII</defName>
+    <label>Devil's Peace Pipe Mk. II</label>
+    <description>Every threat on this map comes with x0.25 the points. Raiders smell it from orbit and send fewer friends.</description>
+    <designatorDropdown>DNDM_Group_Fortune_PeacePipe</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/PeacePipe_MkII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3822</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMPeacePipe</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_FortuneBase">
+    <defName>DNDM_Fortune_PeacePipe_MkIII</defName>
+    <label>Devil's Peace Pipe Mk. III</label>
+    <description>Every threat on this map comes with x0.1 the points. Raiders smell it from orbit and send fewer friends.</description>
+    <designatorDropdown>DNDM_Group_Fortune_PeacePipe</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Fortune/PeacePipe_MkIII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3823</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMPeacePipe</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>Fortune</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Fortune_FortuneAltar</defName>
+    <label>Devil's Fortune Altar</label>
+    <description>Mk. I to III. Pick any good event that can happen right now (wanderers, cargo pods, traders, aurora, thrumbos, quests, DLC and mod events) and it happens now. Cooldown 3 / 1 / 0 days.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Fortune_SkyAltar</defName>
+    <label>Devil's Sky Altar</label>
+    <description>Mk. I to III. Keeps a good condition (aurora, psychic soothe ...) and clear weather. Mk. II also ends harmful conditions on the map, Mk. III turns new ones away as they arrive.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_Fortune_PeacePipe</defName>
+    <label>Devil's Peace Pipe</label>
+    <description>Mk. I to III. Every threat on this map comes with x0.5 / 0.25 / 0.1 the points: smaller raids, smaller packs, smaller everything. Several pipes: the strongest counts.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+</Defs>

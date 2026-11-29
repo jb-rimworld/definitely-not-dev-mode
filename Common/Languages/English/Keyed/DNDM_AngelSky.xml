@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 area AngelSky (and the shared sky texts the Devil's Fortune area uses too) -->
+  <DNDM_Sky_None>(nothing)</DNDM_Sky_None>
+  <DNDM_Sky_NotHarmful>not harmful</DNDM_Sky_NotHarmful>
+  <DNDM_Sky_NotHere>cannot happen on this map</DNDM_Sky_NotHere>
+  <DNDM_Sky_SwitchedOff>Switched off.</DNDM_Sky_SwitchedOff>
+  <DNDM_Sky_StatusKept>kept going</DNDM_Sky_StatusKept>
+  <DNDM_Sky_StatusWaiting>the game's own one is running, waiting for it to end</DNDM_Sky_StatusWaiting>
+  <DNDM_Sky_StatusBlockedBy>cannot run next to {0}</DNDM_Sky_StatusBlockedBy>
+  <DNDM_Sky_StatusBlocked>cannot happen on this map</DNDM_Sky_StatusBlocked>
+  <DNDM_Sky_StatusFailed>would not start here (tried again later)</DNDM_Sky_StatusFailed>
+  <DNDM_Sky_OtherLeads>{0} is stronger and does the work on this map.</DNDM_Sky_OtherLeads>
+
+  <DNDM_AngelSky_AltarSlot>Condition {0}: {1}</DNDM_AngelSky_AltarSlot>
+  <DNDM_AngelSky_AltarSlotDesc>Pick the map condition this slot keeps going. Every condition of the game, its DLCs and your mods that can run on this map is on the list. It ends when the altar goes or you pick something else.</DNDM_AngelSky_AltarSlotDesc>
+  <DNDM_AngelSky_AltarLine>Condition {0}: {1} ({2})</DNDM_AngelSky_AltarLine>
+  <DNDM_AngelSky_BellPick>Weather: {0}</DNDM_AngelSky_BellPick>
+  <DNDM_AngelSky_BellPickDesc>Pick the weather the bell rings in. ⚡ marks weathers with lightning.</DNDM_AngelSky_BellPickDesc>
+  <DNDM_AngelSky_BellLine>Rings in: {0}</DNDM_AngelSky_BellLine>
+  <DNDM_AngelSky_BellOverruled>A condition forces its own weather right now ({0}); the bell waits.</DNDM_AngelSky_BellOverruled>
+  <DNDM_AngelSky_BellLightning>Extra lightning near your buildings during storms: x{0}</DNDM_AngelSky_BellLightning>
+  <DNDM_AngelSky_SealCold>Seal: cold</DNDM_AngelSky_SealCold>
+  <DNDM_AngelSky_SealHot>Seal: hot</DNDM_AngelSky_SealHot>
+  <DNDM_AngelSky_SealToggleDesc>Switch between a colder and a hotter map.</DNDM_AngelSky_SealToggleDesc>
+  <DNDM_AngelSky_SealLine>Outdoor temperature: {0}</DNDM_AngelSky_SealLine>
+  <DNDM_AngelSky_SealMap>All seals on this map together: {0}</DNDM_AngelSky_SealMap>
+  <DNDM_AngelSky_RodLine>In rain and storms: a strike on your home area every {0} h</DNDM_AngelSky_RodLine>
+  <DNDM_AngelSky_RodWet>It is raining. The rod is delighted.</DNDM_AngelSky_RodWet>
+  <DNDM_AngelSky_RodDry>Dry right now; the rod waits for rain.</DNDM_AngelSky_RodDry>
+
+  <DNDM_AngelSky_Desc_WeatherAltar>Keeps {0} map condition(s) of your choice going for as long as it stands (pick them with the gizmos): toxic fallout, eclipse, volcanic winter, flashstorm, psychic drone, anything the game, its DLCs and your mods can do. The Angels call it climate stewardship. The conditions end when the altar goes.</DNDM_AngelSky_Desc_WeatherAltar>
+  <DNDM_AngelSky_Desc_StormBell>Rings in the weather of your choice (default: the rainy thunderstorm) and keeps it. Conditions that bring their own weather still win.</DNDM_AngelSky_Desc_StormBell>
+  <DNDM_AngelSky_Desc_StormBellLightning>Rings in the weather of your choice (default: the rainy thunderstorm) and keeps it. Conditions that bring their own weather still win. During storms lightning strikes near your buildings x{0} as often as the storm alone would manage. Character building, literally.</DNDM_AngelSky_Desc_StormBellLightning>
+  <DNDM_AngelSky_Desc_ThermalSeal>Seals the map's climate the way it was intended: the outdoor temperature is {0} °C lower, or {1} °C higher when switched to hot. Several seals: the strongest cold and the strongest hot one count.</DNDM_AngelSky_Desc_ThermalSeal>
+  <DNDM_AngelSky_Desc_LightningRod>Draws lightning instead of diverting it: during any rain or storm a bolt strikes your home area every {0} hours, never the rod itself. It no longer checks who is standing there.</DNDM_AngelSky_Desc_LightningRod>
+  <DNDM_AngelSky_Desc_LightningRodSpare>Draws lightning instead of diverting it: during any rain or storm a bolt strikes your home area every {0} hours, never the rod itself. It politely avoids cells with someone standing nearby.</DNDM_AngelSky_Desc_LightningRodSpare>
+</LanguageData>

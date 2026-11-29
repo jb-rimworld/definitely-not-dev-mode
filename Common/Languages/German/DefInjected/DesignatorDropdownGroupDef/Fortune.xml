@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_Fortune_FortuneAltar.label>Teufels-Glücksaltar</DNDM_Group_Fortune_FortuneAltar.label>
+  <DNDM_Group_Fortune_FortuneAltar.description>Mk. I bis III. Wähle ein gutes Ereignis, das gerade passieren kann (Wanderer, Frachtkapseln, Händler, Polarlicht, Thrumbos, Aufträge, Ereignisse aus DLCs und Mods), und es passiert jetzt. Abklingzeit 3 / 1 / 0 Tage.</DNDM_Group_Fortune_FortuneAltar.description>
+  <DNDM_Group_Fortune_SkyAltar.label>Teufels-Himmelsaltar</DNDM_Group_Fortune_SkyAltar.label>
+  <DNDM_Group_Fortune_SkyAltar.description>Mk. I bis III. Hält einen guten Zustand (Polarlicht, psychische Beruhigung ...) und klares Wetter. Mk. II beendet außerdem schädliche Zustände auf der Karte, Mk. III weist neue gleich bei der Ankunft ab.</DNDM_Group_Fortune_SkyAltar.description>
+  <DNDM_Group_Fortune_PeacePipe.label>Teufels-Friedenspfeife</DNDM_Group_Fortune_PeacePipe.label>
+  <DNDM_Group_Fortune_PeacePipe.description>Mk. I bis III. Jede Bedrohung auf dieser Karte kommt mit x0,5 / 0,25 / 0,1 der Punkte: kleinere Raids, kleinere Rudel, kleiner alles. Mehrere Pfeifen: Die stärkste zählt.</DNDM_Group_Fortune_PeacePipe.description>
+</LanguageData>

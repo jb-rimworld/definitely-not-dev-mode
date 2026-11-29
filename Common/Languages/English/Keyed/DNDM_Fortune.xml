@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 area Fortune (Devil's) -->
+  <DNDM_Fortune_Call>Call for luck</DNDM_Fortune_Call>
+  <DNDM_Fortune_CallDesc>Lists every good event that can happen on this map right now (the game's, its DLCs' and your mods'). Pick one and it happens now.</DNDM_Fortune_CallDesc>
+  <DNDM_Fortune_Cooldown>Luck recharges: {0}</DNDM_Fortune_Cooldown>
+  <DNDM_Fortune_Ready>Ready. Luck is in stock.</DNDM_Fortune_Ready>
+  <DNDM_Fortune_Nothing>{0} did not come this time. No luck was used.</DNDM_Fortune_Nothing>
+  <DNDM_Fortune_Fired>The Devil's Fortune Altar sends: {0}.</DNDM_Fortune_Fired>
+  <DNDM_Fortune_NoneNow>Nothing good can happen right now. Try again later.</DNDM_Fortune_NoneNow>
+  <DNDM_Fortune_SkyEnded>The Devil's Sky Altar ended {0}.</DNDM_Fortune_SkyEnded>
+  <DNDM_Fortune_SkyBlocked>The Devil's Sky Altar turned {0} away.</DNDM_Fortune_SkyBlocked>
+  <DNDM_Fortune_SkyGood>Keeps: {0}</DNDM_Fortune_SkyGood>
+  <DNDM_Fortune_SkyGoodDesc>Pick the good condition the altar keeps going (aurora, psychic soothe and the good skies of DLCs and mods).</DNDM_Fortune_SkyGoodDesc>
+  <DNDM_Fortune_SkyClear>Clear weather</DNDM_Fortune_SkyClear>
+  <DNDM_Fortune_SkyClearDesc>On: the weather on this map stays clear (an Angel's Storm Bell or a condition with its own weather still wins).</DNDM_Fortune_SkyClearDesc>
+  <DNDM_Fortune_SkySpare>Spared conditions: {0}</DNDM_Fortune_SkySpare>
+  <DNDM_Fortune_SkySpareDesc>Harmful conditions this altar leaves alone. Click one to switch it between ended and spared.</DNDM_Fortune_SkySpareDesc>
+  <DNDM_Fortune_Spared>{0}: spared</DNDM_Fortune_Spared>
+  <DNDM_Fortune_Ended>{0}: ended</DNDM_Fortune_Ended>
+  <DNDM_Fortune_SkyLine>Keeps: {0} ({1})</DNDM_Fortune_SkyLine>
+  <DNDM_Fortune_SkyClearLine>Clear weather on this map.</DNDM_Fortune_SkyClearLine>
+  <DNDM_Fortune_SkyEndLine>Ends harmful conditions on this map.</DNDM_Fortune_SkyEndLine>
+  <DNDM_Fortune_SkyBlockLine>Ends harmful conditions on this map and turns new ones away.</DNDM_Fortune_SkyBlockLine>
+  <DNDM_Fortune_PipeLine>Threat points on this map: x{0}</DNDM_Fortune_PipeLine>
+  <DNDM_Fortune_PipeAll>All sources together: x{0}</DNDM_Fortune_PipeAll>
+
+  <DNDM_Fortune_Desc_FortuneAltar>Pick any good event that can happen right now (wanderers, cargo pods, traders, aurora, thrumbos, quests, events of DLCs and mods) and it happens now. Luck is a renewable resource; this one renews every {0}.</DNDM_Fortune_Desc_FortuneAltar>
+  <DNDM_Fortune_Desc_FortuneAltarFree>Pick any good event that can happen right now (wanderers, cargo pods, traders, aurora, thrumbos, quests, events of DLCs and mods) and it happens now. No cooldown. Luck is whatever you say it is.</DNDM_Fortune_Desc_FortuneAltarFree>
+  <DNDM_Fortune_Desc_SkyAltar>Keeps a good condition of your choice (default: aurora) and clear weather for as long as it stands.</DNDM_Fortune_Desc_SkyAltar>
+  <DNDM_Fortune_Desc_SkyAltarEnds>Ends harmful conditions on the map (not the ones of quests or of a ship part).</DNDM_Fortune_Desc_SkyAltarEnds>
+  <DNDM_Fortune_Desc_SkyAltarBlocks>Harmful conditions that start are turned away at once.</DNDM_Fortune_Desc_SkyAltarBlocks>
+  <DNDM_Fortune_Desc_PeacePipe>Every threat on this map comes with x{0} the points. Raiders smell it from orbit and send fewer friends. Several pipes: the strongest counts.</DNDM_Fortune_Desc_PeacePipe>
+</LanguageData>
