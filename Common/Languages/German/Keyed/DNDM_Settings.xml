@@ -82,6 +82,8 @@
   <DNDM.Section.angelunknown.Desc>Anomaly: mehr Schrecken und Eindämmung, die ein bisschen weniger hält.</DNDM.Section.angelunknown.Desc>
   <DNDM.Section.angelvpe>Engel: Psycasts</DNDM.Section.angelvpe>
   <DNDM.Section.angelvpe.Desc>Vanilla Psycasts Expanded: Psycaster, die langsamer lernen und heiß laufen.</DNDM.Section.angelvpe.Desc>
+  <DNDM.Section.armory>Waffenkammer</DNDM.Section.armory>
+  <DNDM.Section.armory.Desc>Die Teufels-Waffenkammer: eine Werkbank, die aus einem beliebigen Gegenstand absurde Waffen und Rüstungen macht, Mk. I bis III.</DNDM.Section.armory.Desc>
   <DNDM.Section.fortune>Glück</DNDM.Section.fortune>
   <DNDM.Section.fortune.Desc>Teufelsglück auf Bestellung: gute Ereignisse, wann du willst, freundlicherer Himmel, kleinere Raids.</DNDM.Section.fortune.Desc>
   <DNDM.Section.worldrules>Weltregeln</DNDM.Section.worldrules>
@@ -1345,6 +1347,30 @@
   <DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. II auf der Karte arbeitet (Standard 2).</DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>
   <DNDM.Setting.dndm.angelvpeHeatFactor3>Mk. III: Neuralhitze je Psycast x</DNDM.Setting.dndm.angelvpeHeatFactor3>
   <DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. III auf der Karte arbeitet (Standard 3).</DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>
+  <DNDM.Setting.dndm.armoryWeapons>Teufels-Waffen</DNDM.Setting.dndm.armoryWeapons>
+  <DNDM.Setting.dndm.armoryWeapons.Desc>Handkanone, Sturmgewehr, Scharfschützengewehr, Minigun, Werfer, Klinge, Hammer, Speer und Fangdolch in Mk. I bis III; aus blendet ihre Aufträge aus (gefertigte bleiben).</DNDM.Setting.dndm.armoryWeapons.Desc>
+  <DNDM.Setting.dndm.armoryApparel>Teufels-Kleidung</DNDM.Setting.dndm.armoryApparel>
+  <DNDM.Setting.dndm.armoryApparel.Desc>Hemd, Staubmantel, Weste, Marinerüstung, Helm und Schildgürtel in Mk. I bis III; aus blendet ihre Aufträge aus (gefertigte bleiben).</DNDM.Setting.dndm.armoryApparel.Desc>
+  <DNDM.Setting.dndm.armoryExaggeration>Übertreibung</DNDM.Setting.dndm.armoryExaggeration>
+  <DNDM.Setting.dndm.armoryExaggeration.Desc>1 (Standard) ergibt die Teufelswerte (Mk. III trifft mit x100); 0 ergibt eine bloß hervorragende Ausrüstung auf Vanilla-Spitzenniveau; alles dazwischen mischt.</DNDM.Setting.dndm.armoryExaggeration.Desc>
+  <DNDM.Setting.dndm.armoryWeaponDamageScale>Waffenschaden-Skala</DNDM.Setting.dndm.armoryWeaponDamageScale>
+  <DNDM.Setting.dndm.armoryWeaponDamageScale.Desc>Multipliziert den Teufelsanteil am Waffenschaden (Standard 1).</DNDM.Setting.dndm.armoryWeaponDamageScale.Desc>
+  <DNDM.Setting.dndm.armoryWeaponRateScale>Waffentempo-Skala</DNDM.Setting.dndm.armoryWeaponRateScale>
+  <DNDM.Setting.dndm.armoryWeaponRateScale.Desc>Multipliziert, wie viel schneller die Teufels-Waffen schießen und zuschlagen (Standard 1).</DNDM.Setting.dndm.armoryWeaponRateScale.Desc>
+  <DNDM.Setting.dndm.armoryArmorScale>Rüstungs-Skala</DNDM.Setting.dndm.armoryArmorScale>
+  <DNDM.Setting.dndm.armoryArmorScale.Desc>Multipliziert den Teufelsanteil an Rüstungswerten und Schildenergie (Standard 1).</DNDM.Setting.dndm.armoryArmorScale.Desc>
+  <DNDM.Setting.dndm.armoryNeverMiss>Gewehre treffen immer</DNDM.Setting.dndm.armoryNeverMiss>
+  <DNDM.Setting.dndm.armoryNeverMiss.Desc>Jede Kugel und jede Rakete einer Teufels-Waffe landet, wo sie hin sollte: keine Fehlschüsse, keine Deckung im Weg. Aus: gewöhnliches Vanilla-Glück.</DNDM.Setting.dndm.armoryNeverMiss.Desc>
+  <DNDM.Setting.dndm.armoryNoFriendlyFire>Kein Eigenbeschuss</DNDM.Setting.dndm.armoryNoFriendlyFire>
+  <DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>Kugeln fliegen durch deine Leute und Verbündete hindurch, Raketen verschonen sie in der Explosion. Aus: Wer im Weg steht, steht im Weg.</DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>
+  <DNDM.Setting.dndm.armoryMinCooldown>Kürzeste Schusspause (s)</DNDM.Setting.dndm.armoryMinCooldown>
+  <DNDM.Setting.dndm.armoryMinCooldown.Desc>Keine Teufels-Waffe wartet weniger als das zwischen zwei Salven, wie absurd die Werte auch werden (Standard 0,25; hält das Spiel flüssig).</DNDM.Setting.dndm.armoryMinCooldown.Desc>
+  <DNDM.Setting.dndm.armoryLauncherRadiusMax>Größte Raketenexplosion (Felder)</DNDM.Setting.dndm.armoryLauncherRadiusMax>
+  <DNDM.Setting.dndm.armoryLauncherRadiusMax.Desc>Begrenzt den Explosionsradius des Teufels-Werfers (Mk. I bis III: 3 / 4,5 / 6 Felder; Standard 6).</DNDM.Setting.dndm.armoryLauncherRadiusMax.Desc>
+  <DNDM.Setting.dndm.armoryCostItems>Bezahlung (Gegenstände)</DNDM.Setting.dndm.armoryCostItems>
+  <DNDM.Setting.dndm.armoryCostItems.Desc>Wie viele beliebige Gegenstände ein Teufels-Stück kostet (Standard 1; 0 = gratis, der Auftrag braucht gar nichts).</DNDM.Setting.dndm.armoryCostItems.Desc>
+  <DNDM.Setting.dndm.armoryWorkPerItem>Arbeit pro Stück (Ticks)</DNDM.Setting.dndm.armoryWorkPerItem>
+  <DNDM.Setting.dndm.armoryWorkPerItem.Desc>Arbeit, die ein Stück bei Mk.-I-Tempo braucht (Standard 0 = in einem Tick fertig; die Werkbank-Stufen teilen sie durch ihren Faktor).</DNDM.Setting.dndm.armoryWorkPerItem.Desc>
   <DNDM.Setting.dndm.fortuneOnFortuneAltar>Teufels-Glücksaltar</DNDM.Setting.dndm.fortuneOnFortuneAltar>
   <DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>
   <DNDM.Setting.dndm.fortuneOnSkyAltar>Teufels-Himmelsaltar</DNDM.Setting.dndm.fortuneOnSkyAltar>
@@ -1446,6 +1472,10 @@
   <DNDM.SettingCat.Angelsthreatsbuildings>Engels-Bedrohungen: Gebäude</DNDM.SettingCat.Angelsthreatsbuildings>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
+  <DNDM.SettingCat.Armoryaimandmanners>Waffenkammer: Zielen und Manieren</DNDM.SettingCat.Armoryaimandmanners>
+  <DNDM.SettingCat.Armoryhowabsurd>Waffenkammer: wie absurd</DNDM.SettingCat.Armoryhowabsurd>
+  <DNDM.SettingCat.Armoryprice>Waffenkammer: Preis</DNDM.SettingCat.Armoryprice>
+  <DNDM.SettingCat.Armorywhatitmakes>Waffenkammer: was sie herstellt</DNDM.SettingCat.Armorywhatitmakes>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
   <DNDM.SettingCat.Beds>Betten</DNDM.SettingCat.Beds>
   <DNDM.SettingCat.Behaviour>Verhalten</DNDM.SettingCat.Behaviour>

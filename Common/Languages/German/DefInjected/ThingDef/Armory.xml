@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Armory_Bench_MkI.label>Teufels-Waffenkammer Mk. I</DNDM_Armory_Bench_MkI.label>
+  <DNDM_Armory_Bench_MkI.description>Macht aus einem beliebigen Gegenstand eine Waffe oder ein Rüstungsteil aus des Teufels eigener Werkstatt. Ganz bestimmt keine Schmiede. Mk. I arbeitet x3 schneller, was nur zählt, wenn du ehrlich genug warst, den Stücken Arbeitskosten zu geben.</DNDM_Armory_Bench_MkI.description>
+  <DNDM_Armory_Bench_MkII.label>Teufels-Waffenkammer Mk. II</DNDM_Armory_Bench_MkII.label>
+  <DNDM_Armory_Bench_MkII.description>Dasselbe Geschäft, x10 schneller (Standard). Der Amboss kühlt nie ab, weil er nie heiß sein musste.</DNDM_Armory_Bench_MkII.description>
+  <DNDM_Armory_Bench_MkIII.label>Teufels-Waffenkammer Mk. III</DNDM_Armory_Bench_MkIII.label>
+  <DNDM_Armory_Bench_MkIII.description>x100 Arbeitstempo (Standard) für Ausrüstung, die ohnehin nur einen Kiesel kostet. Die Waffenhändler des Randes haben eine Selbsthilfegruppe gegründet.</DNDM_Armory_Bench_MkIII.description>
+  <DNDM_Armory_Bullet_MkI.label>Teufelskugel</DNDM_Armory_Bullet_MkI.label>
+  <DNDM_Armory_Rocket_MkI.label>Teufelsrakete</DNDM_Armory_Rocket_MkI.label>
+  <DNDM_Armory_Bullet_MkII.label>Teufelskugel</DNDM_Armory_Bullet_MkII.label>
+  <DNDM_Armory_Rocket_MkII.label>Teufelsrakete</DNDM_Armory_Rocket_MkII.label>
+  <DNDM_Armory_Bullet_MkIII.label>Teufelskugel</DNDM_Armory_Bullet_MkIII.label>
+  <DNDM_Armory_Rocket_MkIII.label>Teufelsrakete</DNDM_Armory_Rocket_MkIII.label>
+  <DNDM_Armory_Pistol_MkI.label>Teufels-Handkanone Mk. I</DNDM_Armory_Pistol_MkI.label>
+  <DNDM_Armory_Pistol_MkI.description>Eine Handkanone, die in jedes Holster passt und in kein Gewissen.</DNDM_Armory_Pistol_MkI.description>
+  <DNDM_Armory_Pistol_MkII.label>Teufels-Handkanone Mk. II</DNDM_Armory_Pistol_MkII.label>
+  <DNDM_Armory_Pistol_MkII.description>Eine Handkanone, die in jedes Holster passt und in kein Gewissen.</DNDM_Armory_Pistol_MkII.description>
+  <DNDM_Armory_Pistol_MkIII.label>Teufels-Handkanone Mk. III</DNDM_Armory_Pistol_MkIII.label>
+  <DNDM_Armory_Pistol_MkIII.description>Eine Handkanone, die in jedes Holster passt und in kein Gewissen.</DNDM_Armory_Pistol_MkIII.description>
+  <DNDM_Armory_Rifle_MkI.label>Teufels-Sturmgewehr Mk. I</DNDM_Armory_Rifle_MkI.label>
+  <DNDM_Armory_Rifle_MkI.description>Ein Sturmgewehr, dessen Kugeln eine Meinung haben. Alle über das Ziel.</DNDM_Armory_Rifle_MkI.description>
+  <DNDM_Armory_Rifle_MkII.label>Teufels-Sturmgewehr Mk. II</DNDM_Armory_Rifle_MkII.label>
+  <DNDM_Armory_Rifle_MkII.description>Ein Sturmgewehr, dessen Kugeln eine Meinung haben. Alle über das Ziel.</DNDM_Armory_Rifle_MkII.description>
+  <DNDM_Armory_Rifle_MkIII.label>Teufels-Sturmgewehr Mk. III</DNDM_Armory_Rifle_MkIII.label>
+  <DNDM_Armory_Rifle_MkIII.description>Ein Sturmgewehr, dessen Kugeln eine Meinung haben. Alle über das Ziel.</DNDM_Armory_Rifle_MkIII.description>
+  <DNDM_Armory_Sniper_MkI.label>Teufels-Scharfschützengewehr Mk. I</DNDM_Armory_Sniper_MkI.label>
+  <DNDM_Armory_Sniper_MkI.description>Reicht bis ans andere Ende der Karte und weit über das Ende der Fairness hinaus.</DNDM_Armory_Sniper_MkI.description>
+  <DNDM_Armory_Sniper_MkII.label>Teufels-Scharfschützengewehr Mk. II</DNDM_Armory_Sniper_MkII.label>
+  <DNDM_Armory_Sniper_MkII.description>Reicht bis ans andere Ende der Karte und weit über das Ende der Fairness hinaus.</DNDM_Armory_Sniper_MkII.description>
+  <DNDM_Armory_Sniper_MkIII.label>Teufels-Scharfschützengewehr Mk. III</DNDM_Armory_Sniper_MkIII.label>
+  <DNDM_Armory_Sniper_MkIII.description>Reicht bis ans andere Ende der Karte und weit über das Ende der Fairness hinaus.</DNDM_Armory_Sniper_MkIII.description>
+  <DNDM_Armory_Minigun_MkI.label>Teufels-Minigun Mk. I</DNDM_Armory_Minigun_MkI.label>
+  <DNDM_Armory_Minigun_MkI.description>Dreißig Schuss pro Salve, kein Gewicht, kein Anlaufen, keine Entschuldigung.</DNDM_Armory_Minigun_MkI.description>
+  <DNDM_Armory_Minigun_MkII.label>Teufels-Minigun Mk. II</DNDM_Armory_Minigun_MkII.label>
+  <DNDM_Armory_Minigun_MkII.description>Dreißig Schuss pro Salve, kein Gewicht, kein Anlaufen, keine Entschuldigung.</DNDM_Armory_Minigun_MkII.description>
+  <DNDM_Armory_Minigun_MkIII.label>Teufels-Minigun Mk. III</DNDM_Armory_Minigun_MkIII.label>
+  <DNDM_Armory_Minigun_MkIII.description>Dreißig Schuss pro Salve, kein Gewicht, kein Anlaufen, keine Entschuldigung.</DNDM_Armory_Minigun_MkIII.description>
+  <DNDM_Armory_Launcher_MkI.label>Teufels-Raketenwerfer Mk. I</DNDM_Armory_Launcher_MkI.label>
+  <DNDM_Armory_Launcher_MkI.description>Ein Raketenwerfer, der sich aus reiner Bosheit selbst nachlädt. Die Explosion macht höflich einen Bogen um deine Leute.</DNDM_Armory_Launcher_MkI.description>
+  <DNDM_Armory_Launcher_MkII.label>Teufels-Raketenwerfer Mk. II</DNDM_Armory_Launcher_MkII.label>
+  <DNDM_Armory_Launcher_MkII.description>Ein Raketenwerfer, der sich aus reiner Bosheit selbst nachlädt. Die Explosion macht höflich einen Bogen um deine Leute.</DNDM_Armory_Launcher_MkII.description>
+  <DNDM_Armory_Launcher_MkIII.label>Teufels-Raketenwerfer Mk. III</DNDM_Armory_Launcher_MkIII.label>
+  <DNDM_Armory_Launcher_MkIII.description>Ein Raketenwerfer, der sich aus reiner Bosheit selbst nachlädt. Die Explosion macht höflich einen Bogen um deine Leute.</DNDM_Armory_Launcher_MkIII.description>
+  <DNDM_Armory_Blade_MkI.label>Teufels-Höllenklinge Mk. I</DNDM_Armory_Blade_MkI.label>
+  <DNDM_Armory_Blade_MkI.description>Ein Langschwert, geschmiedet aus einer schlechten Entscheidung. Es schneidet Rüstung, wie Tratsch einen Ruf schneidet.</DNDM_Armory_Blade_MkI.description>
+  <DNDM_Armory_Blade_MkII.label>Teufels-Höllenklinge Mk. II</DNDM_Armory_Blade_MkII.label>
+  <DNDM_Armory_Blade_MkII.description>Ein Langschwert, geschmiedet aus einer schlechten Entscheidung. Es schneidet Rüstung, wie Tratsch einen Ruf schneidet.</DNDM_Armory_Blade_MkII.description>
+  <DNDM_Armory_Blade_MkIII.label>Teufels-Höllenklinge Mk. III</DNDM_Armory_Blade_MkIII.label>
+  <DNDM_Armory_Blade_MkIII.description>Ein Langschwert, geschmiedet aus einer schlechten Entscheidung. Es schneidet Rüstung, wie Tratsch einen Ruf schneidet.</DNDM_Armory_Blade_MkIII.description>
+  <DNDM_Armory_Hammer_MkI.label>Teufels-Hammer Mk. I</DNDM_Armory_Hammer_MkI.label>
+  <DNDM_Armory_Hammer_MkI.description>Für Probleme mit Knochen.</DNDM_Armory_Hammer_MkI.description>
+  <DNDM_Armory_Hammer_MkII.label>Teufels-Hammer Mk. II</DNDM_Armory_Hammer_MkII.label>
+  <DNDM_Armory_Hammer_MkII.description>Für Probleme mit Knochen.</DNDM_Armory_Hammer_MkII.description>
+  <DNDM_Armory_Hammer_MkIII.label>Teufels-Hammer Mk. III</DNDM_Armory_Hammer_MkIII.label>
+  <DNDM_Armory_Hammer_MkIII.description>Für Probleme mit Knochen.</DNDM_Armory_Hammer_MkIII.description>
+  <DNDM_Armory_Spear_MkI.label>Teufels-Speer Mk. I</DNDM_Armory_Spear_MkI.label>
+  <DNDM_Armory_Spear_MkI.description>Reichweite, eine Spitze und ein sehr langes Gedächtnis.</DNDM_Armory_Spear_MkI.description>
+  <DNDM_Armory_Spear_MkII.label>Teufels-Speer Mk. II</DNDM_Armory_Spear_MkII.label>
+  <DNDM_Armory_Spear_MkII.description>Reichweite, eine Spitze und ein sehr langes Gedächtnis.</DNDM_Armory_Spear_MkII.description>
+  <DNDM_Armory_Spear_MkIII.label>Teufels-Speer Mk. III</DNDM_Armory_Spear_MkIII.label>
+  <DNDM_Armory_Spear_MkIII.description>Reichweite, eine Spitze und ein sehr langes Gedächtnis.</DNDM_Armory_Spear_MkIII.description>
+  <DNDM_Armory_Dagger_MkI.label>Teufels-Fangdolch Mk. I</DNDM_Armory_Dagger_MkI.label>
+  <DNDM_Armory_Dagger_MkI.description>Ein Reißzahn mit Griff. So schnell, dass das Opfer die Beschwerde posthum einreicht.</DNDM_Armory_Dagger_MkI.description>
+  <DNDM_Armory_Dagger_MkII.label>Teufels-Fangdolch Mk. II</DNDM_Armory_Dagger_MkII.label>
+  <DNDM_Armory_Dagger_MkII.description>Ein Reißzahn mit Griff. So schnell, dass das Opfer die Beschwerde posthum einreicht.</DNDM_Armory_Dagger_MkII.description>
+  <DNDM_Armory_Dagger_MkIII.label>Teufels-Fangdolch Mk. III</DNDM_Armory_Dagger_MkIII.label>
+  <DNDM_Armory_Dagger_MkIII.description>Ein Reißzahn mit Griff. So schnell, dass das Opfer die Beschwerde posthum einreicht.</DNDM_Armory_Dagger_MkIII.description>
+  <DNDM_Armory_Shirt_MkI.label>Teufels-Hemd Mk. I</DNDM_Armory_Shirt_MkI.label>
+  <DNDM_Armory_Shirt_MkI.description>Ein schlichtes T-Shirt, mit dem man schneller arbeitet, schneller lernt und heilt wie eine Eidechse. Mode ist eine Entscheidung.</DNDM_Armory_Shirt_MkI.description>
+  <DNDM_Armory_Shirt_MkII.label>Teufels-Hemd Mk. II</DNDM_Armory_Shirt_MkII.label>
+  <DNDM_Armory_Shirt_MkII.description>Ein schlichtes T-Shirt, mit dem man schneller arbeitet, schneller lernt und heilt wie eine Eidechse. Mode ist eine Entscheidung.</DNDM_Armory_Shirt_MkII.description>
+  <DNDM_Armory_Shirt_MkIII.label>Teufels-Hemd Mk. III</DNDM_Armory_Shirt_MkIII.label>
+  <DNDM_Armory_Shirt_MkIII.description>Ein schlichtes T-Shirt, mit dem man schneller arbeitet, schneller lernt und heilt wie eine Eidechse. Mode ist eine Entscheidung.</DNDM_Armory_Shirt_MkIII.description>
+  <DNDM_Armory_Duster_MkI.label>Teufels-Staubmantel Mk. I</DNDM_Armory_Duster_MkI.label>
+  <DNDM_Armory_Duster_MkI.description>Ein langer Mantel gegen Sonne, Staub und die meisten Kugeln.</DNDM_Armory_Duster_MkI.description>
+  <DNDM_Armory_Duster_MkII.label>Teufels-Staubmantel Mk. II</DNDM_Armory_Duster_MkII.label>
+  <DNDM_Armory_Duster_MkII.description>Ein langer Mantel gegen Sonne, Staub und die meisten Kugeln.</DNDM_Armory_Duster_MkII.description>
+  <DNDM_Armory_Duster_MkIII.label>Teufels-Staubmantel Mk. III</DNDM_Armory_Duster_MkIII.label>
+  <DNDM_Armory_Duster_MkIII.description>Ein langer Mantel gegen Sonne, Staub und die meisten Kugeln.</DNDM_Armory_Duster_MkIII.description>
+  <DNDM_Armory_Vest_MkI.label>Teufels-Weste Mk. I</DNDM_Armory_Vest_MkI.label>
+  <DNDM_Armory_Vest_MkI.description>Eine Weste, die jeder Kugel aus Prinzip widerspricht.</DNDM_Armory_Vest_MkI.description>
+  <DNDM_Armory_Vest_MkII.label>Teufels-Weste Mk. II</DNDM_Armory_Vest_MkII.label>
+  <DNDM_Armory_Vest_MkII.description>Eine Weste, die jeder Kugel aus Prinzip widerspricht.</DNDM_Armory_Vest_MkII.description>
+  <DNDM_Armory_Vest_MkIII.label>Teufels-Weste Mk. III</DNDM_Armory_Vest_MkIII.label>
+  <DNDM_Armory_Vest_MkIII.description>Eine Weste, die jeder Kugel aus Prinzip widerspricht.</DNDM_Armory_Vest_MkIII.description>
+  <DNDM_Armory_MarineArmor_MkI.label>Teufels-Marinerüstung Mk. I</DNDM_Armory_MarineArmor_MkI.label>
+  <DNDM_Armory_MarineArmor_MkI.description>Marinerüstung ohne das Gejammer der Marines: kein Gewicht, kein Bremsen, keine Gnade.</DNDM_Armory_MarineArmor_MkI.description>
+  <DNDM_Armory_MarineArmor_MkII.label>Teufels-Marinerüstung Mk. II</DNDM_Armory_MarineArmor_MkII.label>
+  <DNDM_Armory_MarineArmor_MkII.description>Marinerüstung ohne das Gejammer der Marines: kein Gewicht, kein Bremsen, keine Gnade.</DNDM_Armory_MarineArmor_MkII.description>
+  <DNDM_Armory_MarineArmor_MkIII.label>Teufels-Marinerüstung Mk. III</DNDM_Armory_MarineArmor_MkIII.label>
+  <DNDM_Armory_MarineArmor_MkIII.description>Marinerüstung ohne das Gejammer der Marines: kein Gewicht, kein Bremsen, keine Gnade.</DNDM_Armory_MarineArmor_MkIII.description>
+  <DNDM_Armory_Helmet_MkI.label>Teufels-Helm Mk. I</DNDM_Armory_Helmet_MkI.label>
+  <DNDM_Armory_Helmet_MkI.description>Ein Helm, der für dich zielt und deinen Kopf dort lässt, wo er hingehört.</DNDM_Armory_Helmet_MkI.description>
+  <DNDM_Armory_Helmet_MkII.label>Teufels-Helm Mk. II</DNDM_Armory_Helmet_MkII.label>
+  <DNDM_Armory_Helmet_MkII.description>Ein Helm, der für dich zielt und deinen Kopf dort lässt, wo er hingehört.</DNDM_Armory_Helmet_MkII.description>
+  <DNDM_Armory_Helmet_MkIII.label>Teufels-Helm Mk. III</DNDM_Armory_Helmet_MkIII.label>
+  <DNDM_Armory_Helmet_MkIII.description>Ein Helm, der für dich zielt und deinen Kopf dort lässt, wo er hingehört.</DNDM_Armory_Helmet_MkIII.description>
+  <DNDM_Armory_ShieldBelt_MkI.label>Teufels-Schildgürtel Mk. I</DNDM_Armory_ShieldBelt_MkI.label>
+  <DNDM_Armory_ShieldBelt_MkI.description>Ein Schildgürtel, mit dem man zurückschießen darf. Der Teufel hat das Kleingedruckte gelesen und durchgestrichen.</DNDM_Armory_ShieldBelt_MkI.description>
+  <DNDM_Armory_ShieldBelt_MkII.label>Teufels-Schildgürtel Mk. II</DNDM_Armory_ShieldBelt_MkII.label>
+  <DNDM_Armory_ShieldBelt_MkII.description>Ein Schildgürtel, mit dem man zurückschießen darf. Der Teufel hat das Kleingedruckte gelesen und durchgestrichen.</DNDM_Armory_ShieldBelt_MkII.description>
+  <DNDM_Armory_ShieldBelt_MkIII.label>Teufels-Schildgürtel Mk. III</DNDM_Armory_ShieldBelt_MkIII.label>
+  <DNDM_Armory_ShieldBelt_MkIII.description>Ein Schildgürtel, mit dem man zurückschießen darf. Der Teufel hat das Kleingedruckte gelesen und durchgestrichen.</DNDM_Armory_ShieldBelt_MkIII.description>
+</LanguageData>

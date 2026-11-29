@@ -53,6 +53,8 @@ namespace DNDM
             ("AngelDBH", "Dubwise.DubsBadHygiene"),
             ("AngelVPE", "VanillaExpanded.VPsycastsE"),
             ("AngelCE", "CETeam.CombatExtended"),
+            // 2.2: the Devil's Armory (weapons and apparel)
+            ("Armory", null),
         };
 
         /// <summary>True when the area's DLC/mod is present (its module is registered and <see cref="DNDMModule.Available"/>).</summary>

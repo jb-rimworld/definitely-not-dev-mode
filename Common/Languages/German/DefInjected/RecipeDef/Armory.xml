@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Armory_Make_Pistol_MkI.label>Teufels-Handkanone Mk. I herstellen</DNDM_Armory_Make_Pistol_MkI.label>
+  <DNDM_Armory_Make_Pistol_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Handkanone Mk. I.</DNDM_Armory_Make_Pistol_MkI.description>
+  <DNDM_Armory_Make_Pistol_MkI.jobString>Stellt Teufels-Handkanone Mk. I her.</DNDM_Armory_Make_Pistol_MkI.jobString>
+  <DNDM_Armory_Make_Pistol_MkII.label>Teufels-Handkanone Mk. II herstellen</DNDM_Armory_Make_Pistol_MkII.label>
+  <DNDM_Armory_Make_Pistol_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Handkanone Mk. II.</DNDM_Armory_Make_Pistol_MkII.description>
+  <DNDM_Armory_Make_Pistol_MkII.jobString>Stellt Teufels-Handkanone Mk. II her.</DNDM_Armory_Make_Pistol_MkII.jobString>
+  <DNDM_Armory_Make_Pistol_MkIII.label>Teufels-Handkanone Mk. III herstellen</DNDM_Armory_Make_Pistol_MkIII.label>
+  <DNDM_Armory_Make_Pistol_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Handkanone Mk. III.</DNDM_Armory_Make_Pistol_MkIII.description>
+  <DNDM_Armory_Make_Pistol_MkIII.jobString>Stellt Teufels-Handkanone Mk. III her.</DNDM_Armory_Make_Pistol_MkIII.jobString>
+  <DNDM_Armory_Make_Rifle_MkI.label>Teufels-Sturmgewehr Mk. I herstellen</DNDM_Armory_Make_Rifle_MkI.label>
+  <DNDM_Armory_Make_Rifle_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Sturmgewehr Mk. I.</DNDM_Armory_Make_Rifle_MkI.description>
+  <DNDM_Armory_Make_Rifle_MkI.jobString>Stellt Teufels-Sturmgewehr Mk. I her.</DNDM_Armory_Make_Rifle_MkI.jobString>
+  <DNDM_Armory_Make_Rifle_MkII.label>Teufels-Sturmgewehr Mk. II herstellen</DNDM_Armory_Make_Rifle_MkII.label>
+  <DNDM_Armory_Make_Rifle_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Sturmgewehr Mk. II.</DNDM_Armory_Make_Rifle_MkII.description>
+  <DNDM_Armory_Make_Rifle_MkII.jobString>Stellt Teufels-Sturmgewehr Mk. II her.</DNDM_Armory_Make_Rifle_MkII.jobString>
+  <DNDM_Armory_Make_Rifle_MkIII.label>Teufels-Sturmgewehr Mk. III herstellen</DNDM_Armory_Make_Rifle_MkIII.label>
+  <DNDM_Armory_Make_Rifle_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Sturmgewehr Mk. III.</DNDM_Armory_Make_Rifle_MkIII.description>
+  <DNDM_Armory_Make_Rifle_MkIII.jobString>Stellt Teufels-Sturmgewehr Mk. III her.</DNDM_Armory_Make_Rifle_MkIII.jobString>
+  <DNDM_Armory_Make_Sniper_MkI.label>Teufels-Scharfschützengewehr Mk. I herstellen</DNDM_Armory_Make_Sniper_MkI.label>
+  <DNDM_Armory_Make_Sniper_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Scharfschützengewehr Mk. I.</DNDM_Armory_Make_Sniper_MkI.description>
+  <DNDM_Armory_Make_Sniper_MkI.jobString>Stellt Teufels-Scharfschützengewehr Mk. I her.</DNDM_Armory_Make_Sniper_MkI.jobString>
+  <DNDM_Armory_Make_Sniper_MkII.label>Teufels-Scharfschützengewehr Mk. II herstellen</DNDM_Armory_Make_Sniper_MkII.label>
+  <DNDM_Armory_Make_Sniper_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Scharfschützengewehr Mk. II.</DNDM_Armory_Make_Sniper_MkII.description>
+  <DNDM_Armory_Make_Sniper_MkII.jobString>Stellt Teufels-Scharfschützengewehr Mk. II her.</DNDM_Armory_Make_Sniper_MkII.jobString>
+  <DNDM_Armory_Make_Sniper_MkIII.label>Teufels-Scharfschützengewehr Mk. III herstellen</DNDM_Armory_Make_Sniper_MkIII.label>
+  <DNDM_Armory_Make_Sniper_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Scharfschützengewehr Mk. III.</DNDM_Armory_Make_Sniper_MkIII.description>
+  <DNDM_Armory_Make_Sniper_MkIII.jobString>Stellt Teufels-Scharfschützengewehr Mk. III her.</DNDM_Armory_Make_Sniper_MkIII.jobString>
+  <DNDM_Armory_Make_Minigun_MkI.label>Teufels-Minigun Mk. I herstellen</DNDM_Armory_Make_Minigun_MkI.label>
+  <DNDM_Armory_Make_Minigun_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Minigun Mk. I.</DNDM_Armory_Make_Minigun_MkI.description>
+  <DNDM_Armory_Make_Minigun_MkI.jobString>Stellt Teufels-Minigun Mk. I her.</DNDM_Armory_Make_Minigun_MkI.jobString>
+  <DNDM_Armory_Make_Minigun_MkII.label>Teufels-Minigun Mk. II herstellen</DNDM_Armory_Make_Minigun_MkII.label>
+  <DNDM_Armory_Make_Minigun_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Minigun Mk. II.</DNDM_Armory_Make_Minigun_MkII.description>
+  <DNDM_Armory_Make_Minigun_MkII.jobString>Stellt Teufels-Minigun Mk. II her.</DNDM_Armory_Make_Minigun_MkII.jobString>
+  <DNDM_Armory_Make_Minigun_MkIII.label>Teufels-Minigun Mk. III herstellen</DNDM_Armory_Make_Minigun_MkIII.label>
+  <DNDM_Armory_Make_Minigun_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Minigun Mk. III.</DNDM_Armory_Make_Minigun_MkIII.description>
+  <DNDM_Armory_Make_Minigun_MkIII.jobString>Stellt Teufels-Minigun Mk. III her.</DNDM_Armory_Make_Minigun_MkIII.jobString>
+  <DNDM_Armory_Make_Launcher_MkI.label>Teufels-Raketenwerfer Mk. I herstellen</DNDM_Armory_Make_Launcher_MkI.label>
+  <DNDM_Armory_Make_Launcher_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Raketenwerfer Mk. I.</DNDM_Armory_Make_Launcher_MkI.description>
+  <DNDM_Armory_Make_Launcher_MkI.jobString>Stellt Teufels-Raketenwerfer Mk. I her.</DNDM_Armory_Make_Launcher_MkI.jobString>
+  <DNDM_Armory_Make_Launcher_MkII.label>Teufels-Raketenwerfer Mk. II herstellen</DNDM_Armory_Make_Launcher_MkII.label>
+  <DNDM_Armory_Make_Launcher_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Raketenwerfer Mk. II.</DNDM_Armory_Make_Launcher_MkII.description>
+  <DNDM_Armory_Make_Launcher_MkII.jobString>Stellt Teufels-Raketenwerfer Mk. II her.</DNDM_Armory_Make_Launcher_MkII.jobString>
+  <DNDM_Armory_Make_Launcher_MkIII.label>Teufels-Raketenwerfer Mk. III herstellen</DNDM_Armory_Make_Launcher_MkIII.label>
+  <DNDM_Armory_Make_Launcher_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Raketenwerfer Mk. III.</DNDM_Armory_Make_Launcher_MkIII.description>
+  <DNDM_Armory_Make_Launcher_MkIII.jobString>Stellt Teufels-Raketenwerfer Mk. III her.</DNDM_Armory_Make_Launcher_MkIII.jobString>
+  <DNDM_Armory_Make_Blade_MkI.label>Teufels-Höllenklinge Mk. I herstellen</DNDM_Armory_Make_Blade_MkI.label>
+  <DNDM_Armory_Make_Blade_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Höllenklinge Mk. I.</DNDM_Armory_Make_Blade_MkI.description>
+  <DNDM_Armory_Make_Blade_MkI.jobString>Stellt Teufels-Höllenklinge Mk. I her.</DNDM_Armory_Make_Blade_MkI.jobString>
+  <DNDM_Armory_Make_Blade_MkII.label>Teufels-Höllenklinge Mk. II herstellen</DNDM_Armory_Make_Blade_MkII.label>
+  <DNDM_Armory_Make_Blade_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Höllenklinge Mk. II.</DNDM_Armory_Make_Blade_MkII.description>
+  <DNDM_Armory_Make_Blade_MkII.jobString>Stellt Teufels-Höllenklinge Mk. II her.</DNDM_Armory_Make_Blade_MkII.jobString>
+  <DNDM_Armory_Make_Blade_MkIII.label>Teufels-Höllenklinge Mk. III herstellen</DNDM_Armory_Make_Blade_MkIII.label>
+  <DNDM_Armory_Make_Blade_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Höllenklinge Mk. III.</DNDM_Armory_Make_Blade_MkIII.description>
+  <DNDM_Armory_Make_Blade_MkIII.jobString>Stellt Teufels-Höllenklinge Mk. III her.</DNDM_Armory_Make_Blade_MkIII.jobString>
+  <DNDM_Armory_Make_Hammer_MkI.label>Teufels-Hammer Mk. I herstellen</DNDM_Armory_Make_Hammer_MkI.label>
+  <DNDM_Armory_Make_Hammer_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Hammer Mk. I.</DNDM_Armory_Make_Hammer_MkI.description>
+  <DNDM_Armory_Make_Hammer_MkI.jobString>Stellt Teufels-Hammer Mk. I her.</DNDM_Armory_Make_Hammer_MkI.jobString>
+  <DNDM_Armory_Make_Hammer_MkII.label>Teufels-Hammer Mk. II herstellen</DNDM_Armory_Make_Hammer_MkII.label>
+  <DNDM_Armory_Make_Hammer_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Hammer Mk. II.</DNDM_Armory_Make_Hammer_MkII.description>
+  <DNDM_Armory_Make_Hammer_MkII.jobString>Stellt Teufels-Hammer Mk. II her.</DNDM_Armory_Make_Hammer_MkII.jobString>
+  <DNDM_Armory_Make_Hammer_MkIII.label>Teufels-Hammer Mk. III herstellen</DNDM_Armory_Make_Hammer_MkIII.label>
+  <DNDM_Armory_Make_Hammer_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Hammer Mk. III.</DNDM_Armory_Make_Hammer_MkIII.description>
+  <DNDM_Armory_Make_Hammer_MkIII.jobString>Stellt Teufels-Hammer Mk. III her.</DNDM_Armory_Make_Hammer_MkIII.jobString>
+  <DNDM_Armory_Make_Spear_MkI.label>Teufels-Speer Mk. I herstellen</DNDM_Armory_Make_Spear_MkI.label>
+  <DNDM_Armory_Make_Spear_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Speer Mk. I.</DNDM_Armory_Make_Spear_MkI.description>
+  <DNDM_Armory_Make_Spear_MkI.jobString>Stellt Teufels-Speer Mk. I her.</DNDM_Armory_Make_Spear_MkI.jobString>
+  <DNDM_Armory_Make_Spear_MkII.label>Teufels-Speer Mk. II herstellen</DNDM_Armory_Make_Spear_MkII.label>
+  <DNDM_Armory_Make_Spear_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Speer Mk. II.</DNDM_Armory_Make_Spear_MkII.description>
+  <DNDM_Armory_Make_Spear_MkII.jobString>Stellt Teufels-Speer Mk. II her.</DNDM_Armory_Make_Spear_MkII.jobString>
+  <DNDM_Armory_Make_Spear_MkIII.label>Teufels-Speer Mk. III herstellen</DNDM_Armory_Make_Spear_MkIII.label>
+  <DNDM_Armory_Make_Spear_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Speer Mk. III.</DNDM_Armory_Make_Spear_MkIII.description>
+  <DNDM_Armory_Make_Spear_MkIII.jobString>Stellt Teufels-Speer Mk. III her.</DNDM_Armory_Make_Spear_MkIII.jobString>
+  <DNDM_Armory_Make_Dagger_MkI.label>Teufels-Fangdolch Mk. I herstellen</DNDM_Armory_Make_Dagger_MkI.label>
+  <DNDM_Armory_Make_Dagger_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Fangdolch Mk. I.</DNDM_Armory_Make_Dagger_MkI.description>
+  <DNDM_Armory_Make_Dagger_MkI.jobString>Stellt Teufels-Fangdolch Mk. I her.</DNDM_Armory_Make_Dagger_MkI.jobString>
+  <DNDM_Armory_Make_Dagger_MkII.label>Teufels-Fangdolch Mk. II herstellen</DNDM_Armory_Make_Dagger_MkII.label>
+  <DNDM_Armory_Make_Dagger_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Fangdolch Mk. II.</DNDM_Armory_Make_Dagger_MkII.description>
+  <DNDM_Armory_Make_Dagger_MkII.jobString>Stellt Teufels-Fangdolch Mk. II her.</DNDM_Armory_Make_Dagger_MkII.jobString>
+  <DNDM_Armory_Make_Dagger_MkIII.label>Teufels-Fangdolch Mk. III herstellen</DNDM_Armory_Make_Dagger_MkIII.label>
+  <DNDM_Armory_Make_Dagger_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Fangdolch Mk. III.</DNDM_Armory_Make_Dagger_MkIII.description>
+  <DNDM_Armory_Make_Dagger_MkIII.jobString>Stellt Teufels-Fangdolch Mk. III her.</DNDM_Armory_Make_Dagger_MkIII.jobString>
+  <DNDM_Armory_Make_Shirt_MkI.label>Teufels-Hemd Mk. I herstellen</DNDM_Armory_Make_Shirt_MkI.label>
+  <DNDM_Armory_Make_Shirt_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Hemd Mk. I.</DNDM_Armory_Make_Shirt_MkI.description>
+  <DNDM_Armory_Make_Shirt_MkI.jobString>Stellt Teufels-Hemd Mk. I her.</DNDM_Armory_Make_Shirt_MkI.jobString>
+  <DNDM_Armory_Make_Shirt_MkII.label>Teufels-Hemd Mk. II herstellen</DNDM_Armory_Make_Shirt_MkII.label>
+  <DNDM_Armory_Make_Shirt_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Hemd Mk. II.</DNDM_Armory_Make_Shirt_MkII.description>
+  <DNDM_Armory_Make_Shirt_MkII.jobString>Stellt Teufels-Hemd Mk. II her.</DNDM_Armory_Make_Shirt_MkII.jobString>
+  <DNDM_Armory_Make_Shirt_MkIII.label>Teufels-Hemd Mk. III herstellen</DNDM_Armory_Make_Shirt_MkIII.label>
+  <DNDM_Armory_Make_Shirt_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Hemd Mk. III.</DNDM_Armory_Make_Shirt_MkIII.description>
+  <DNDM_Armory_Make_Shirt_MkIII.jobString>Stellt Teufels-Hemd Mk. III her.</DNDM_Armory_Make_Shirt_MkIII.jobString>
+  <DNDM_Armory_Make_Duster_MkI.label>Teufels-Staubmantel Mk. I herstellen</DNDM_Armory_Make_Duster_MkI.label>
+  <DNDM_Armory_Make_Duster_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Staubmantel Mk. I.</DNDM_Armory_Make_Duster_MkI.description>
+  <DNDM_Armory_Make_Duster_MkI.jobString>Stellt Teufels-Staubmantel Mk. I her.</DNDM_Armory_Make_Duster_MkI.jobString>
+  <DNDM_Armory_Make_Duster_MkII.label>Teufels-Staubmantel Mk. II herstellen</DNDM_Armory_Make_Duster_MkII.label>
+  <DNDM_Armory_Make_Duster_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Staubmantel Mk. II.</DNDM_Armory_Make_Duster_MkII.description>
+  <DNDM_Armory_Make_Duster_MkII.jobString>Stellt Teufels-Staubmantel Mk. II her.</DNDM_Armory_Make_Duster_MkII.jobString>
+  <DNDM_Armory_Make_Duster_MkIII.label>Teufels-Staubmantel Mk. III herstellen</DNDM_Armory_Make_Duster_MkIII.label>
+  <DNDM_Armory_Make_Duster_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Staubmantel Mk. III.</DNDM_Armory_Make_Duster_MkIII.description>
+  <DNDM_Armory_Make_Duster_MkIII.jobString>Stellt Teufels-Staubmantel Mk. III her.</DNDM_Armory_Make_Duster_MkIII.jobString>
+  <DNDM_Armory_Make_Vest_MkI.label>Teufels-Weste Mk. I herstellen</DNDM_Armory_Make_Vest_MkI.label>
+  <DNDM_Armory_Make_Vest_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Weste Mk. I.</DNDM_Armory_Make_Vest_MkI.description>
+  <DNDM_Armory_Make_Vest_MkI.jobString>Stellt Teufels-Weste Mk. I her.</DNDM_Armory_Make_Vest_MkI.jobString>
+  <DNDM_Armory_Make_Vest_MkII.label>Teufels-Weste Mk. II herstellen</DNDM_Armory_Make_Vest_MkII.label>
+  <DNDM_Armory_Make_Vest_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Weste Mk. II.</DNDM_Armory_Make_Vest_MkII.description>
+  <DNDM_Armory_Make_Vest_MkII.jobString>Stellt Teufels-Weste Mk. II her.</DNDM_Armory_Make_Vest_MkII.jobString>
+  <DNDM_Armory_Make_Vest_MkIII.label>Teufels-Weste Mk. III herstellen</DNDM_Armory_Make_Vest_MkIII.label>
+  <DNDM_Armory_Make_Vest_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Weste Mk. III.</DNDM_Armory_Make_Vest_MkIII.description>
+  <DNDM_Armory_Make_Vest_MkIII.jobString>Stellt Teufels-Weste Mk. III her.</DNDM_Armory_Make_Vest_MkIII.jobString>
+  <DNDM_Armory_Make_MarineArmor_MkI.label>Teufels-Marinerüstung Mk. I herstellen</DNDM_Armory_Make_MarineArmor_MkI.label>
+  <DNDM_Armory_Make_MarineArmor_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Marinerüstung Mk. I.</DNDM_Armory_Make_MarineArmor_MkI.description>
+  <DNDM_Armory_Make_MarineArmor_MkI.jobString>Stellt Teufels-Marinerüstung Mk. I her.</DNDM_Armory_Make_MarineArmor_MkI.jobString>
+  <DNDM_Armory_Make_MarineArmor_MkII.label>Teufels-Marinerüstung Mk. II herstellen</DNDM_Armory_Make_MarineArmor_MkII.label>
+  <DNDM_Armory_Make_MarineArmor_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Marinerüstung Mk. II.</DNDM_Armory_Make_MarineArmor_MkII.description>
+  <DNDM_Armory_Make_MarineArmor_MkII.jobString>Stellt Teufels-Marinerüstung Mk. II her.</DNDM_Armory_Make_MarineArmor_MkII.jobString>
+  <DNDM_Armory_Make_MarineArmor_MkIII.label>Teufels-Marinerüstung Mk. III herstellen</DNDM_Armory_Make_MarineArmor_MkIII.label>
+  <DNDM_Armory_Make_MarineArmor_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Marinerüstung Mk. III.</DNDM_Armory_Make_MarineArmor_MkIII.description>
+  <DNDM_Armory_Make_MarineArmor_MkIII.jobString>Stellt Teufels-Marinerüstung Mk. III her.</DNDM_Armory_Make_MarineArmor_MkIII.jobString>
+  <DNDM_Armory_Make_Helmet_MkI.label>Teufels-Helm Mk. I herstellen</DNDM_Armory_Make_Helmet_MkI.label>
+  <DNDM_Armory_Make_Helmet_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Helm Mk. I.</DNDM_Armory_Make_Helmet_MkI.description>
+  <DNDM_Armory_Make_Helmet_MkI.jobString>Stellt Teufels-Helm Mk. I her.</DNDM_Armory_Make_Helmet_MkI.jobString>
+  <DNDM_Armory_Make_Helmet_MkII.label>Teufels-Helm Mk. II herstellen</DNDM_Armory_Make_Helmet_MkII.label>
+  <DNDM_Armory_Make_Helmet_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Helm Mk. II.</DNDM_Armory_Make_Helmet_MkII.description>
+  <DNDM_Armory_Make_Helmet_MkII.jobString>Stellt Teufels-Helm Mk. II her.</DNDM_Armory_Make_Helmet_MkII.jobString>
+  <DNDM_Armory_Make_Helmet_MkIII.label>Teufels-Helm Mk. III herstellen</DNDM_Armory_Make_Helmet_MkIII.label>
+  <DNDM_Armory_Make_Helmet_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Helm Mk. III.</DNDM_Armory_Make_Helmet_MkIII.description>
+  <DNDM_Armory_Make_Helmet_MkIII.jobString>Stellt Teufels-Helm Mk. III her.</DNDM_Armory_Make_Helmet_MkIII.jobString>
+  <DNDM_Armory_Make_ShieldBelt_MkI.label>Teufels-Schildgürtel Mk. I herstellen</DNDM_Armory_Make_ShieldBelt_MkI.label>
+  <DNDM_Armory_Make_ShieldBelt_MkI.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Schildgürtel Mk. I.</DNDM_Armory_Make_ShieldBelt_MkI.description>
+  <DNDM_Armory_Make_ShieldBelt_MkI.jobString>Stellt Teufels-Schildgürtel Mk. I her.</DNDM_Armory_Make_ShieldBelt_MkI.jobString>
+  <DNDM_Armory_Make_ShieldBelt_MkII.label>Teufels-Schildgürtel Mk. II herstellen</DNDM_Armory_Make_ShieldBelt_MkII.label>
+  <DNDM_Armory_Make_ShieldBelt_MkII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Schildgürtel Mk. II.</DNDM_Armory_Make_ShieldBelt_MkII.description>
+  <DNDM_Armory_Make_ShieldBelt_MkII.jobString>Stellt Teufels-Schildgürtel Mk. II her.</DNDM_Armory_Make_ShieldBelt_MkII.jobString>
+  <DNDM_Armory_Make_ShieldBelt_MkIII.label>Teufels-Schildgürtel Mk. III herstellen</DNDM_Armory_Make_ShieldBelt_MkIII.label>
+  <DNDM_Armory_Make_ShieldBelt_MkIII.description>Macht aus einem beliebigen Gegenstand ein Stück Teufels-Schildgürtel Mk. III.</DNDM_Armory_Make_ShieldBelt_MkIII.description>
+  <DNDM_Armory_Make_ShieldBelt_MkIII.jobString>Stellt Teufels-Schildgürtel Mk. III her.</DNDM_Armory_Make_ShieldBelt_MkIII.jobString>
+</LanguageData>

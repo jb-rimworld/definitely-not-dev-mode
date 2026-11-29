@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_CP_Armory_Squad_MkI.label>Teufelstrupp Mk. I</DNDM_CP_Armory_Squad_MkI.label>
+  <DNDM_CP_Armory_Squad_MkI.description>Ein Teufels-Sturmgewehr, eine Höllenklinge und eine komplette Garderobe Mk. I für jeden Kolonisten. Grundausbildung freiwillig.</DNDM_CP_Armory_Squad_MkI.description>
+  <DNDM_CP_Armory_Squad_MkI.group>Teufels-Waffenkammer</DNDM_CP_Armory_Squad_MkI.group>
+  <DNDM_CP_Armory_Squad_MkIII.label>Teufelstrupp Mk. III</DNDM_CP_Armory_Squad_MkIII.label>
+  <DNDM_CP_Armory_Squad_MkIII.description>Sturmgewehr, Klinge, Hemd, Marinerüstung, Helm und Schildgürtel Mk. III für jeden Kolonisten. Der Erzähler hat den Chat verlassen.</DNDM_CP_Armory_Squad_MkIII.description>
+  <DNDM_CP_Armory_Squad_MkIII.group>Teufels-Waffenkammer</DNDM_CP_Armory_Squad_MkIII.group>
+  <DNDM_CP_Armory_Ranged_MkIII.label>Teufels-Schusswaffen Mk. III</DNDM_CP_Armory_Ranged_MkIII.label>
+  <DNDM_CP_Armory_Ranged_MkIII.description>Von jeder Teufels-Schusswaffe eine in Mk. III. Für Sammler und sehr kurze Kriege.</DNDM_CP_Armory_Ranged_MkIII.description>
+  <DNDM_CP_Armory_Ranged_MkIII.group>Teufels-Waffenkammer</DNDM_CP_Armory_Ranged_MkIII.group>
+  <DNDM_CP_Armory_Melee_MkIII.label>Teufels-Nahkampfwaffen Mk. III</DNDM_CP_Armory_Melee_MkIII.label>
+  <DNDM_CP_Armory_Melee_MkIII.description>Klinge, Hammer, Speer und Fangdolch in Mk. III. Persönlicher Freiraum, durchgesetzt.</DNDM_CP_Armory_Melee_MkIII.description>
+  <DNDM_CP_Armory_Melee_MkIII.group>Teufels-Waffenkammer</DNDM_CP_Armory_Melee_MkIII.group>
+  <DNDM_CP_Armory_Armor_MkIII.label>Teufels-Vollrüstung Mk. III</DNDM_CP_Armory_Armor_MkIII.label>
+  <DNDM_CP_Armory_Armor_MkIII.description>Hemd, Marinerüstung, Helm und Schildgürtel in Mk. III für jeden Kolonisten. Raider kommen jetzt mit einem mulmigen Gefühl.</DNDM_CP_Armory_Armor_MkIII.description>
+  <DNDM_CP_Armory_Armor_MkIII.group>Teufels-Waffenkammer</DNDM_CP_Armory_Armor_MkIII.group>
+  <DNDM_CP_Armory_Armory_All.label>die ganze Teufels-Waffenkammer</DNDM_CP_Armory_Armory_All.label>
+  <DNDM_CP_Armory_Armory_All.description>Ein Stück von allem in jeder Mk.: 45 Gegenstände. Anschauen und ruhig anfassen.</DNDM_CP_Armory_Armory_All.description>
+  <DNDM_CP_Armory_Armory_All.group>Teufels-Waffenkammer</DNDM_CP_Armory_Armory_All.group>
+</LanguageData>

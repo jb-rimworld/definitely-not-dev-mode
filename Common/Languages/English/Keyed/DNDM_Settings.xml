@@ -82,6 +82,8 @@
   <DNDM.Section.angelunknown.Desc>Anomaly: more horrors and containment that holds a little less.</DNDM.Section.angelunknown.Desc>
   <DNDM.Section.angelvpe>Angel: psycasts</DNDM.Section.angelvpe>
   <DNDM.Section.angelvpe.Desc>Vanilla Psycasts Expanded: psycasters who learn slower and run hot.</DNDM.Section.angelvpe.Desc>
+  <DNDM.Section.armory>Armory</DNDM.Section.armory>
+  <DNDM.Section.armory.Desc>The Devil's Armory: a workbench that turns one item of anything into absurd weapons and armour, Mk. I to III.</DNDM.Section.armory.Desc>
   <DNDM.Section.fortune>Fortune</DNDM.Section.fortune>
   <DNDM.Section.fortune.Desc>Devil's luck on demand: good events whenever you like, kinder skies, smaller raids.</DNDM.Section.fortune.Desc>
   <DNDM.Section.worldrules>World rules</DNDM.Section.worldrules>
@@ -1345,6 +1347,30 @@
   <DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. II works on the map (default 2).</DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>
   <DNDM.Setting.dndm.angelvpeHeatFactor3>Mk. III: neural heat per psycast x</DNDM.Setting.dndm.angelvpeHeatFactor3>
   <DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. III works on the map (default 3).</DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>
+  <DNDM.Setting.dndm.armoryWeapons>Devil's weapons</DNDM.Setting.dndm.armoryWeapons>
+  <DNDM.Setting.dndm.armoryWeapons.Desc>Hand cannon, rifle, sniper, minigun, launcher, blade, hammer, spear and fang dagger in Mk. I to III; off hides their bills (made ones stay).</DNDM.Setting.dndm.armoryWeapons.Desc>
+  <DNDM.Setting.dndm.armoryApparel>Devil's apparel</DNDM.Setting.dndm.armoryApparel>
+  <DNDM.Setting.dndm.armoryApparel.Desc>Shirt, duster, vest, marine armour, helmet and shield belt in Mk. I to III; off hides their bills (made ones stay).</DNDM.Setting.dndm.armoryApparel.Desc>
+  <DNDM.Setting.dndm.armoryExaggeration>Exaggeration</DNDM.Setting.dndm.armoryExaggeration>
+  <DNDM.Setting.dndm.armoryExaggeration.Desc>1 (default) gives the Devil's numbers (Mk. III hits for x100); 0 gives a merely excellent, vanilla top-tier set; everything in between blends.</DNDM.Setting.dndm.armoryExaggeration.Desc>
+  <DNDM.Setting.dndm.armoryWeaponDamageScale>Weapon damage scale</DNDM.Setting.dndm.armoryWeaponDamageScale>
+  <DNDM.Setting.dndm.armoryWeaponDamageScale.Desc>Multiplies the Devil's share of the weapon damage (default 1).</DNDM.Setting.dndm.armoryWeaponDamageScale.Desc>
+  <DNDM.Setting.dndm.armoryWeaponRateScale>Weapon speed scale</DNDM.Setting.dndm.armoryWeaponRateScale>
+  <DNDM.Setting.dndm.armoryWeaponRateScale.Desc>Multiplies how much faster the Devil's weapons shoot and swing (default 1).</DNDM.Setting.dndm.armoryWeaponRateScale.Desc>
+  <DNDM.Setting.dndm.armoryArmorScale>Armour scale</DNDM.Setting.dndm.armoryArmorScale>
+  <DNDM.Setting.dndm.armoryArmorScale.Desc>Multiplies the Devil's share of armour ratings and shield energy (default 1).</DNDM.Setting.dndm.armoryArmorScale.Desc>
+  <DNDM.Setting.dndm.armoryNeverMiss>Guns never miss</DNDM.Setting.dndm.armoryNeverMiss>
+  <DNDM.Setting.dndm.armoryNeverMiss.Desc>Every bullet and rocket of a Devil's gun goes where it was aimed: no wild shots, no cover in the way. Off: plain vanilla luck.</DNDM.Setting.dndm.armoryNeverMiss.Desc>
+  <DNDM.Setting.dndm.armoryNoFriendlyFire>No friendly fire</DNDM.Setting.dndm.armoryNoFriendlyFire>
+  <DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>Bullets fly through your own people and allies, rockets spare them in the blast. Off: the people in the way are the people in the way.</DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>
+  <DNDM.Setting.dndm.armoryMinCooldown>Shortest gun cooldown (s)</DNDM.Setting.dndm.armoryMinCooldown>
+  <DNDM.Setting.dndm.armoryMinCooldown.Desc>No Devil's gun waits less than this between bursts, however absurd the numbers get (default 0.25; keeps the game fast).</DNDM.Setting.dndm.armoryMinCooldown.Desc>
+  <DNDM.Setting.dndm.armoryLauncherRadiusMax>Largest rocket blast (cells)</DNDM.Setting.dndm.armoryLauncherRadiusMax>
+  <DNDM.Setting.dndm.armoryLauncherRadiusMax.Desc>Caps the blast radius of the Devil's launcher (Mk. I to III: 3 / 4.5 / 6 cells; default cap 6).</DNDM.Setting.dndm.armoryLauncherRadiusMax.Desc>
+  <DNDM.Setting.dndm.armoryCostItems>Payment (items)</DNDM.Setting.dndm.armoryCostItems>
+  <DNDM.Setting.dndm.armoryCostItems.Desc>How many items of anything a Devil's piece costs (default 1; 0 = free, the bill needs nothing at all).</DNDM.Setting.dndm.armoryCostItems.Desc>
+  <DNDM.Setting.dndm.armoryWorkPerItem>Work per piece (ticks)</DNDM.Setting.dndm.armoryWorkPerItem>
+  <DNDM.Setting.dndm.armoryWorkPerItem.Desc>Work it takes to make one piece at Mk. I speed (default 0 = done in a tick; the bench tiers divide it by their factor).</DNDM.Setting.dndm.armoryWorkPerItem.Desc>
   <DNDM.Setting.dndm.fortuneOnFortuneAltar>Devil's Fortune Altar</DNDM.Setting.dndm.fortuneOnFortuneAltar>
   <DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>
   <DNDM.Setting.dndm.fortuneOnSkyAltar>Devil's Sky Altar</DNDM.Setting.dndm.fortuneOnSkyAltar>
@@ -1446,6 +1472,10 @@
   <DNDM.SettingCat.Angelsthreatsbuildings>Angel's threats: buildings</DNDM.SettingCat.Angelsthreatsbuildings>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
+  <DNDM.SettingCat.Armoryaimandmanners>Armory: aim and manners</DNDM.SettingCat.Armoryaimandmanners>
+  <DNDM.SettingCat.Armoryhowabsurd>Armory: how absurd</DNDM.SettingCat.Armoryhowabsurd>
+  <DNDM.SettingCat.Armoryprice>Armory: price</DNDM.SettingCat.Armoryprice>
+  <DNDM.SettingCat.Armorywhatitmakes>Armory: what it makes</DNDM.SettingCat.Armorywhatitmakes>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>
   <DNDM.SettingCat.Beds>Beds</DNDM.SettingCat.Beds>
   <DNDM.SettingCat.Behaviour>Behaviour</DNDM.SettingCat.Behaviour>
