@@ -210,6 +210,27 @@ namespace DNDM
             }
         }
 
+        /// <summary>The fewest ticks a kept condition has left after every condition tick of its map (<see cref="Hold"/>).</summary>
+        public const int HoldTicks = 2 * DNDMSkyMaps.Interval;
+
+        /// <summary>
+        /// After every condition tick of a map: a kept condition never runs out between two pulses of its sources. Some conditions cut
+        /// their own time short (an aurora in daylight or under an always-dark sky sets its ticks left to its fade-out, about 200 ticks,
+        /// on every tick): without this they ended before the next pulse, and the keeper started a new one with a new uniqueID every
+        /// 250 ticks (an "is ending" message each time, nothing a save could adopt). Only lifts to <see cref="HoldTicks"/>; the
+        /// pulses keep the long duration in front, and the sweep still ends what lost its sources. Permanent conditions are left alone.
+        /// </summary>
+        public static void Hold(Map map)
+        {
+            if (!TryOf(map, out var pm) || pm.kept.Count == 0) return;
+            for (int i = 0; i < pm.kept.Count; i++)
+            {
+                var c = pm.kept[i].cond;
+                if (c == null || c.Permanent || !Active(map, c)) continue;
+                if (c.TicksLeft < HoldTicks) c.TicksLeft = HoldTicks;
+            }
+        }
+
         /// <summary>Every few hundred ticks per map: ends kept conditions whose sources are gone or stopped pulsing.</summary>
         public static void Sweep(Map map)
         {

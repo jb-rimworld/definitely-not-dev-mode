@@ -51,14 +51,20 @@ namespace DNDM
         static void Postfix(MapTemperature __instance, ref float __result) => Patch_DNDMSkyOutdoorTemp.Add(__instance, ref __result);
     }
 
-    /// <summary>Every 250 ticks per map: the condition keeper ends conditions whose sources are gone.</summary>
+    /// <summary>
+    /// After the conditions of a map ticked: the keeper holds its conditions over the next pulse (every tick, see
+    /// <see cref="DNDMConditionKeeper.Hold"/>) and, every 250 ticks, ends conditions whose sources are gone.
+    /// </summary>
     [HarmonyPatch(typeof(GameConditionManager), nameof(GameConditionManager.GameConditionManagerTick))]
     static class Patch_DNDMSkyKeeperSweep
     {
         static void Postfix(GameConditionManager __instance)
         {
             var map = __instance.ownerMap;
-            if (map == null || !map.IsHashIntervalTick(DNDMSkyMaps.Interval)) return;
+            if (map == null) return;
+            try { DNDMConditionKeeper.Hold(map); }
+            catch (Exception e) { OtherMods.Once("keeperhold", "Condition keeper hold failed: " + e.Message); }
+            if (!map.IsHashIntervalTick(DNDMSkyMaps.Interval)) return;
             try { DNDMConditionKeeper.Sweep(map); }
             catch (Exception e) { OtherMods.Once("keepersweep", "Condition keeper sweep failed: " + e.Message); }
         }

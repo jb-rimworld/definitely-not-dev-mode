@@ -40,7 +40,7 @@ loading and every Devil's building and floor is gone. Saves made with this versi
 export PATH="$HOME/.dotnet:$PATH"
 JBFramework/tools/jbmod DefinitelyNotDevMode build                 # 1.7/Assemblies/DNDM.dll
 JBFramework/tools/jbmod DefinitelyNotDevMode test all <label>      # every in-game suite (dndm.*, kit.*)
-JBFramework/tools/jbmod DefinitelyNotDevMode saveload <label> --suites dndm.areasave,dndm.saveload,dndm.consolesave
+JBFramework/tools/jbmod DefinitelyNotDevMode saveload <label> --suites dndm.areasave,dndm.saveload,dndm.consolesave,dndm.angelsave
 JBFramework/tools/jbmod DefinitelyNotDevMode removal <label> --build dndm.areasave,dndm.saveload,dndm.consolesave,dndm.prepremoval
 JBFramework/tools/jbmod DefinitelyNotDevMode noframework <label>   # without JB Framework: only the guard loads, one window
 python3 -I tools/check/static_check.py                              # XML, keys EN/DE, textures, settings table
