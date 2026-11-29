@@ -703,7 +703,129 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelmindOnSermon>Engels-Predigtlautsprecher</DNDM.Setting.dndm.angelmindOnSermon>
+  <DNDM.Setting.dndm.angelmindOnSermon.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnSermon.Desc>
+  <DNDM.Setting.dndm.angelmindOnDimwit>Engels-Dummfeld</DNDM.Setting.dndm.angelmindOnDimwit>
+  <DNDM.Setting.dndm.angelmindOnDimwit.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnDimwit.Desc>
+  <DNDM.Setting.dndm.angelmindOnInsomnia>Engels-Schlaflos-Glöckchen</DNDM.Setting.dndm.angelmindOnInsomnia>
+  <DNDM.Setting.dndm.angelmindOnInsomnia.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnInsomnia.Desc>
+  <DNDM.Setting.dndm.angelmindOnGlutton>Engels-Gierglocke</DNDM.Setting.dndm.angelmindOnGlutton>
+  <DNDM.Setting.dndm.angelmindOnGlutton.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnGlutton.Desc>
+  <DNDM.Setting.dndm.angelmindOnBreakingPoint>Engels-Bruchpunkt-Schrein</DNDM.Setting.dndm.angelmindOnBreakingPoint>
+  <DNDM.Setting.dndm.angelmindOnBreakingPoint.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnBreakingPoint.Desc>
+  <DNDM.Setting.dndm.angelmindOnGossip>Engels-Tratschbank</DNDM.Setting.dndm.angelmindOnGossip>
+  <DNDM.Setting.dndm.angelmindOnGossip.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnGossip.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindSermonRadiusI>
+  <DNDM.Setting.dndm.angelmindSermonRadiusI.Desc>Felder um den Predigtlautsprecher Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 10.</DNDM.Setting.dndm.angelmindSermonRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindSermonRadiusII>
+  <DNDM.Setting.dndm.angelmindSermonRadiusII.Desc>Felder um den Predigtlautsprecher Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 16.</DNDM.Setting.dndm.angelmindSermonRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindSermonRadiusIII>
+  <DNDM.Setting.dndm.angelmindSermonRadiusIII.Desc>Felder um den Predigtlautsprecher Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindSermonRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodI>Stimmungsabzug Mk. I</DNDM.Setting.dndm.angelmindSermonMoodI>
+  <DNDM.Setting.dndm.angelmindSermonMoodI.Desc>Stimmungspunkte, die alle in Reichweite durch die endlose Predigt bei Mk. I verlieren (Standard 6).</DNDM.Setting.dndm.angelmindSermonMoodI.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodII>Stimmungsabzug Mk. II</DNDM.Setting.dndm.angelmindSermonMoodII>
+  <DNDM.Setting.dndm.angelmindSermonMoodII.Desc>Stimmungspunkte, die alle in Reichweite durch die endlose Predigt bei Mk. II verlieren (Standard 15).</DNDM.Setting.dndm.angelmindSermonMoodII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodIII>Stimmungsabzug Mk. III</DNDM.Setting.dndm.angelmindSermonMoodIII>
+  <DNDM.Setting.dndm.angelmindSermonMoodIII.Desc>Stimmungspunkte, die alle in Reichweite durch die endlose Predigt bei Mk. III verlieren (Standard 40).</DNDM.Setting.dndm.angelmindSermonMoodIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindDimwitRadiusI>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusI.Desc>Felder um das Dummfeld Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 8.</DNDM.Setting.dndm.angelmindDimwitRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindDimwitRadiusII>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusII.Desc>Felder um das Dummfeld Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 14.</DNDM.Setting.dndm.angelmindDimwitRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindDimwitRadiusIII>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusIII.Desc>Felder um das Dummfeld Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindDimwitRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnI>Lerntempo Mk. I</DNDM.Setting.dndm.angelmindDimwitLearnI>
+  <DNDM.Setting.dndm.angelmindDimwitLearnI.Desc>Faktor auf das Lerntempo (Fertigkeits-Erfahrung) aller in Reichweite bei Mk. I (Standard 0,5).</DNDM.Setting.dndm.angelmindDimwitLearnI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnII>Lerntempo Mk. II</DNDM.Setting.dndm.angelmindDimwitLearnII>
+  <DNDM.Setting.dndm.angelmindDimwitLearnII.Desc>Faktor auf das Lerntempo (Fertigkeits-Erfahrung) aller in Reichweite bei Mk. II (Standard 0,25).</DNDM.Setting.dndm.angelmindDimwitLearnII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnIII>Lerntempo Mk. III</DNDM.Setting.dndm.angelmindDimwitLearnIII>
+  <DNDM.Setting.dndm.angelmindDimwitLearnIII.Desc>Faktor auf das Lerntempo (Fertigkeits-Erfahrung) aller in Reichweite bei Mk. III (Standard 0,1).</DNDM.Setting.dndm.angelmindDimwitLearnIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscI>Bewusstsein verloren Mk. I</DNDM.Setting.dndm.angelmindDimwitConscI>
+  <DNDM.Setting.dndm.angelmindDimwitConscI.Desc>Bewusstsein, das allen in Reichweite bei Mk. I genommen wird, in Prozentpunkten (Standard 5 %).</DNDM.Setting.dndm.angelmindDimwitConscI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscII>Bewusstsein verloren Mk. II</DNDM.Setting.dndm.angelmindDimwitConscII>
+  <DNDM.Setting.dndm.angelmindDimwitConscII.Desc>Bewusstsein, das allen in Reichweite bei Mk. II genommen wird, in Prozentpunkten (Standard 15 %).</DNDM.Setting.dndm.angelmindDimwitConscII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscIII>Bewusstsein verloren Mk. III</DNDM.Setting.dndm.angelmindDimwitConscIII>
+  <DNDM.Setting.dndm.angelmindDimwitConscIII.Desc>Bewusstsein, das allen in Reichweite bei Mk. III genommen wird, in Prozentpunkten (Standard 30 %).</DNDM.Setting.dndm.angelmindDimwitConscIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecay>Fertigkeiten verfallen auch schneller</DNDM.Setting.dndm.angelmindDimwitDecay>
+  <DNDM.Setting.dndm.angelmindDimwitDecay.Desc>Aus (Standard): Das Feld bremst nur das Lernen. An: Der Vanilla-Verfall der Fertigkeiten (ab Stufe 10) läuft für alle in Reichweite auch mehrfach schneller.</DNDM.Setting.dndm.angelmindDimwitDecay.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorI>Verfallsfaktor Fertigkeiten Mk. I</DNDM.Setting.dndm.angelmindDimwitDecayFactorI>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorI.Desc>Um wie viel schneller Fertigkeiten bei Mk. I verfallen, wenn „Fertigkeiten verfallen auch schneller“ an ist (Standard x2).</DNDM.Setting.dndm.angelmindDimwitDecayFactorI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorII>Verfallsfaktor Fertigkeiten Mk. II</DNDM.Setting.dndm.angelmindDimwitDecayFactorII>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorII.Desc>Um wie viel schneller Fertigkeiten bei Mk. II verfallen, wenn „Fertigkeiten verfallen auch schneller“ an ist (Standard x5).</DNDM.Setting.dndm.angelmindDimwitDecayFactorII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorIII>Verfallsfaktor Fertigkeiten Mk. III</DNDM.Setting.dndm.angelmindDimwitDecayFactorIII>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorIII.Desc>Um wie viel schneller Fertigkeiten bei Mk. III verfallen, wenn „Fertigkeiten verfallen auch schneller“ an ist (Standard x10).</DNDM.Setting.dndm.angelmindDimwitDecayFactorIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindInsomniaRadiusI>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusI.Desc>Felder um das Schlaflos-Glöckchen Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 10.</DNDM.Setting.dndm.angelmindInsomniaRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindInsomniaRadiusII>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusII.Desc>Felder um das Schlaflos-Glöckchen Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 16.</DNDM.Setting.dndm.angelmindInsomniaRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindInsomniaRadiusIII>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusIII.Desc>Felder um das Schlaflos-Glöckchen Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindInsomniaRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestI>Müdigkeitsfaktor Mk. I</DNDM.Setting.dndm.angelmindInsomniaRestI>
+  <DNDM.Setting.dndm.angelmindInsomniaRestI.Desc>Um wie viel schneller alle in Reichweite wach müde werden bei Mk. I (Standard x1,5).</DNDM.Setting.dndm.angelmindInsomniaRestI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestII>Müdigkeitsfaktor Mk. II</DNDM.Setting.dndm.angelmindInsomniaRestII>
+  <DNDM.Setting.dndm.angelmindInsomniaRestII.Desc>Um wie viel schneller alle in Reichweite wach müde werden bei Mk. II (Standard x2,5).</DNDM.Setting.dndm.angelmindInsomniaRestII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestIII>Müdigkeitsfaktor Mk. III</DNDM.Setting.dndm.angelmindInsomniaRestIII>
+  <DNDM.Setting.dndm.angelmindInsomniaRestIII.Desc>Um wie viel schneller alle in Reichweite wach müde werden bei Mk. III (Standard x4).</DNDM.Setting.dndm.angelmindInsomniaRestIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeI>Weckt Schlafende etwa alle ... Stunden, Mk. I</DNDM.Setting.dndm.angelmindInsomniaWakeI>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeI.Desc>Im Mittel ein Aufwecken pro so vielen Stunden Schlaf für alle Schlafenden in Reichweite bei Mk. I (0 = nie; Standard 0).</DNDM.Setting.dndm.angelmindInsomniaWakeI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeII>Weckt Schlafende etwa alle ... Stunden, Mk. II</DNDM.Setting.dndm.angelmindInsomniaWakeII>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeII.Desc>Im Mittel ein Aufwecken pro so vielen Stunden Schlaf für alle Schlafenden in Reichweite bei Mk. II (0 = nie; Standard 12).</DNDM.Setting.dndm.angelmindInsomniaWakeII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeIII>Weckt Schlafende etwa alle ... Stunden, Mk. III</DNDM.Setting.dndm.angelmindInsomniaWakeIII>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeIII.Desc>Im Mittel ein Aufwecken pro so vielen Stunden Schlaf für alle Schlafenden in Reichweite bei Mk. III (0 = nie; Standard 4).</DNDM.Setting.dndm.angelmindInsomniaWakeIII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindGluttonRadiusI>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusI.Desc>Felder um die Gierglocke Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 10.</DNDM.Setting.dndm.angelmindGluttonRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindGluttonRadiusII>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusII.Desc>Felder um die Gierglocke Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 16.</DNDM.Setting.dndm.angelmindGluttonRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindGluttonRadiusIII>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusIII.Desc>Felder um die Gierglocke Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindGluttonRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateI>Hungerfaktor Mk. I</DNDM.Setting.dndm.angelmindGluttonRateI>
+  <DNDM.Setting.dndm.angelmindGluttonRateI.Desc>Um wie viel schneller alle in Reichweite bei Mk. I hungrig werden (Standard x1,5).</DNDM.Setting.dndm.angelmindGluttonRateI.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateII>Hungerfaktor Mk. II</DNDM.Setting.dndm.angelmindGluttonRateII>
+  <DNDM.Setting.dndm.angelmindGluttonRateII.Desc>Um wie viel schneller alle in Reichweite bei Mk. II hungrig werden (Standard x2,5).</DNDM.Setting.dndm.angelmindGluttonRateII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateIII>Hungerfaktor Mk. III</DNDM.Setting.dndm.angelmindGluttonRateIII>
+  <DNDM.Setting.dndm.angelmindGluttonRateIII.Desc>Um wie viel schneller alle in Reichweite bei Mk. III hungrig werden (Standard x4).</DNDM.Setting.dndm.angelmindGluttonRateIII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindBreakRadiusI>
+  <DNDM.Setting.dndm.angelmindBreakRadiusI.Desc>Felder um den Bruchpunkt-Schrein Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 8.</DNDM.Setting.dndm.angelmindBreakRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindBreakRadiusII>
+  <DNDM.Setting.dndm.angelmindBreakRadiusII.Desc>Felder um den Bruchpunkt-Schrein Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 14.</DNDM.Setting.dndm.angelmindBreakRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindBreakRadiusIII>
+  <DNDM.Setting.dndm.angelmindBreakRadiusIII.Desc>Felder um den Bruchpunkt-Schrein Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindBreakRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetI>Bruchschwelle angehoben Mk. I</DNDM.Setting.dndm.angelmindBreakOffsetI>
+  <DNDM.Setting.dndm.angelmindBreakOffsetI.Desc>Wie weit die Schwelle für psychische Zusammenbrüche bei Mk. I für alle in Reichweite steigt, in Stimmungspunkten von 100 (Standard 5 %). Das Spiel selbst begrenzt die Schwelle auf 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetI.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetII>Bruchschwelle angehoben Mk. II</DNDM.Setting.dndm.angelmindBreakOffsetII>
+  <DNDM.Setting.dndm.angelmindBreakOffsetII.Desc>Wie weit die Schwelle für psychische Zusammenbrüche bei Mk. II für alle in Reichweite steigt, in Stimmungspunkten von 100 (Standard 12 %). Das Spiel selbst begrenzt die Schwelle auf 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetIII>Bruchschwelle angehoben Mk. III</DNDM.Setting.dndm.angelmindBreakOffsetIII>
+  <DNDM.Setting.dndm.angelmindBreakOffsetIII.Desc>Wie weit die Schwelle für psychische Zusammenbrüche bei Mk. III für alle in Reichweite steigt, in Stimmungspunkten von 100 (Standard 25 %). Das Spiel selbst begrenzt die Schwelle auf 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindGossipRadiusI>
+  <DNDM.Setting.dndm.angelmindGossipRadiusI.Desc>Felder um die Tratschbank Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 8.</DNDM.Setting.dndm.angelmindGossipRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindGossipRadiusII>
+  <DNDM.Setting.dndm.angelmindGossipRadiusII.Desc>Felder um die Tratschbank Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 12.</DNDM.Setting.dndm.angelmindGossipRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindGossipRadiusIII>
+  <DNDM.Setting.dndm.angelmindGossipRadiusIII.Desc>Felder um die Tratschbank Mk. III, die erreicht werden (0 = die ganze Karte). Standard: 18.</DNDM.Setting.dndm.angelmindGossipRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursI>Beleidigung etwa alle ... Stunden, Mk. I</DNDM.Setting.dndm.angelmindGossipHoursI>
+  <DNDM.Setting.dndm.angelmindGossipHoursI.Desc>Im Mittel beleidigt pro so vielen Stunden eine Kolonistin oder ein Kolonist in Reichweite bei Mk. I eine Nachbarin oder einen Nachbarn (Standard 8).</DNDM.Setting.dndm.angelmindGossipHoursI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursII>Beleidigung etwa alle ... Stunden, Mk. II</DNDM.Setting.dndm.angelmindGossipHoursII>
+  <DNDM.Setting.dndm.angelmindGossipHoursII.Desc>Im Mittel beleidigt pro so vielen Stunden eine Kolonistin oder ein Kolonist in Reichweite bei Mk. II eine Nachbarin oder einen Nachbarn (Standard 4).</DNDM.Setting.dndm.angelmindGossipHoursII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursIII>Beleidigung etwa alle ... Stunden, Mk. III</DNDM.Setting.dndm.angelmindGossipHoursIII>
+  <DNDM.Setting.dndm.angelmindGossipHoursIII.Desc>Im Mittel beleidigt pro so vielen Stunden eine Kolonistin oder ein Kolonist in Reichweite bei Mk. III eine Nachbarin oder einen Nachbarn (Standard 2).</DNDM.Setting.dndm.angelmindGossipHoursIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightI>Faktor Schlägereichance Mk. I</DNDM.Setting.dndm.angelmindGossipFightI>
+  <DNDM.Setting.dndm.angelmindGossipFightI.Desc>Faktor auf die Chance, dass eine Beleidigung für alle in Reichweite bei Mk. I zur Schlägerei wird (Standard x3).</DNDM.Setting.dndm.angelmindGossipFightI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightII>Faktor Schlägereichance Mk. II</DNDM.Setting.dndm.angelmindGossipFightII>
+  <DNDM.Setting.dndm.angelmindGossipFightII.Desc>Faktor auf die Chance, dass eine Beleidigung für alle in Reichweite bei Mk. II zur Schlägerei wird (Standard x10).</DNDM.Setting.dndm.angelmindGossipFightII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightIII>Faktor Schlägereichance Mk. III</DNDM.Setting.dndm.angelmindGossipFightIII>
+  <DNDM.Setting.dndm.angelmindGossipFightIII.Desc>Faktor auf die Chance, dass eine Beleidigung für alle in Reichweite bei Mk. III zur Schlägerei wird (Standard x30).</DNDM.Setting.dndm.angelmindGossipFightIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionI>Meinung durch Tratsch verloren Mk. I</DNDM.Setting.dndm.angelmindGossipOpinionI>
+  <DNDM.Setting.dndm.angelmindGossipOpinionI.Desc>Meinung über den Tratschenden, die der Zuhörer bei Mk. I verliert (Standard 5).</DNDM.Setting.dndm.angelmindGossipOpinionI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionII>Meinung durch Tratsch verloren Mk. II</DNDM.Setting.dndm.angelmindGossipOpinionII>
+  <DNDM.Setting.dndm.angelmindGossipOpinionII.Desc>Meinung über den Tratschenden, die der Zuhörer bei Mk. II verliert (Standard 10).</DNDM.Setting.dndm.angelmindGossipOpinionII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionIII>Meinung durch Tratsch verloren Mk. III</DNDM.Setting.dndm.angelmindGossipOpinionIII>
+  <DNDM.Setting.dndm.angelmindGossipOpinionIII.Desc>Meinung über den Tratschenden, die der Zuhörer bei Mk. III verliert (Standard 20).</DNDM.Setting.dndm.angelmindGossipOpinionIII.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsBreakingPointShrine>Engels-Bruchpunkt-Schrein</DNDM.SettingCat.AngelsBreakingPointShrine>
+  <DNDM.SettingCat.AngelsDimwitField>Engels-Dummfeld</DNDM.SettingCat.AngelsDimwitField>
+  <DNDM.SettingCat.AngelsGluttonBell>Engels-Gierglocke</DNDM.SettingCat.AngelsGluttonBell>
+  <DNDM.SettingCat.AngelsGossipBench>Engels-Tratschbank</DNDM.SettingCat.AngelsGossipBench>
+  <DNDM.SettingCat.AngelsInsomniaChime>Engels-Schlaflos-Glöckchen</DNDM.SettingCat.AngelsInsomniaChime>
+  <DNDM.SettingCat.AngelsSermonSpeaker>Engels-Predigtlautsprecher</DNDM.SettingCat.AngelsSermonSpeaker>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
