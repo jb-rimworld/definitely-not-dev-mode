@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelBody_Fragility</defName>
+    <label>Angel's Fragility Field</label>
+    <description>Mk. I to III. Colonists nearby take more damage and heal slower. Character building.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelBody_Clumsy</defName>
+    <label>Angel's Clumsy Totem</label>
+    <description>Mk. I to III. Colonists nearby work slower, fumble more and make worse things. Practice makes perfect, eventually.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelBody_Plague</defName>
+    <label>Angel's Plague Censer</label>
+    <description>Mk. I to III. Immunity builds slowly, and every few days someone catches something. Immune systems need exercise.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelBody_StubbingStone</defName>
+    <label>Angel's Stubbing Stones</label>
+    <description>Mk. I to III. Floor tiles that bruise the toes of colonists. Walking is a skill.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+</Defs>

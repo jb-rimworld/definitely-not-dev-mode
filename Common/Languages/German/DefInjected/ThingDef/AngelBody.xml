@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelBody_Fragility_MkI.label>Engels-Zerbrechlichkeitsfeld Mk. I</DNDM_AngelBody_Fragility_MkI.label>
+  <DNDM_AngelBody_Fragility_MkI.description>Kolonisten im Umkreis von 10 Feldern erleiden x1,5 Schaden und heilen mit x0,5 Tempo. Schmerz ist nur der Körper beim Lernen. Die Engel haben nachgefragt.</DNDM_AngelBody_Fragility_MkI.description>
+  <DNDM_AngelBody_Fragility_MkII.label>Engels-Zerbrechlichkeitsfeld Mk. II</DNDM_AngelBody_Fragility_MkII.label>
+  <DNDM_AngelBody_Fragility_MkII.description>Kolonisten im Umkreis von 16 Feldern erleiden x2,5 Schaden und heilen mit x0,25 Tempo. Schmerz ist nur der Körper beim Lernen. Die Engel haben nachgefragt.</DNDM_AngelBody_Fragility_MkII.description>
+  <DNDM_AngelBody_Fragility_MkIII.label>Engels-Zerbrechlichkeitsfeld Mk. III</DNDM_AngelBody_Fragility_MkIII.label>
+  <DNDM_AngelBody_Fragility_MkIII.description>Kolonisten überall auf der Karte erleiden x5 Schaden und heilen mit x0,1 Tempo. Schmerz ist nur der Körper beim Lernen. Die Engel haben nachgefragt.</DNDM_AngelBody_Fragility_MkIII.description>
+  <DNDM_AngelBody_Clumsy_MkI.label>Engels-Tollpatsch-Totem Mk. I</DNDM_AngelBody_Clumsy_MkI.label>
+  <DNDM_AngelBody_Clumsy_MkI.description>Kolonisten im Umkreis von 10 Feldern arbeiten mit x0,75 Tempo, verlieren 10 % Fingerfertigkeit, und alles, was sie herstellen oder bauen, wird 1 Qualitätsstufe(n) schlechter. Übung macht den Meister. Irgendwann. Vielleicht.</DNDM_AngelBody_Clumsy_MkI.description>
+  <DNDM_AngelBody_Clumsy_MkII.label>Engels-Tollpatsch-Totem Mk. II</DNDM_AngelBody_Clumsy_MkII.label>
+  <DNDM_AngelBody_Clumsy_MkII.description>Kolonisten im Umkreis von 16 Feldern arbeiten mit x0,5 Tempo, verlieren 20 % Fingerfertigkeit, und alles, was sie herstellen oder bauen, wird 2 Qualitätsstufe(n) schlechter. Übung macht den Meister. Irgendwann. Vielleicht.</DNDM_AngelBody_Clumsy_MkII.description>
+  <DNDM_AngelBody_Clumsy_MkIII.label>Engels-Tollpatsch-Totem Mk. III</DNDM_AngelBody_Clumsy_MkIII.label>
+  <DNDM_AngelBody_Clumsy_MkIII.description>Kolonisten überall auf der Karte arbeiten mit x0,25 Tempo, verlieren 35 % Fingerfertigkeit, und alles, was sie herstellen oder bauen, wird 3 Qualitätsstufe(n) schlechter. Übung macht den Meister. Irgendwann. Vielleicht.</DNDM_AngelBody_Clumsy_MkIII.description>
+  <DNDM_AngelBody_Plague_MkI.label>Engels-Seuchen-Räucherfass Mk. I</DNDM_AngelBody_Plague_MkI.label>
+  <DNDM_AngelBody_Plague_MkI.description>Kolonisten im Umkreis von 10 Feldern bauen Immunität mit x0,7 Tempo auf, und alle 5 Tage erwischt es einen von ihnen mit einer Krankheit. Nichts davon ist für sich allein tödlich. Wahrscheinlich.</DNDM_AngelBody_Plague_MkI.description>
+  <DNDM_AngelBody_Plague_MkII.label>Engels-Seuchen-Räucherfass Mk. II</DNDM_AngelBody_Plague_MkII.label>
+  <DNDM_AngelBody_Plague_MkII.description>Kolonisten im Umkreis von 16 Feldern bauen Immunität mit x0,5 Tempo auf, und alle 3 Tage erwischt es einen von ihnen mit einer Krankheit. Nichts davon ist für sich allein tödlich. Wahrscheinlich.</DNDM_AngelBody_Plague_MkII.description>
+  <DNDM_AngelBody_Plague_MkIII.label>Engels-Seuchen-Räucherfass Mk. III</DNDM_AngelBody_Plague_MkIII.label>
+  <DNDM_AngelBody_Plague_MkIII.description>Kolonisten überall auf der Karte bauen Immunität mit x0,25 Tempo auf, und jeden Tag erwischt es einen von ihnen mit einer Krankheit. Pest und Malaria inklusive: Die Engel haben keine Lieblinge.</DNDM_AngelBody_Plague_MkIII.description>
+</LanguageData>

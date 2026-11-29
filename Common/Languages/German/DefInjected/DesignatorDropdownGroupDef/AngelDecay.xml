@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_AngelDecay_Rust.label>Engels-Rostnimbus</DNDM_Group_AngelDecay_Rust.label>
+  <DNDM_Group_AngelDecay_Rust.description>Mk. I bis III. Gegenstände und Gebäude rosten, Essen verdirbt schneller. Alles ist vergänglich.</DNDM_Group_AngelDecay_Rust.description>
+  <DNDM_Group_AngelDecay_Blight.label>Engels-Mehltaulampe</DNDM_Group_AngelDecay_Blight.label>
+  <DNDM_Group_AngelDecay_Blight.description>Mk. I bis III. Pflanzen in der Nähe wachsen langsamer und bekommen Mehltau. Die Natur findet einen Weg, nur keinen schnellen.</DNDM_Group_AngelDecay_Blight.description>
+  <DNDM_Group_AngelDecay_Spark.label>Engels-Funkenbrunnen</DNDM_Group_AngelDecay_Spark.label>
+  <DNDM_Group_AngelDecay_Spark.description>Mk. I bis III. Kurzschlüsse im Stromnetz und ab Mk. III kleine Brände. Lichtshow inklusive.</DNDM_Group_AngelDecay_Spark.description>
+  <DNDM_Group_AngelDecay_Wildness.label>Engels-Wildnispfeife</DNDM_Group_AngelDecay_Wildness.label>
+  <DNDM_Group_AngelDecay_Wildness.description>Mk. I bis III. Zahme Tiere vergessen ihre Dressur, wilde tragen nach. Natur, ungefiltert.</DNDM_Group_AngelDecay_Wildness.description>
+</LanguageData>
