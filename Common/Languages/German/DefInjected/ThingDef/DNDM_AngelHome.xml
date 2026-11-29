@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelHome_Turret_MkI.label>Engels-Mahngeschütz Mk. I</DNDM_AngelHome_Turret_MkI.label>
+  <DNDM_AngelHome_Turret_MkI.description>Ein kleines Marmorgeschütz mit festen Ansichten zur Körperhaltung. Es schießt nur auf deine Kolonist:innen und deine Tiere, nie auf jemand anderen, zu deren Bestem: 20 Felder, 2 Prellungsschaden und eine Betäubung pro Schuss, eine Salve alle 2 s. Kein Strom, keine Munition.</DNDM_AngelHome_Turret_MkI.description>
+  <DNDM_AngelHome_Turret_MkII.label>Engels-Mahngeschütz Mk. II</DNDM_AngelHome_Turret_MkII.label>
+  <DNDM_AngelHome_Turret_MkII.description>Ein breitschultriges Geschütz, das deine Stundenzettel gelesen hat. Es schießt nur auf deine Kolonist:innen und deine Tiere: 26 Felder, 4 Prellungsschaden und eine Betäubung pro Schuss, eine Salve alle 1,6 s. Räuber sind das Problem von jemand anderem.</DNDM_AngelHome_Turret_MkII.description>
+  <DNDM_AngelHome_Turret_MkIII.label>Engels-Mahngeschütz Mk. III</DNDM_AngelHome_Turret_MkIII.label>
+  <DNDM_AngelHome_Turret_MkIII.description>Das Ende jeder Pausendiskussion. Es schießt nur auf deine Kolonist:innen und deine Tiere: 32 Felder, 8 Prellungsschaden und eine Betäubung pro Schuss, eine Salve alle 1,2 s. Zielt gut, hat noch nie eine Frist verpasst.</DNDM_AngelHome_Turret_MkIII.description>
+  <DNDM_AngelHome_Mercy_MkI.label>Engels-Gnadenleuchte Mk. I</DNDM_AngelHome_Mercy_MkI.label>
+  <DNDM_AngelHome_Mercy_MkI.description>Eine Laterne reinen Mitgefühls für Leute, die auf dich schießen. Feindliche Pawns im Umkreis von 10 Feldern heilen 10 TP pro Stunde. Sie hatten es nötig.</DNDM_AngelHome_Mercy_MkI.description>
+  <DNDM_AngelHome_Mercy_MkII.label>Engels-Gnadenleuchte Mk. II</DNDM_AngelHome_Mercy_MkII.label>
+  <DNDM_AngelHome_Mercy_MkII.description>Eine hellere Laterne. Feindliche Pawns im Umkreis von 16 Feldern heilen 30 TP pro Stunde; ob du darauf vorbereitet bist, fragte niemand.</DNDM_AngelHome_Mercy_MkII.description>
+  <DNDM_AngelHome_Mercy_MkIII.label>Engels-Gnadenleuchte Mk. III</DNDM_AngelHome_Mercy_MkIII.label>
+  <DNDM_AngelHome_Mercy_MkIII.description>Ein Leuchtfeuer der Gnade, so gründlich, dass Überfälle für die Räuber erholsam werden. Feindliche Pawns im Umkreis von 24 Feldern heilen 100 TP pro Stunde. Kampfunfähige Feinde heilen zehnmal schneller, bis sie wieder stehen können. Jeder verdient eine zweite Chance, meist auf deine Kosten.</DNDM_AngelHome_Mercy_MkIII.description>
+  <DNDM_AngelHome_Tithe_MkI.label>Engels-Zehntkasten Mk. I</DNDM_AngelHome_Tithe_MkI.label>
+  <DNDM_AngelHome_Tithe_MkI.description>Ein bescheidener Opferstock. Jede Mitternacht verschwinden 5 % des Silbers auf der Karte „für einen guten Zweck“. Mindestens 10 % bleiben immer übrig. Quittungen gibt es nicht.</DNDM_AngelHome_Tithe_MkI.description>
+  <DNDM_AngelHome_Tithe_MkII.label>Engels-Zehntkasten Mk. II</DNDM_AngelHome_Tithe_MkII.label>
+  <DNDM_AngelHome_Tithe_MkII.description>Eine größere Kiste mit einem größeren Zweck. Jede Mitternacht werden 15 % des Silbers auf der Karte gespendet. Mindestens 10 % bleiben immer übrig; die Engel sind keine Unmenschen.</DNDM_AngelHome_Tithe_MkII.description>
+  <DNDM_AngelHome_Tithe_MkIII.label>Engels-Zehntkasten Mk. III</DNDM_AngelHome_Tithe_MkIII.label>
+  <DNDM_AngelHome_Tithe_MkIII.description>Ein Zweck so gut, dass er jede Mitternacht 40 % des Silbers auf der Karte nimmt. Mindestens 10 % bleiben immer übrig, was die Engel für großzügig halten.</DNDM_AngelHome_Tithe_MkIII.description>
+  <DNDM_AngelHome_Vanity_MkI.label>Engels-Eitelkeitsspiegel Mk. I</DNDM_AngelHome_Vanity_MkI.label>
+  <DNDM_AngelHome_Vanity_MkI.description>Ein vergoldeter Spiegel, der zeigt, wie du wirklich aussiehst. Im Umkreis von 6 Feldern zählt Schönheit rückwärts: Hässliches zählt als hübsch, Hübsches als hässlich. Stolz, triff Stimmung.</DNDM_AngelHome_Vanity_MkI.description>
+  <DNDM_AngelHome_Vanity_MkII.label>Engels-Eitelkeitsspiegel Mk. II</DNDM_AngelHome_Vanity_MkII.label>
+  <DNDM_AngelHome_Vanity_MkII.description>Ein höherer Spiegel mit weiterer Meinung. Im Umkreis von 10 Feldern zählt Schönheit rückwärts, was dein schönes Zimmer zur Zelle und deine Zelle zum schönen Zimmer macht.</DNDM_AngelHome_Vanity_MkII.description>
+  <DNDM_AngelHome_Vanity_MkIII.label>Engels-Eitelkeitsspiegel Mk. III</DNDM_AngelHome_Vanity_MkIII.label>
+  <DNDM_AngelHome_Vanity_MkIII.description>Ein riesiger Spiegel, den die Engel sehr demütigend finden. Im Umkreis von 16 Feldern zählt Schönheit rückwärts. Jede Skulptur ist ein Geständnis.</DNDM_AngelHome_Vanity_MkIII.description>
+  <DNDM_AngelHome_TurretGun_MkI.label>Mahngeschützwaffe Mk. I</DNDM_AngelHome_TurretGun_MkI.label>
+  <DNDM_AngelHome_TurretGun_MkI.description>Der Teil des Engels-Mahngeschützes Mk. I, der das Schimpfen übernimmt.</DNDM_AngelHome_TurretGun_MkI.description>
+  <DNDM_AngelHome_TurretBullet_MkI.label>Mahn-Kugel Mk. I</DNDM_AngelHome_TurretBullet_MkI.label>
+  <DNDM_AngelHome_TurretGun_MkII.label>Mahngeschützwaffe Mk. II</DNDM_AngelHome_TurretGun_MkII.label>
+  <DNDM_AngelHome_TurretGun_MkII.description>Der Teil des Engels-Mahngeschützes Mk. II, der die Berichte schreibt.</DNDM_AngelHome_TurretGun_MkII.description>
+  <DNDM_AngelHome_TurretBullet_MkII.label>Mahn-Kugel Mk. II</DNDM_AngelHome_TurretBullet_MkII.label>
+  <DNDM_AngelHome_TurretGun_MkIII.label>Mahngeschützwaffe Mk. III</DNDM_AngelHome_TurretGun_MkIII.label>
+  <DNDM_AngelHome_TurretGun_MkIII.description>Der Teil des Engels-Mahngeschützes Mk. III, der das letzte Wort hat.</DNDM_AngelHome_TurretGun_MkIII.description>
+  <DNDM_AngelHome_TurretBullet_MkIII.label>Mahn-Kugel Mk. III</DNDM_AngelHome_TurretBullet_MkIII.label>
+</LanguageData>

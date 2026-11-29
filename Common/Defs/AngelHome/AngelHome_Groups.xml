@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- One architect entry per Angel's home family; the Mk. tiers sit in its dropdown. -->
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelHome_FeatherFloor</defName>
+    <label>Angel's Feather Floor</label>
+    <description>Mk. I to III. Soft, fluffy, and quietly sticky for exactly one kind of foot: yours.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelHome_Turret</defName>
+    <label>Angel's Righteous Turret</label>
+    <description>Mk. I to III. Aims only at your own colonists, for their own good. No power, no ammo.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelHome_Mercy</defName>
+    <label>Angel's Mercy Beacon</label>
+    <description>Mk. I to III. Heals hostile pawns nearby. They need it more than you think.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelHome_Tithe</defName>
+    <label>Angel's Tithe Box</label>
+    <description>Mk. I to III. At midnight a share of the colony's silver goes to a good cause.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelHome_Vanity</defName>
+    <label>Angel's Vanity Mirror</label>
+    <description>Mk. I to III. Beauty in range counts backwards. Pride goeth before a mood debuff.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+</Defs>

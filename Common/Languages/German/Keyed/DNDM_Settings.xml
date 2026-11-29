@@ -703,6 +703,84 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor>Engels-Federboden</DNDM.Setting.dndm.angelhomeOnFeatherFloor>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTurret>Engels-Mahngeschütz</DNDM.Setting.dndm.angelhomeOnTurret>
+  <DNDM.Setting.dndm.angelhomeOnTurret.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnTurret.Desc>
+  <DNDM.Setting.dndm.angelhomeOnMercy>Engels-Gnadenleuchte</DNDM.Setting.dndm.angelhomeOnMercy>
+  <DNDM.Setting.dndm.angelhomeOnMercy.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnMercy.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTithe>Engels-Zehntkasten</DNDM.Setting.dndm.angelhomeOnTithe>
+  <DNDM.Setting.dndm.angelhomeOnTithe.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnTithe.Desc>
+  <DNDM.Setting.dndm.angelhomeOnVanity>Engels-Eitelkeitsspiegel</DNDM.Setting.dndm.angelhomeOnVanity>
+  <DNDM.Setting.dndm.angelhomeOnVanity.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnVanity.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI>Lauftempo Mk. I</DNDM.Setting.dndm.angelhomeFeatherSpeedI>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>Wie schnell deine Kolonist:innen auf dem Federboden Mk. I laufen, als Anteil ihres normalen Tempos (Standard 0,6 / 0,4 / 0,2). Alle anderen laufen normal.</DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII>Lauftempo Mk. II</DNDM.Setting.dndm.angelhomeFeatherSpeedII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>Wie schnell deine Kolonist:innen auf dem Federboden Mk. II laufen, als Anteil ihres normalen Tempos (Standard 0,6 / 0,4 / 0,2). Alle anderen laufen normal.</DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII>Lauftempo Mk. III</DNDM.Setting.dndm.angelhomeFeatherSpeedIII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>Wie schnell deine Kolonist:innen auf dem Federboden Mk. III laufen, als Anteil ihres normalen Tempos (Standard 0,6 / 0,4 / 0,2). Alle anderen laufen normal.</DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals>Auch Haus- und Nutztiere bremsen</DNDM.Setting.dndm.angelhomeFeatherAnimals>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>Deine eigenen Tiere waten ebenfalls durch die Federn; Wildtiere und alle anderen nicht.</DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelhomeTurretRangeI>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>Schussweite des Mahngeschützes Mk. I (Standard 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelhomeTurretRangeII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>Schussweite des Mahngeschützes Mk. II (Standard 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelhomeTurretRangeIII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>Schussweite des Mahngeschützes Mk. III (Standard 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI>Salvenpause Mk. I (s)</DNDM.Setting.dndm.angelhomeTurretCooldownI>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>Sekunden zwischen den Salven des Mahngeschützes Mk. I (Standard 2 / 1,6 / 1,2).</DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII>Salvenpause Mk. II (s)</DNDM.Setting.dndm.angelhomeTurretCooldownII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>Sekunden zwischen den Salven des Mahngeschützes Mk. II (Standard 2 / 1,6 / 1,2).</DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII>Salvenpause Mk. III (s)</DNDM.Setting.dndm.angelhomeTurretCooldownIII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>Sekunden zwischen den Salven des Mahngeschützes Mk. III (Standard 2 / 1,6 / 1,2).</DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI>Mahnschaden Mk. I</DNDM.Setting.dndm.angelhomeTurretBruiseI>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII>Mahnschaden Mk. II</DNDM.Setting.dndm.angelhomeTurretBruiseII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII>Mahnschaden Mk. III</DNDM.Setting.dndm.angelhomeTurretBruiseIII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets>Echte Kugeln</DNDM.Setting.dndm.angelhomeTurretRealBullets>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Aus (Standard): Mahnschüsse betäuben und prellen nur und können nie töten. An: gewöhnliche Kugeln mit dem Schaden darunter. Deine Kolonist:innen werden es dir nicht danken.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealI>Kugelschaden Mk. I</DNDM.Setting.dndm.angelhomeTurretRealI>
+  <DNDM.Setting.dndm.angelhomeTurretRealI.Desc>Schaden einer echten Kugel des Geschützes Mk. I (Standard 10 / 20 / 40); nur mit „Echte Kugeln“.</DNDM.Setting.dndm.angelhomeTurretRealI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealII>Kugelschaden Mk. II</DNDM.Setting.dndm.angelhomeTurretRealII>
+  <DNDM.Setting.dndm.angelhomeTurretRealII.Desc>Schaden einer echten Kugel des Geschützes Mk. II (Standard 10 / 20 / 40); nur mit „Echte Kugeln“.</DNDM.Setting.dndm.angelhomeTurretRealII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII>Kugelschaden Mk. III</DNDM.Setting.dndm.angelhomeTurretRealIII>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>Schaden einer echten Kugel des Geschützes Mk. III (Standard 10 / 20 / 40); nur mit „Echte Kugeln“.</DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretDowned>Auch auf Kampfunfähige schießen</DNDM.Setting.dndm.angelhomeTurretDowned>
+  <DNDM.Setting.dndm.angelhomeTurretDowned.Desc>Mit echten Kugeln schießt das Geschütz weiter auf Kolonist:innen, die schon am Boden liegen. Aus (Standard): Kampfunfähige bleiben verschont.</DNDM.Setting.dndm.angelhomeTurretDowned.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals>Auch auf Haus- und Nutztiere schießen</DNDM.Setting.dndm.angelhomeTurretAnimals>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>Deine eigenen Tiere zählen ebenfalls als Ziele. Wildtiere und alle anderen nie.</DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealI>Heilung Mk. I (TP pro Stunde)</DNDM.Setting.dndm.angelhomeMercyHealI>
+  <DNDM.Setting.dndm.angelhomeMercyHealI.Desc>Trefferpunkte von Wunden, die ein feindlicher Pawn in Reichweite der Gnadenleuchte Mk. I pro Stunde heilt (Standard 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealII>Heilung Mk. II (TP pro Stunde)</DNDM.Setting.dndm.angelhomeMercyHealII>
+  <DNDM.Setting.dndm.angelhomeMercyHealII.Desc>Trefferpunkte von Wunden, die ein feindlicher Pawn in Reichweite der Gnadenleuchte Mk. II pro Stunde heilt (Standard 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII>Heilung Mk. III (TP pro Stunde)</DNDM.Setting.dndm.angelhomeMercyHealIII>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>Trefferpunkte von Wunden, die ein feindlicher Pawn in Reichweite der Gnadenleuchte Mk. III pro Stunde heilt (Standard 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeMercyRadiusI>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>Felder um die Gnadenleuchte Mk. I, in denen feindliche Pawns heilen (Standard 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeMercyRadiusII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>Felder um die Gnadenleuchte Mk. II, in denen feindliche Pawns heilen (Standard 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeMercyRadiusIII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>Felder um die Gnadenleuchte Mk. III, in denen feindliche Pawns heilen (Standard 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRevive>Mk. III stellt Kampfunfähige wieder auf</DNDM.Setting.dndm.angelhomeMercyRevive>
+  <DNDM.Setting.dndm.angelhomeMercyRevive.Desc>Ein kampfunfähiger Feind in der Nähe einer Gnadenleuchte Mk. III heilt zehnmal schneller, bis er wieder stehen kann.</DNDM.Setting.dndm.angelhomeMercyRevive.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentI>Anteil Mk. I</DNDM.Setting.dndm.angelhomeTithePercentI>
+  <DNDM.Setting.dndm.angelhomeTithePercentI.Desc>Anteil des Silbers auf der Karte, der mit einem Zehntkasten Mk. I jede Mitternacht verschwindet (Standard 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentI.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentII>Anteil Mk. II</DNDM.Setting.dndm.angelhomeTithePercentII>
+  <DNDM.Setting.dndm.angelhomeTithePercentII.Desc>Anteil des Silbers auf der Karte, der mit einem Zehntkasten Mk. II jede Mitternacht verschwindet (Standard 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentII.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII>Anteil Mk. III</DNDM.Setting.dndm.angelhomeTithePercentIII>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>Anteil des Silbers auf der Karte, der mit einem Zehntkasten Mk. III jede Mitternacht verschwindet (Standard 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheKeep>Immer behalten</DNDM.Setting.dndm.angelhomeTitheKeep>
+  <DNDM.Setting.dndm.angelhomeTitheKeep.Desc>Der Zehnt nimmt nie den letzten Anteil dessen, was da war (Standard 10 %).</DNDM.Setting.dndm.angelhomeTitheKeep.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheGold>Auch Gold zehnten</DNDM.Setting.dndm.angelhomeTitheGold>
+  <DNDM.Setting.dndm.angelhomeTitheGold.Desc>Von Gold auf der Karte wird derselbe Anteil genommen. Aus (Standard): nur Silber.</DNDM.Setting.dndm.angelhomeTitheGold.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeVanityRadiusI>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>Felder um den Eitelkeitsspiegel Mk. I, in denen Schönheit rückwärts zählt (Standard 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeVanityRadiusII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>Felder um den Eitelkeitsspiegel Mk. II, in denen Schönheit rückwärts zählt (Standard 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeVanityRadiusIII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>Felder um den Eitelkeitsspiegel Mk. III, in denen Schönheit rückwärts zählt (Standard 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
@@ -712,6 +790,7 @@
   <DNDM.SettingCat.Buildings>Gebäude</DNDM.SettingCat.Buildings>
   <DNDM.SettingCat.Colourandschedule>Farbe und Zeitplan</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Deckung</DNDM.SettingCat.Cover>
+  <DNDM.SettingCat.FeatherFloor>Federboden</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fruchtboden</DNDM.SettingCat.FertileFloor>
   <DNDM.SettingCat.Flight>Flug</DNDM.SettingCat.Flight>
   <DNDM.SettingCat.GeneBank>Genbank</DNDM.SettingCat.GeneBank>
@@ -729,6 +808,7 @@
   <DNDM.SettingCat.Light>Licht</DNDM.SettingCat.Light>
   <DNDM.SettingCat.Limits>Grenzen</DNDM.SettingCat.Limits>
   <DNDM.SettingCat.Mechs>Mechs</DNDM.SettingCat.Mechs>
+  <DNDM.SettingCat.MercyBeacon>Gnadenleuchte</DNDM.SettingCat.MercyBeacon>
   <DNDM.SettingCat.MoodAura>Stimmungsaura</DNDM.SettingCat.MoodAura>
   <DNDM.SettingCat.MotorPool>Fuhrpark</DNDM.SettingCat.MotorPool>
   <DNDM.SettingCat.MudFloor>Schlammboden</DNDM.SettingCat.MudFloor>
@@ -748,6 +828,7 @@
   <DNDM.SettingCat.RealityBreakingFloor>Realitätsbruch-Boden</DNDM.SettingCat.RealityBreakingFloor>
   <DNDM.SettingCat.Recipes>Rezepte</DNDM.SettingCat.Recipes>
   <DNDM.SettingCat.ResearchBank>Forschungsbank</DNDM.SettingCat.ResearchBank>
+  <DNDM.SettingCat.RighteousTurret>Mahngeschütz</DNDM.SettingCat.RighteousTurret>
   <DNDM.SettingCat.RobotStation>Roboterstation</DNDM.SettingCat.RobotStation>
   <DNDM.SettingCat.Roomfurniture>Raummöbel</DNDM.SettingCat.Roomfurniture>
   <DNDM.SettingCat.Rules>Regeln</DNDM.SettingCat.Rules>
@@ -757,7 +838,9 @@
   <DNDM.SettingCat.Tap>Zapfhahn</DNDM.SettingCat.Tap>
   <DNDM.SettingCat.TargettemperaturesC>Zieltemperaturen (°C)</DNDM.SettingCat.TargettemperaturesC>
   <DNDM.SettingCat.Tierstrength>Stufenstärke</DNDM.SettingCat.Tierstrength>
+  <DNDM.SettingCat.TitheBox>Zehntkasten</DNDM.SettingCat.TitheBox>
   <DNDM.SettingCat.Turrets>Geschütze</DNDM.SettingCat.Turrets>
+  <DNDM.SettingCat.VanityMirror>Eitelkeitsspiegel</DNDM.SettingCat.VanityMirror>
   <DNDM.SettingCat.WaterTower>Wasserturm</DNDM.SettingCat.WaterTower>
   <DNDM.SettingCat.Wealthandtexts>Wohlstand und Texte</DNDM.SettingCat.Wealthandtexts>
   <DNDM.SettingCat.Window>Fenster</DNDM.SettingCat.Window>

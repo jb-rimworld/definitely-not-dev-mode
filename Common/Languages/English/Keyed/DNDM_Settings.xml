@@ -703,6 +703,84 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroloss is removed.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Repair per pulse</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wound severity healed per android every 250 ticks.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor>Angel's Feather Floor</DNDM.Setting.dndm.angelhomeOnFeatherFloor>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTurret>Angel's Righteous Turret</DNDM.Setting.dndm.angelhomeOnTurret>
+  <DNDM.Setting.dndm.angelhomeOnTurret.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnTurret.Desc>
+  <DNDM.Setting.dndm.angelhomeOnMercy>Angel's Mercy Beacon</DNDM.Setting.dndm.angelhomeOnMercy>
+  <DNDM.Setting.dndm.angelhomeOnMercy.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnMercy.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTithe>Angel's Tithe Box</DNDM.Setting.dndm.angelhomeOnTithe>
+  <DNDM.Setting.dndm.angelhomeOnTithe.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnTithe.Desc>
+  <DNDM.Setting.dndm.angelhomeOnVanity>Angel's Vanity Mirror</DNDM.Setting.dndm.angelhomeOnVanity>
+  <DNDM.Setting.dndm.angelhomeOnVanity.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnVanity.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI>Walking speed Mk. I</DNDM.Setting.dndm.angelhomeFeatherSpeedI>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>How fast your colonists walk on Feather Floor Mk. I, as a share of their normal speed (default 0.6 / 0.4 / 0.2). Everyone else walks normally.</DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII>Walking speed Mk. II</DNDM.Setting.dndm.angelhomeFeatherSpeedII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>How fast your colonists walk on Feather Floor Mk. II, as a share of their normal speed (default 0.6 / 0.4 / 0.2). Everyone else walks normally.</DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII>Walking speed Mk. III</DNDM.Setting.dndm.angelhomeFeatherSpeedIII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>How fast your colonists walk on Feather Floor Mk. III, as a share of their normal speed (default 0.6 / 0.4 / 0.2). Everyone else walks normally.</DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals>Also slow colony animals</DNDM.Setting.dndm.angelhomeFeatherAnimals>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>Your own animals wade through the feathers too; wild animals and everybody else do not.</DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI>Range Mk. I (cells)</DNDM.Setting.dndm.angelhomeTurretRangeI>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>Shooting range of the Righteous Turret Mk. I (default 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII>Range Mk. II (cells)</DNDM.Setting.dndm.angelhomeTurretRangeII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>Shooting range of the Righteous Turret Mk. II (default 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII>Range Mk. III (cells)</DNDM.Setting.dndm.angelhomeTurretRangeIII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>Shooting range of the Righteous Turret Mk. III (default 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI>Burst cooldown Mk. I (s)</DNDM.Setting.dndm.angelhomeTurretCooldownI>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>Seconds between bursts of the Righteous Turret Mk. I (default 2 / 1.6 / 1.2).</DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII>Burst cooldown Mk. II (s)</DNDM.Setting.dndm.angelhomeTurretCooldownII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>Seconds between bursts of the Righteous Turret Mk. II (default 2 / 1.6 / 1.2).</DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII>Burst cooldown Mk. III (s)</DNDM.Setting.dndm.angelhomeTurretCooldownIII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>Seconds between bursts of the Righteous Turret Mk. III (default 2 / 1.6 / 1.2).</DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI>Corrective damage Mk. I</DNDM.Setting.dndm.angelhomeTurretBruiseI>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII>Corrective damage Mk. II</DNDM.Setting.dndm.angelhomeTurretBruiseII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII>Corrective damage Mk. III</DNDM.Setting.dndm.angelhomeTurretBruiseIII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets>Real bullets</DNDM.Setting.dndm.angelhomeTurretRealBullets>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Off (default): corrective shots only stun and bruise and can never kill. On: ordinary bullets with the damage below. Your colonists will not thank you.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealI>Bullet damage Mk. I</DNDM.Setting.dndm.angelhomeTurretRealI>
+  <DNDM.Setting.dndm.angelhomeTurretRealI.Desc>Damage of one real bullet of the Mk. I turret (default 10 / 20 / 40); only with "Real bullets".</DNDM.Setting.dndm.angelhomeTurretRealI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealII>Bullet damage Mk. II</DNDM.Setting.dndm.angelhomeTurretRealII>
+  <DNDM.Setting.dndm.angelhomeTurretRealII.Desc>Damage of one real bullet of the Mk. II turret (default 10 / 20 / 40); only with "Real bullets".</DNDM.Setting.dndm.angelhomeTurretRealII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII>Bullet damage Mk. III</DNDM.Setting.dndm.angelhomeTurretRealIII>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>Damage of one real bullet of the Mk. III turret (default 10 / 20 / 40); only with "Real bullets".</DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretDowned>Also shoot the downed</DNDM.Setting.dndm.angelhomeTurretDowned>
+  <DNDM.Setting.dndm.angelhomeTurretDowned.Desc>With real bullets the turret keeps shooting colonists who are already down. Off (default): downed pawns are left alone.</DNDM.Setting.dndm.angelhomeTurretDowned.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals>Also shoot colony animals</DNDM.Setting.dndm.angelhomeTurretAnimals>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>Your own animals count as targets too. Wild animals and everybody else never do.</DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealI>Healing Mk. I (HP an hour)</DNDM.Setting.dndm.angelhomeMercyHealI>
+  <DNDM.Setting.dndm.angelhomeMercyHealI.Desc>Wound hit points a hostile pawn in range heals per hour near the Mercy Beacon Mk. I (default 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealII>Healing Mk. II (HP an hour)</DNDM.Setting.dndm.angelhomeMercyHealII>
+  <DNDM.Setting.dndm.angelhomeMercyHealII.Desc>Wound hit points a hostile pawn in range heals per hour near the Mercy Beacon Mk. II (default 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII>Healing Mk. III (HP an hour)</DNDM.Setting.dndm.angelhomeMercyHealIII>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>Wound hit points a hostile pawn in range heals per hour near the Mercy Beacon Mk. III (default 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeMercyRadiusI>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>Cells around the Mercy Beacon Mk. I in which hostile pawns heal (default 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeMercyRadiusII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>Cells around the Mercy Beacon Mk. II in which hostile pawns heal (default 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeMercyRadiusIII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>Cells around the Mercy Beacon Mk. III in which hostile pawns heal (default 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRevive>Mk. III stands the downed back up</DNDM.Setting.dndm.angelhomeMercyRevive>
+  <DNDM.Setting.dndm.angelhomeMercyRevive.Desc>A downed hostile pawn near a Mercy Beacon Mk. III heals ten times faster, until it can stand again.</DNDM.Setting.dndm.angelhomeMercyRevive.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentI>Share Mk. I</DNDM.Setting.dndm.angelhomeTithePercentI>
+  <DNDM.Setting.dndm.angelhomeTithePercentI.Desc>Share of the silver on the map that vanishes every midnight with a Tithe Box Mk. I (default 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentI.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentII>Share Mk. II</DNDM.Setting.dndm.angelhomeTithePercentII>
+  <DNDM.Setting.dndm.angelhomeTithePercentII.Desc>Share of the silver on the map that vanishes every midnight with a Tithe Box Mk. II (default 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentII.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII>Share Mk. III</DNDM.Setting.dndm.angelhomeTithePercentIII>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>Share of the silver on the map that vanishes every midnight with a Tithe Box Mk. III (default 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheKeep>Always keep</DNDM.Setting.dndm.angelhomeTitheKeep>
+  <DNDM.Setting.dndm.angelhomeTitheKeep.Desc>The tithe never takes the last share of what was there (default 10 %).</DNDM.Setting.dndm.angelhomeTitheKeep.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheGold>Also tithe gold</DNDM.Setting.dndm.angelhomeTitheGold>
+  <DNDM.Setting.dndm.angelhomeTitheGold.Desc>Gold on the map gets the same share taken. Off (default): silver only.</DNDM.Setting.dndm.angelhomeTitheGold.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeVanityRadiusI>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>Cells around the Vanity Mirror Mk. I in which beauty counts backwards (default 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeVanityRadiusII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>Cells around the Vanity Mirror Mk. II in which beauty counts backwards (default 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeVanityRadiusIII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>Cells around the Vanity Mirror Mk. III in which beauty counts backwards (default 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>
   <DNDM.SettingCat.AndroidBay>Android Bay</DNDM.SettingCat.AndroidBay>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
@@ -712,6 +790,7 @@
   <DNDM.SettingCat.Buildings>Buildings</DNDM.SettingCat.Buildings>
   <DNDM.SettingCat.Colourandschedule>Colour and schedule</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Cover</DNDM.SettingCat.Cover>
+  <DNDM.SettingCat.FeatherFloor>Feather Floor</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fertile Floor</DNDM.SettingCat.FertileFloor>
   <DNDM.SettingCat.Flight>Flight</DNDM.SettingCat.Flight>
   <DNDM.SettingCat.GeneBank>Gene Bank</DNDM.SettingCat.GeneBank>
@@ -729,6 +808,7 @@
   <DNDM.SettingCat.Light>Light</DNDM.SettingCat.Light>
   <DNDM.SettingCat.Limits>Limits</DNDM.SettingCat.Limits>
   <DNDM.SettingCat.Mechs>Mechs</DNDM.SettingCat.Mechs>
+  <DNDM.SettingCat.MercyBeacon>Mercy Beacon</DNDM.SettingCat.MercyBeacon>
   <DNDM.SettingCat.MoodAura>Mood Aura</DNDM.SettingCat.MoodAura>
   <DNDM.SettingCat.MotorPool>Motor Pool</DNDM.SettingCat.MotorPool>
   <DNDM.SettingCat.MudFloor>Mud Floor</DNDM.SettingCat.MudFloor>
@@ -748,6 +828,7 @@
   <DNDM.SettingCat.RealityBreakingFloor>Reality-Breaking Floor</DNDM.SettingCat.RealityBreakingFloor>
   <DNDM.SettingCat.Recipes>Recipes</DNDM.SettingCat.Recipes>
   <DNDM.SettingCat.ResearchBank>Research Bank</DNDM.SettingCat.ResearchBank>
+  <DNDM.SettingCat.RighteousTurret>Righteous Turret</DNDM.SettingCat.RighteousTurret>
   <DNDM.SettingCat.RobotStation>Robot Station</DNDM.SettingCat.RobotStation>
   <DNDM.SettingCat.Roomfurniture>Room furniture</DNDM.SettingCat.Roomfurniture>
   <DNDM.SettingCat.Rules>Rules</DNDM.SettingCat.Rules>
@@ -757,7 +838,9 @@
   <DNDM.SettingCat.Tap>Tap</DNDM.SettingCat.Tap>
   <DNDM.SettingCat.TargettemperaturesC>Target temperatures (°C)</DNDM.SettingCat.TargettemperaturesC>
   <DNDM.SettingCat.Tierstrength>Tier strength</DNDM.SettingCat.Tierstrength>
+  <DNDM.SettingCat.TitheBox>Tithe Box</DNDM.SettingCat.TitheBox>
   <DNDM.SettingCat.Turrets>Turrets</DNDM.SettingCat.Turrets>
+  <DNDM.SettingCat.VanityMirror>Vanity Mirror</DNDM.SettingCat.VanityMirror>
   <DNDM.SettingCat.WaterTower>Water Tower</DNDM.SettingCat.WaterTower>
   <DNDM.SettingCat.Wealthandtexts>Wealth and texts</DNDM.SettingCat.Wealthandtexts>
   <DNDM.SettingCat.Window>Window</DNDM.SettingCat.Window>
