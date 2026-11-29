@@ -1,12 +1,12 @@
 # Definitely Not Dev Mode – Cheat Buildings & God Mode
 
-A RimWorld 1.7 mod: cheats as buildings instead of the dev console. Everything sits in its own architect tab, "Devil's", one entry per
+A RimWorld 1.7 mod: cheats as buildings instead of the dev console, and since 2.1 the opposite as well: an "Angel's" tab full of buildings that make the game harder. Everything sits in its own architect tab, "Devil's", one entry per
 family; most families come in three strengths (Mk. I / II / III) and can be changed in place later. A colonist still has to build them,
 so it is definitely not Dev Mode.
 
 - Source: https://github.com/jb-rimworld/definitely-not-dev-mode (MIT, see [LICENSE](LICENSE))
 - Steam Workshop: 3819605019
-- Needs [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) and JB Framework (settings window, per-save
+- Needs [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) and JB Framework 1.1 or later (settings window, per-save
   values, save support, tests). DLCs and other mods are optional.
 - If JB Framework is missing, the game offers to install it when it starts (only a small guard of this mod loads until then).
 - Built and tested on RimWorld 1.7. There is no 1.6 build of this mod.
@@ -21,7 +21,9 @@ so it is definitely not Dev Mode.
 | Devil's Console | stand on it and edit a pawn (skills, passions, traits, health, needs, genes, faith, royalty, relations, factions, undo); new colonist, clear skies |
 | DLC areas | Genes & Mechs (Biotech), Faith (Ideology), Crown (Royalty), Gravship (Odyssey), The Unknown (Anomaly) |
 | Other mods | Hearth & Harbor, Vanilla Expanded Framework, Misc. Robots, Dubs Bad Hygiene, Vanilla Psycasts Expanded, Rimefeller, Rimatomics, Vehicle Framework, VRE Android |
-| Rule areas (off by default) | Production (every recipe free and instant), Zero Build (every building of the game free) |
+| Fortune (Devil's, 2.1) | Fortune Altar (good events on demand), Sky Altar (good conditions, bad ones end), Peace Pipe (smaller threats) |
+| Angel's tab (2.1, harder) | threats (Herald, Choir, Doom Altar, Summoning Circle, Trumpet), sky (Weather Altar, Storm Bell, Thermal Seal, Lightning Rod), mind, body, home and decay (Sermon Speaker, Dimwit Field, Fragility Field, Feather Floor, Righteous Turret, Mercy Beacon, Tithe Box, Rust Halo ...), DLC areas for all five DLCs, Dubs Bad Hygiene, Vanilla Psycasts Expanded, Combat Extended |
+| Rule areas (off by default) | Production (every recipe free and instant), Zero Build (every building of the game free), World rules (global factors both ways) |
 
 Every area is a switch in the mod settings. A switched-off area disappears from the architect menu and what already stands keeps working;
 one setting ("Switched-off areas also stop what already stands") stops it too, except doors, walls, storage and batteries.

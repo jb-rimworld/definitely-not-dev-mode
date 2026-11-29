@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.0 (2026-11-29) "The Angel's Update"
+- New architect tab "Angel's", right of the Devil's tab: 41 families of buildings that make the game harder, the way the developers surely meant it. Most come in Mk. I / II / III with their own Angel's factors (x3 / x5 / x10 by default, General page).
+- Angel's threats: Herald (threat points x the Angel's factor, capped), Choir (every raid brings +1 / +2 / +4 more raids of the same faction and kind from other directions), Doom Altar (pick any threat the game knows and fire it now, DLCs and mods included), Summoning Circle (manhunters or mechanoids on a schedule), Trumpet (extra threats from the storyteller's own pool).
+- Angel's sky: Weather Altar (one, two or three map conditions that never end: toxic fallout, volcanic winter, flashstorm, solar flare, psychic drone and whatever your DLCs and mods add), Storm Bell (any weather, forever, with extra lightning), Thermal Seal (the whole map colder or hotter), Lightning Rod (storms that find your home).
+- Angel's mind and body: Sermon Speaker, Dimwit Field, Insomnia Chime, Glutton Bell, Breaking Point Shrine, Gossip Bench, Fragility Field, Clumsy Totem (also lowers crafted quality), Plague Censer, Stubbing Stones.
+- Angel's home and decay: Feather Floor (slows only your own people), Righteous Turret (shoots only your colonists, non-lethal by default), Mercy Beacon (heals your enemies), Tithe Box, Vanity Mirror, Rust Halo, Blight Lamp, Spark Font, Wildness Whistle.
+- Angel's DLC areas: Etiquette Board and Psychic Static (Royalty), Heresy Pulpit and Schism Stone (Ideology), Mutation Chamber, Smog Stack and Bandwidth Leech (Biotech), Void Lure and Containment Breach (Anomaly), Gravity Snag (Odyssey).
+- Angel's areas for other mods: Leaky Pipe (Dubs Bad Hygiene), Psychic Censor (Vanilla Psycasts Expanded), Quartermaster (Combat Extended, built against its 1.6 code, untested on 1.7).
+- New Devil's area "Fortune": Fortune Altar (any good event on demand: wanderers, cargo pods, traders, aurora...), Sky Altar (good conditions that last, and from Mk. II the bad ones end), Peace Pipe (threat points x0.5 / x0.25 / x0.1).
+- New "World rules" (off by default, no building needed): global factors for work, research, learning, yields, move speed, damage taken by colonists and by enemies, healing, immunity, needs, mood, mental breaks, threat points, plant growth, food rot and trade prices. Each one goes both ways; presets "easier", "as intended", "harder", "brutal".
+- Settings window: the areas are now sorted under headings: Rules without buildings, Devil's buildings, Devil's DLC and mod areas, Angel's buildings, Angel's DLC and mod areas. Needs JB Framework 1.1.
+- Every Angel's and Fortune thing is removed by "Prepare this save for removal" like the rest of the mod, and switching an area off follows the same rule as the Devil's areas.
+
 ## 2.0.0 (2026-11-25)
 - Everything now sits in its own architect tab, "Devil's", with one entry per family instead of 69 buttons in eight tabs. Each family entry shows its own summary.
 - Pick a family, then Mk. I, II or III, then the material: walls and doors no longer skip the material menu.

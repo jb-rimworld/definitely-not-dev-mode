@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Definitely Not Dev Mode – Cheat Buildings &amp; God Mode</name>
+  <name>Definitely Not Dev Mode – Cheat Buildings, God Mode &amp; Hard Mode</name>
   <author>juliusberger00</author>
   <packageId>juliusberger00.definitelynotdevmode</packageId>
   <supportedVersions>
@@ -40,15 +40,15 @@
     <li>SmashPhil.VehicleFramework</li>
     <li>vanillaracesexpanded.android</li>
   </loadAfter>
-  <description>Cheat buildings instead of the dev console: free walls and instant doors, healing beds, reactors without fuel, an item spawner (Devil's Creator), a pawn editor you stand on (Devil's Console) and extra buildings for every DLC and for nine other mods. All of it sits in its own "Devil's" architect tab, one entry per family, mostly in three strengths (Mk. I / II / III) that you can change in place. A colonist still has to build them, so it is definitely not Dev Mode.
+  <description>Cheat buildings instead of the dev console: free walls and instant doors, healing beds, reactors without fuel, an item spawner (Devil's Creator), a pawn editor you stand on (Devil's Console), good events on demand. All in its own "Devil's" architect tab, mostly in Mk. I / II / III.
 
-Settings: one switch per area, per save, with presets. A switched-off area disappears from the architect menu; what stands keeps working unless you tell it to stop. Your 1.x settings are taken over.
+New in 2.1, the Angel's tab: the game the way the developers surely meant it. Bigger raids, raids that bring more raids, map conditions that never end, a colder map, sad, dim and fragile colonists, floors that slow only your people, turrets that shoot only your colonists, plus areas for every DLC. World rules: global factors without any building, both ways.
 
-Needs Harmony and JB Framework. If JB Framework is missing, the game offers to install it. Built and tested on RimWorld 1.7. There is no 1.6 build of this mod. Cheat things are never sold by traders and never given to NPCs. Adding the mod mid-game is fine.
+Settings: one switch per area, per save, with presets. A switched-off area leaves the architect menu.
 
-Removing it: Mod settings, "Remove the mod", "Prepare this save for removal (all areas)", then save. That save loads without the mod and without a single red error. Without preparing, the colony still loads and plays on, but the game shows red "could not find class" errors once while loading and every Devil's building and floor is gone.
+Needs Harmony and JB Framework 1.1. If JB Framework is missing, the game offers to install it. RimWorld 1.7 only. Traders never stock Devil's or Angel's things. Adding the mod mid-game is fine.
 
-Keywords: cheat, cheat buildings, god mode, sandbox, item spawner, pawn editor.
+Removing it: Mod settings, "Remove the mod", "Prepare this save for removal (all areas)", then save. That save loads without the mod and without a red error.
 
-Multiplayer: not supported, not tested. Built with the help of Claude Code. Source: https://github.com/jb-rimworld/definitely-not-dev-mode (MIT).</description>
+Multiplayer: not supported. Built with the help of Claude Code. Source: https://github.com/jb-rimworld/definitely-not-dev-mode (MIT).</description>
 </ModMetaData>
