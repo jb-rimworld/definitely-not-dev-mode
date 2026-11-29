@@ -5,7 +5,7 @@ import math
 import random
 from .angelkit import *  # noqa: F401,F403
 from .angelkit import A, Canvas, OUT, TIER, light, dark, mix, aplate, halo, wings, wing, orb, marble, pedestal, seam, star
-from .floors import tile_floor
+from .floors import T_STUB, gray, floor_icon, icon_path
 from .reg import reg
 
 P_ = "Things/DNDM/Angel/Body/"
@@ -115,19 +115,7 @@ for t in (1, 2, 3):
     reg(P_ + "Plague_Mk" + ROM[t - 1], plague(t))
 
 
-# ---------------------------------------------------------------- Stubbing Stones: marble paving with one stone in a few that sticks up (terrain, 16 x 16 cells)
-def spike(tier):
-    def motif(c, x, y):
-        n = tier
-        for k in range(n):
-            ox = (k - (n - 1) / 2) * 34
-            c.raw('<ellipse cx="%.0f" cy="%.0f" rx="17" ry="5" fill="#000" opacity="0.22"/>' % (x + ox + 5, y + 14))
-            c.raw('<path d="M%.0f %.0f l-16 30 h32 z" fill="#b9b09d" stroke="#4d473b" stroke-width="3.5" stroke-linejoin="round"/>' % (x + ox, y - 18))
-            c.raw('<path d="M%.0f %.0f l-16 30 h14 z" fill="#d8d1c0" opacity="0.8"/>' % (x + ox, y - 18))
-            c.raw('<circle cx="%.0f" cy="%.0f" r="4" fill="%s" stroke="#4d473b" stroke-width="1.6"/>' % (x + ox, y - 17, A["gold"]))
-    return motif
-
-
+# ---------------------------------------------------------------- Stubbing Stones: set stones (cobbles); texture and menu icons from floors.py
+reg(T_STUB, lambda: gray(T_STUB), kind="terrain")
 for t in (1, 2, 3):
-    reg(P_ + "StubbingStone_Mk" + ROM[t - 1],
-        tile_floor(["#d9d3c6", "#dcd6c8", "#d2cbbb"][t - 1], "#8d8678", var=0.05, inset=5, r=12, motif=spike(t), motif_every=2, seed=60 + t, tier=0), kind="terrain")
+    reg(icon_path("DNDM_AngelBody_StubbingStone_Mk" + ROM[t - 1]), floor_icon("DNDM_AngelBody_StubbingStone_Mk" + ROM[t - 1]), cells=(1, 1), ppc=128, grain=0)

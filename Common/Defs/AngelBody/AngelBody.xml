@@ -44,7 +44,7 @@
 
   <TerrainDef Name="DNDM_AngelBody_FloorBase" ParentName="DNDM_FloorBase" Abstract="True">
     <designationCategory>DNDM_Angels</designationCategory>
-    <edgeType>FadeRough</edgeType>
+    <edgeType>Hard</edgeType>
     <constructEffect>ConstructDirt</constructEffect>
     <takeFootprints>false</takeFootprints>
   </TerrainDef>
@@ -339,7 +339,9 @@
     <designatorDropdown>DNDM_Group_AngelBody_StubbingStone</designatorDropdown>
     <label>Angel's Stubbing Stones Mk. I</label>
     <description>Colonists who walk over it stub a toe: 0.5 blunt damage with a 5 % chance per tile. The floor is just very honest.</description>
-    <texturePath>Things/DNDM/Angel/Body/StubbingStone_MkI</texturePath>
+    <texturePath>Things/DNDM/Angel/Body/StubbingStone</texturePath>
+    <uiIconPath>Things/DNDM/Angel/Body/StubbingStone_MkI_MenuIcon</uiIconPath>
+    <color>(150,142,128)</color>
     <renderPrecedence>326</renderPrecedence>
     <uiOrder>8431</uiOrder>
     <statBases>
@@ -357,7 +359,9 @@
     <designatorDropdown>DNDM_Group_AngelBody_StubbingStone</designatorDropdown>
     <label>Angel's Stubbing Stones Mk. II</label>
     <description>Colonists who walk over it stub a toe: 1 blunt damage with a 10 % chance per tile. The floor is just very honest.</description>
-    <texturePath>Things/DNDM/Angel/Body/StubbingStone_MkII</texturePath>
+    <texturePath>Things/DNDM/Angel/Body/StubbingStone</texturePath>
+    <uiIconPath>Things/DNDM/Angel/Body/StubbingStone_MkII_MenuIcon</uiIconPath>
+    <color>(140,132,120)</color>
     <renderPrecedence>327</renderPrecedence>
     <uiOrder>8432</uiOrder>
     <statBases>
@@ -375,7 +379,9 @@
     <designatorDropdown>DNDM_Group_AngelBody_StubbingStone</designatorDropdown>
     <label>Angel's Stubbing Stones Mk. III</label>
     <description>Colonists who walk over it stub a toe: 2 blunt damage with a 25 % chance per tile. The floor is just very honest.</description>
-    <texturePath>Things/DNDM/Angel/Body/StubbingStone_MkIII</texturePath>
+    <texturePath>Things/DNDM/Angel/Body/StubbingStone</texturePath>
+    <uiIconPath>Things/DNDM/Angel/Body/StubbingStone_MkIII_MenuIcon</uiIconPath>
+    <color>(128,120,110)</color>
     <renderPrecedence>328</renderPrecedence>
     <uiOrder>8433</uiOrder>
     <statBases>

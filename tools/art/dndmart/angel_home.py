@@ -4,7 +4,7 @@ import math
 import random
 from .angelkit import *  # noqa: F401,F403
 from .angelkit import A, Canvas, TIER, OUT, light, dark, mix, aplate, star, stars, halo, wing, wings, orb, marble, pedestal, seam
-from .floors import render, N, C, W
+from .floors import T_FEATHER, gray, floor_icon, icon_path
 from .kit import octagon, plinth
 from .reg import reg
 
@@ -12,49 +12,8 @@ ROM = ("I", "II", "III")
 P_ = "Things/DNDM/Angel/Home/"
 
 
-# ---------------------------------------------------------------- feather floor (seamless terrain, 16 x 16 cells)
-def feather(c, x, y, s, col, rot=0):
-    """one small feather (quill + curved vane) centred at (x, y), length s"""
-    c.raw('<g transform="rotate(%d %.0f %.0f)">' % (rot, x, y))
-    c.raw('<path d="M%.0f %.0f Q%.0f %.0f %.0f %.0f Q%.0f %.0f %.0f %.0f Z" fill="%s" stroke="%s" stroke-width="3"/>' % (
-        x - s * 0.5, y + s * 0.25, x - s * 0.1, y - s * 0.55, x + s * 0.5, y - s * 0.2, x + s * 0.05, y + s * 0.35, x - s * 0.5, y + s * 0.25, col, "#8aa0bd"))
-    c.raw('<path d="M%.0f %.0f L%.0f %.0f" stroke="%s" stroke-width="2.4" stroke-linecap="round"/>' % (x - s * 0.55, y + s * 0.3, x + s * 0.4, y - s * 0.15, dark(col, .35)))
-    for k in (0.2, 0.45, 0.7):
-        c.raw('<path d="M%.0f %.0f L%.0f %.0f" stroke="%s" stroke-width="1.4"/>' % (x - s * 0.5 + s * k, y + s * 0.25 - s * 0.2 * k, x - s * 0.35 + s * k, y - s * 0.28 + s * 0.1 * k, dark(col, .16)))
-    c.raw('</g>')
-
-
-def feather_floor(tier):
-    base = {1: "#e8e2d6", 2: "#e3e8ee", 3: "#f0e8cf"}[tier]
-    grout = {1: "#bfb6a5", 2: "#a9b4c4", 3: "#c7b27a"}[tier]
-
-    def fn():
-        rnd = random.Random(70 + tier)
-        c = Canvas(N, N)
-        c.raw('<rect width="%d" height="%d" fill="%s"/>' % (W, W, grout))
-        for i in range(N):
-            for j in range(N):
-                t = rnd.uniform(-.05, .05)
-                col = light(base, t) if t > 0 else dark(base, -t)
-                x, y = i * C + 5, j * C + 5
-                c.raw('<rect x="%d" y="%d" width="%d" height="%d" rx="12" fill="%s"/>' % (x, y, C - 10, C - 10, col))
-                c.raw('<path d="M%d %d H%d M%d %d V%d" stroke="%s" stroke-width="3" fill="none"/>' % (x + 12, y + 3, x + C - 22, x + 3, y + 12, y + C - 22, light(col, .3)))
-                c.raw('<path d="M%d %d H%d M%d %d V%d" stroke="%s" stroke-width="3" fill="none"/>' % (x + 12, y + C - 13, x + C - 22, x + C - 13, y + 12, y + C - 22, dark(col, .14)))
-                # a faint vein now and then
-                if rnd.random() < 0.35:
-                    vx = x + rnd.randint(20, 70)
-                    c.raw('<path d="M%d %d q10 22 -4 40 q-8 14 6 28" fill="none" stroke="%s" stroke-width="2.4" opacity="0.5"/>' % (vx, y + 14, dark(col, .2)))
-                # feathers drift over some tiles, a gold star marks the tier on the others
-                if (i + 2 * j) % 4 == 0:
-                    feather(c, i * C + C / 2, j * C + C / 2, 74, "#ffffff" if tier < 3 else "#fff6d6", rot=rnd.randint(-40, 40))
-                if (i + 2 * j) % 4 == 2:
-                    for k in range(tier):
-                        star(c, x + 20 + k * 18, y + C - 28, 7.5, A["gold_l"], sw=1.4)
-        for k in range(0, N + 1, 4):
-            c.raw('<line x1="%d" y1="0" x2="%d" y2="%d" stroke="%s" stroke-width="5"/>' % (k * C, k * C, W, TIER[tier]))
-            c.raw('<line x1="0" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="5"/>' % (k * C, W, k * C, TIER[tier]))
-        return render(c, 2, 70 + tier)
-    return fn
+# ---------------------------------------------------------------- feather floor: the texture and the menu icons are made in floors.py
+# (one calm gray texture for all three tiers, the tier is the colour; see floors.FLOOR_COLORS)
 
 
 # ---------------------------------------------------------------- turret
@@ -157,9 +116,10 @@ def bullet(tier):
     return fn
 
 
+reg(T_FEATHER, lambda: gray(T_FEATHER), kind="terrain")
 for t in (1, 2, 3):
     r = ROM[t - 1]
-    reg(P_ + "FeatherFloor_Mk%s" % r, feather_floor(t), kind="terrain")
+    reg(icon_path("DNDM_AngelHome_FeatherFloor_Mk" + r), floor_icon("DNDM_AngelHome_FeatherFloor_Mk" + r), cells=(1, 1), ppc=128, grain=0)
     reg(P_ + "Turret_Mk%s_Top" % r, turret_top(t), cells=(TOPSIZE[t], TOPSIZE[t]))
     reg(P_ + "Turret_Mk%s_Base" % r, turret_base(t), cells=(1, 1) if t == 1 else (2, 2))
     reg(P_ + "Turret_Mk%s_MenuIcon" % r, turret_icon(t), cells=(1, 1) if t == 1 else (2, 2), grain=0)

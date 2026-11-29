@@ -159,7 +159,7 @@ b("sunSchedule", "Light_sunSchedule", "Sun lamps switch off at night",
 section("floors", "FloorsModule", "Floors",
         "Mud, Plasteel Tile, Reality-Breaking, Healing, Fertile, Light and Prison floors.",
         "Böden", "Schlamm, Plastahlfliese, Realitätsbruch-, Heil-, Frucht-, Licht- und Gefängnisboden.",
-        "Terrain/DNDM/DevilHealFloor_MkII", legacy="Floors_enabled")
+        "Things/DNDM/Floors/HealFloor_MkII_MenuIcon", legacy="Floors_enabled")
 group("Strength", "Stärke")
 b("followGlobalTiers", "Floors_followGlobalTiers", "Use the general tier factors",
   "Mud, healing, fertility and plasteel beauty follow the Mk. factors of the General page; off uses the three floor factors below.",
