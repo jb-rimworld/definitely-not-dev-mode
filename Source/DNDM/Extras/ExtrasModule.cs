@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using HarmonyLib;
+using JBFramework;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -65,6 +66,10 @@ namespace DNDM
         public float healDiseaseBase = 0.5f;   // illness severity removed per day at x1
         public float healScarsFromTier = 2f;   // 1..3 = from Mk. N on, 4 = never
         public bool healAnimals = true;
+        public bool healDiseases = true;
+        public bool healParasites = true;
+        public bool healModded = true;
+        public bool healSubstances = false;
         public bool healGuests = true;
 
         // Instant door
@@ -94,6 +99,8 @@ namespace DNDM
         public float AuraMood(int tier) => Mathf.Clamp(Mathf.Round(auraBase * T(tier) * 2f) / 2f, 0f, 100f);
         public float HealHpPerDay(int tier) => Mathf.Max(0f, healBase * T(tier));
         public float HealDiseasePerDay(int tier) => Mathf.Max(0f, healDiseaseBase * T(tier));
+        /// <summary>What a station of this tier may cure besides wounds (scars and chronic conditions only from the configured Mk. on).</summary>
+        public KitHealMask HealMask(int tier) => DNDMHeal.Mask(HealScars(tier), HealScars(tier), healDiseases, healParasites, healModded, healSubstances);
         public bool HealScars(int tier) => tier >= Mathf.RoundToInt(healScarsFromTier) && Mathf.RoundToInt(healScarsFromTier) <= 3;
         public int DoorOpenTicks(int tier) => Mathf.Max(1, Mathf.RoundToInt(doorBaseTicks / T(tier)));
         public int DoorCloseTicks() => Mathf.Max(1, Mathf.FloorToInt(110f * doorCloseFactor));

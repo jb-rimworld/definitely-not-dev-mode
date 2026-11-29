@@ -205,6 +205,12 @@ b("healScars", "Floors_healScars", "Also heal permanent scars",
 b("healIllness", "Floors_healIllness", "Also fight illnesses",
   "Lowers the severity of acute illnesses (flu, plague, malaria and friends) and blood loss; chronic conditions are left alone.",
   "Auch Krankheiten bekämpfen", "Senkt die Schwere akuter Krankheiten (Grippe, Pest, Malaria und Verwandte) und von Blutverlust; Chronisches bleibt unangetastet.")
+nb("healParasites", "dndm.floorsHealParasites", "Also evict parasites",
+   "Gut worms, muscle parasites and their modded cousins leave the pawn now and then while it stands on the floor (needs 'Also fight illnesses').",
+   "Auch Parasiten vertreiben", "Darmwürmer, Muskelparasiten und ihre Mod-Verwandten verlassen die Person hin und wieder, solange sie auf dem Boden steht (braucht 'Auch Krankheiten bekämpfen').")
+nb("healModded", "dndm.floorsHealModded", "Also fight modded conditions",
+   "Acute and temporary conditions from other mods (More Injuries and friends) are treated like vanilla illnesses. Anesthesia, addictions, implants and life support are never touched.",
+   "Auch Mod-Leiden bekämpfen", "Akute und vorübergehende Leiden aus anderen Mods (More Injuries und Co.) werden wie Vanilla-Krankheiten behandelt. Narkose, Süchte, Implantate und Lebenserhaltung bleiben unangetastet.")
 b("healAllFactions", "Floors_healAllFactions", "Heal everyone, enemies included",
   "Off (default): only your colonists, prisoners, slaves, animals and friendly guests heal; on: everybody standing on it.",
   "Alle heilen, auch Feinde", "Aus (Standard): Nur deine Kolonist:innen, Gefangene, Sklav:innen, Tiere und freundliche Gäste heilen; an: alle, die darauf stehen.")
@@ -278,11 +284,20 @@ b("bedCureScars", "Furniture_bedCureScars", "Also heal scars and old wounds",
   "The bed also removes scars and other permanent wounds.",
   "Auch Narben und alte Wunden heilen", "Das Bett entfernt auch Narben und andere bleibende Verletzungen.")
 b("bedCureDiseases", "Furniture_bedCureDiseases", "Also cure diseases and infections",
-  "The bed lowers diseases and infections at the speed set below.",
-  "Auch Krankheiten und Infektionen heilen", "Das Bett senkt Krankheiten und Infektionen mit dem Tempo unten.")
+  "The bed wears down diseases, infections and acute conditions (heart attack, blood loss, shocks) at the speed set below.",
+  "Auch Krankheiten und Infektionen heilen", "Das Bett baut Krankheiten, Infektionen und akute Leiden (Herzinfarkt, Blutverlust, Schocks) mit dem Tempo unten ab.")
 b("bedCureChronic", "Furniture_bedCureChronic", "Also cure chronic conditions",
   "Bad back, dementia, cataracts, carcinoma and everything else a removal surgery exists for; sterilisation and contraception are respected.",
   "Auch chronische Leiden heilen", "Rückenleiden, Demenz, grauer Star, Karzinom und alles, wofür es eine Entfernungs-OP gibt; Sterilisation und Verhütung bleiben.")
+nb("bedCureParasites", "dndm.furnitureBedCureParasites", "Also evict parasites",
+   "Gut worms, muscle parasites and modded ones of that kind are removed outright: at once at 24 or more per day, otherwise by chance at the speed below.",
+   "Auch Parasiten austreiben", "Darmwürmer, Muskelparasiten und Mod-Verwandte werden komplett entfernt: sofort ab 24 pro Tag, darunter nach Zufall im Tempo unten.")
+nb("bedCureModded", "dndm.furnitureBedCureModded", "Also cure modded conditions",
+   "Acute and temporary conditions from other mods (More Injuries fractures, strokes, shocks and friends) are cured like vanilla illnesses. Anesthesia, addictions, implants and life support never are.",
+   "Auch Mod-Leiden heilen", "Akute und vorübergehende Leiden aus anderen Mods (More-Injuries-Brüche, Schlaganfälle, Schocks und Co.) werden wie Vanilla-Krankheiten geheilt. Narkose, Süchte, Implantate und Lebenserhaltung nie.")
+nb("bedCureSubstances", "dndm.furnitureBedCureSubstances", "Also cure drug and food side effects",
+   "Overdose, food poisoning, hangover and other substance leftovers. Off by default: anesthesia stays untouched either way.",
+   "Auch Drogen- und Essensfolgen heilen", "Überdosis, Lebensmittelvergiftung, Kater und andere Substanzreste. Standardmäßig aus; Narkose bleibt in jedem Fall unberührt.")
 row("F", "bedCurePerDay", "Furniture_bedCurePerDay", (0, 200), "Cure speed (severity per day)",
     "How much severity of a disease or condition the bed removes per day.",
     "Heiltempo (Schweregrad pro Tag)", "Wie viel Schweregrad einer Krankheit oder eines Leidens das Bett pro Tag abbaut.", "step=0.5")
@@ -544,6 +559,18 @@ row("F", "healDiseaseBase", "Extras_healDiseaseBase", (0.05, 5), "Illness severi
 row("IF", "healScarsFromTier", "Extras_healScarsFromTier", (1, 4), "Also scars and chronic conditions from Mk.",
     "From this Mk. on the station also fixes scars and chronic conditions (4 = never).",
     "Auch Narben und chronische Leiden ab Mk.", "Ab dieser Mk. behebt die Station auch Narben und chronische Leiden (4 = nie).")
+nb("healDiseases", "dndm.extrasHealDiseases", "Also cure diseases and acute conditions",
+   "Flu, plague, infections, heart attacks, blood loss and the like get worn down at the speed above.",
+   "Auch Krankheiten und akute Leiden heilen", "Grippe, Pest, Infektionen, Herzinfarkte, Blutverlust und Ähnliches werden im Tempo oben abgebaut.")
+nb("healParasites", "dndm.extrasHealParasites", "Also evict parasites",
+   "Gut worms, muscle parasites and modded ones of that kind are removed outright, by chance at the same speed.",
+   "Auch Parasiten austreiben", "Darmwürmer, Muskelparasiten und Mod-Verwandte werden komplett entfernt, nach Zufall im selben Tempo.")
+nb("healModded", "dndm.extrasHealModded", "Also cure modded conditions",
+   "Acute and temporary conditions from other mods (More Injuries and friends) are cured like vanilla illnesses. Anesthesia, addictions, implants and life support never are.",
+   "Auch Mod-Leiden heilen", "Akute und vorübergehende Leiden aus anderen Mods (More Injuries und Co.) werden wie Vanilla-Krankheiten geheilt. Narkose, Süchte, Implantate und Lebenserhaltung nie.")
+nb("healSubstances", "dndm.extrasHealSubstances", "Also cure drug and food side effects",
+   "Overdose, food poisoning, hangover and other substance leftovers. Off by default: anesthesia stays untouched either way.",
+   "Auch Drogen- und Essensfolgen heilen", "Überdosis, Lebensmittelvergiftung, Kater und andere Substanzreste. Standardmäßig aus; Narkose bleibt in jedem Fall unberührt.")
 b("healGuests", "Extras_healGuests", "Also guests, prisoners and slaves",
   "Off: only your colonists are healed by the station.",
   "Auch Gäste, Gefangene und Sklav:innen", "Aus: Die Station heilt nur deine Kolonist:innen.", "key=dndm.extrasHealGuests")

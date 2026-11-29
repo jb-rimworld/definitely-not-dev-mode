@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using HarmonyLib;
+using JBFramework;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -18,43 +19,14 @@ namespace DNDM
         public const float TicksPerDay = 60000f;
         public const float TicksPerSecond = 60f;
 
-        /// <summary>Surgery-removable bad conditions (carcinoma, abasia, blood rot, scaria, quills, ...) + curated extras.</summary>
-        public static readonly HashSet<HediffDef> SeriousCurable = new HashSet<HediffDef>();
-        static readonly string[] ExtraCurableNames =
-        {
-            "HeartAttack", "Cirrhosis", "ChemicalDamageSevere", "ChemicalDamageModerate", "BloodLoss"
-        };
-
-        /// <summary>Ideology scarification is a permanent Hediff_Injury the pawn chose: never "heal" it.</summary>
-        static HediffDef scarificationDef;
-
         static readonly List<Hediff> healBuf = new List<Hediff>();
         static readonly List<Hediff> drainBuf = new List<Hediff>();
         static AccessTools.FieldRef<Pawn_PsychicEntropyTracker, float> entropyRef;
 
         public static void Init()
         {
-            SeriousCurable.Clear();
-            foreach (var recipe in DefDatabase<RecipeDef>.AllDefsListForReading)
-            {
-                HediffDef rh = recipe.removesHediff;
-                if (rh != null && rh.isBad && rh.addedPartProps == null && !IsElective(rh)) SeriousCurable.Add(rh);
-            }
-            foreach (var name in ExtraCurableNames)
-            {
-                var d = DefDatabase<HediffDef>.GetNamedSilentFail(name);
-                if (d != null) SeriousCurable.Add(d);
-            }
-            scarificationDef = DefDatabase<HediffDef>.GetNamedSilentFail("Scarification");
             try { entropyRef = AccessTools.FieldRefAccess<Pawn_PsychicEntropyTracker, float>("currentEntropy"); }
             catch (Exception e) { entropyRef = null; DNDMLog.Warn("Furniture: currentEntropy field not found, using TryAddEntropy fallback (" + e.Message + ")"); }
-        }
-
-        /// <summary>Contraception/sterilisation are player choices, not injuries: never "cure" them.</summary>
-        static bool IsElective(HediffDef def)
-        {
-            if (def.preventsPregnancy) return true;
-            return def.tags != null && (def.tags.Contains("Sterilized") || def.tags.Contains("ReversibleSterilized"));
         }
 
         /// <summary>Regrowing-limb hediffs from LHM / Luciferium Overhaul are the limb coming back; never touch them.</summary>
@@ -80,8 +52,10 @@ namespace DNDM
 
             HealBody(pawn,
                 m.bedHealPerHour * ticks / TicksPerHour,
-                m.bedCureScars, m.bedCureDiseases, m.bedCureChronic,
+                m.bedCureScars,
+                DNDMHeal.Mask(m.bedCureScars, m.bedCureChronic, m.bedCureDiseases, m.bedCureParasites, m.bedCureModded, m.bedCureSubstances),
                 m.bedCurePerDay * ticks / TicksPerDay,
+                DNDMHeal.ChanceFor(ticks, m.bedCurePerDay),
                 m.bedRegrowLimbs);
         }
 
@@ -99,7 +73,12 @@ namespace DNDM
             }
         }
 
-        static void HealBody(Pawn pawn, float healHp, bool cureScars, bool cureDiseases, bool cureChronic, float drain, bool regrow)
+        /// <summary>
+        /// Wounds (all at once, scars only with <paramref name="cureScars"/>) and, through the shared classifier, everything else
+        /// <paramref name="mask"/> allows: severity drain for conditions with a moving severity, outright removal by chance for
+        /// parasites. Anesthesia, addictions, implants, pregnancy and life support never reach the lists.
+        /// </summary>
+        static void HealBody(Pawn pawn, float healHp, bool cureScars, KitHealMask mask, float drain, float chance, bool regrow)
         {
             var hs = pawn.health.hediffSet.hediffs;
             healBuf.Clear();
@@ -107,16 +86,14 @@ namespace DNDM
             for (int i = 0; i < hs.Count; i++)
             {
                 Hediff h = hs[i];
-                if (h?.def == null || IsRegrowing(h)) continue;
+                if (h?.def == null) continue;
                 if (h is Hediff_Injury)
                 {
-                    if (healHp > 0f && h.def != scarificationDef && (cureScars || !h.IsPermanent())) healBuf.Add(h);
+                    if (healHp > 0f && DNDMHeal.WoundOk(h, cureScars)) healBuf.Add(h);
                     continue;
                 }
-                if (drain <= 0f || !h.def.isBad || h is Hediff_MissingPart || h is Hediff_AddedPart) continue;
-                bool disease = cureDiseases && h.def.HasComp(typeof(HediffComp_Immunizable));
-                bool chronic = cureChronic && (h.def.chronic || SeriousCurable.Contains(h.def));
-                if (disease || chronic) drainBuf.Add(h);
+                if (drain <= 0f && chance <= 0f) continue;
+                if (KitHealth.IsCurable(h, mask)) drainBuf.Add(h);
             }
 
             for (int i = 0; i < healBuf.Count; i++)
@@ -129,10 +106,8 @@ namespace DNDM
             for (int i = 0; i < drainBuf.Count; i++)
             {
                 var h = drainBuf[i];
-                if (!pawn.health.hediffSet.hediffs.Contains(h)) continue;
-                float floor = Mathf.Max(0.02f, h.def.minSeverity + 0.001f);
-                if (h.Severity - drain <= floor) pawn.health.RemoveHediff(h);
-                else h.Severity -= drain;
+                if (!pawn.health.hediffSet.hediffs.Contains(h)) continue;   // a cure-all-at-once sibling (second eye) already went
+                DNDMHeal.Step(h, drain, chance);
             }
             healBuf.Clear();
             drainBuf.Clear();

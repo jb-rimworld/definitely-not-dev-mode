@@ -1,3 +1,4 @@
+using JBFramework;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -249,6 +250,8 @@ namespace DNDM
             public float a;       // growth: factor | healing: wound HP per pass
             public float b;       // healing: illness severity per pass
             public bool scars;    // healing: also fixes permanent injuries and chronic conditions
+            public KitHealMask mask;  // healing: what else the station may cure (classifier mask)
+            public float chance;      // healing: chance per pass of removing a parasite (no severity to drain)
         }
 
         static readonly Comparison<Source> ByStrengthDesc = (x, y) => y.a.CompareTo(x.a);
@@ -297,6 +300,8 @@ namespace DNDM
                             s.a = m.HealHpPerDay(tier) * Interval / 60000f;
                             s.b = m.HealDiseasePerDay(tier) * Interval / 60000f;
                             s.scars = m.HealScars(tier);
+                            s.mask = m.HealMask(tier);
+                            s.chance = DNDMHeal.ChanceFor(Interval, m.HealDiseasePerDay(tier));
                             break;
                         default:
                             s.a = tier;
@@ -433,27 +438,15 @@ namespace DNDM
 
                 if (h is Hediff_Injury inj)
                 {
-                    if (inj.IsPermanent() && !src.scars) continue;
+                    if (!DNDMHeal.WoundOk(inj, src.scars)) continue;
                     inj.Heal(src.a);
                     if (inj.Severity <= 0.01f) pawn.health.RemoveHediff(inj);
                 }
-                else if (IsCurable(h, src.scars))
+                else if (KitHealth.IsCurable(h, src.mask))
                 {
-                    h.Severity -= src.b;
-                    if (h.ShouldRemove || h.Severity <= 0.001f) pawn.health.RemoveHediff(h);
+                    DNDMHeal.Step(h, src.b, src.chance);
                 }
             }
-        }
-
-        /// <summary>Illnesses (infections, flu, blood loss, toxic buildup ...). Never touches injuries, missing parts, implants or addictions.</summary>
-        static bool IsCurable(Hediff h, bool includeChronic)
-        {
-            HediffDef d = h.def;
-            if (!d.isBad) return false;
-            if (h is Hediff_MissingPart || h is Hediff_AddedPart || h is Hediff_Addiction) return false;
-            if (d.chronic) return includeChronic;
-            if (d.HasComp(typeof(HediffComp_Immunizable))) return true;
-            return d.makesSickThought && d.lethalSeverity > 0f;
         }
     }
 }

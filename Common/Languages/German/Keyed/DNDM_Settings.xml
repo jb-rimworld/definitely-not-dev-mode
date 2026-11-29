@@ -167,6 +167,10 @@
   <DNDM.Setting.dndm.floorsHealScars.Desc>Der Heilboden entfernt auch Narben und andere bleibende Verletzungen.</DNDM.Setting.dndm.floorsHealScars.Desc>
   <DNDM.Setting.dndm.floorsHealIllness>Auch Krankheiten bekämpfen</DNDM.Setting.dndm.floorsHealIllness>
   <DNDM.Setting.dndm.floorsHealIllness.Desc>Senkt die Schwere akuter Krankheiten (Grippe, Pest, Malaria und Verwandte) und von Blutverlust; Chronisches bleibt unangetastet.</DNDM.Setting.dndm.floorsHealIllness.Desc>
+  <DNDM.Setting.dndm.floorsHealParasites>Auch Parasiten vertreiben</DNDM.Setting.dndm.floorsHealParasites>
+  <DNDM.Setting.dndm.floorsHealParasites.Desc>Darmwürmer, Muskelparasiten und ihre Mod-Verwandten verlassen die Person hin und wieder, solange sie auf dem Boden steht (braucht 'Auch Krankheiten bekämpfen').</DNDM.Setting.dndm.floorsHealParasites.Desc>
+  <DNDM.Setting.dndm.floorsHealModded>Auch Mod-Leiden bekämpfen</DNDM.Setting.dndm.floorsHealModded>
+  <DNDM.Setting.dndm.floorsHealModded.Desc>Akute und vorübergehende Leiden aus anderen Mods (More Injuries und Co.) werden wie Vanilla-Krankheiten behandelt. Narkose, Süchte, Implantate und Lebenserhaltung bleiben unangetastet.</DNDM.Setting.dndm.floorsHealModded.Desc>
   <DNDM.Setting.dndm.floorsHealAllFactions>Alle heilen, auch Feinde</DNDM.Setting.dndm.floorsHealAllFactions>
   <DNDM.Setting.dndm.floorsHealAllFactions.Desc>Aus (Standard): Nur deine Kolonist:innen, Gefangene, Sklav:innen, Tiere und freundliche Gäste heilen; an: alle, die darauf stehen.</DNDM.Setting.dndm.floorsHealAllFactions.Desc>
   <DNDM.Setting.dndm.floorsFertilityBase>Fruchtbarkeit je Stufeneinheit</DNDM.Setting.dndm.floorsFertilityBase>
@@ -208,9 +212,15 @@
   <DNDM.Setting.dndm.furnitureBedCureScars>Auch Narben und alte Wunden heilen</DNDM.Setting.dndm.furnitureBedCureScars>
   <DNDM.Setting.dndm.furnitureBedCureScars.Desc>Das Bett entfernt auch Narben und andere bleibende Verletzungen.</DNDM.Setting.dndm.furnitureBedCureScars.Desc>
   <DNDM.Setting.dndm.furnitureBedCureDiseases>Auch Krankheiten und Infektionen heilen</DNDM.Setting.dndm.furnitureBedCureDiseases>
-  <DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>Das Bett senkt Krankheiten und Infektionen mit dem Tempo unten.</DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>Das Bett baut Krankheiten, Infektionen und akute Leiden (Herzinfarkt, Blutverlust, Schocks) mit dem Tempo unten ab.</DNDM.Setting.dndm.furnitureBedCureDiseases.Desc>
   <DNDM.Setting.dndm.furnitureBedCureChronic>Auch chronische Leiden heilen</DNDM.Setting.dndm.furnitureBedCureChronic>
   <DNDM.Setting.dndm.furnitureBedCureChronic.Desc>Rückenleiden, Demenz, grauer Star, Karzinom und alles, wofür es eine Entfernungs-OP gibt; Sterilisation und Verhütung bleiben.</DNDM.Setting.dndm.furnitureBedCureChronic.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureParasites>Auch Parasiten austreiben</DNDM.Setting.dndm.furnitureBedCureParasites>
+  <DNDM.Setting.dndm.furnitureBedCureParasites.Desc>Darmwürmer, Muskelparasiten und Mod-Verwandte werden komplett entfernt: sofort ab 24 pro Tag, darunter nach Zufall im Tempo unten.</DNDM.Setting.dndm.furnitureBedCureParasites.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureModded>Auch Mod-Leiden heilen</DNDM.Setting.dndm.furnitureBedCureModded>
+  <DNDM.Setting.dndm.furnitureBedCureModded.Desc>Akute und vorübergehende Leiden aus anderen Mods (More-Injuries-Brüche, Schlaganfälle, Schocks und Co.) werden wie Vanilla-Krankheiten geheilt. Narkose, Süchte, Implantate und Lebenserhaltung nie.</DNDM.Setting.dndm.furnitureBedCureModded.Desc>
+  <DNDM.Setting.dndm.furnitureBedCureSubstances>Auch Drogen- und Essensfolgen heilen</DNDM.Setting.dndm.furnitureBedCureSubstances>
+  <DNDM.Setting.dndm.furnitureBedCureSubstances.Desc>Überdosis, Lebensmittelvergiftung, Kater und andere Substanzreste. Standardmäßig aus; Narkose bleibt in jedem Fall unberührt.</DNDM.Setting.dndm.furnitureBedCureSubstances.Desc>
   <DNDM.Setting.dndm.furnitureBedCurePerDay>Heiltempo (Schweregrad pro Tag)</DNDM.Setting.dndm.furnitureBedCurePerDay>
   <DNDM.Setting.dndm.furnitureBedCurePerDay.Desc>Wie viel Schweregrad einer Krankheit oder eines Leidens das Bett pro Tag abbaut.</DNDM.Setting.dndm.furnitureBedCurePerDay.Desc>
   <DNDM.Setting.dndm.furnitureBedRegrowLimbs>Fehlende Gliedmaßen und Organe nachwachsen lassen</DNDM.Setting.dndm.furnitureBedRegrowLimbs>
@@ -397,6 +407,14 @@
   <DNDM.Setting.dndm.extrasHealDiseaseBase.Desc>Schweregrad von Krankheiten, der pro Tag bei Faktor x1 abgebaut wird (mal Stufenfaktor).</DNDM.Setting.dndm.extrasHealDiseaseBase.Desc>
   <DNDM.Setting.dndm.extrasHealScarsFromTier>Auch Narben und chronische Leiden ab Mk.</DNDM.Setting.dndm.extrasHealScarsFromTier>
   <DNDM.Setting.dndm.extrasHealScarsFromTier.Desc>Ab dieser Mk. behebt die Station auch Narben und chronische Leiden (4 = nie).</DNDM.Setting.dndm.extrasHealScarsFromTier.Desc>
+  <DNDM.Setting.dndm.extrasHealDiseases>Auch Krankheiten und akute Leiden heilen</DNDM.Setting.dndm.extrasHealDiseases>
+  <DNDM.Setting.dndm.extrasHealDiseases.Desc>Grippe, Pest, Infektionen, Herzinfarkte, Blutverlust und Ähnliches werden im Tempo oben abgebaut.</DNDM.Setting.dndm.extrasHealDiseases.Desc>
+  <DNDM.Setting.dndm.extrasHealParasites>Auch Parasiten austreiben</DNDM.Setting.dndm.extrasHealParasites>
+  <DNDM.Setting.dndm.extrasHealParasites.Desc>Darmwürmer, Muskelparasiten und Mod-Verwandte werden komplett entfernt, nach Zufall im selben Tempo.</DNDM.Setting.dndm.extrasHealParasites.Desc>
+  <DNDM.Setting.dndm.extrasHealModded>Auch Mod-Leiden heilen</DNDM.Setting.dndm.extrasHealModded>
+  <DNDM.Setting.dndm.extrasHealModded.Desc>Akute und vorübergehende Leiden aus anderen Mods (More Injuries und Co.) werden wie Vanilla-Krankheiten geheilt. Narkose, Süchte, Implantate und Lebenserhaltung nie.</DNDM.Setting.dndm.extrasHealModded.Desc>
+  <DNDM.Setting.dndm.extrasHealSubstances>Auch Drogen- und Essensfolgen heilen</DNDM.Setting.dndm.extrasHealSubstances>
+  <DNDM.Setting.dndm.extrasHealSubstances.Desc>Überdosis, Lebensmittelvergiftung, Kater und andere Substanzreste. Standardmäßig aus; Narkose bleibt in jedem Fall unberührt.</DNDM.Setting.dndm.extrasHealSubstances.Desc>
   <DNDM.Setting.dndm.extrasHealGuests>Auch Gäste, Gefangene und Sklav:innen</DNDM.Setting.dndm.extrasHealGuests>
   <DNDM.Setting.dndm.extrasHealGuests.Desc>Aus: Die Station heilt nur deine Kolonist:innen.</DNDM.Setting.dndm.extrasHealGuests.Desc>
   <DNDM.Setting.dndm.extrasHealAnimals>Auch Haus- und Nutztiere</DNDM.Setting.dndm.extrasHealAnimals>

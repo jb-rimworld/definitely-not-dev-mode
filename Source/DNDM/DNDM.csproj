@@ -6,8 +6,8 @@
     <RootNamespace>DNDM</RootNamespace>
     <NoWarn>$(NoWarn);CS8981</NoWarn>
     <!-- the missing-framework guard (JBFramework/build/JBGuard.props; LoadFolders.xml loads it only without the framework) -->
-    <!-- 2.1 uses KitSection.InGroup (JB Framework 1.1, API level 2) -->
-    <JBMinApiLevel>2</JBMinApiLevel>
+    <!-- 2.1 uses KitSection.InGroup (JB Framework 1.1, API level 2); 2.2 uses KitHealth (JB Framework 1.2, API level 3) -->
+    <JBMinApiLevel>3</JBMinApiLevel>
     <JBGuard>true</JBGuard>
     <JBGuardLoss>its Devil's buildings, floors and genes</JBGuardLoss>
     <JBGuardLossDe>alle Teufels-Gebäude, -Böden und -Gene</JBGuardLossDe>

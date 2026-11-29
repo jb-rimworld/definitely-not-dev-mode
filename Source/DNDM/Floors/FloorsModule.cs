@@ -42,6 +42,8 @@ namespace DNDM
         public int healInterval = 120;
         public bool healScars = false;
         public bool healIllness = true;
+        public bool healParasites = true;
+        public bool healModded = true;
         public bool healAllFactions = false;
 
         public float fertilityBase = 1f;
@@ -69,6 +71,8 @@ namespace DNDM
             healInterval = 120;
             healScars = false;
             healIllness = true;
+            healParasites = true;
+            healModded = true;
             healAllFactions = false;
             fertilityBase = 1f;
             prisonSlow = (float[])DefaultPrisonSlow.Clone();

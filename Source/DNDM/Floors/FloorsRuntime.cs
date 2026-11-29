@@ -1,3 +1,4 @@
+using JBFramework;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -219,22 +220,25 @@ namespace DNDM
         {
             if (amount <= 0f) return;
             List<Hediff> hediffs = p.health.hediffSet.hediffs;
+            // illnesses: severity drain as before (a tenth of the wound amount), parasites by chance (their severity never moves)
+            float drain = amount * IllnessFactor;
+            float chance = Mathf.Clamp01(amount * IllnessFactor);
+            KitHealMask mask = m.healIllness
+                ? DNDMHeal.Mask(false, false, true, m.healParasites, m.healModded, false)
+                : KitHealMask.None;
             for (int i = hediffs.Count - 1; i >= 0; i--)
             {
                 if (i >= hediffs.Count) continue;
                 Hediff h = hediffs[i];
+                if (h?.def == null) continue;
                 if (h is Hediff_Injury injury)
                 {
-                    if (!m.healScars && injury.IsPermanent()) continue;
+                    if (!DNDMHeal.WoundOk(injury, m.healScars)) continue;
                     injury.Heal(amount);
                 }
-                else if (h.def == HediffDefOf.BloodLoss)
+                else if (mask != KitHealMask.None && KitHealth.IsCurable(h, mask))
                 {
-                    h.Severity -= amount * BloodLossFactor;
-                }
-                else if (m.healIllness && h.def.makesSickThought && !h.def.chronic)
-                {
-                    h.Severity -= amount * IllnessFactor;
+                    DNDMHeal.Step(h, h.def == HediffDefOf.BloodLoss ? amount * BloodLossFactor : drain, chance);
                 }
             }
         }
