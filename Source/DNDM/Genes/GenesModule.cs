@@ -22,9 +22,10 @@ namespace DNDM
     {
         public static GenesModule Instance;
 
-        public enum Fam { GenePrinter = 0, GeneBank = 1, Implanter = 2, GrowthVat = 3, BandNode = 4, Gestator = 5, Recharger = 6 }
-        public const int FamCount = 7;
-        public static readonly string[] FamName = { "GenePrinter", "GeneBank", "Implanter", "GrowthVat", "BandNode", "Gestator", "Recharger" };
+        /// <summary>MechCore (2.2): the Devil's Core of the Devil's Mechs (no building of its own; made by the Gestator, <see cref="DevilsCore"/>).</summary>
+        public enum Fam { GenePrinter = 0, GeneBank = 1, Implanter = 2, GrowthVat = 3, BandNode = 4, Gestator = 5, Recharger = 6, MechCore = 7 }
+        public const int FamCount = 8;
+        public static readonly string[] FamName = { "GenePrinter", "GeneBank", "Implanter", "GrowthVat", "BandNode", "Gestator", "Recharger", "MechCore" };
         static readonly string[] Roman = { "I", "II", "III" };
 
         public override string Id => "Genes";
@@ -34,7 +35,7 @@ namespace DNDM
         public override int ArchitectSection => 11;
 
         // ---------------- settings (per family switch + numbers) ----------------
-        public bool[] on = { true, true, true, true, true, true, true };
+        public bool[] on = { true, true, true, true, true, true, true, true };
 
         /// <summary>Printer lists archite genes (no capsules needed for printing).</summary>
         public bool printerArchite = true;
@@ -65,6 +66,18 @@ namespace DNDM
 
         /// <summary>Recharger radius per tier; 999 or more = the whole map.</summary>
         public float[] rechargerRadius = { 8f, 20f, 999f };
+
+        // Devil's Mechs (family MechCore): a mech with a Devil's Core needs no mechanitor
+        /// <summary>Devil's mechs take no damage (stage IncomingDamageFactor x0).</summary>
+        public bool mechInvincible = true;
+        /// <summary>Devil's mechs use no energy (stage MechEnergyUsageFactor x0, energy topped up every 250 ticks).</summary>
+        public bool mechNoEnergy = true;
+        /// <summary>Devil's mechs may do every job any mech race does, not only their own race's.</summary>
+        public bool mechAllWork = true;
+        public float[] mechWorkSpeed = { 2f, 4f, 8f };
+        public float[] mechMoveBonus = { 1f, 3f, 6f };
+        /// <summary>Wound severity a Devil's Core heals every 250 ticks.</summary>
+        public float mechHealPerPulse = 5f;
 
         /// <summary>Off (default): factionless NPCs never get a player custom xenotype that contains a Devil's gene.</summary>
         public bool npcGenes = false;
@@ -108,6 +121,8 @@ namespace DNDM
             }
             bandHediff = DefDatabase<HediffDef>.GetNamedSilentFail("DNDM_Mechs_DevilsBand");
             hungerHediff = DefDatabase<HediffDef>.GetNamedSilentFail("DNDM_Genes_DevilsStomach");
+            DevilsCore.Def = DefDatabase<HediffDef>.GetNamedSilentFail("DNDM_Mechs_DevilsCore");
+            if (DevilsCore.Def == null) DNDMLog.Warn("Genes: hediff DNDM_Mechs_DevilsCore not found (Devil's Mechs stay off).");
             if (bandHediff == null || hungerHediff == null) DNDMLog.Warn("Genes: a hediff def is missing (band or stomach).");
         }
 
@@ -137,6 +152,7 @@ namespace DNDM
             }
             if (implanter != null) implanter.specialDisplayRadius = implanterAura ? implanterRadius : 0f;
             StatDefOf.GeneticComplexityIncrease?.Worker?.TryClearCache();
+            DevilsCore.Reset();
             UpdateTexts();
         }
 
@@ -150,7 +166,10 @@ namespace DNDM
                 bankComplexity[i] = Mathf.Clamp(bankComplexity[i], 0, 100000);
                 bandBonus[i] = Mathf.Clamp(bandBonus[i], 0, 100000);
                 rechargerRadius[i] = Mathf.Clamp(rechargerRadius[i], 1f, 999f);
+                mechWorkSpeed[i] = Mathf.Clamp(mechWorkSpeed[i], 0.1f, 1000f);
+                mechMoveBonus[i] = Mathf.Clamp(mechMoveBonus[i], 0f, 100f);
             }
+            mechHealPerPulse = Mathf.Clamp(mechHealPerPulse, 0f, 1000f);
         }
 
         // ---------------- areas ----------------
@@ -224,6 +243,7 @@ namespace DNDM
             {
                 string s = "DNDM_Genes_Desc_Gestator".Translate().Resolve();
                 if (gestatorAnyResearch) s += " " + "DNDM_Genes_Desc_GestatorAll".Translate().Resolve();
+                if (DevilsCore.Def != null && FamOn(Fam.MechCore)) s += " " + "DNDM_Genes_Desc_GestatorCore".Translate().Resolve();
                 SetDesc(gestator, s);
             }
         }

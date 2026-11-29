@@ -721,8 +721,8 @@ row("I", "ledgerMax", "Console_ledgerMax", (20, 5000), "Ledger lines per game",
 
 # =====================================================================================================================
 section("genes", "GenesModule", "Genes & Mechs",
-        "Gene printer, gene bank, xenogerm implanter, growth vat, band node, gestator and recharger (Biotech).",
-        "Gene & Mechs", "Gendrucker, Genbank, Xenokeim-Implantierer, Wachstumskapsel, Bandknoten, Mech-Gestator und Mech-Ladestation (Biotech).",
+        "Gene printer, gene bank, xenogerm implanter, growth vat, band node, gestator, recharger and Devil's mechs without mechanitor (Biotech).",
+        "Gene & Mechs", "Gendrucker, Genbank, Xenokeim-Implantierer, Wachstumskapsel, Bandknoten, Mech-Gestator, Mech-Ladestation und Teufels-Mechs ohne Mechanitor (Biotech).",
         "DNDM/Genes/Buildings/DevilGenePrinter", only="ludeon.rimworld.biotech", only_name="Biotech", legacy="Genes_enabled")
 group("Buildings", "Gebäude")
 for i, (fam, en, de) in enumerate([("GenePrinter", "Devil's Gene Printer", "Teufels-Gendrucker"), ("GeneBank", "Devil's Gene Bank", "Teufels-Genbank"),
@@ -912,8 +912,8 @@ b("tapFeedsConverters", "VEF_tapFeedsConverters", "Also fill converters",
   "Auch Umwandler füllen", "Der Zapfhahn füllt auch die Ressource-zu-Gegenstand-Umwandler seines Netzes.")
 
 section("miscrobots", "MiscRobotsModule", "Misc. Robots",
-        "Devil's Robot Station: warranty for every bot of yours (Misc. Robots).",
-        "Misc. Robots", "Teufels-Roboterstation: Garantie für jeden deiner Bots (Misc. Robots).",
+        "Devil's Robot Station: warranty for every bot of yours; Devil's Bots: ten invincible kinds, Mk. I to III, with free stations (Misc. Robots).",
+        "Misc. Robots", "Teufels-Roboterstation: Garantie für jeden deiner Bots; Teufels-Bots: zehn unverwüstliche Arten, Mk. I bis III, mit Gratis-Stationen (Misc. Robots).",
         "DNDM/MiscRobots/DevilRobotStation", only="haplo.miscellaneous.robots", only_name="Misc. Robots", legacy="MiscRobots_enabled")
 group("Robot Station", "Roboterstation")
 b("topUpBattery", "MiscRobots_topUpBattery", "Bot battery stays full",

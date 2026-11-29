@@ -119,6 +119,7 @@ namespace DNDM
         static void RemoveAreaSteps(string id, List<string> report)
         {
             KitRemoval.RemoveThings(d => AreaOf(d) == id, report);
+            RemovePawns(d => AreaOf(d) == id, report);
             RemoveFloors(d => AreaOf(d) == id, "floors", report);
             KitRemoval.RemoveHediffs(d => AreaOf(d) == id, report);
             if (ModsConfig.BiotechActive)
@@ -150,6 +151,7 @@ namespace DNDM
                 catch (Exception e) { report.Add(m.Id + ": " + e.Message); }
             }
             KitRemoval.RemoveThings(d => Ours(d), report);
+            RemovePawns(d => Ours(d), report);
             RemoveFloors(d => Ours(d), "DNDM", report);
             KitRemoval.RemoveHediffs(d => Ours(d), report);
             if (ModsConfig.BiotechActive) { KitRemoval.RemoveGenes(d => Ours(d), report); RemoveFromGeneSets(d => Ours(d), report); }
@@ -176,6 +178,35 @@ namespace DNDM
                 return ships.Sum(g => g.Things.Count(t => t != null && !t.Spawned && Ours(t.def)));
             }
             catch { return 0; }
+        }
+
+        /// <summary>
+        /// Pawns of DNDM's own races or pawn kinds (the Devil's Bots, 2.2): destroyed wherever they are (maps, caravans, world)
+        /// and taken out of the world pawns at once, so no saved pawn names a def of the mod. KitRemoval.RemoveThings destroys the
+        /// spawned ones, but a destroyed pawn is passed to the world pawns and would still be written into the save.
+        /// </summary>
+        internal static void RemovePawns(Func<Def, bool> which, List<string> report)
+        {
+            int n = 0;
+            try
+            {
+                foreach (var p in PawnsFinder.All_AliveOrDead.ToList())
+                {
+                    if (p == null || !(which(p.def) || (p.kindDef != null && which(p.kindDef)))) continue;
+                    if (!p.Destroyed)
+                    {
+                        if (!p.Spawned) p.holdingOwner?.Remove(p);
+                        p.Destroy(DestroyMode.Vanish);
+                    }
+                    if (Find.WorldPawns.Contains(p)) Find.WorldPawns.RemoveAndDiscardPawnViaGC(p);
+                    n++;
+                }
+                // a destroyed pawn may already sit among the dead world pawns without a map (PawnsFinder lists them too, this is the rest)
+                foreach (var p in Find.WorldPawns.AllPawnsAliveOrDead.ToList())
+                    if (p != null && (which(p.def) || (p.kindDef != null && which(p.kindDef)))) { Find.WorldPawns.RemoveAndDiscardPawnViaGC(p); n++; }
+            }
+            catch (Exception e) { report.Add("pawns: " + e.Message); return; }
+            if (n > 0) report.Add(n + " Devil's pawns removed");
         }
 
         /// <summary>

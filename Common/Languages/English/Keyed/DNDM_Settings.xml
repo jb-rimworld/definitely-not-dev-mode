@@ -29,7 +29,7 @@
   <DNDM.Section.console>Console</DNDM.Section.console>
   <DNDM.Section.console.Desc>The Devil's Console and Pocket Console: stand on it and edit pawns (skills, passions, traits, needs, healing, genes, faith).</DNDM.Section.console.Desc>
   <DNDM.Section.genes>Genes &amp; Mechs</DNDM.Section.genes>
-  <DNDM.Section.genes.Desc>Gene printer, gene bank, xenogerm implanter, growth vat, band node, gestator and recharger (Biotech).</DNDM.Section.genes.Desc>
+  <DNDM.Section.genes.Desc>Gene printer, gene bank, xenogerm implanter, growth vat, band node, gestator, recharger and Devil's mechs without mechanitor (Biotech).</DNDM.Section.genes.Desc>
   <DNDM.Section.ideology>Faith</DNDM.Section.ideology>
   <DNDM.Section.ideology.Desc>Altar, lectern, scriptorium, reliquary, overseer post and hourglass (Ideology).</DNDM.Section.ideology.Desc>
   <DNDM.Section.royalty>Crown</DNDM.Section.royalty>
@@ -41,7 +41,7 @@
   <DNDM.Section.vef>Vanilla Expanded</DNDM.Section.vef>
   <DNDM.Section.vef.Desc>Devil's Tap for every VE pipe network and the War Totem (Vanilla Expanded Framework).</DNDM.Section.vef.Desc>
   <DNDM.Section.miscrobots>Misc. Robots</DNDM.Section.miscrobots>
-  <DNDM.Section.miscrobots.Desc>Devil's Robot Station: warranty for every bot of yours (Misc. Robots).</DNDM.Section.miscrobots.Desc>
+  <DNDM.Section.miscrobots.Desc>Devil's Robot Station: warranty for every bot of yours; Devil's Bots: ten invincible kinds, Mk. I to III, with free stations (Misc. Robots).</DNDM.Section.miscrobots.Desc>
   <DNDM.Section.dbh>Dubs Bad Hygiene</DNDM.Section.dbh>
   <DNDM.Section.dbh.Desc>Devil's Water Tower and Hygiene Aura (Dubs Bad Hygiene).</DNDM.Section.dbh.Desc>
   <DNDM.Section.vpe>Psycasts Expanded</DNDM.Section.vpe>
@@ -1407,6 +1407,60 @@
   <DNDM.Setting.dndm.fortunePipeFactorII.Desc>Every threat on a map with a Peace Pipe Mk. II comes with this share of its points (default x0.25).</DNDM.Setting.dndm.fortunePipeFactorII.Desc>
   <DNDM.Setting.dndm.fortunePipeFactorIII>Threat points Mk. III</DNDM.Setting.dndm.fortunePipeFactorIII>
   <DNDM.Setting.dndm.fortunePipeFactorIII.Desc>Every threat on a map with a Peace Pipe Mk. III comes with this share of its points (default x0.1).</DNDM.Setting.dndm.fortunePipeFactorIII.Desc>
+  <DNDM.Setting.dndm.genesOnMechCore>Devil's Core (mechs without mechanitor)</DNDM.Setting.dndm.genesOnMechCore>
+  <DNDM.Setting.dndm.genesOnMechCore.Desc>The Devil's Gestator also offers a Devil's Core Mk. I to III instead of a mechanitor; off hides that choice (mechs that already have one keep it working).</DNDM.Setting.dndm.genesOnMechCore.Desc>
+  <DNDM.Setting.dndm.genesMechInvincible>Devil's mechs take no damage</DNDM.Setting.dndm.genesMechInvincible>
+  <DNDM.Setting.dndm.genesMechInvincible.Desc>On (default): bullets, blades and bombs do nothing to a mech with a Devil's Core; off: it gets hurt like any mech (the core still mends it).</DNDM.Setting.dndm.genesMechInvincible.Desc>
+  <DNDM.Setting.dndm.genesMechNoEnergy>Devil's mechs never need a charge</DNDM.Setting.dndm.genesMechNoEnergy>
+  <DNDM.Setting.dndm.genesMechNoEnergy.Desc>On (default): a mech with a Devil's Core uses no energy and stays full; off: it drains and charges like any mech.</DNDM.Setting.dndm.genesMechNoEnergy.Desc>
+  <DNDM.Setting.dndm.genesMechAllWork>Devil's mechs do every mech job</DNDM.Setting.dndm.genesMechAllWork>
+  <DNDM.Setting.dndm.genesMechAllWork.Desc>On (default): a mech with a Devil's Core may do every job any mech can do (hauling, building, mining, growing, crafting, doctoring ...), a militor that sweeps the floor between raids; off: only its own race's jobs.</DNDM.Setting.dndm.genesMechAllWork.Desc>
+  <DNDM.Setting.dndm.genesMechWorkSpeedI>Work speed Mk. I</DNDM.Setting.dndm.genesMechWorkSpeedI>
+  <DNDM.Setting.dndm.genesMechWorkSpeedI.Desc>Global work speed of a mech with a Devil's Core Mk. I (default x2).</DNDM.Setting.dndm.genesMechWorkSpeedI.Desc>
+  <DNDM.Setting.dndm.genesMechWorkSpeedII>Work speed Mk. II</DNDM.Setting.dndm.genesMechWorkSpeedII>
+  <DNDM.Setting.dndm.genesMechWorkSpeedII.Desc>Global work speed of a mech with a Devil's Core Mk. II (default x4).</DNDM.Setting.dndm.genesMechWorkSpeedII.Desc>
+  <DNDM.Setting.dndm.genesMechWorkSpeedIII>Work speed Mk. III</DNDM.Setting.dndm.genesMechWorkSpeedIII>
+  <DNDM.Setting.dndm.genesMechWorkSpeedIII.Desc>Global work speed of a mech with a Devil's Core Mk. III (default x8).</DNDM.Setting.dndm.genesMechWorkSpeedIII.Desc>
+  <DNDM.Setting.dndm.genesMechMoveBonusI>Extra move speed Mk. I (cells per second)</DNDM.Setting.dndm.genesMechMoveBonusI>
+  <DNDM.Setting.dndm.genesMechMoveBonusI.Desc>Added to the move speed of a mech with a Devil's Core Mk. I (default +1).</DNDM.Setting.dndm.genesMechMoveBonusI.Desc>
+  <DNDM.Setting.dndm.genesMechMoveBonusII>Extra move speed Mk. II (cells per second)</DNDM.Setting.dndm.genesMechMoveBonusII>
+  <DNDM.Setting.dndm.genesMechMoveBonusII.Desc>Added to the move speed of a mech with a Devil's Core Mk. II (default +3).</DNDM.Setting.dndm.genesMechMoveBonusII.Desc>
+  <DNDM.Setting.dndm.genesMechMoveBonusIII>Extra move speed Mk. III (cells per second)</DNDM.Setting.dndm.genesMechMoveBonusIII>
+  <DNDM.Setting.dndm.genesMechMoveBonusIII.Desc>Added to the move speed of a mech with a Devil's Core Mk. III (default +6).</DNDM.Setting.dndm.genesMechMoveBonusIII.Desc>
+  <DNDM.Setting.dndm.genesMechHealPerPulse>Repair per pulse</DNDM.Setting.dndm.genesMechHealPerPulse>
+  <DNDM.Setting.dndm.genesMechHealPerPulse.Desc>Wound severity a Devil's Core mends every 250 ticks (default 5; 0 = old wounds stay).</DNDM.Setting.dndm.genesMechHealPerPulse.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotsOn>Devil's Bots</DNDM.Setting.dndm.miscRobotsBotsOn>
+  <DNDM.Setting.dndm.miscRobotsBotsOn.Desc>Shown in the architect menu: ten kinds of bot, Mk. I to III, each with its own free station; off hides them (built ones keep working).</DNDM.Setting.dndm.miscRobotsBotsOn.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotInvincible>Devil's bots take no damage</DNDM.Setting.dndm.miscRobotsBotInvincible>
+  <DNDM.Setting.dndm.miscRobotsBotInvincible.Desc>On (default): nothing hurts a Devil's bot (an EMP can still stun it for a moment); off: they take damage like any robot.</DNDM.Setting.dndm.miscRobotsBotInvincible.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotNoBattery>Devil's bots never need a charge</DNDM.Setting.dndm.miscRobotsBotNoBattery>
+  <DNDM.Setting.dndm.miscRobotsBotNoBattery.Desc>On (default): the battery drains at the smallest rate the game allows (a ten-thousandth); off: they drain and recharge like any robot.</DNDM.Setting.dndm.miscRobotsBotNoBattery.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotAutoSpawn>A new station sends its bot out by itself</DNDM.Setting.dndm.miscRobotsBotAutoSpawn>
+  <DNDM.Setting.dndm.miscRobotsBotAutoSpawn.Desc>On (default): the bot rolls out as soon as its station stands; off: press the station's own button.</DNDM.Setting.dndm.miscRobotsBotAutoSpawn.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedI>Work speed Mk. I</DNDM.Setting.dndm.miscRobotsBotWorkSpeedI>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedI.Desc>Global work speed of a Devil's bot Mk. I (default x3).</DNDM.Setting.dndm.miscRobotsBotWorkSpeedI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedII>Work speed Mk. II</DNDM.Setting.dndm.miscRobotsBotWorkSpeedII>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedII.Desc>Global work speed of a Devil's bot Mk. II (default x6).</DNDM.Setting.dndm.miscRobotsBotWorkSpeedII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII>Work speed Mk. III</DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII.Desc>Global work speed of a Devil's bot Mk. III (default x12).</DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedI>Move speed Mk. I (cells per second)</DNDM.Setting.dndm.miscRobotsBotMoveSpeedI>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedI.Desc>Move speed of a Devil's bot Mk. I; a colonist walks about 4.6 (default 8).</DNDM.Setting.dndm.miscRobotsBotMoveSpeedI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedII>Move speed Mk. II (cells per second)</DNDM.Setting.dndm.miscRobotsBotMoveSpeedII>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedII.Desc>Move speed of a Devil's bot Mk. II; a colonist walks about 4.6 (default 14).</DNDM.Setting.dndm.miscRobotsBotMoveSpeedII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII>Move speed Mk. III (cells per second)</DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII.Desc>Move speed of a Devil's bot Mk. III; a colonist walks about 4.6 (default 24).</DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotCarryI>Carrying capacity Mk. I</DNDM.Setting.dndm.miscRobotsBotCarryI>
+  <DNDM.Setting.dndm.miscRobotsBotCarryI.Desc>How much a Devil's bot Mk. I carries in one trip (default 150).</DNDM.Setting.dndm.miscRobotsBotCarryI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotCarryII>Carrying capacity Mk. II</DNDM.Setting.dndm.miscRobotsBotCarryII>
+  <DNDM.Setting.dndm.miscRobotsBotCarryII.Desc>How much a Devil's bot Mk. II carries in one trip (default 600).</DNDM.Setting.dndm.miscRobotsBotCarryII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotCarryIII>Carrying capacity Mk. III</DNDM.Setting.dndm.miscRobotsBotCarryIII>
+  <DNDM.Setting.dndm.miscRobotsBotCarryIII.Desc>How much a Devil's bot Mk. III carries in one trip (default 3000).</DNDM.Setting.dndm.miscRobotsBotCarryIII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotSkillI>Skill level Mk. I</DNDM.Setting.dndm.miscRobotsBotSkillI>
+  <DNDM.Setting.dndm.miscRobotsBotSkillI.Desc>Every skill of a Devil's bot Mk. I sits at this level, it never learns and never forgets (default 12).</DNDM.Setting.dndm.miscRobotsBotSkillI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotSkillII>Skill level Mk. II</DNDM.Setting.dndm.miscRobotsBotSkillII>
+  <DNDM.Setting.dndm.miscRobotsBotSkillII.Desc>Every skill of a Devil's bot Mk. II sits at this level, it never learns and never forgets (default 20).</DNDM.Setting.dndm.miscRobotsBotSkillII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotSkillIII>Skill level Mk. III</DNDM.Setting.dndm.miscRobotsBotSkillIII>
+  <DNDM.Setting.dndm.miscRobotsBotSkillIII.Desc>Every skill of a Devil's bot Mk. III sits at this level, it never learns and never forgets (default 20).</DNDM.Setting.dndm.miscRobotsBotSkillIII.Desc>
   <DNDM.Setting.dndm.worldrulesWorkSpeed>Work speed</DNDM.Setting.dndm.worldrulesWorkSpeed>
   <DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>How fast your colonists and slaves work at everything (the global work speed stat). 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>
   <DNDM.Setting.dndm.worldrulesResearchSpeed>Research speed</DNDM.Setting.dndm.worldrulesResearchSpeed>
@@ -1494,6 +1548,8 @@
   <DNDM.SettingCat.Cover>Cover</DNDM.SettingCat.Cover>
   <DNDM.SettingCat.Decaybuildings>Decay buildings</DNDM.SettingCat.Decaybuildings>
   <DNDM.SettingCat.Devicesaddup>Devices add up</DNDM.SettingCat.Devicesaddup>
+  <DNDM.SettingCat.DevilsBots>Devil's Bots</DNDM.SettingCat.DevilsBots>
+  <DNDM.SettingCat.DevilsMechs>Devil's Mechs</DNDM.SettingCat.DevilsMechs>
   <DNDM.SettingCat.Devilsbuildingsfortune>Devil's buildings: fortune</DNDM.SettingCat.Devilsbuildingsfortune>
   <DNDM.SettingCat.FeatherFloor>Feather Floor</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fertile Floor</DNDM.SettingCat.FertileFloor>

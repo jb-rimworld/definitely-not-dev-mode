@@ -136,6 +136,9 @@ def tokens(d):
         for c in e: yield from walk(c, exempt)
     yield from walk(d, False)
 
+# abstract defs of another mod that an area of that mod may name as ParentName (checked to exist by othermods_check.py)
+MOD_PARENTS = {"MiscRobots": ("Base_X2_AIRobot",)}
+
 nref = 0
 for f, r in files.items():
     s = scope_of(f)
@@ -144,6 +147,8 @@ for f, r in files.items():
         pn = d.get("ParentName")
         if pn:
             ok = our_names.get(pn) in ("Common", s) or (van_names.get(pn, set()) & allowed_dlcs(s) if s != "Common" else van_names.get(pn))
+            # a mod area may build on its mod's own abstract bases (2.2 Devil's Bots: Misc. Robots' Base_X2_AIRobot)
+            ok = ok or (pn in MOD_PARENTS.get(s, ()))
             if not ok: fail(f"{s}: {name} ParentName {pn} not available under its condition")
         for tok, exempt in tokens(d):
             nref += 1
@@ -234,6 +239,9 @@ for f, r in files.items():
     for d in r:
         n = d.findtext("defName")
         if not n or d.get("Abstract") == "True": continue
+        # 2.2: the Devil's Bots need a PawnKindDef per bot (Misc. Robots' station spawns by kind name); no faction, trader or
+        # incident names them, they only ever come out of their own station
+        if d.tag == "PawnKindDef" and s == "MiscRobots" and n.startswith("DNDM_Bot_"): continue
         if d.tag in ("PawnKindDef", "TraderKindDef", "ThingSetMakerDef", "IncidentDef", "QuestScriptDef", "HediffGiverSetDef"):
             fail(f"{s}: {d.tag} {n} could reach NPC generation / traders")
         if d.tag != "ThingDef": continue

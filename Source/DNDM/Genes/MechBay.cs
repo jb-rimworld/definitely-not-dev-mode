@@ -115,26 +115,49 @@ namespace DNDM
             }, this);
         }
 
+        /// <summary>The Devil's Core options (family MechCore) come first; a mechanitor is only needed for a mech bound to one.</summary>
         void ChooseMechanitor()
         {
             if (!Spawned) return;
             var mechanitors = Map.mapPawns.FreeColonistsSpawned.Where(MechanitorUtility.IsMechanitor).ToList();
-            if (mechanitors.Count == 0) { Messages.Message("DNDM_Genes_NoMechanitor".Translate(), this, MessageTypeDefOf.RejectInput, false); return; }
-            if (mechanitors.Count == 1) { ChooseMech(mechanitors[0]); return; }
-            Find.WindowStack.Add(new FloatMenu(mechanitors.Select(p => new FloatMenuOption(p.LabelShortCap, () => ChooseMech(p))).ToList()));
+            bool core = DevilsCore.Def != null && GenesModule.Instance != null && GenesModule.Instance.FamOn(GenesModule.Fam.MechCore);
+            if (mechanitors.Count == 0 && !core) { Messages.Message("DNDM_Genes_NoMechanitor".Translate(), this, MessageTypeDefOf.RejectInput, false); return; }
+            if (mechanitors.Count == 1 && !core) { ChooseMech(mechanitors[0]); return; }
+            var opts = new List<FloatMenuOption>();
+            if (core)
+                for (int t = 1; t <= 3; t++)
+                {
+                    int tier = t;
+                    opts.Add(new FloatMenuOption("DNDM_Genes_CoreOption".Translate(Roman(tier)), () => ChooseCoreMech(tier)));
+                }
+            opts.AddRange(mechanitors.Select(p => new FloatMenuOption(p.LabelShortCap, () => ChooseMech(p))));
+            Find.WindowStack.Add(new FloatMenu(opts));
         }
 
-        void ChooseMech(Pawn mechanitor)
+        static string Roman(int t) => t == 1 ? "I" : t == 2 ? "II" : "III";
+
+        /// <summary>Every mech kind the gestator can make (one race once, a pawn kind must exist); ultra-heavies only for mechanitors.</summary>
+        static IEnumerable<ThingDef> Races(bool forCore)
         {
             var m = GenesModule.Instance;
             var seen = new HashSet<ThingDef>();
-            var opts = new List<Dialog_DNDMPick.Option>();
             foreach (RecipeDef r in MechanitorUtility.MechRecipes)
             {
                 ThingDef race = r.ProducedThingDef;
                 if (race == null || !seen.Add(race)) continue;
                 if (m != null && !m.gestatorAnyResearch && !r.AvailableNow) continue;
                 if (!DefDatabase<PawnKindDef>.AllDefsListForReading.Any(k => k.race == race)) continue;
+                // no war queens, diaboli, apocritons or centurions without a mechanitor: bosses stay bosses
+                if (forCore && race.race?.mechWeightClass == MechWeightClassDefOf.UltraHeavy) continue;
+                yield return race;
+            }
+        }
+
+        void ChooseMech(Pawn mechanitor)
+        {
+            var opts = new List<Dialog_DNDMPick.Option>();
+            foreach (ThingDef race in Races(false))
+            {
                 int cost = Mathf.RoundToInt(race.GetStatValueAbstract(StatDefOf.BandwidthCost));
                 ThingDef rr = race;
                 opts.Add(new Dialog_DNDMPick.Option
@@ -149,6 +172,28 @@ namespace DNDM
                 });
             }
             Find.WindowStack.Add(new Dialog_DNDMPick("DNDM_Genes_PickMech".Translate(mechanitor.LabelShortCap), opts.OrderBy(o => o.sortKey).ToList(), keepOpen: true));
+        }
+
+        void ChooseCoreMech(int tier)
+        {
+            var opts = new List<Dialog_DNDMPick.Option>();
+            foreach (ThingDef race in Races(true))
+            {
+                ThingDef rr = race;
+                int cost = Mathf.RoundToInt(race.GetStatValueAbstract(StatDefOf.BandwidthCost));
+                bool worker = race.race?.mechEnabledWorkTypes != null && race.race.mechEnabledWorkTypes.Count > 0;
+                opts.Add(new Dialog_DNDMPick.Option
+                {
+                    label = race.LabelCap,
+                    sub = (worker ? "DNDM_Genes_CoreWorker" : "DNDM_Genes_CoreFighter").Translate(),
+                    sortKey = (worker ? "1" : "0") + cost.ToString("000") + race.label,
+                    tip = race.DescriptionDetailed,
+                    icon = race.uiIcon,
+                    iconColor = Color.white,
+                    action = () => MakeCore(rr, tier)
+                });
+            }
+            Find.WindowStack.Add(new Dialog_DNDMPick("DNDM_Genes_PickCoreMech".Translate(Roman(tier)), opts.OrderBy(o => o.sortKey).ToList(), keepOpen: true));
         }
 
         void Make(Pawn mechanitor, ThingDef race)
@@ -168,6 +213,23 @@ namespace DNDM
             mechanitor.relations.AddDirectRelation(PawnRelationDefOf.Overseer, mech);
             if (GenPlace.TryPlaceThing(mech, Position, Map, ThingPlaceMode.Near))
                 Messages.Message("DNDM_Genes_MechMade".Translate(mech.LabelShortCap, mechanitor.LabelShortCap), mech, MessageTypeDefOf.PositiveEvent, false);
+        }
+
+        /// <summary>A mech of the player with a Devil's Core of this tier and no overseer (family MechCore). Returns the mech.</summary>
+        public Pawn MakeCore(ThingDef race, int tier)
+        {
+            if (!Spawned || race == null || DevilsCore.Def == null || !GenesModule.FamWorks(GenesModule.Fam.Gestator) || !GenesModule.FamWorks(GenesModule.Fam.MechCore)) return null;
+            PawnKindDef kind = DefDatabase<PawnKindDef>.AllDefsListForReading.FirstOrDefault(k => k.race == race);
+            if (kind == null) return null;
+            Pawn mech = PawnGenerator.GeneratePawn(new PawnGenerationRequest(kind, Faction.OfPlayer, PawnGenerationContext.NonPlayer,
+                allowDowned: true, developmentalStages: DevelopmentalStage.Newborn));
+            var core = HediffMaker.MakeHediff(DevilsCore.Def, mech);
+            core.Severity = Mathf.Clamp(tier, 1, 3);
+            mech.health.AddHediff(core);
+            if (!GenPlace.TryPlaceThing(mech, Position, Map, ThingPlaceMode.Near)) { mech.Destroy(); return null; }
+            DevilsCore.RefreshWork(mech);
+            Messages.Message("DNDM_Genes_CoreMechMade".Translate(mech.LabelShortCap, Roman(Mathf.Clamp(tier, 1, 3))), mech, MessageTypeDefOf.PositiveEvent, false);
+            return mech;
         }
     }
 

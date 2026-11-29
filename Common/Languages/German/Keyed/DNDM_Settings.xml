@@ -29,7 +29,7 @@
   <DNDM.Section.console>Konsole</DNDM.Section.console>
   <DNDM.Section.console.Desc>Die Teufels-Konsole und die Taschenkonsole: draufstellen und Personen bearbeiten (Fertigkeiten, Hingaben, Merkmale, Bedürfnisse, Heilung, Gene, Glaube).</DNDM.Section.console.Desc>
   <DNDM.Section.genes>Gene &amp; Mechs</DNDM.Section.genes>
-  <DNDM.Section.genes.Desc>Gendrucker, Genbank, Xenokeim-Implantierer, Wachstumskapsel, Bandknoten, Mech-Gestator und Mech-Ladestation (Biotech).</DNDM.Section.genes.Desc>
+  <DNDM.Section.genes.Desc>Gendrucker, Genbank, Xenokeim-Implantierer, Wachstumskapsel, Bandknoten, Mech-Gestator, Mech-Ladestation und Teufels-Mechs ohne Mechanitor (Biotech).</DNDM.Section.genes.Desc>
   <DNDM.Section.ideology>Glaube</DNDM.Section.ideology>
   <DNDM.Section.ideology.Desc>Altar, Rednerpult, Skriptorium, Reliquienschrein, Aufseherposten und Sanduhr (Ideology).</DNDM.Section.ideology.Desc>
   <DNDM.Section.royalty>Krone</DNDM.Section.royalty>
@@ -41,7 +41,7 @@
   <DNDM.Section.vef>Vanilla Expanded</DNDM.Section.vef>
   <DNDM.Section.vef.Desc>Teufels-Zapfhahn für jedes VE-Rohrnetz und das Kriegstotem (Vanilla Expanded Framework).</DNDM.Section.vef.Desc>
   <DNDM.Section.miscrobots>Misc. Robots</DNDM.Section.miscrobots>
-  <DNDM.Section.miscrobots.Desc>Teufels-Roboterstation: Garantie für jeden deiner Bots (Misc. Robots).</DNDM.Section.miscrobots.Desc>
+  <DNDM.Section.miscrobots.Desc>Teufels-Roboterstation: Garantie für jeden deiner Bots; Teufels-Bots: zehn unverwüstliche Arten, Mk. I bis III, mit Gratis-Stationen (Misc. Robots).</DNDM.Section.miscrobots.Desc>
   <DNDM.Section.dbh>Dubs Bad Hygiene</DNDM.Section.dbh>
   <DNDM.Section.dbh.Desc>Teufels-Wasserturm und Hygieneaura (Dubs Bad Hygiene).</DNDM.Section.dbh.Desc>
   <DNDM.Section.vpe>Psycasts Expanded</DNDM.Section.vpe>
@@ -1407,6 +1407,60 @@
   <DNDM.Setting.dndm.fortunePipeFactorII.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. II kommt mit diesem Anteil ihrer Punkte (Standard x0,25).</DNDM.Setting.dndm.fortunePipeFactorII.Desc>
   <DNDM.Setting.dndm.fortunePipeFactorIII>Bedrohungspunkte Mk. III</DNDM.Setting.dndm.fortunePipeFactorIII>
   <DNDM.Setting.dndm.fortunePipeFactorIII.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. III kommt mit diesem Anteil ihrer Punkte (Standard x0,1).</DNDM.Setting.dndm.fortunePipeFactorIII.Desc>
+  <DNDM.Setting.dndm.genesOnMechCore>Teufelskern (Mechs ohne Mechanitor)</DNDM.Setting.dndm.genesOnMechCore>
+  <DNDM.Setting.dndm.genesOnMechCore.Desc>Der Teufels-Mech-Gestator bietet statt eines Mechanitors auch einen Teufelskern Mk. I bis III an; aus blendet diese Wahl aus (Mechs, die schon einen haben, behalten ihn in Betrieb).</DNDM.Setting.dndm.genesOnMechCore.Desc>
+  <DNDM.Setting.dndm.genesMechInvincible>Teufels-Mechs nehmen keinen Schaden</DNDM.Setting.dndm.genesMechInvincible>
+  <DNDM.Setting.dndm.genesMechInvincible.Desc>An (Standard): Kugeln, Klingen und Bomben tun einem Mech mit Teufelskern nichts; aus: Er wird verletzt wie jeder Mech (der Kern flickt ihn trotzdem).</DNDM.Setting.dndm.genesMechInvincible.Desc>
+  <DNDM.Setting.dndm.genesMechNoEnergy>Teufels-Mechs müssen nie laden</DNDM.Setting.dndm.genesMechNoEnergy>
+  <DNDM.Setting.dndm.genesMechNoEnergy.Desc>An (Standard): Ein Mech mit Teufelskern verbraucht keine Energie und bleibt voll; aus: Er entlädt und lädt wie jeder Mech.</DNDM.Setting.dndm.genesMechNoEnergy.Desc>
+  <DNDM.Setting.dndm.genesMechAllWork>Teufels-Mechs machen jede Mech-Arbeit</DNDM.Setting.dndm.genesMechAllWork>
+  <DNDM.Setting.dndm.genesMechAllWork.Desc>An (Standard): Ein Mech mit Teufelskern darf jede Arbeit machen, die irgendein Mech kann (Tragen, Bauen, Bergbau, Anbau, Handwerk, Doktor ...), ein Militor, der zwischen den Raids fegt; aus: nur die Arbeiten seiner eigenen Art.</DNDM.Setting.dndm.genesMechAllWork.Desc>
+  <DNDM.Setting.dndm.genesMechWorkSpeedI>Arbeitstempo Mk. I</DNDM.Setting.dndm.genesMechWorkSpeedI>
+  <DNDM.Setting.dndm.genesMechWorkSpeedI.Desc>Globales Arbeitstempo eines Mechs mit Teufelskern Mk. I (Standard x2).</DNDM.Setting.dndm.genesMechWorkSpeedI.Desc>
+  <DNDM.Setting.dndm.genesMechWorkSpeedII>Arbeitstempo Mk. II</DNDM.Setting.dndm.genesMechWorkSpeedII>
+  <DNDM.Setting.dndm.genesMechWorkSpeedII.Desc>Globales Arbeitstempo eines Mechs mit Teufelskern Mk. II (Standard x4).</DNDM.Setting.dndm.genesMechWorkSpeedII.Desc>
+  <DNDM.Setting.dndm.genesMechWorkSpeedIII>Arbeitstempo Mk. III</DNDM.Setting.dndm.genesMechWorkSpeedIII>
+  <DNDM.Setting.dndm.genesMechWorkSpeedIII.Desc>Globales Arbeitstempo eines Mechs mit Teufelskern Mk. III (Standard x8).</DNDM.Setting.dndm.genesMechWorkSpeedIII.Desc>
+  <DNDM.Setting.dndm.genesMechMoveBonusI>Zusätzliches Bewegungstempo Mk. I (Felder pro Sekunde)</DNDM.Setting.dndm.genesMechMoveBonusI>
+  <DNDM.Setting.dndm.genesMechMoveBonusI.Desc>Wird zum Bewegungstempo eines Mechs mit Teufelskern Mk. I addiert (Standard +1).</DNDM.Setting.dndm.genesMechMoveBonusI.Desc>
+  <DNDM.Setting.dndm.genesMechMoveBonusII>Zusätzliches Bewegungstempo Mk. II (Felder pro Sekunde)</DNDM.Setting.dndm.genesMechMoveBonusII>
+  <DNDM.Setting.dndm.genesMechMoveBonusII.Desc>Wird zum Bewegungstempo eines Mechs mit Teufelskern Mk. II addiert (Standard +3).</DNDM.Setting.dndm.genesMechMoveBonusII.Desc>
+  <DNDM.Setting.dndm.genesMechMoveBonusIII>Zusätzliches Bewegungstempo Mk. III (Felder pro Sekunde)</DNDM.Setting.dndm.genesMechMoveBonusIII>
+  <DNDM.Setting.dndm.genesMechMoveBonusIII.Desc>Wird zum Bewegungstempo eines Mechs mit Teufelskern Mk. III addiert (Standard +6).</DNDM.Setting.dndm.genesMechMoveBonusIII.Desc>
+  <DNDM.Setting.dndm.genesMechHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.genesMechHealPerPulse>
+  <DNDM.Setting.dndm.genesMechHealPerPulse.Desc>Wundschwere, die ein Teufelskern alle 250 Ticks flickt (Standard 5; 0 = alte Wunden bleiben).</DNDM.Setting.dndm.genesMechHealPerPulse.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotsOn>Teufels-Bots</DNDM.Setting.dndm.miscRobotsBotsOn>
+  <DNDM.Setting.dndm.miscRobotsBotsOn.Desc>Im Architektenmenü sichtbar: zehn Bot-Arten, Mk. I bis III, jede mit eigener Gratis-Station; aus blendet sie aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.miscRobotsBotsOn.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotInvincible>Teufels-Bots nehmen keinen Schaden</DNDM.Setting.dndm.miscRobotsBotInvincible>
+  <DNDM.Setting.dndm.miscRobotsBotInvincible.Desc>An (Standard): Nichts verletzt einen Teufels-Bot (ein EMP kann ihn noch kurz betäuben); aus: Sie nehmen Schaden wie jeder Roboter.</DNDM.Setting.dndm.miscRobotsBotInvincible.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotNoBattery>Teufels-Bots müssen nie laden</DNDM.Setting.dndm.miscRobotsBotNoBattery>
+  <DNDM.Setting.dndm.miscRobotsBotNoBattery.Desc>An (Standard): Der Akku leert sich mit der kleinsten Rate, die das Spiel erlaubt (ein Zehntausendstel); aus: Sie entladen und laden wie jeder Roboter.</DNDM.Setting.dndm.miscRobotsBotNoBattery.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotAutoSpawn>Eine neue Station schickt ihren Bot von selbst los</DNDM.Setting.dndm.miscRobotsBotAutoSpawn>
+  <DNDM.Setting.dndm.miscRobotsBotAutoSpawn.Desc>An (Standard): Der Bot rollt heraus, sobald seine Station steht; aus: Drück den Knopf der Station.</DNDM.Setting.dndm.miscRobotsBotAutoSpawn.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedI>Arbeitstempo Mk. I</DNDM.Setting.dndm.miscRobotsBotWorkSpeedI>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedI.Desc>Globales Arbeitstempo eines Teufels-Bots Mk. I (Standard x3).</DNDM.Setting.dndm.miscRobotsBotWorkSpeedI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedII>Arbeitstempo Mk. II</DNDM.Setting.dndm.miscRobotsBotWorkSpeedII>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedII.Desc>Globales Arbeitstempo eines Teufels-Bots Mk. II (Standard x6).</DNDM.Setting.dndm.miscRobotsBotWorkSpeedII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII>Arbeitstempo Mk. III</DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII>
+  <DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII.Desc>Globales Arbeitstempo eines Teufels-Bots Mk. III (Standard x12).</DNDM.Setting.dndm.miscRobotsBotWorkSpeedIII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedI>Bewegungstempo Mk. I (Felder pro Sekunde)</DNDM.Setting.dndm.miscRobotsBotMoveSpeedI>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedI.Desc>Bewegungstempo eines Teufels-Bots Mk. I; ein Kolonist geht etwa 4,6 (Standard 8).</DNDM.Setting.dndm.miscRobotsBotMoveSpeedI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedII>Bewegungstempo Mk. II (Felder pro Sekunde)</DNDM.Setting.dndm.miscRobotsBotMoveSpeedII>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedII.Desc>Bewegungstempo eines Teufels-Bots Mk. II; ein Kolonist geht etwa 4,6 (Standard 14).</DNDM.Setting.dndm.miscRobotsBotMoveSpeedII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII>Bewegungstempo Mk. III (Felder pro Sekunde)</DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII>
+  <DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII.Desc>Bewegungstempo eines Teufels-Bots Mk. III; ein Kolonist geht etwa 4,6 (Standard 24).</DNDM.Setting.dndm.miscRobotsBotMoveSpeedIII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotCarryI>Tragkraft Mk. I</DNDM.Setting.dndm.miscRobotsBotCarryI>
+  <DNDM.Setting.dndm.miscRobotsBotCarryI.Desc>Wie viel ein Teufels-Bot Mk. I auf einmal trägt (Standard 150).</DNDM.Setting.dndm.miscRobotsBotCarryI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotCarryII>Tragkraft Mk. II</DNDM.Setting.dndm.miscRobotsBotCarryII>
+  <DNDM.Setting.dndm.miscRobotsBotCarryII.Desc>Wie viel ein Teufels-Bot Mk. II auf einmal trägt (Standard 600).</DNDM.Setting.dndm.miscRobotsBotCarryII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotCarryIII>Tragkraft Mk. III</DNDM.Setting.dndm.miscRobotsBotCarryIII>
+  <DNDM.Setting.dndm.miscRobotsBotCarryIII.Desc>Wie viel ein Teufels-Bot Mk. III auf einmal trägt (Standard 3000).</DNDM.Setting.dndm.miscRobotsBotCarryIII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotSkillI>Fertigkeitsstufe Mk. I</DNDM.Setting.dndm.miscRobotsBotSkillI>
+  <DNDM.Setting.dndm.miscRobotsBotSkillI.Desc>Jede Fertigkeit eines Teufels-Bots Mk. I steht auf dieser Stufe, er lernt nie und vergisst nie (Standard 12).</DNDM.Setting.dndm.miscRobotsBotSkillI.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotSkillII>Fertigkeitsstufe Mk. II</DNDM.Setting.dndm.miscRobotsBotSkillII>
+  <DNDM.Setting.dndm.miscRobotsBotSkillII.Desc>Jede Fertigkeit eines Teufels-Bots Mk. II steht auf dieser Stufe, er lernt nie und vergisst nie (Standard 20).</DNDM.Setting.dndm.miscRobotsBotSkillII.Desc>
+  <DNDM.Setting.dndm.miscRobotsBotSkillIII>Fertigkeitsstufe Mk. III</DNDM.Setting.dndm.miscRobotsBotSkillIII>
+  <DNDM.Setting.dndm.miscRobotsBotSkillIII.Desc>Jede Fertigkeit eines Teufels-Bots Mk. III steht auf dieser Stufe, er lernt nie und vergisst nie (Standard 20).</DNDM.Setting.dndm.miscRobotsBotSkillIII.Desc>
   <DNDM.Setting.dndm.worldrulesWorkSpeed>Arbeitstempo</DNDM.Setting.dndm.worldrulesWorkSpeed>
   <DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>Wie schnell deine Kolonisten und Sklaven bei allem arbeiten (der globale Arbeitstempo-Wert). 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>
   <DNDM.Setting.dndm.worldrulesResearchSpeed>Forschungstempo</DNDM.Setting.dndm.worldrulesResearchSpeed>
@@ -1494,6 +1548,8 @@
   <DNDM.SettingCat.Cover>Deckung</DNDM.SettingCat.Cover>
   <DNDM.SettingCat.Decaybuildings>Verfall-Gebäude</DNDM.SettingCat.Decaybuildings>
   <DNDM.SettingCat.Devicesaddup>Geräte addieren sich</DNDM.SettingCat.Devicesaddup>
+  <DNDM.SettingCat.DevilsBots>Teufels-Bots</DNDM.SettingCat.DevilsBots>
+  <DNDM.SettingCat.DevilsMechs>Teufels-Mechs</DNDM.SettingCat.DevilsMechs>
   <DNDM.SettingCat.Devilsbuildingsfortune>Teufels-Gebäude: Glück</DNDM.SettingCat.Devilsbuildingsfortune>
   <DNDM.SettingCat.FeatherFloor>Federboden</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fruchtboden</DNDM.SettingCat.FertileFloor>

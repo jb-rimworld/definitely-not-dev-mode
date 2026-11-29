@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Devil's Mechs (area Genes, family MechCore; Source/DNDM/Genes/DevilsMechs.cs) =====
+       The Devil's Gestator puts this core into a mech it makes "without mechanitor" (severity = Mk. 1..3). The stage is built
+       by Hediff_DNDMDevilsCore from the settings (work speed, invincible, no energy, move speed); five postfixes let the mech
+       be drafted, ordered, work and fight without an overseer. Removal ("Prepare for removal") takes the core out again. -->
+  <HediffDef>
+    <defName>DNDM_Mechs_DevilsCore</defName>
+    <hediffClass>DNDM.Hediff_DNDMDevilsCore</hediffClass>
+    <label>Devil's core</label>
+    <description>A core from the Devil's own workshop. The mech answers to the colony without a mechanitor, takes no bandwidth, does not need charging, ignores bullets and works far faster than it was ever designed to. It has never once asked for an overseer, and it never will.</description>
+    <defaultLabelColor>(0.94, 0.30, 0.20)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <makesSickThought>false</makesSickThought>
+    <initialSeverity>1</initialSeverity>
+    <minSeverity>1</minSeverity>
+    <maxSeverity>3</maxSeverity>
+    <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+  </HediffDef>
+
+</Defs>
