@@ -9,6 +9,13 @@
   <DNDM_Extras_ShelfBase>Stacks per cell at x1 (vanilla shelf: 3)</DNDM_Extras_ShelfBase>
   <DNDM_Extras_ShelfMax>Hard cap per cell (performance valve)</DNDM_Extras_ShelfMax>
   <DNDM_Extras_ShelfPreview>Stacks per cell: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Each stack is a real item on the map, so huge numbers cost frame time. Lower the cap if the game starts to wheeze.</DNDM_Extras_ShelfPreview>
+  <DNDM_Extras_Packed>{0} (packed)</DNDM_Extras_Packed>
+  <DNDM_Extras_Stores>Stores {0} kinds ({1} things)</DNDM_Extras_Stores>
+  <DNDM_Extras_StoresMore>+{0} more</DNDM_Extras_StoresMore>
+  <DNDM_Extras_StoredItems>Stored items ({0})</DNDM_Extras_StoredItems>
+  <DNDM_Extras_StoredItemsDesc>Lists everything on this shelf, {0} kinds and {1} things, instead of hiding the late arrivals. Click a row to select one of them.</DNDM_Extras_StoredItemsDesc>
+  <DNDM_Extras_StoredItemsTitle>Stored in: {0}</DNDM_Extras_StoredItemsTitle>
+  <DNDM_Extras_StoredItemsRow>Click to select an example and jump to it.</DNDM_Extras_StoredItemsRow>
 
   <!-- research bank -->
   <DNDM_Extras_On_Bank>Devil's Research Bank: available to build</DNDM_Extras_On_Bank>

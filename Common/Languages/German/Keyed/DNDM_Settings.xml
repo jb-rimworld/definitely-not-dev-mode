@@ -307,6 +307,12 @@
   <DNDM.Setting.dndm.temperatureWatts.Desc>Strom, den ein Gerät zieht, solange „Geräte brauchen Strom“ an ist (Kühlung Mk. I = 1x, Mk. II = 2x, Mk. III = 4x, Höllenfeuer und Tiefkühler 8x, Ultimative 12x).</DNDM.Setting.dndm.temperatureWatts.Desc>
   <DNDM.Setting.dndm.temperatureInterval>Thermostat-Intervall (Ticks)</DNDM.Setting.dndm.temperatureInterval>
   <DNDM.Setting.dndm.temperatureInterval.Desc>Wie oft die Geräte die Temperatur setzen; 120 Ticks entsprechen dem Temperaturausgleich des Spiels.</DNDM.Setting.dndm.temperatureInterval.Desc>
+  <DNDM.Setting.dndm.temperatureStack>Geräte addieren sich</DNDM.Setting.dndm.temperatureStack>
+  <DNDM.Setting.dndm.temperatureStack.Desc>An (Standard): Jedes Gerät im Raum trägt sein Ziel minus die neutrale Temperatur bei, zwei Höllenfeuer machen den Raum also doppelt so heiß (21 + 979 + 979 °C, bis zur höchsten Raumtemperatur), und eine Kühlung nimmt ihren Teil wieder weg. Ein einzelnes Gerät verhält sich wie bisher. Aus: Das Gerät, das zuletzt läuft, gewinnt.</DNDM.Setting.dndm.temperatureStack.Desc>
+  <DNDM.Setting.dndm.temperatureNeutral>Neutrale Temperatur (°C)</DNDM.Setting.dndm.temperatureNeutral>
+  <DNDM.Setting.dndm.temperatureNeutral.Desc>Ein Gerät trägt sein Ziel minus diesen Wert zum Raum bei: Ein Lagerfeuer auf 23 gibt +2, ein Höllenfeuer auf 1000 gibt +979, eine Kühlung auf -18 gibt -39. Standard 21.</DNDM.Setting.dndm.temperatureNeutral.Desc>
+  <DNDM.Setting.dndm.temperatureCapHot>Höchste Raumtemperatur (°C)</DNDM.Setting.dndm.temperatureCapHot>
+  <DNDM.Setting.dndm.temperatureCapHot.Desc>Die Sicherheitsgrenze für addierte Geräte. Das Spiel selbst hört bei 1000 auf; darüber hebt diese Mod die Grenze für Räume an (Böden, Wände und Kolonisten haben dazu eine Meinung). 1000 = Grenze von Vanilla. Standard 2000.</DNDM.Setting.dndm.temperatureCapHot.Desc>
   <DNDM.Setting.dndm.defenseTurrets>Teufels-Geschütz Mk. I bis III</DNDM.Setting.dndm.defenseTurrets>
   <DNDM.Setting.dndm.defenseTurrets.Desc>Im Architektenmenü sichtbar; aus blendet sie aus (gebaute schießen weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.defenseTurrets.Desc>
   <DNDM.Setting.dndm.defenseTraps>Teufels-Stachelfalle Mk. I bis III</DNDM.Setting.dndm.defenseTraps>
@@ -425,6 +431,10 @@
   <DNDM.Setting.dndm.productionWorkFactor.Desc>1,00 ist Vanilla, 0 so schnell, wie das Spiel erlaubt (mindestens 1 Arbeitseinheit).</DNDM.Setting.dndm.productionWorkFactor.Desc>
   <DNDM.Setting.dndm.productionOutputFactor>Ertrags-Faktor</DNDM.Setting.dndm.productionOutputFactor>
   <DNDM.Setting.dndm.productionOutputFactor.Desc>Produktmengen werden multipliziert und gerundet, nie unter 1.</DNDM.Setting.dndm.productionOutputFactor.Desc>
+  <DNDM.Setting.dndm.productionOutputSingles>Ertrags-Faktor auch für Einzelstücke</DNDM.Setting.dndm.productionOutputSingles>
+  <DNDM.Setting.dndm.productionOutputSingles.Desc>An (Standard): Produkte, die sich nicht stapeln lassen (Waffen, Kleidung, Kunst, verpackte Gebäude), werden mehrfach hergestellt statt übergangen: x3 gibt drei Stück, jedes mit eigener Qualität. Die zusätzlichen landen neben der Werkbank. Aus: Nur stapelbare Produkte werden vervielfacht, wie bisher. Faktoren unter 1 drücken ein Einzelstück nie unter 1.</DNDM.Setting.dndm.productionOutputSingles.Desc>
+  <DNDM.Setting.dndm.productionOutputMaxExtra>Höchstens so viele zusätzliche Einzelstücke</DNDM.Setting.dndm.productionOutputMaxExtra>
+  <DNDM.Setting.dndm.productionOutputMaxExtra.Desc>Deckelt die zusätzlichen Stücke je fertigem Auftrag (Faktor x100 auf ein Gewehr würde sonst 99 davon machen). Standard 20.</DNDM.Setting.dndm.productionOutputMaxExtra.Desc>
   <DNDM.Setting.dndm.zeroBuildFreeMaterials>Gebäude kosten kein Material</DNDM.Setting.dndm.zeroBuildFreeMaterials>
   <DNDM.Setting.dndm.zeroBuildFreeMaterials.Desc>Gebäude und Böden brauchen kein Material; Betten behalten eine Einheit, damit niemand über den Boden klagt.</DNDM.Setting.dndm.zeroBuildFreeMaterials.Desc>
   <DNDM.Setting.dndm.zeroBuildEveryoneCanBuild>Jede:r kann alles bauen</DNDM.Setting.dndm.zeroBuildEveryoneCanBuild>
@@ -1277,6 +1287,32 @@
   <DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>Aus (Standard): Raids, die Beschwörungskreis und Posaune rufen, kommen allein, mit genau den Punkten, die diese Gebäude versprechen; an: Der Chor vervielfacht auch sie. Die Raids des Verhängnisaltars bekommen immer Begleitung.</DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters>Ein Brief pro zusätzlichem Raid</DNDM.Setting.dndm.angelthreatsChoirAllLetters>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>Aus (Standard): Der Brief des ersten Raids sagt, wie viele noch kommen; an: Jeder zusätzliche Raid schickt einen eigenen Brief.</DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatRaid>Herold zählt für: Raids</DNDM.Setting.dndm.angelthreatsHeraldCatRaid>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatRaid.Desc>An (Standard): Der Faktor des Herolds gilt für diese Art von Bedrohung. Aus: Sie kommt mit den Punkten, die sie ohne Herold gehabt hätte. Ungefähr: Ein Faktor, den die Punktegrenze gekappt hat, wird ganz herausgerechnet; Quest-Bedrohungen und das, was Verhängnisaltar, Beschwörungskreis und Posaune auslösen, bleiben unberührt.</DNDM.Setting.dndm.angelthreatsHeraldCatRaid.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatManhunter>Herold zählt für: Rudel wild gewordener Tiere und Tierwahn</DNDM.Setting.dndm.angelthreatsHeraldCatManhunter>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatManhunter.Desc>An (Standard): Der Faktor des Herolds gilt für diese Art von Bedrohung. Aus: Sie kommt mit den Punkten, die sie ohne Herold gehabt hätte. Ungefähr: Ein Faktor, den die Punktegrenze gekappt hat, wird ganz herausgerechnet; Quest-Bedrohungen und das, was Verhängnisaltar, Beschwörungskreis und Posaune auslösen, bleiben unberührt.</DNDM.Setting.dndm.angelthreatsHeraldCatManhunter.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatInfestation>Herold zählt für: Insektenbefälle</DNDM.Setting.dndm.angelthreatsHeraldCatInfestation>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatInfestation.Desc>An (Standard): Der Faktor des Herolds gilt für diese Art von Bedrohung. Aus: Sie kommt mit den Punkten, die sie ohne Herold gehabt hätte. Ungefähr: Ein Faktor, den die Punktegrenze gekappt hat, wird ganz herausgerechnet; Quest-Bedrohungen und das, was Verhängnisaltar, Beschwörungskreis und Posaune auslösen, bleiben unberührt.</DNDM.Setting.dndm.angelthreatsHeraldCatInfestation.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster>Herold zählt für: Mech-Cluster</DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster.Desc>An (Standard): Der Faktor des Herolds gilt für diese Art von Bedrohung. Aus: Sie kommt mit den Punkten, die sie ohne Herold gehabt hätte. Ungefähr: Ein Faktor, den die Punktegrenze gekappt hat, wird ganz herausgerechnet; Quest-Bedrohungen und das, was Verhängnisaltar, Beschwörungskreis und Posaune auslösen, bleiben unberührt.</DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly>Herold zählt für: Anomalie-Bedrohungen (Shambler, Revenants, Fleischbestien ...)</DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly.Desc>An (Standard): Der Faktor des Herolds gilt für diese Art von Bedrohung. Aus: Sie kommt mit den Punkten, die sie ohne Herold gehabt hätte. Ungefähr: Ein Faktor, den die Punktegrenze gekappt hat, wird ganz herausgerechnet; Quest-Bedrohungen und das, was Verhängnisaltar, Beschwörungskreis und Posaune auslösen, bleiben unberührt.</DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatOther>Herold zählt für: Sonstige Bedrohungen (Schiffsteile, Mod-Bedrohungen ...)</DNDM.Setting.dndm.angelthreatsHeraldCatOther>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatOther.Desc>An (Standard): Der Faktor des Herolds gilt für diese Art von Bedrohung. Aus: Sie kommt mit den Punkten, die sie ohne Herold gehabt hätte. Ungefähr: Ein Faktor, den die Punktegrenze gekappt hat, wird ganz herausgerechnet; Quest-Bedrohungen und das, was Verhängnisaltar, Beschwörungskreis und Posaune auslösen, bleiben unberührt.</DNDM.Setting.dndm.angelthreatsHeraldCatOther.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatRaid>Chor bringt Begleitung zu: Raids</DNDM.Setting.dndm.angelthreatsChoirCatRaid>
+  <DNDM.Setting.dndm.angelthreatsChoirCatRaid.Desc>An: Jede Bedrohung dieser Art, die der Erzähler (oder der Verhängnisaltar) schickt, kommt mit den zusätzlichen Kopien des Chors, jede von einem eigenen Ort. Standard: an. Alles außer Raids wird von der Zahl unten gedeckelt.</DNDM.Setting.dndm.angelthreatsChoirCatRaid.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatManhunter>Chor bringt Begleitung zu: Rudel wild gewordener Tiere und Tierwahn</DNDM.Setting.dndm.angelthreatsChoirCatManhunter>
+  <DNDM.Setting.dndm.angelthreatsChoirCatManhunter.Desc>An: Jede Bedrohung dieser Art, die der Erzähler (oder der Verhängnisaltar) schickt, kommt mit den zusätzlichen Kopien des Chors, jede von einem eigenen Ort. Standard: an. Alles außer Raids wird von der Zahl unten gedeckelt.</DNDM.Setting.dndm.angelthreatsChoirCatManhunter.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatInfestation>Chor bringt Begleitung zu: Insektenbefälle</DNDM.Setting.dndm.angelthreatsChoirCatInfestation>
+  <DNDM.Setting.dndm.angelthreatsChoirCatInfestation.Desc>An: Jede Bedrohung dieser Art, die der Erzähler (oder der Verhängnisaltar) schickt, kommt mit den zusätzlichen Kopien des Chors, jede von einem eigenen Ort. Standard: aus. Alles außer Raids wird von der Zahl unten gedeckelt.</DNDM.Setting.dndm.angelthreatsChoirCatInfestation.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatMechCluster>Chor bringt Begleitung zu: Mech-Cluster</DNDM.Setting.dndm.angelthreatsChoirCatMechCluster>
+  <DNDM.Setting.dndm.angelthreatsChoirCatMechCluster.Desc>An: Jede Bedrohung dieser Art, die der Erzähler (oder der Verhängnisaltar) schickt, kommt mit den zusätzlichen Kopien des Chors, jede von einem eigenen Ort. Standard: aus. Alles außer Raids wird von der Zahl unten gedeckelt.</DNDM.Setting.dndm.angelthreatsChoirCatMechCluster.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatAnomaly>Chor bringt Begleitung zu: Anomalie-Bedrohungen (Shambler, Revenants, Fleischbestien ...)</DNDM.Setting.dndm.angelthreatsChoirCatAnomaly>
+  <DNDM.Setting.dndm.angelthreatsChoirCatAnomaly.Desc>An: Jede Bedrohung dieser Art, die der Erzähler (oder der Verhängnisaltar) schickt, kommt mit den zusätzlichen Kopien des Chors, jede von einem eigenen Ort. Standard: aus. Alles außer Raids wird von der Zahl unten gedeckelt.</DNDM.Setting.dndm.angelthreatsChoirCatAnomaly.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatOther>Chor bringt Begleitung zu: Sonstige Bedrohungen (Schiffsteile, Mod-Bedrohungen ...)</DNDM.Setting.dndm.angelthreatsChoirCatOther>
+  <DNDM.Setting.dndm.angelthreatsChoirCatOther.Desc>An: Jede Bedrohung dieser Art, die der Erzähler (oder der Verhängnisaltar) schickt, kommt mit den zusätzlichen Kopien des Chors, jede von einem eigenen Ort. Standard: aus. Alles außer Raids wird von der Zahl unten gedeckelt.</DNDM.Setting.dndm.angelthreatsChoirCatOther.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirNonRaidMax>Höchstens so viele Kopien einer Bedrohung, die kein Raid ist</DNDM.Setting.dndm.angelthreatsChoirNonRaidMax>
+  <DNDM.Setting.dndm.angelthreatsChoirNonRaidMax.Desc>Ein Tierrudel, Insektenbefall oder Mech-Cluster bekommt höchstens so viele zusätzliche Kopien, egal wie viele Raids die Stufe des Chors bringt (Standard 2).</DNDM.Setting.dndm.angelthreatsChoirNonRaidMax.Desc>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>Verhängnisaltar Mk. I: Abklingzeit (Tage)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>Tage, bis der Altar die nächste Bedrohung rufen kann (Standard 3).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>Verhängnisaltar Mk. II: Abklingzeit (Tage)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>
@@ -1444,6 +1480,7 @@
   <DNDM.SettingCat.AngelsVoidLure>Engels-Leerenköder</DNDM.SettingCat.AngelsVoidLure>
   <DNDM.SettingCat.Angelsbuildingssky>Engels-Gebäude: Himmel</DNDM.SettingCat.Angelsbuildingssky>
   <DNDM.SettingCat.Angelsthreatsbuildings>Engels-Bedrohungen: Gebäude</DNDM.SettingCat.Angelsthreatsbuildings>
+  <DNDM.SettingCat.Angelsthreatswhatcounts>Engels-Bedrohungen: Was zählt</DNDM.SettingCat.Angelsthreatswhatcounts>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
@@ -1456,6 +1493,7 @@
   <DNDM.SettingCat.Colourandschedule>Farbe und Zeitplan</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Deckung</DNDM.SettingCat.Cover>
   <DNDM.SettingCat.Decaybuildings>Verfall-Gebäude</DNDM.SettingCat.Decaybuildings>
+  <DNDM.SettingCat.Devicesaddup>Geräte addieren sich</DNDM.SettingCat.Devicesaddup>
   <DNDM.SettingCat.Devilsbuildingsfortune>Teufels-Gebäude: Glück</DNDM.SettingCat.Devilsbuildingsfortune>
   <DNDM.SettingCat.FeatherFloor>Federboden</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fruchtboden</DNDM.SettingCat.FertileFloor>

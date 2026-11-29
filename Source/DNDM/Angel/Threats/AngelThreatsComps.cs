@@ -74,10 +74,11 @@ namespace DNDM
             {
                 float now = DNDMThreatPoints.FactorFor(parent.Map);
                 return "DNDM_AngelThreats_HeraldInspect".Translate(DNDMText.Dec(m.HeraldFactor(Tier), "0.##"), DNDMText.Dec(now, "0.##"),
-                    Mathf.RoundToInt(DNDMThreatPoints.MaxPoints)).Resolve();
+                    Mathf.RoundToInt(DNDMThreatPoints.MaxPoints)).Resolve() + "\n" + "DNDM_AngelThreats_CatsHerald".Translate(m.CatList(m.heraldCat)).Resolve();
             }
             if (fam == "Choir")
-                return "DNDM_AngelThreats_ChoirInspect".Translate(m.ChoirExtra(Tier), (m.choirShare * 100f).ToString("0")).Resolve();
+                return "DNDM_AngelThreats_ChoirInspect".Translate(m.ChoirExtra(Tier), (m.choirShare * 100f).ToString("0")).Resolve()
+                       + "\n" + "DNDM_AngelThreats_CatsChoir".Translate(m.CatList(m.choirCat), m.choirNonRaidMax).Resolve();
             return null;
         }
     }
@@ -301,6 +302,34 @@ namespace DNDM
                    || typeof(IncidentWorker_Infestation).IsAssignableFrom(w) || typeof(IncidentWorker_MechCluster).IsAssignableFrom(w);
         }
 
+        static readonly Dictionary<IncidentDef, AngelThreatCat?> catCache = new Dictionary<IncidentDef, AngelThreatCat?>();
+
+        /// <summary>The kind of threat an incident is (raid, manhunters, infestation, mech cluster, anomaly, other); null = not a threat, never touched.</summary>
+        public static AngelThreatCat? CategoryOf(IncidentDef d)
+        {
+            if (d == null) return null;
+            if (catCache.TryGetValue(d, out var c)) return c;
+            c = ComputeCategory(d);
+            catCache[d] = c;
+            return c;
+        }
+
+        static AngelThreatCat? ComputeCategory(IncidentDef d)
+        {
+            Type w = d.workerClass;
+            if (w == null || typeof(IncidentWorker_RaidFriendly).IsAssignableFrom(w)) return null;
+            if (typeof(IncidentWorker_Raid).IsAssignableFrom(w)) return AngelThreatCat.Raid;
+            if (typeof(IncidentWorker_AggressiveAnimals).IsAssignableFrom(w) || typeof(IncidentWorker_AnimalInsanityMass).IsAssignableFrom(w)
+                || typeof(IncidentWorker_AnimalInsanitySingle).IsAssignableFrom(w)) return AngelThreatCat.Manhunter;
+            if (typeof(IncidentWorker_Infestation).IsAssignableFrom(w)) return AngelThreatCat.Infestation;
+            if (typeof(IncidentWorker_MechCluster).IsAssignableFrom(w)) return AngelThreatCat.MechCluster;
+            if (!IsThreat(d)) return null;
+            bool anomaly = false;
+            try { anomaly = d.IsAnomalyIncident || (d.modContentPack != null && d.modContentPack.IsOfficialMod && ExpansionDefOf.Anomaly?.linkedMod == d.modContentPack.PackageId); }
+            catch (Exception) { }
+            return anomaly ? AngelThreatCat.Anomaly : AngelThreatCat.Other;
+        }
+
         static bool NeedsPoints(IncidentDef d)
         {
             if (d.category != null && d.category.needsParmsPoints) return true;
@@ -419,6 +448,10 @@ namespace DNDM
         }
 
         [ThreadStatic] static int quiet;
+        [ThreadStatic] static int firing;
+
+        /// <summary>True while one of the Angel's buildings fires a threat itself (the Herald's category switches leave those points alone).</summary>
+        public static bool AnyFiring => firing > 0;
 
         /// <summary>True while the Summoning Circle or the Trumpet fires: the Choir leaves these raids alone (unless its setting says otherwise).</summary>
         public static bool OwnFiring => quiet > 0;
@@ -431,10 +464,15 @@ namespace DNDM
         public static bool Fire(IncidentDef def, IncidentParms parms, bool choirJoins = true)
         {
             if (def == null || parms == null) return false;
-            if (choirJoins) return Find.Storyteller.TryFire(new FiringIncident(def, null, parms));
-            quiet++;
-            try { return Find.Storyteller.TryFire(new FiringIncident(def, null, parms)); }
-            finally { quiet--; }
+            firing++;
+            try
+            {
+                if (choirJoins) return Find.Storyteller.TryFire(new FiringIncident(def, null, parms));
+                quiet++;
+                try { return Find.Storyteller.TryFire(new FiringIncident(def, null, parms)); }
+                finally { quiet--; }
+            }
+            finally { firing--; }
         }
     }
 }

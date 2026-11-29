@@ -5,6 +5,16 @@
   <DNDM_AngelThreats_HeraldInspect>Dieser Herold vervielfacht die Bedrohungspunkte x{0}; auf dieser Karte sind sie jetzt insgesamt x{1} (höchstens {2} Punkte).</DNDM_AngelThreats_HeraldInspect>
   <DNDM_AngelThreats_ChoirInspect>Jeder feindliche Raid hier bringt {0} weitere mit, jeder mit {1} % seiner Punkte.</DNDM_AngelThreats_ChoirInspect>
   <DNDM_AngelThreats_ChoirLetter>Der Engels-Chor singt, und {0} weitere Raids derselben Fraktion antworten von anderen Seiten der Karte. Gemeinschaft, wie vorgesehen.</DNDM_AngelThreats_ChoirLetter>
+  <DNDM_AngelThreats_ChoirLetterOther>Der Chor der Engel singt, und {0} weitere derselben Art tauchen von anderen Seiten der Karte auf. Gemeinsamkeit, wie vorgesehen.</DNDM_AngelThreats_ChoirLetterOther>
+  <DNDM_AngelThreats_CatsHerald>Zählt für: {0}.</DNDM_AngelThreats_CatsHerald>
+  <DNDM_AngelThreats_CatsChoir>Bringt Begleitung zu: {0}. Außer bei Raids höchstens {1} zusätzliche Kopien.</DNDM_AngelThreats_CatsChoir>
+  <DNDM_AngelThreats_CatNone>nichts, die Engel machen Pause</DNDM_AngelThreats_CatNone>
+  <DNDM_AngelThreats_Cat_Raid>Raids</DNDM_AngelThreats_Cat_Raid>
+  <DNDM_AngelThreats_Cat_Manhunter>Tierrudel</DNDM_AngelThreats_Cat_Manhunter>
+  <DNDM_AngelThreats_Cat_Infestation>Insektenbefälle</DNDM_AngelThreats_Cat_Infestation>
+  <DNDM_AngelThreats_Cat_MechCluster>Mech-Cluster</DNDM_AngelThreats_Cat_MechCluster>
+  <DNDM_AngelThreats_Cat_Anomaly>Anomalie-Bedrohungen</DNDM_AngelThreats_Cat_Anomaly>
+  <DNDM_AngelThreats_Cat_Other>sonstige Bedrohungen</DNDM_AngelThreats_Cat_Other>
   <DNDM_AngelThreats_DoomCall>Bedrohung rufen</DNDM_AngelThreats_DoomCall>
   <DNDM_AngelThreats_DoomCallDesc>Wähle eine Bedrohung, die auf dieser Karte gerade passieren kann. Sie kommt sofort, mit x{0} der Bedrohungspunkte der Karte.</DNDM_AngelThreats_DoomCallDesc>
   <DNDM_AngelThreats_DoomCooling>Wieder bereit in {0}.</DNDM_AngelThreats_DoomCooling>

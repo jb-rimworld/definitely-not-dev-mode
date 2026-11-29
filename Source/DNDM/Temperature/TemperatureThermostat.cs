@@ -1,5 +1,7 @@
+using System;
 using System.Collections.Generic;
 using System.Text;
+using HarmonyLib;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -22,6 +24,32 @@ namespace DNDM
         public static bool strict = true;
         /// <summary>true: powered devices only work while connected to a powered grid.</summary>
         public static bool requirePower = false;
+        /// <summary>true (2.2): the devices of one room add up (each adds its target minus <see cref="neutral"/>); false: the last one wins.</summary>
+        public static bool stack = true;
+        /// <summary>The room temperature a device adds nothing to (°C).</summary>
+        public static float neutral = 21f;
+        /// <summary>Highest room temperature the devices may reach; 1000 is the game's own limit (anything above needs the setter patch).</summary>
+        public static float capHot = 2000f;
+        /// <summary>The highest temperature a room can have right now.</summary>
+        public static float MaxRoom => Mathf.Max(MaxTemp, capHot);
+    }
+
+    /// <summary>
+    /// The game clamps every room temperature to -273.15 .. 1000 °C. With "Highest room temperature" above 1000 the clamp's upper end is
+    /// ours (only while the Temperature area works, so nothing else in the game changes).
+    /// </summary>
+    [HarmonyPatch]
+    static class Patch_RoomTempCap
+    {
+        static readonly AccessTools.FieldRef<RoomTempTracker, float> temp = AccessTools.FieldRefAccess<RoomTempTracker, float>("temperatureInt");
+        static System.Reflection.MethodBase TargetMethod() => AccessTools.PropertySetter(typeof(RoomTempTracker), nameof(RoomTempTracker.Temperature));
+
+        static bool Prefix(RoomTempTracker __instance, float value)
+        {
+            if (TempRuntime.capHot <= TempRuntime.MaxTemp || !DNDMAreas.Works("Temperature")) return true;
+            temp(__instance) = Mathf.Clamp(value, TempRuntime.MinTemp, TempRuntime.capHot);
+            return false;
+        }
     }
 
     public class CompProperties_DNDMThermostat : CompProperties
@@ -107,7 +135,33 @@ namespace DNDM
             float target = Target;
             ThermostatMode mode = TempRuntime.strict ? ThermostatMode.Both : Props.mode;
             SetRoom(room, target, mode);
-            if (TempRuntime.reach > 0) SetNeighbours(room, target, mode);
+            if (TempRuntime.reach > 0)
+            {
+                CollectNeighbours(room);
+                for (int n = 0; n < scratch.Count; n++) SetRoom(scratch[n], target, mode);
+                scratch.Clear();
+            }
+        }
+
+        /// <summary>
+        /// Stacking pass (2.2): adds what this device contributes (its target minus the neutral temperature) to its room, and to the rooms
+        /// behind its doors with "reach". Allocation free (the accumulator is the map's).
+        /// </summary>
+        public void Contribute(Thermostats acc)
+        {
+            Room room;
+            if (GetStatus(out room) != Status.Ok) return;
+            float delta = Target - TempRuntime.neutral;
+            ThermostatMode mode = TempRuntime.strict ? ThermostatMode.Both : Props.mode;
+            if (mode == ThermostatMode.HeatOnly && delta <= 0f) return;
+            if (mode == ThermostatMode.CoolOnly && delta >= 0f) return;
+            acc.Add(room, delta, mode);
+            if (TempRuntime.reach > 0)
+            {
+                CollectNeighbours(room);
+                for (int n = 0; n < scratch.Count; n++) acc.Add(scratch[n], delta, mode);
+                scratch.Clear();
+            }
         }
 
         static void SetRoom(Room r, float target, ThermostatMode mode)
@@ -125,7 +179,7 @@ namespace DNDM
         }
 
         /// <summary>The rooms behind this room's doors (and the doorway rooms themselves). Capped at 32 rooms.</summary>
-        static void SetNeighbours(Room room, float target, ThermostatMode mode)
+        static void CollectNeighbours(Room room)
         {
             scratch.Clear();
             List<District> districts = room.Districts;
@@ -156,8 +210,6 @@ namespace DNDM
                     }
                 }
             }
-            for (int n = 0; n < scratch.Count; n++) SetRoom(scratch[n], target, mode);
-            scratch.Clear();
         }
 
         public override string CompInspectStringExtra()
@@ -180,7 +232,18 @@ namespace DNDM
             }
             if (target > WarnHigh || target < WarnLow)
                 sb.AppendLine().Append("DNDM_Temp_Insp_Warn".Translate().ToString());
-            if (target > AutoIgnition)
+            if (TempRuntime.stack)
+                sb.AppendLine().Append("DNDM_Temp_Insp_Adds".Translate(DNDMText.Dec(target - TempRuntime.neutral, "+0.#;-0.#;0"), TempRuntime.neutral.ToStringTemperature("F0")).ToString());
+            float shown = target;
+            if (TempRuntime.stack && parent.Spawned)
+            {
+                if (GetStatus(out room) == Status.Ok && DNDMMaps.Thermostats(parent.Map)?.TotalFor(room, out float total, out int n) == true && n >= 2)
+                {
+                    sb.AppendLine().Append("DNDM_Temp_Insp_Total".Translate(total.ToStringTemperature("F0"), n, TempRuntime.MaxRoom.ToStringTemperature("F0")).ToString());
+                    shown = Mathf.Max(shown, total);
+                }
+            }
+            if (shown > AutoIgnition)
                 sb.AppendLine().Append("DNDM_Temp_Insp_Fire".Translate().ToString());
             return sb.ToString();
         }
@@ -219,6 +282,31 @@ namespace DNDM
     {
         readonly List<CompDNDMThermostat> comps = new List<CompDNDMThermostat>();
 
+        struct Acc { public float sum; public int n; public bool allHeat, allCool; }
+        readonly Dictionary<Room, Acc> acc = new Dictionary<Room, Acc>();
+        readonly Dictionary<Room, (float total, int n)> totals = new Dictionary<Room, (float, int)>();
+
+        /// <summary>One device's contribution to a room (stacking pass).</summary>
+        public void Add(Room room, float delta, ThermostatMode mode)
+        {
+            if (room == null || room.Dereferenced || room.UsesOutdoorTemperature) return;
+            if (!acc.TryGetValue(room, out var a)) a = new Acc { allHeat = true, allCool = true };
+            a.sum += delta;
+            a.n++;
+            if (mode != ThermostatMode.HeatOnly) a.allHeat = false;
+            if (mode != ThermostatMode.CoolOnly) a.allCool = false;
+            acc[room] = a;
+        }
+
+        /// <summary>The temperature the devices of the last pass set for a room and how many of them there were.</summary>
+        public bool TotalFor(Room room, out float total, out int n)
+        {
+            total = 0f; n = 0;
+            if (room == null || !totals.TryGetValue(room, out var t)) return false;
+            total = t.total; n = t.n;
+            return true;
+        }
+
         public void Register(CompDNDMThermostat c)
         {
             if (!comps.Contains(c)) comps.Add(c);
@@ -237,11 +325,52 @@ namespace DNDM
             // Vanilla equalises room temperatures at ticks % 120 == 7 (MapTemperature). With the default interval of 120 we
             // run one tick later, so the room sits at the target for the other 119 ticks.
             if ((Find.TickManager.TicksGame - 8) % interval != 0) return;
+            Pass();
+        }
+
+        /// <summary>One thermostat pass now (the tick calls it on schedule; tests call it directly).</summary>
+        public void Pass()
+        {
+            if (comps.Count == 0) return;
+            if (TempRuntime.stack) { StackPass(); return; }
             for (int i = 0; i < comps.Count; i++)
             {
                 CompDNDMThermostat c = comps[i];
                 if (c.parent.Spawned && !(DNDMAreas.OffStopsStanding && DNDMAreas.Stopped(c.parent))) c.DoWork();
             }
+        }
+
+        /// <summary>
+        /// Stacking pass: every working device adds (target - neutral) to its room; the room is set to neutral + the sum, within -273.15 and
+        /// the highest room temperature. One device = exactly its target, as before. Devices that only heat (or only cool, strict mode off)
+        /// never pull a room the other way.
+        /// </summary>
+        void StackPass()
+        {
+            acc.Clear();
+            for (int i = 0; i < comps.Count; i++)
+            {
+                CompDNDMThermostat c = comps[i];
+                if (c.parent.Spawned && !(DNDMAreas.OffStopsStanding && DNDMAreas.Stopped(c.parent))) c.Contribute(this);
+            }
+            totals.Clear();
+            float neutral = TempRuntime.neutral;
+            foreach (var kv in acc)
+            {
+                Room r = kv.Key;
+                if (r.Dereferenced || r.UsesOutdoorTemperature) continue;
+                Acc a = kv.Value;
+                float want = Mathf.Clamp(neutral + a.sum, TempRuntime.MinTemp, TempRuntime.MaxRoom);
+                totals[r] = (want, a.n);
+                if (!TempRuntime.strict)
+                {
+                    float cur = r.Temperature;
+                    if (a.allHeat && cur >= want) continue;
+                    if (a.allCool && cur <= want) continue;
+                }
+                r.Temperature = want;
+            }
+            acc.Clear();
         }
     }
 

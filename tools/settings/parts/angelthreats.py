@@ -51,6 +51,27 @@ nb("choirAllLetters", _AT + "ChoirAllLetters", "One letter per extra raid",
    "Off (default): the first raid's letter says how many more are coming; on: every extra raid sends its own letter.",
    "Ein Brief pro zusätzlichem Raid", "Aus (Standard): Der Brief des ersten Raids sagt, wie viele noch kommen; an: Jeder zusätzliche Raid schickt einen eigenen Brief.")
 
+_CATS = [("Raid", "Raids", "Raids"), ("Manhunter", "Manhunter packs and animal madness", "Rudel wild gewordener Tiere und Tierwahn"),
+         ("Infestation", "Infestations", "Insektenbefälle"), ("MechCluster", "Mech clusters", "Mech-Cluster"),
+         ("Anomaly", "Anomaly threats (shamblers, revenants, fleshbeasts ...)", "Anomalie-Bedrohungen (Shambler, Revenants, Fleischbestien ...)"),
+         ("Other", "Other threats (crashed ship parts, modded threats ...)", "Sonstige Bedrohungen (Schiffsteile, Mod-Bedrohungen ...)")]
+group("Angel's threats: what counts", "Engels-Bedrohungen: Was zählt")
+for _i, (_c, _en, _de) in enumerate(_CATS):
+    nb("heraldCat[%d]" % _i, _AT + "HeraldCat" + _c, "Herald counts for: " + _en,
+       "On (default): the Herald's factor applies to this kind of threat. Off: those threats come with the points they would have had without a Herald. Approximate: a Herald's factor that the points cap clipped is taken out as a whole, and quest threats and what the Doom Altar, Summoning Circle and Trumpet fire are left alone.",
+       "Herold zählt für: " + _de,
+       "An (Standard): Der Faktor des Herolds gilt für diese Art von Bedrohung. Aus: Sie kommt mit den Punkten, die sie ohne Herold gehabt hätte. Ungefähr: Ein Faktor, den die Punktegrenze gekappt hat, wird ganz herausgerechnet; Quest-Bedrohungen und das, was Verhängnisaltar, Beschwörungskreis und Posaune auslösen, bleiben unberührt.")
+for _i, (_c, _en, _de) in enumerate(_CATS):
+    _on = _c in ("Raid", "Manhunter")
+    nb("choirCat[%d]" % _i, _AT + "ChoirCat" + _c, "Choir brings company to: " + _en,
+       "On: every threat of this kind that the storyteller (or the Doom Altar) sends arrives with the Choir's extra copies, each from its own spot. Default: %s. Anything but raids is capped by the number below." % ("on" if _on else "off"),
+       "Chor bringt Begleitung zu: " + _de,
+       "An: Jede Bedrohung dieser Art, die der Erzähler (oder der Verhängnisaltar) schickt, kommt mit den zusätzlichen Kopien des Chors, jede von einem eigenen Ort. Standard: %s. Alles außer Raids wird von der Zahl unten gedeckelt." % ("an" if _on else "aus"))
+nrow("I", "choirNonRaidMax", _AT + "ChoirNonRaidMax", (1, 10), "Most extra copies of a threat that is not a raid",
+     "A manhunter pack, infestation or mech cluster gets at most this many extra copies, however many raids the Choir's tier brings (default 2).",
+     "Höchstens so viele Kopien einer Bedrohung, die kein Raid ist",
+     "Ein Tierrudel, Insektenbefall oder Mech-Cluster bekommt höchstens so viele zusätzliche Kopien, egal wie viele Raids die Stufe des Chors bringt (Standard 2).")
+
 group("Angel's Doom Altar", "Engels-Verhängnisaltar")
 for _i in range(3):
     nrow("F", "doomCooldown[%d]" % _i, _AT + "DoomCooldownMk" + R[_i], (0, 30), "Doom Altar Mk. %s: cooldown (days)" % R[_i],

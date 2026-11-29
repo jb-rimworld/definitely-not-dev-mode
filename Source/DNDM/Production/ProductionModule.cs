@@ -14,12 +14,13 @@ namespace DNDM
     /// no ingredients, no skill, less work, and give more output. No defs of its own, no Architect entry.
     ///
     /// What counts as an "ordinary crafting recipe" (everything else is left strictly alone):
-    ///  - plain <see cref="RecipeWorker"/> (no custom worker class), at least one product, every product an Item
+    ///  - plain <see cref="RecipeWorker"/> (no custom worker class), at least one product, every product an Item (or a packable building)
     ///  - no special products (butchering, smelting), no hediff changes (surgery), no mech/gestation recipes
     /// Safety rules baked in:
     ///  - recipes whose products are made from stuff, "productHasIngredientStuff" or use an unfinished thing can never
     ///    go to zero ingredients (the crafting code dereferences the dominant ingredient); they keep ONE stuff ingredient
-    ///  - non-stackable products (weapons, apparel, art) are not multiplied (a stack of 5 rifles does not exist)
+    ///  - non-stackable products (weapons, apparel, art, packed buildings) cannot have a stack of 5: since 2.2 they are made several
+    ///    times at runtime instead (Prod_OutputPatch, setting "also for single items"); oversize stacks are split there too
     ///  - items whose market value is (or could become) derived from their recipe get that value pinned first, so
     ///    trade prices, quest rewards and colony wealth do not silently collapse
     ///  - work of stuff-dependent recipes (workAmount &lt; 0, product made from stuff) is scaled by a narrow postfix on
@@ -43,6 +44,10 @@ namespace DNDM
         public bool zeroSkills = true;
         public float workFactor = 0.5f;
         public float outputFactor = 2f;
+        /// <summary>2.2: single-stack products (weapons, apparel, packed buildings) are made several times at factors above 1.</summary>
+        public bool outputSingles = true;
+        /// <summary>2.2: most extra copies of a single item per finished bill.</summary>
+        public int outputMaxExtra = 20;
         public string excludedMods = "";
 
         static readonly FieldInfo PremultipliedField = AccessTools.Field(typeof(RecipeDef), "premultipliedSmallIngredients");
@@ -128,7 +133,12 @@ namespace DNDM
             if (r.addsHediff != null || r.removesHediff != null || r.changesHediffLevel != null || r.addsHediffOnFailure != null) return false;
             if (r.mechanitorOnlyRecipe || r.gestationCycles != 0 || r.mechResurrection || r.formingTicks != 0) return false;
             foreach (var p in r.products)
-                if (p == null || p.thingDef == null || p.thingDef.category != ThingCategory.Item) return false;
+            {
+                if (p == null || p.thingDef == null) return false;
+                if (p.thingDef.category == ThingCategory.Item) continue;
+                if (p.thingDef.category == ThingCategory.Building && p.thingDef.Minifiable) continue;   // 2.2: recipes that make packed buildings
+                return false;
+            }
             return true;
         }
 
@@ -164,6 +174,16 @@ namespace DNDM
             }
             modifiedCount = changed;
             eligibleCount = work.Count;
+
+            // the runtime side of the output factor (oversize stacks, single items): only recipes that were in the work list
+            ProdOutput.Recipes.Clear();
+            if (wantOut)
+            {
+                foreach (var r in work) ProdOutput.Recipes.Add(r);
+                ProdOutput.Factor = outputFactor;
+                ProdOutput.Singles = outputSingles;
+                ProdOutput.MaxExtra = Mathf.Clamp(outputMaxExtra, 1, 50);
+            }
         }
 
         Snap SnapOf(RecipeDef r)
@@ -195,6 +215,7 @@ namespace DNDM
                 catch (Exception e) { DNDMLog.Err("Production restore " + r.defName + ": " + e.Message); }
             }
             snaps.Clear();
+            ProdOutput.Recipes.Clear();
             ProdStuffWork.Recipes.Clear();
             ProdStuffWork.Factor = 1f;
         }
@@ -384,6 +405,87 @@ namespace DNDM
                 }
                 catch (Exception e) { DNDMLog.Warn("Production: could not pin value of " + def.defName + ": " + e.Message); }
             }
+        }
+    }
+
+    /// <summary>The recipes the output factor reaches at runtime (<see cref="Prod_OutputPatch"/>) and its live values (filled by Apply).</summary>
+    public static class ProdOutput
+    {
+        public static readonly HashSet<RecipeDef> Recipes = new HashSet<RecipeDef>();
+        public static float Factor = 1f;
+        public static bool Singles = true;
+        public static int MaxExtra = 20;
+        /// <summary>Extra copies the last call made (tests, inspect).</summary>
+        public static int LastExtras;
+    }
+
+    /// <summary>
+    /// Postfix on <c>GenRecipe.MakeRecipeProducts</c> (2.2): the output factor for what the recipe's product counts cannot carry.
+    ///  - a stack above its stack limit (factor x100 on a stackable product) is split into stacks of at most the limit, so no path that
+    ///    spawns the product directly truncates it ("Spawned ... with stackCount ... Truncating");
+    ///  - single-stack products (weapons, apparel, art, packed buildings) are made again: factor 3 gives three of them, each rolled
+    ///    through the game's own product code (own quality, art, style). Factors below 1 never go under one.
+    /// Only for recipes of <see cref="ProdOutput.Recipes"/> (one HashSet lookup for everything else). The extras come after the primary
+    /// products, so what the game hauls to the bill's storage is still the first product.
+    /// </summary>
+    [HarmonyPatch]
+    static class Prod_OutputPatch
+    {
+        [ThreadStatic] static int depth;
+        static MethodBase target;
+
+        static bool Prepare()
+        {
+            target = AccessTools.Method(typeof(GenRecipe), nameof(GenRecipe.MakeRecipeProducts));
+            if (target == null) DNDMLog.Warn("GenRecipe.MakeRecipeProducts not found - the output factor stays on the recipe counts.");
+            return target != null;
+        }
+
+        static MethodBase TargetMethod() => target;
+
+        static void Postfix(RecipeDef recipeDef, Pawn worker, List<Thing> ingredients, Thing dominantIngredient, IBillGiver billGiver,
+                            Precept_ThingStyle precept, ThingStyleDef style, int? overrideGraphicIndex, ref IEnumerable<Thing> __result)
+        {
+            if (depth > 0 || ProdOutput.Recipes.Count == 0 || recipeDef == null || !ProdOutput.Recipes.Contains(recipeDef) || __result == null) return;
+            if (recipeDef == ReplicatorModule.Recipe || !DNDMAreas.Works("Production")) return;
+            depth++;
+            try
+            {
+                var list = new List<Thing>(__result);
+                int extras = 0;
+                bool hasSingle = false;
+                for (int i = 0; i < list.Count; i++)
+                {
+                    var t = list[i];
+                    if (t == null) continue;
+                    if (t.def.stackLimit <= 1) hasSingle = true;
+                }
+                if (ProdOutput.Singles && hasSingle && ProdOutput.Factor > 1.0001f)
+                {
+                    int copies = Mathf.Clamp(GenMath.RoundRandom(ProdOutput.Factor), 1, 1 + ProdOutput.MaxExtra);
+                    for (int c = 1; c < copies; c++)
+                    {
+                        // the game's own product code again: quality, art and style are rolled per copy
+                        foreach (var more in GenRecipe.MakeRecipeProducts(recipeDef, worker, ingredients, dominantIngredient, billGiver, precept, style, overrideGraphicIndex))
+                        {
+                            if (more != null && more.def.stackLimit <= 1) { list.Add(more); extras++; }
+                            else more?.Destroy();
+                        }
+                    }
+                }
+                int n = list.Count;
+                for (int i = 0; i < n; i++)
+                {
+                    var t = list[i];
+                    if (t == null || t.def.stackLimit <= 1) continue;
+                    int limit = t.def.stackLimit;
+                    while (t.stackCount > limit) list.Add(t.SplitOff(limit));
+                }
+                ProdOutput.LastExtras = extras;
+                __result = list;
+            }
+            catch (Exception e) { OtherMods.Once("prod output", "Production output factor (runtime) failed: " + e.Message); }
+            finally { depth--; }
         }
     }
 

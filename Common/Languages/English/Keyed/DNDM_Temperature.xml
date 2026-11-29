@@ -13,6 +13,8 @@
   <DNDM_Temp_Insp_Outdoors>Too much sky: this room counts as outdoors, so there is nothing to condition. Close the roof.</DNDM_Temp_Insp_Outdoors>
   <DNDM_Temp_Insp_Warn>WARNING: colonists in this room will not survive this for long. Neither will most things that were once alive.</DNDM_Temp_Insp_Warn>
   <DNDM_Temp_Insp_Fire>Above 240 °C anything flammable in this room catches fire by itself. Wooden walls included.</DNDM_Temp_Insp_Fire>
+  <DNDM_Temp_Insp_Adds>Adds {0} to the room, counted from {1}.</DNDM_Temp_Insp_Adds>
+  <DNDM_Temp_Insp_Total>Room total: {0} from {1} devices (at most {2}). They add up.</DNDM_Temp_Insp_Total>
 
   <!-- Gizmo -->
   <DNDM_Temp_Gizmo_Set>Set temperature</DNDM_Temp_Gizmo_Set>

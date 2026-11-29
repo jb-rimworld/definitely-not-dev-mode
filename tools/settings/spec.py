@@ -418,6 +418,21 @@ row("F", "watts", "Temperature_watts", (0, 5000), "Power per device (W)",
 row("I", "interval", "Temperature_interval", (30, 600), "Thermostat interval (ticks)",
     "How often the devices set the temperature; 120 ticks matches the game's own room equalisation.",
     "Thermostat-Intervall (Ticks)", "Wie oft die Geräte die Temperatur setzen; 120 Ticks entsprechen dem Temperaturausgleich des Spiels.", "step=10", "nerd")
+group("Devices add up", "Geräte addieren sich")
+nb("stack", "dndm.temperatureStack", "Devices add up",
+   "On (default): every device in a room adds its target minus the neutral temperature, so two Hellfires make the room twice as hot (21 + 979 + 979 °C, up to the highest room temperature) and a cooler takes its share off again. A single device behaves exactly as before. Off: the last device to run wins.",
+   "Geräte addieren sich",
+   "An (Standard): Jedes Gerät im Raum trägt sein Ziel minus die neutrale Temperatur bei, zwei Höllenfeuer machen den Raum also doppelt so heiß (21 + 979 + 979 °C, bis zur höchsten Raumtemperatur), und eine Kühlung nimmt ihren Teil wieder weg. Ein einzelnes Gerät verhält sich wie bisher. Aus: Das Gerät, das zuletzt läuft, gewinnt.")
+row("F", "neutral", None, (-50, 100), "Neutral temperature (°C)",
+    "A device adds its target minus this to the room: a campfire at 23 adds +2, a Hellfire at 1000 adds +979, a cooler at -18 adds -39. Default 21.",
+    "Neutrale Temperatur (°C)",
+    "Ein Gerät trägt sein Ziel minus diesen Wert zum Raum bei: Ein Lagerfeuer auf 23 gibt +2, ein Höllenfeuer auf 1000 gibt +979, eine Kühlung auf -18 gibt -39. Standard 21.",
+    "key=dndm.temperatureNeutral", "step=1", "requires=dndm.temperatureStack:on")
+row("F", "capHot", None, (1000, 10000), "Highest room temperature (°C)",
+    "The safety cap for summed devices. The game itself stops at 1000; above that this mod lifts the limit for rooms (floors, walls and colonists have opinions about it). 1000 = vanilla limit. Default 2000.",
+    "Höchste Raumtemperatur (°C)",
+    "Die Sicherheitsgrenze für addierte Geräte. Das Spiel selbst hört bei 1000 auf; darüber hebt diese Mod die Grenze für Räume an (Böden, Wände und Kolonisten haben dazu eine Meinung). 1000 = Grenze von Vanilla. Standard 2000.",
+    "key=dndm.temperatureCapHot", "step=100", "requires=dndm.temperatureStack:on")
 
 # =====================================================================================================================
 section("defense", "DefenseModule", "Defense",
@@ -600,6 +615,15 @@ row("F", "workFactor", "Production_workFactor", (0, 3), "Work amount factor",
 row("L", "outputFactor", "Production_outputFactor", (0.1, 100), "Output factor",
     "Product counts are multiplied and rounded, never below 1.",
     "Ertrags-Faktor", "Produktmengen werden multipliziert und gerundet, nie unter 1.")
+nb("outputSingles", "dndm.productionOutputSingles", "Output factor also for single items",
+   "On (default): products that cannot stack (weapons, apparel, art, packed buildings) are made several times instead of being left alone: x3 gives three of them, each with its own quality. The extras are dropped next to the workbench. Off: only stackable products are multiplied, as before. Factors below 1 never reduce a single item below 1.",
+   "Ertrags-Faktor auch für Einzelstücke",
+   "An (Standard): Produkte, die sich nicht stapeln lassen (Waffen, Kleidung, Kunst, verpackte Gebäude), werden mehrfach hergestellt statt übergangen: x3 gibt drei Stück, jedes mit eigener Qualität. Die zusätzlichen landen neben der Werkbank. Aus: Nur stapelbare Produkte werden vervielfacht, wie bisher. Faktoren unter 1 drücken ein Einzelstück nie unter 1.")
+row("I", "outputMaxExtra", None, (1, 50), "Most extra copies of a single item",
+    "Caps the extra copies per finished bill (factor x100 on a rifle would otherwise make 99 of them). Default 20.",
+    "Höchstens so viele zusätzliche Einzelstücke",
+    "Deckelt die zusätzlichen Stücke je fertigem Auftrag (Faktor x100 auf ein Gewehr würde sonst 99 davon machen). Standard 20.",
+    "key=dndm.productionOutputMaxExtra", "requires=dndm.productionOutputSingles:on")
 
 # =====================================================================================================================
 section("zerobuild", "ZeroBuildModule", "Zero Build",

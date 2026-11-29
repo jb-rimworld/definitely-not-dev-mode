@@ -9,6 +9,13 @@
   <DNDM_Extras_ShelfBase>Stapel pro Feld bei x1 (Vanilla-Regal: 3)</DNDM_Extras_ShelfBase>
   <DNDM_Extras_ShelfMax>Harte Obergrenze pro Feld (Performance-Ventil)</DNDM_Extras_ShelfMax>
   <DNDM_Extras_ShelfPreview>Stapel pro Feld: Mk. I = {0}, Mk. II = {1}, Mk. III = {2}. Jeder Stapel ist ein echtes Objekt auf der Karte, riesige Zahlen kosten also Bildrate. Obergrenze senken, falls das Spiel zu röcheln beginnt.</DNDM_Extras_ShelfPreview>
+  <DNDM_Extras_Packed>{0} (verpackt)</DNDM_Extras_Packed>
+  <DNDM_Extras_Stores>Lagert {0} Sorten ({1} Dinge)</DNDM_Extras_Stores>
+  <DNDM_Extras_StoresMore>+{0} weitere</DNDM_Extras_StoresMore>
+  <DNDM_Extras_StoredItems>Gelagerte Dinge ({0})</DNDM_Extras_StoredItems>
+  <DNDM_Extras_StoredItemsDesc>Listet alles in diesem Regal auf, {0} Sorten und {1} Dinge, statt die Nachzügler zu verstecken. Klick auf eine Zeile wählt eines davon aus.</DNDM_Extras_StoredItemsDesc>
+  <DNDM_Extras_StoredItemsTitle>Gelagert in: {0}</DNDM_Extras_StoredItemsTitle>
+  <DNDM_Extras_StoredItemsRow>Klicken, um ein Beispiel auszuwählen und hinzuspringen.</DNDM_Extras_StoredItemsRow>
 
   <!-- research bank -->
   <DNDM_Extras_On_Bank>Teufels-Forschungsbank: baubar</DNDM_Extras_On_Bank>

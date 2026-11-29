@@ -13,6 +13,8 @@
   <DNDM_Temp_Insp_Outdoors>Zu viel Himmel: Dieser Raum zählt als draußen, also gibt es nichts zu regeln. Dach schließen.</DNDM_Temp_Insp_Outdoors>
   <DNDM_Temp_Insp_Warn>WARNUNG: Kolonisten in diesem Raum überleben das nicht lange. Die meisten Dinge, die mal gelebt haben, auch nicht.</DNDM_Temp_Insp_Warn>
   <DNDM_Temp_Insp_Fire>Über 240 °C fängt alles Brennbare im Raum von selbst Feuer. Holzwände eingeschlossen.</DNDM_Temp_Insp_Fire>
+  <DNDM_Temp_Insp_Adds>Trägt {0} zum Raum bei, gerechnet ab {1}.</DNDM_Temp_Insp_Adds>
+  <DNDM_Temp_Insp_Total>Raum insgesamt: {0} aus {1} Geräten (höchstens {2}). Sie addieren sich.</DNDM_Temp_Insp_Total>
 
   <!-- Schaltfläche -->
   <DNDM_Temp_Gizmo_Set>Temperatur einstellen</DNDM_Temp_Gizmo_Set>

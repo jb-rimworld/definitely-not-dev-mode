@@ -51,6 +51,13 @@ namespace DNDM
         /// <summary>Choir: also the raids of the Summoning Circle and the Trumpet get company (default off: their points are what arrives).</summary>
         public bool choirOwnThreats = false;
 
+        /// <summary>Herald, per category (<see cref="AngelThreatCat"/>): does the Herald's factor count for this kind of threat? Default all on (= 2.1).</summary>
+        public bool[] heraldCat = { true, true, true, true, true, true };
+        /// <summary>Choir, per category: does this kind of threat bring company? Raids and manhunters on, the rest off.</summary>
+        public bool[] choirCat = { true, true, false, false, false, false };
+        /// <summary>Choir: most extra copies of a threat that is not a raid (manhunter pack, infestation ...).</summary>
+        public int choirNonRaidMax = 2;
+
         /// <summary>Doom Altar: cooldown in days per tier.</summary>
         public float[] doomCooldown = { 3f, 1f, 0f };
         /// <summary>Doom Altar: days between threats in "by itself" mode (switched on per altar, off by default).</summary>
@@ -99,6 +106,7 @@ namespace DNDM
         {
             maxPoints = Mathf.Clamp(maxPoints, 500f, 100000f);
             choirShare = Mathf.Clamp(choirShare, 0.1f, 2f);
+            choirNonRaidMax = Mathf.Clamp(choirNonRaidMax, 1, 10);
             doomAutoDays = Mathf.Clamp(doomAutoDays, 0.25f, 60f);
             trumpetFirstDays = Mathf.Clamp(trumpetFirstDays, 0f, 30f);
             trumpetBigChance = Mathf.Clamp01(trumpetBigChance);
@@ -138,6 +146,17 @@ namespace DNDM
         // ---------------- derived values ----------------
         public float HeraldFactor(int tier) => heraldOwn ? heraldFactor[Idx(tier)] : DNDMAngel.Tier(tier);
         public int ChoirExtra(int tier) => Mathf.RoundToInt(choirExtra[Idx(tier)]);
+        /// <summary>Extra copies for a threat of this category (raids: the tier's number; others: at most <see cref="choirNonRaidMax"/>).</summary>
+        public int ChoirExtra(int tier, AngelThreatCat cat) => cat == AngelThreatCat.Raid ? ChoirExtra(tier) : Mathf.Min(ChoirExtra(tier), choirNonRaidMax);
+        /// <summary>"Raids, Manhunters" for the inspect strings: the categories switched on.</summary>
+        public string CatList(bool[] on)
+        {
+            var l = new List<string>();
+            for (int i = 0; i < on.Length; i++) if (on[i]) l.Add(("DNDM_AngelThreats_Cat_" + ((AngelThreatCat)i)).Translate().Resolve());
+            return l.Count == 0 ? "DNDM_AngelThreats_CatNone".Translate().Resolve() : string.Join(", ", l);
+        }
+        public bool HeraldCounts(AngelThreatCat cat) => heraldCat[(int)cat];
+        public bool ChoirCounts(AngelThreatCat cat) => choirCat[(int)cat];
         public int DoomCooldownTicks(int tier) => Mathf.RoundToInt(doomCooldown[Idx(tier)] * GenDate.TicksPerDay);
         public int DoomAutoTicks => Mathf.Max(GenTicks.TickRareInterval, Mathf.RoundToInt(doomAutoDays * GenDate.TicksPerDay));
         public int SummonTicks(int tier) => Mathf.Max(GenTicks.TickRareInterval, Mathf.RoundToInt(summonDays[Idx(tier)] * GenDate.TicksPerDay));
@@ -146,7 +165,7 @@ namespace DNDM
         public int TrumpetFirstTicks => Mathf.RoundToInt(trumpetFirstDays * GenDate.TicksPerDay);
 
         /// <summary>The Herald's threat points factor for a map (1 without a working Herald). Provider of DNDMThreatPoints.</summary>
-        float HeraldFactorFor(Map map)
+        public float HeraldFactorFor(Map map)
         {
             int mask = AngelThreatsCache.Tiers(map, Fam.Herald);
             float f = 1f;
@@ -168,6 +187,9 @@ namespace DNDM
         /// <summary>Time text "2 days" / "5 hours" for inspect strings.</summary>
         public static string Period(int ticks) => Mathf.Max(0, ticks).ToStringTicksToPeriod(allowSeconds: false);
     }
+
+    /// <summary>The kinds of threat the Herald and the Choir tell apart (settings: which ones count).</summary>
+    public enum AngelThreatCat { Raid = 0, Manhunter = 1, Infestation = 2, MechCluster = 3, Anomaly = 4, Other = 5 }
 
     /// <summary>
     /// The best working tier of a family per map (Herald, Choir), refreshed at most every 250 ticks or right after one of the

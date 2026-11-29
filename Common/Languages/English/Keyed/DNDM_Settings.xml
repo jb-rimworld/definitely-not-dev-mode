@@ -307,6 +307,12 @@
   <DNDM.Setting.dndm.temperatureWatts.Desc>Power a device draws while "Devices need power" is on (Cooler Mk. I = 1x, Mk. II = 2x, Mk. III = 4x, Hellfire and Freezer 8x, Ultimate 12x).</DNDM.Setting.dndm.temperatureWatts.Desc>
   <DNDM.Setting.dndm.temperatureInterval>Thermostat interval (ticks)</DNDM.Setting.dndm.temperatureInterval>
   <DNDM.Setting.dndm.temperatureInterval.Desc>How often the devices set the temperature; 120 ticks matches the game's own room equalisation.</DNDM.Setting.dndm.temperatureInterval.Desc>
+  <DNDM.Setting.dndm.temperatureStack>Devices add up</DNDM.Setting.dndm.temperatureStack>
+  <DNDM.Setting.dndm.temperatureStack.Desc>On (default): every device in a room adds its target minus the neutral temperature, so two Hellfires make the room twice as hot (21 + 979 + 979 °C, up to the highest room temperature) and a cooler takes its share off again. A single device behaves exactly as before. Off: the last device to run wins.</DNDM.Setting.dndm.temperatureStack.Desc>
+  <DNDM.Setting.dndm.temperatureNeutral>Neutral temperature (°C)</DNDM.Setting.dndm.temperatureNeutral>
+  <DNDM.Setting.dndm.temperatureNeutral.Desc>A device adds its target minus this to the room: a campfire at 23 adds +2, a Hellfire at 1000 adds +979, a cooler at -18 adds -39. Default 21.</DNDM.Setting.dndm.temperatureNeutral.Desc>
+  <DNDM.Setting.dndm.temperatureCapHot>Highest room temperature (°C)</DNDM.Setting.dndm.temperatureCapHot>
+  <DNDM.Setting.dndm.temperatureCapHot.Desc>The safety cap for summed devices. The game itself stops at 1000; above that this mod lifts the limit for rooms (floors, walls and colonists have opinions about it). 1000 = vanilla limit. Default 2000.</DNDM.Setting.dndm.temperatureCapHot.Desc>
   <DNDM.Setting.dndm.defenseTurrets>Devil's Turret Mk. I to III</DNDM.Setting.dndm.defenseTurrets>
   <DNDM.Setting.dndm.defenseTurrets.Desc>Shown in the architect menu; off hides them (built ones keep shooting unless switched-off areas also stop).</DNDM.Setting.dndm.defenseTurrets.Desc>
   <DNDM.Setting.dndm.defenseTraps>Devil's Spike Trap Mk. I to III</DNDM.Setting.dndm.defenseTraps>
@@ -425,6 +431,10 @@
   <DNDM.Setting.dndm.productionWorkFactor.Desc>1.00 is vanilla, 0 is as fast as the game allows (minimum 1 work unit).</DNDM.Setting.dndm.productionWorkFactor.Desc>
   <DNDM.Setting.dndm.productionOutputFactor>Output factor</DNDM.Setting.dndm.productionOutputFactor>
   <DNDM.Setting.dndm.productionOutputFactor.Desc>Product counts are multiplied and rounded, never below 1.</DNDM.Setting.dndm.productionOutputFactor.Desc>
+  <DNDM.Setting.dndm.productionOutputSingles>Output factor also for single items</DNDM.Setting.dndm.productionOutputSingles>
+  <DNDM.Setting.dndm.productionOutputSingles.Desc>On (default): products that cannot stack (weapons, apparel, art, packed buildings) are made several times instead of being left alone: x3 gives three of them, each with its own quality. The extras are dropped next to the workbench. Off: only stackable products are multiplied, as before. Factors below 1 never reduce a single item below 1.</DNDM.Setting.dndm.productionOutputSingles.Desc>
+  <DNDM.Setting.dndm.productionOutputMaxExtra>Most extra copies of a single item</DNDM.Setting.dndm.productionOutputMaxExtra>
+  <DNDM.Setting.dndm.productionOutputMaxExtra.Desc>Caps the extra copies per finished bill (factor x100 on a rifle would otherwise make 99 of them). Default 20.</DNDM.Setting.dndm.productionOutputMaxExtra.Desc>
   <DNDM.Setting.dndm.zeroBuildFreeMaterials>Buildings cost no materials</DNDM.Setting.dndm.zeroBuildFreeMaterials>
   <DNDM.Setting.dndm.zeroBuildFreeMaterials.Desc>Buildings and floors need no materials; beds keep one unit so nobody complains about sleeping on the ground.</DNDM.Setting.dndm.zeroBuildFreeMaterials.Desc>
   <DNDM.Setting.dndm.zeroBuildEveryoneCanBuild>Anyone can build anything</DNDM.Setting.dndm.zeroBuildEveryoneCanBuild>
@@ -1277,6 +1287,32 @@
   <DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>Off (default): raids called by the Summoning Circle and the Trumpet come alone, with exactly the points those buildings promise; on: the Choir multiplies them as well. The Doom Altar's raids always get company.</DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters>One letter per extra raid</DNDM.Setting.dndm.angelthreatsChoirAllLetters>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>Off (default): the first raid's letter says how many more are coming; on: every extra raid sends its own letter.</DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatRaid>Herald counts for: Raids</DNDM.Setting.dndm.angelthreatsHeraldCatRaid>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatRaid.Desc>On (default): the Herald's factor applies to this kind of threat. Off: those threats come with the points they would have had without a Herald. Approximate: a Herald's factor that the points cap clipped is taken out as a whole, and quest threats and what the Doom Altar, Summoning Circle and Trumpet fire are left alone.</DNDM.Setting.dndm.angelthreatsHeraldCatRaid.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatManhunter>Herald counts for: Manhunter packs and animal madness</DNDM.Setting.dndm.angelthreatsHeraldCatManhunter>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatManhunter.Desc>On (default): the Herald's factor applies to this kind of threat. Off: those threats come with the points they would have had without a Herald. Approximate: a Herald's factor that the points cap clipped is taken out as a whole, and quest threats and what the Doom Altar, Summoning Circle and Trumpet fire are left alone.</DNDM.Setting.dndm.angelthreatsHeraldCatManhunter.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatInfestation>Herald counts for: Infestations</DNDM.Setting.dndm.angelthreatsHeraldCatInfestation>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatInfestation.Desc>On (default): the Herald's factor applies to this kind of threat. Off: those threats come with the points they would have had without a Herald. Approximate: a Herald's factor that the points cap clipped is taken out as a whole, and quest threats and what the Doom Altar, Summoning Circle and Trumpet fire are left alone.</DNDM.Setting.dndm.angelthreatsHeraldCatInfestation.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster>Herald counts for: Mech clusters</DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster.Desc>On (default): the Herald's factor applies to this kind of threat. Off: those threats come with the points they would have had without a Herald. Approximate: a Herald's factor that the points cap clipped is taken out as a whole, and quest threats and what the Doom Altar, Summoning Circle and Trumpet fire are left alone.</DNDM.Setting.dndm.angelthreatsHeraldCatMechCluster.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly>Herald counts for: Anomaly threats (shamblers, revenants, fleshbeasts ...)</DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly.Desc>On (default): the Herald's factor applies to this kind of threat. Off: those threats come with the points they would have had without a Herald. Approximate: a Herald's factor that the points cap clipped is taken out as a whole, and quest threats and what the Doom Altar, Summoning Circle and Trumpet fire are left alone.</DNDM.Setting.dndm.angelthreatsHeraldCatAnomaly.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatOther>Herald counts for: Other threats (crashed ship parts, modded threats ...)</DNDM.Setting.dndm.angelthreatsHeraldCatOther>
+  <DNDM.Setting.dndm.angelthreatsHeraldCatOther.Desc>On (default): the Herald's factor applies to this kind of threat. Off: those threats come with the points they would have had without a Herald. Approximate: a Herald's factor that the points cap clipped is taken out as a whole, and quest threats and what the Doom Altar, Summoning Circle and Trumpet fire are left alone.</DNDM.Setting.dndm.angelthreatsHeraldCatOther.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatRaid>Choir brings company to: Raids</DNDM.Setting.dndm.angelthreatsChoirCatRaid>
+  <DNDM.Setting.dndm.angelthreatsChoirCatRaid.Desc>On: every threat of this kind that the storyteller (or the Doom Altar) sends arrives with the Choir's extra copies, each from its own spot. Default: on. Anything but raids is capped by the number below.</DNDM.Setting.dndm.angelthreatsChoirCatRaid.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatManhunter>Choir brings company to: Manhunter packs and animal madness</DNDM.Setting.dndm.angelthreatsChoirCatManhunter>
+  <DNDM.Setting.dndm.angelthreatsChoirCatManhunter.Desc>On: every threat of this kind that the storyteller (or the Doom Altar) sends arrives with the Choir's extra copies, each from its own spot. Default: on. Anything but raids is capped by the number below.</DNDM.Setting.dndm.angelthreatsChoirCatManhunter.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatInfestation>Choir brings company to: Infestations</DNDM.Setting.dndm.angelthreatsChoirCatInfestation>
+  <DNDM.Setting.dndm.angelthreatsChoirCatInfestation.Desc>On: every threat of this kind that the storyteller (or the Doom Altar) sends arrives with the Choir's extra copies, each from its own spot. Default: off. Anything but raids is capped by the number below.</DNDM.Setting.dndm.angelthreatsChoirCatInfestation.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatMechCluster>Choir brings company to: Mech clusters</DNDM.Setting.dndm.angelthreatsChoirCatMechCluster>
+  <DNDM.Setting.dndm.angelthreatsChoirCatMechCluster.Desc>On: every threat of this kind that the storyteller (or the Doom Altar) sends arrives with the Choir's extra copies, each from its own spot. Default: off. Anything but raids is capped by the number below.</DNDM.Setting.dndm.angelthreatsChoirCatMechCluster.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatAnomaly>Choir brings company to: Anomaly threats (shamblers, revenants, fleshbeasts ...)</DNDM.Setting.dndm.angelthreatsChoirCatAnomaly>
+  <DNDM.Setting.dndm.angelthreatsChoirCatAnomaly.Desc>On: every threat of this kind that the storyteller (or the Doom Altar) sends arrives with the Choir's extra copies, each from its own spot. Default: off. Anything but raids is capped by the number below.</DNDM.Setting.dndm.angelthreatsChoirCatAnomaly.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirCatOther>Choir brings company to: Other threats (crashed ship parts, modded threats ...)</DNDM.Setting.dndm.angelthreatsChoirCatOther>
+  <DNDM.Setting.dndm.angelthreatsChoirCatOther.Desc>On: every threat of this kind that the storyteller (or the Doom Altar) sends arrives with the Choir's extra copies, each from its own spot. Default: off. Anything but raids is capped by the number below.</DNDM.Setting.dndm.angelthreatsChoirCatOther.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirNonRaidMax>Most extra copies of a threat that is not a raid</DNDM.Setting.dndm.angelthreatsChoirNonRaidMax>
+  <DNDM.Setting.dndm.angelthreatsChoirNonRaidMax.Desc>A manhunter pack, infestation or mech cluster gets at most this many extra copies, however many raids the Choir's tier brings (default 2).</DNDM.Setting.dndm.angelthreatsChoirNonRaidMax.Desc>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>Doom Altar Mk. I: cooldown (days)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>Days until the altar can call the next threat (default 3).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>Doom Altar Mk. II: cooldown (days)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>
@@ -1444,6 +1480,7 @@
   <DNDM.SettingCat.AngelsVoidLure>Angel's Void Lure</DNDM.SettingCat.AngelsVoidLure>
   <DNDM.SettingCat.Angelsbuildingssky>Angel's buildings: sky</DNDM.SettingCat.Angelsbuildingssky>
   <DNDM.SettingCat.Angelsthreatsbuildings>Angel's threats: buildings</DNDM.SettingCat.Angelsthreatsbuildings>
+  <DNDM.SettingCat.Angelsthreatswhatcounts>Angel's threats: what counts</DNDM.SettingCat.Angelsthreatswhatcounts>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>
@@ -1456,6 +1493,7 @@
   <DNDM.SettingCat.Colourandschedule>Colour and schedule</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Cover</DNDM.SettingCat.Cover>
   <DNDM.SettingCat.Decaybuildings>Decay buildings</DNDM.SettingCat.Decaybuildings>
+  <DNDM.SettingCat.Devicesaddup>Devices add up</DNDM.SettingCat.Devicesaddup>
   <DNDM.SettingCat.Devilsbuildingsfortune>Devil's buildings: fortune</DNDM.SettingCat.Devilsbuildingsfortune>
   <DNDM.SettingCat.FeatherFloor>Feather Floor</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fertile Floor</DNDM.SettingCat.FertileFloor>

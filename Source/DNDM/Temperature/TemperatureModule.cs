@@ -28,6 +28,12 @@ namespace DNDM
         public bool requirePower = false;
         public float watts = DefWatts;
         public int interval = DefInterval;
+        /// <summary>2.2: the devices of one room add up instead of the last one winning.</summary>
+        public bool stack = true;
+        /// <summary>2.2: the temperature a device adds nothing to.</summary>
+        public float neutral = 21f;
+        /// <summary>2.2: highest room temperature the devices may reach (1000 = the game's own limit).</summary>
+        public float capHot = 2000f;
 
         static readonly FieldInfo basePowerField = typeof(CompProperties_Power).GetField("basePowerConsumption", BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public);
         static readonly FieldInfo allRecipesCachedField = typeof(ThingDef).GetField("allRecipesCached", BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public);
@@ -106,6 +112,11 @@ namespace DNDM
             TempRuntime.reach = reach;
             TempRuntime.strict = strict;
             TempRuntime.requirePower = requirePower;
+            neutral = Mathf.Clamp(neutral, -50f, 100f);
+            capHot = Mathf.Clamp(capHot, 1000f, 10000f);
+            TempRuntime.stack = stack;
+            TempRuntime.neutral = neutral;
+            TempRuntime.capHot = capHot;
 
             foreach (var def in defs)
             {

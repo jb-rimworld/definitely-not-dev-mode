@@ -5,6 +5,16 @@
   <DNDM_AngelThreats_HeraldInspect>This herald multiplies threat points x{0}; on this map they are now x{1} in all (at most {2} points).</DNDM_AngelThreats_HeraldInspect>
   <DNDM_AngelThreats_ChoirInspect>Every enemy raid here brings {0} more, each with {1} % of its points.</DNDM_AngelThreats_ChoirInspect>
   <DNDM_AngelThreats_ChoirLetter>The Angel's Choir sings, and {0} more raids of the same faction answer from other sides of the map. Togetherness, as intended.</DNDM_AngelThreats_ChoirLetter>
+  <DNDM_AngelThreats_ChoirLetterOther>The Angel's Choir sings, and {0} more of the same turn up from other sides of the map. Togetherness, as intended.</DNDM_AngelThreats_ChoirLetterOther>
+  <DNDM_AngelThreats_CatsHerald>Counts for: {0}.</DNDM_AngelThreats_CatsHerald>
+  <DNDM_AngelThreats_CatsChoir>Brings company to: {0}. Apart from raids, at most {1} extra copies.</DNDM_AngelThreats_CatsChoir>
+  <DNDM_AngelThreats_CatNone>nothing, the Angels are on a break</DNDM_AngelThreats_CatNone>
+  <DNDM_AngelThreats_Cat_Raid>raids</DNDM_AngelThreats_Cat_Raid>
+  <DNDM_AngelThreats_Cat_Manhunter>manhunters</DNDM_AngelThreats_Cat_Manhunter>
+  <DNDM_AngelThreats_Cat_Infestation>infestations</DNDM_AngelThreats_Cat_Infestation>
+  <DNDM_AngelThreats_Cat_MechCluster>mech clusters</DNDM_AngelThreats_Cat_MechCluster>
+  <DNDM_AngelThreats_Cat_Anomaly>anomaly threats</DNDM_AngelThreats_Cat_Anomaly>
+  <DNDM_AngelThreats_Cat_Other>other threats</DNDM_AngelThreats_Cat_Other>
   <DNDM_AngelThreats_DoomCall>Call a threat</DNDM_AngelThreats_DoomCall>
   <DNDM_AngelThreats_DoomCallDesc>Pick any threat that can happen on this map right now. It comes at once, with x{0} the map's threat points.</DNDM_AngelThreats_DoomCallDesc>
   <DNDM_AngelThreats_DoomCooling>Ready again in {0}.</DNDM_AngelThreats_DoomCooling>

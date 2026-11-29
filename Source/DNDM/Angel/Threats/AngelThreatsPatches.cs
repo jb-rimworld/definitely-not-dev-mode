@@ -14,15 +14,20 @@ namespace DNDM
     /// setting (the Doom Altar's always). The extras of one raid share the points cap (<see cref="DNDMThreatPoints.MaxPoints"/>) between
     /// them. One combined line in the first letter (setting: every raid its own letter). Re-entrancy guard: the extra raids never bring
     /// company themselves.
-    /// Patched on IncidentWorker_RaidEnemy.TryExecuteWorker (it calls IncidentWorker_Raid.TryExecuteWorker and then counts the raid).
+    /// 2.2: not only raids. Patched on IncidentWorker.TryExecute (every incident passes it); <see cref="AngelThreatsFire.CategoryOf"/>
+    /// sorts the incident (raid, manhunters, infestation, mech cluster, anomaly, other) and the settings say which kinds bring company
+    /// (default: raids and manhunter packs). The extras call the worker's TryExecuteWorker directly (no second tale, no second
+    /// "incident fired" bookkeeping). Extras of non-raid threats are capped by "choirNonRaidMax".
     /// </summary>
-    [HarmonyPatch(typeof(IncidentWorker_RaidEnemy), "TryExecuteWorker")]
+    [HarmonyPatch(typeof(IncidentWorker), nameof(IncidentWorker.TryExecute))]
     static class Patch_AngelChoir
     {
         static int depth;
         static readonly MethodInfo execWorker = AccessTools.Method(typeof(IncidentWorker), "TryExecuteWorker");
         /// <summary>Extra raids the Choir launched successfully since the game started (tests, inspect).</summary>
-        public static int ExtraRaids;
+        public static int ExtraThreats;
+        /// <summary>The kind of threat the last choir call multiplied (tests).</summary>
+        public static AngelThreatCat? LastCategory;
         /// <summary>How many extra raids the last choir call launched (tests).</summary>
         public static int LastExtras;
         /// <summary>The points every extra raid of the last choir call asked for (tests).</summary>
@@ -31,13 +36,14 @@ namespace DNDM
         public struct State
         {
             public bool active;
+            public AngelThreatCat cat;
             public int extra;
             public float points;
             public bool letterLine;
             public string oldText;
         }
 
-        static void Prefix(IncidentParms parms, out State __state)
+        static void Prefix(IncidentWorker __instance, IncidentParms parms, out State __state)
         {
             __state = default;
             if (depth > 0 || parms == null || !(parms.target is Map map)) return;
@@ -45,30 +51,35 @@ namespace DNDM
             {
                 var m = AngelThreatsModule.Instance;
                 if (m == null) return;
+                var cat = AngelThreatsFire.CategoryOf(__instance?.def);
+                if (cat == null || !m.ChoirCounts(cat.Value)) return;
                 int tier = AngelThreatsCache.Best(map, AngelThreatsModule.Fam.Choir);
                 if (tier <= 0) return;
                 if (!m.choirQuests && (parms.quest != null || !parms.questTag.NullOrEmpty())) return;
                 if (!m.choirOwnThreats && AngelThreatsFire.OwnFiring) return;   // Summoning Circle and Trumpet: their own points, no company
-                int n = m.ChoirExtra(tier);
+                int n = m.ChoirExtra(tier, cat.Value);
                 if (n <= 0) return;
                 __state.active = true;
+                __state.cat = cat.Value;
                 __state.extra = n;
                 __state.points = parms.points;
                 __state.oldText = parms.customLetterText;
                 if (!m.choirAllLetters && parms.sendLetter && !parms.silent)
                 {
                     __state.letterLine = true;
-                    AngelThreatsFire.Sign(parms, "DNDM_AngelThreats_ChoirLetter".Translate(n));
+                    AngelThreatsFire.Sign(parms, (cat.Value == AngelThreatCat.Raid ? "DNDM_AngelThreats_ChoirLetter" : "DNDM_AngelThreats_ChoirLetterOther").Translate(n));
                 }
             }
             catch (Exception e) { OtherMods.Once("choir prefix", "Angel's Choir failed: " + e.Message); __state = default; }
         }
 
-        static void Postfix(IncidentWorker_RaidEnemy __instance, IncidentParms parms, bool __result, State __state)
+        static void Postfix(IncidentWorker __instance, IncidentParms parms, bool __result, State __state)
         {
             if (!__state.active) return;
             if (__state.letterLine) parms.customLetterText = __state.oldText;
-            if (!__result || parms.faction == null || !parms.faction.HostileTo(Faction.OfPlayer) || execWorker == null) return;
+            if (!__result || execWorker == null) return;
+            // raids only come along when they are hostile; the other threats have no faction
+            if (__state.cat == AngelThreatCat.Raid && (parms.faction == null || !parms.faction.HostileTo(Faction.OfPlayer))) return;
             var m = AngelThreatsModule.Instance;
             float basePts = __state.points > 0f ? __state.points : parms.points;
             float pts = AngelThreatsModule.Capped(basePts * (m?.choirShare ?? 1f), basePts);
@@ -92,6 +103,7 @@ namespace DNDM
                         c.pawnGroups = null;
                         c.pawnGroupMakerSeed = null;
                         c.pawnCount = 0;
+                        c.pawnKind = parms.pawnKind;
                         c.lord = null;
                         c.gifts = null;
                         c.storeGeneratedNeutralPawns = null;
@@ -109,7 +121,41 @@ namespace DNDM
             }
             finally { depth--; }
             LastExtras = ok;
-            ExtraRaids += ok;
+            LastCategory = __state.cat;
+            ExtraThreats += ok;
         }
+    }
+
+    /// <summary>
+    /// Herald per category (2.2): the Herald's factor sits in the map's threat points, which every storyteller threat reads. For the kinds of
+    /// threat switched off in the settings the factor is taken out again just before the incident runs (points / the Herald's factor).
+    /// Approximate on purpose: a cap that clipped the points earlier, or quest points the storyteller did not make, are not reconstructed
+    /// (quest incidents and the Angel's own buildings' firings are left alone). Runs before the Choir's prefix, so the extras share the same points.
+    /// </summary>
+    [HarmonyPatch(typeof(IncidentWorker), nameof(IncidentWorker.TryExecute))]
+    static class Patch_AngelHeraldCategories
+    {
+        [HarmonyPriority(Priority.First)]
+        static void Prefix(IncidentWorker __instance, IncidentParms parms)
+        {
+            if (parms == null || parms.points <= 0f || !(parms.target is Map map) || AngelThreatsFire.AnyFiring) return;
+            var m = AngelThreatsModule.Instance;
+            if (m == null || !m.Available) return;
+            var cat = AngelThreatsFire.CategoryOf(__instance?.def);
+            if (cat == null || m.HeraldCounts(cat.Value)) return;
+            if (parms.quest != null || !parms.questTag.NullOrEmpty()) return;
+            try
+            {
+                float f = m.HeraldFactorFor(map);
+                if (f <= 1.0001f) return;
+                LastBefore = parms.points;
+                parms.points = Mathf.Max(1f, parms.points / f);
+                LastAfter = parms.points;
+            }
+            catch (Exception e) { OtherMods.Once("herald cats", "Angel's Herald (categories) failed: " + e.Message); }
+        }
+
+        /// <summary>Points before and after the last category correction (tests).</summary>
+        public static float LastBefore, LastAfter;
     }
 }
