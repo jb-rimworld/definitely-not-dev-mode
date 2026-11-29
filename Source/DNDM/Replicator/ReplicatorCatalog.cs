@@ -95,7 +95,8 @@ namespace DNDM
         public static bool IsReplicable(ThingDef d)
         {
             if (d == null || d.thingClass == null || d.graphicData == null) return false;
-            if (d.GetModExtension<DNDMDefExtension>() != null) return false;
+            var dext = d.GetModExtension<DNDMDefExtension>();
+            if (dext != null && !(dext.category == "Armory" && d.category == ThingCategory.Item)) return false;   // 2.2: the Devil's gear may be created
             if (d.race != null || d.plant != null || d.IsCorpse || d.isUnfinishedThing || d.IsBlueprint || d.IsFrame) return false;
             if (d.destroyOnDrop) return false;
             var tc = d.thingClass;
