@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.1.0 (2026-11-29) "The Angel's Update"
+## 2.1.0 (2026-11-29)
 - New architect tab "Angel's", right of the Devil's tab: 41 families of buildings that make the game harder, the way the developers surely meant it. Most come in Mk. I / II / III with their own Angel's factors (x3 / x5 / x10 by default, General page).
 - Angel's threats: Herald (threat points x the Angel's factor, capped), Choir (every raid brings +1 / +2 / +4 more raids of the same faction and kind from other directions), Doom Altar (pick any threat the game knows and fire it now, DLCs and mods included), Summoning Circle (manhunters or mechanoids on a schedule), Trumpet (extra threats from the storyteller's own pool).
 - Angel's sky: Weather Altar (one, two or three map conditions that never end: toxic fallout, volcanic winter, flashstorm, solar flare, psychic drone and whatever your DLCs and mods add), Storm Bell (any weather, forever, with extra lightning), Thermal Seal (the whole map colder or hotter), Lightning Rod (storms that find your home).
