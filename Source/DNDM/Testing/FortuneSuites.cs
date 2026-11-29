@@ -95,6 +95,14 @@ namespace DNDM.Testing
             t.Check(a && b, "Mk. III: no cooldown, two in a row (" + why3 + ")");
             var cmd = fa1.GetGizmos().OfType<Command_Action>().FirstOrDefault(x => x.defaultLabel == "DNDM_Fortune_Call".Translate().ToString());
             t.Check(cmd != null && cmd.Disabled, "the Mk. I gizmo is greyed out during the cooldown");
+            // the off switch: Mk. III (no cooldown) refuses and greys out its gizmo while off, works again when on
+            t.Check(Flick(fa3, false), "the Fortune Altar has an off switch");
+            bool offFired = fc3.TryFire(pod, out string whyOff);
+            var cmdOff = fa3.GetGizmos().OfType<Command_Action>().FirstOrDefault(x => x.defaultLabel == "DNDM_Fortune_Call".Translate().ToString());
+            t.Check(!offFired && cmdOff != null && cmdOff.Disabled, "switched off: nothing fires (" + whyOff + "), the gizmo is greyed out");
+            Flick(fa3, true);
+            var cmdOn = fa3.GetGizmos().OfType<Command_Action>().FirstOrDefault(x => x.defaultLabel == "DNDM_Fortune_Call".Translate().ToString());
+            t.Check(cmdOn != null && !cmdOn.Disabled && fc3.TryFire(pod, out _), "switched on again: the gizmo works and the altar fires");
             Gone(fa1); Gone(fa3);
 
             // 3. Sky Altar: keeps aurora + clear weather; Mk. II ends harmful ones; Mk. III turns them away ----------------------------

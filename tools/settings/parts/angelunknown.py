@@ -16,8 +16,8 @@ for i, dv in enumerate((6, 3, 1)):
          "Tage zwischen zwei Rufen, Mk. %s" % R[i], "Ein Köder Mk. %s ruft so oft eine Anomaly-Bedrohung (Standard alle %d Tage)." % (R[i], dv),
          "hard=0.01,365")
 nb("lureIgnoreMonolith", "dndm.angelunknownLureIgnoreMonolith", "Ignore the monolith level",
-   "Off (default): only threats the monolith level allows answer (a sleeping monolith sends shamblers and cultists); on: any Anomaly threat, from day one.",
-   "Monolith-Stufe ignorieren", "Aus (Standard): Es antworten nur Bedrohungen, die die Monolith-Stufe erlaubt (ein schlafender Monolith schickt Schlurfer und Kultisten); an: jede Anomaly-Bedrohung, ab Tag eins.")
+   "Off (default): only threats the monolith level allows answer (a sleeping monolith sends shamblers and cultists); on: any Anomaly threat, from day one (except the ones that come as a quest, like unnatural darkness: vanilla cannot stage those early).",
+   "Monolith-Stufe ignorieren", "Aus (Standard): Es antworten nur Bedrohungen, die die Monolith-Stufe erlaubt (ein schlafender Monolith schickt Schlurfer und Kultisten); an: jede Anomaly-Bedrohung, ab Tag eins (außer denen, die als Quest kommen, etwa unnatürliche Dunkelheit: die kann das Spiel so früh nicht aufbauen).")
 group("Angel's Containment Breach", "Engels-Eindämmungsleck")
 for i, dv in enumerate((70, 50, 25)):
     nrow("P", "breachStrength[%d]" % i, "dndm.angelunknownBreachStrength%d" % (i + 1), (0, 1), "Containment strength, Mk. %s" % R[i],

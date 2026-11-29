@@ -78,6 +78,7 @@
     <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
     <comps>
       <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Flickable"/>
     </comps>
     <placeWorkers>
       <li>PlaceWorker_TurretTop</li>

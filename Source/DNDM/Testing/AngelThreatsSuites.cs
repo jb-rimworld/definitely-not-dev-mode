@@ -100,6 +100,16 @@ namespace DNDM.Testing
 
         static float Pts(Map map) => StorytellerUtility.DefaultThreatPointsNow(map);
 
+        /// <summary>
+        /// Fires an enemy raid, again up to three more times when vanilla could not (the raid's pawn group or arrival is random and now and
+        /// then finds nothing on the test map; a failed try spawns nothing). The parameters are made fresh for every try.
+        /// </summary>
+        static bool Raid(Func<IncidentParms> parms)
+        {
+            for (int i = 0; i < 4; i++) if (IncidentDefOf.RaidEnemy.Worker.TryExecute(parms())) return true;
+            return false;
+        }
+
         IEnumerable<int> Body(TestContext t, SettingsGuard g)
         {
             var m = AngelThreatsModule.Instance;
@@ -196,8 +206,7 @@ namespace DNDM.Testing
                 s.Clean();
                 g.Set(K + "ChoirQuests", true); Apply();
                 s = new Snap(map);
-                qp = RaidParms(map, foe, 500f); qp.questTag = "dndm_test";
-                ok = IncidentDefOf.RaidEnemy.Worker.TryExecute(qp);
+                ok = Raid(() => { var q = RaidParms(map, foe, 500f); q.questTag = "dndm_test"; return q; });
                 t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 3 && Patch_AngelChoir.LastExtras == 2, "with \"quest raids too\" it brings company (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
                 s.Clean();
                 g.Set(K + "ChoirQuests", false); Apply();
@@ -223,7 +232,8 @@ namespace DNDM.Testing
                 // the extras of one raid share the points cap
                 g.Set(K + "MaxPoints", 600f); Apply();
                 s = new Snap(map);
-                ok = IncidentDefOf.RaidEnemy.Worker.TryExecute(RaidParms(map, foe, 500f));
+                Patch_AngelChoir.LastExtraPoints = 0f;
+                ok = Raid(() => RaidParms(map, foe, 500f));
                 t.Check(ok && Patch_AngelChoir.LastExtras == 2 && Mathf.Abs(Patch_AngelChoir.LastExtraPoints - 300f) < 0.5f,
                     "cap 600: the two extras of a 500-point raid get 300 points each (" + Patch_AngelChoir.LastExtraPoints.ToString("0") + ")");
                 s.Clean();
@@ -250,7 +260,10 @@ namespace DNDM.Testing
                 t.Check(opts.Any(o => o.Item1 == IncidentDefOf.ManhunterPack), "the list holds the manhunter pack");
                 var s = new Snap(map);
                 float p0 = Pts(map);
-                bool ok = c1.Fire(IncidentDefOf.RaidEnemy, out var used);
+                // the raid's faction, group and arrival are random: a try that finds nothing spawns nothing, so try up to four times
+                IncidentParms used = null;
+                bool ok = false;
+                for (int i = 0; i < 4 && !ok; i++) ok = c1.Fire(IncidentDefOf.RaidEnemy, out used);
                 t.Check(ok && used != null && Mathf.Abs(used.points - Mathf.Min(p0 * 3f, Mathf.Max(p0, 20000f))) < 0.5f,
                     "fired an enemy raid with x3 points (" + used?.points.ToString("0.#") + " of " + p0.ToString("0.#") + ")");
                 t.Check(s.NewHostiles().Count > 0, "raiders arrived (" + s.NewHostiles().Count + ")");
@@ -273,9 +286,13 @@ namespace DNDM.Testing
 
                 s = new Snap(map);
                 c3.auto = true;
-                c3.nextAutoTick = Find.TickManager.TicksGame;
                 int before = c3.lastFireTick;
-                yield return 260;
+                // it picks a random threat of its list; one that finds nothing on the test map does not count: up to four rounds
+                for (int i = 0; i < 4 && c3.lastFireTick <= before; i++)
+                {
+                    c3.nextAutoTick = Find.TickManager.TicksGame;
+                    yield return 260;
+                }
                 t.Check(c3.lastFireTick > before && c3.nextAutoTick > Find.TickManager.TicksGame + 4 * GenDate.TicksPerDay,
                     "\"by itself\": it called a threat on its own and waits 5 days for the next (" + (c3.nextAutoTick - Find.TickManager.TicksGame) + " ticks)");
                 c3.auto = false;
@@ -353,8 +370,12 @@ namespace DNDM.Testing
                 ct.last = null;
                 ct.nextTick = Find.TickManager.TicksGame;
                 yield return 260;
-                t.Check(ct.last != null && ct.last.category == IncidentCategoryDefOf.ThreatSmall,
-                    "big chance 0: " + ct.last?.defName + " (" + ct.last?.category?.defName + "; small first, big only when no small one can fire)");
+                // a big one only counts when no small threat can fire on the map right now (refire days of the earlier steps, points):
+                // with chance 0 the pick tries the small ones first, so a direct pick shows which case this is
+                bool smallPossible = !AngelThreatsFire.TrumpetPick(map, 0f, out var direct, out _) || direct?.category == IncidentCategoryDefOf.ThreatSmall;
+                t.Check(ct.last != null && (ct.last.category == IncidentCategoryDefOf.ThreatSmall || !smallPossible),
+                    "big chance 0: " + ct.last?.defName + " (" + ct.last?.category?.defName + "; small first, big only when no small one can fire"
+                    + (smallPossible ? "" : ": none can now, the direct pick is " + direct?.defName) + ")");
                 s.Clean();
                 yield return 30;
                 s.Clean();

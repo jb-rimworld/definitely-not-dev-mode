@@ -96,6 +96,7 @@ namespace DNDM
 
     public class CompDNDMVanity : CompDNDMLiveEffect
     {
+        [JBFramework.KitTransient("registry entry of the mirror, made again in PostSpawnSetup after a load")]
         AngelHomeVanity.Mirror entry;
 
         int Tier => Mathf.Max(1, AngelHomeModule.TierOf(parent.def));
@@ -105,7 +106,7 @@ namespace DNDM
         {
             base.PostSpawnSetup(respawningAfterLoad);
             entry = AngelHomeVanity.Add(parent);
-            entry.active = AngelHomeModule.Instance != null && DNDMAreas.DefWorks(parent.def);
+            entry.active = Active;
             if (!respawningAfterLoad && AngelHomeModule.Instance != null) AngelHomeVanity.DirtyRooms(parent, Radius);
         }
 
@@ -124,11 +125,26 @@ namespace DNDM
             }
         }
 
+        /// <summary>The mirror inverts beauty right now: area works and the off switch is on.</summary>
+        bool Active => AngelHomeModule.Instance != null && DNDMAreas.DefWorks(parent.def) && !DNDMAngel.FlickedOff(parent);
+
         public override void CompTickRare()
         {
             base.CompTickRare();
+            Follow();
+        }
+
+        public override void ReceiveCompSignal(string signal)
+        {
+            base.ReceiveCompSignal(signal);
+            if (DNDMAngel.IsFlickSignal(signal)) Follow();   // at once, not at the next rare tick
+        }
+
+        /// <summary>Takes the mirror's state over into its registry entry; rooms in range recompute their beauty when it changed.</summary>
+        void Follow()
+        {
             if (entry == null || !parent.Spawned) return;
-            bool now = AngelHomeModule.Instance != null && DNDMAreas.DefWorks(parent.def);
+            bool now = Active;
             if (now == entry.active) return;
             entry.active = now;
             AngelHomeVanity.DirtyRooms(parent, Radius);
@@ -144,8 +160,7 @@ namespace DNDM
         {
             if (AngelHomeModule.Instance == null) return null;
             string s = AngelHomeModule.Fmt("DNDM_AngelHome_Inspect_Vanity", DNDMText.Dec(Radius, "0.#"));
-            if (!DNDMAreas.DefWorks(parent.def)) s += " (" + "DNDM_AngelAreaOffStopped".Translate() + ")";
-            return s;
+            return s + DNDMAngel.OffSuffix(parent);
         }
     }
 

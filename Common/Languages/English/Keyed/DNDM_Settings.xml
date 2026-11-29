@@ -1320,7 +1320,7 @@
   <DNDM.Setting.dndm.angelunknownLureDays3>Days between calls, Mk. III</DNDM.Setting.dndm.angelunknownLureDays3>
   <DNDM.Setting.dndm.angelunknownLureDays3.Desc>A Mk. III lure calls one Anomaly threat this often (default every 1 days).</DNDM.Setting.dndm.angelunknownLureDays3.Desc>
   <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>Ignore the monolith level</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>
-  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Off (default): only threats the monolith level allows answer (a sleeping monolith sends shamblers and cultists); on: any Anomaly threat, from day one.</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Off (default): only threats the monolith level allows answer (a sleeping monolith sends shamblers and cultists); on: any Anomaly threat, from day one (except the ones that come as a quest, like unnatural darkness: vanilla cannot stage those early).</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
   <DNDM.Setting.dndm.angelunknownBreachStrength1>Containment strength, Mk. I</DNDM.Setting.dndm.angelunknownBreachStrength1>
   <DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>Holding platforms on a map with a Mk. I breach keep this share of their containment strength (default 70 %).</DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>
   <DNDM.Setting.dndm.angelunknownBreachStrength2>Containment strength, Mk. II</DNDM.Setting.dndm.angelunknownBreachStrength2>

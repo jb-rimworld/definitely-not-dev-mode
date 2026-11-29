@@ -4,4 +4,5 @@
   <DNDM_Aura_Radius>Reicht {0} Felder weit.</DNDM_Aura_Radius>
   <DNDM_Aura_WholeMap>Reicht über die ganze Karte.</DNDM_Aura_WholeMap>
   <DNDM_AngelAreaOffStopped>Dieser Engels-Bereich ist ausgeschaltet und hat aufgehört zu arbeiten (Mod-Einstellungen, „Ausgeschaltete Bereiche stoppen auch, was schon steht“).</DNDM_AngelAreaOffStopped>
+  <DNDM_AngelSwitchedOff>Ausgeschaltet: tut nichts, bis ein Kolonist es wieder einschaltet. Die Engel sind enttäuscht, aber geduldig.</DNDM_AngelSwitchedOff>
 </LanguageData>

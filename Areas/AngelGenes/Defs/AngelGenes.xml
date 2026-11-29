@@ -20,6 +20,9 @@
     <building>
       <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
     </building>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+    </comps>
   </ThingDef>
 
   <DesignatorDropdownGroupDef>

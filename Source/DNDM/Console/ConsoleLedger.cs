@@ -152,6 +152,26 @@ namespace DNDM
             tmpById.Clear();
         }
 
+        /// <summary>
+        /// Right after the pawn's own needs fell (Pawn_NeedsTracker's 150-tick interval, see Patch_ConsoleFrozenNeedsInterval): its kept-full
+        /// needs go back to full at once, so no hunger or rest factor (Angel's Glutton Bell, world rules, genes) ever shows between two
+        /// of the 60-tick top-ups of <see cref="Tick"/>. Kept-full means full.
+        /// </summary>
+        public void TopUpNow(Pawn p)
+        {
+            if (p?.needs == null || frozen.Count == 0) return;
+            int id = p.thingIDNumber;
+            bool any = false;
+            for (int i = 0; i < frozen.Count; i++) if (frozen[i].pawnId == id) { any = true; break; }
+            if (!any || !DNDMAreas.Works("Console")) return;
+            for (int i = 0; i < frozen.Count; i++)
+            {
+                if (frozen[i].pawnId != id) continue;
+                Need n = p.needs.TryGetNeed(frozen[i].need);
+                if (n != null && n.CurLevel < n.MaxLevel) n.CurLevel = n.MaxLevel;
+            }
+        }
+
         /// <summary>Prepare for removal: forgets the ledger, frozen needs and freed pawns (work incapabilities come back at once).</summary>
         public void ClearAll(List<string> report)
         {

@@ -97,6 +97,18 @@ namespace DNDM.Testing
             AngelDlcbTiers.Clear();
             float s3 = plat.GetStatValue(StatDefOf.ContainmentStrength);
             t.Check(Mathf.Abs(s3 - s0 * 0.25f) < 0.05f + Mathf.Abs(s0) * 0.001f, "Mk. III beside it: the strongest counts (" + s3.ToString("0.0") + ", x0.25)");
+            // the off switch: the flick alone refreshes the cached tier (no Clear here)
+            t.Check(Flick(b3, false), "the breach has an off switch");
+            yield return 20;
+            float sF3 = plat.GetStatValue(StatDefOf.ContainmentStrength);
+            Flick(b2, false);
+            yield return 20;
+            float sF0 = plat.GetStatValue(StatDefOf.ContainmentStrength), mtbF0 = ContainmentUtility.InitiateEscapeMtbDays(ent);
+            t.Check(Mathf.Abs(sF3 - s0 * 0.5f) < 0.05f + Mathf.Abs(s0) * 0.001f && Mathf.Abs(sF0 - s0) < 0.01f && Mathf.Abs(mtbF0 - mtb0) < 0.001f * mtb0,
+                "Mk. III switched off: Mk. II counts (" + sF3.ToString("0.0") + "); both off: strength " + sF0.ToString("0.0") + " and MTB " + mtbF0.ToString("0.00") + " back");
+            Flick(b2, true); Flick(b3, true);
+            yield return 20;
+            t.Check(Mathf.Abs(plat.GetStatValue(StatDefOf.ContainmentStrength) - s0 * 0.25f) < 0.05f + Mathf.Abs(s0) * 0.001f, "both on again: Mk. III counts again");
             Gone(b2); Gone(b3);
             AngelDlcbTiers.Clear();
             float sBack = plat.GetStatValue(StatDefOf.ContainmentStrength), mtbBack = ContainmentUtility.InitiateEscapeMtbDays(ent);
@@ -156,6 +168,15 @@ namespace DNDM.Testing
             var w = new Wait();
             foreach (var y in w.Until(() => AngelUnknownLure.Calls > calls0, 1500)) yield return y;
             t.Check(w.Ok, "the lure called by itself within " + w.Ticks + " ticks (" + AngelUnknownLure.LastFired?.defName + ")");
+            // the off switch: no call while off, calls again when on
+            t.Check(Flick(lure, false), "the lure has an off switch");
+            int callsOff = AngelUnknownLure.Calls;
+            yield return 1300;
+            t.Check(AngelUnknownLure.Calls == callsOff, "switched off: no call in 1,300 ticks (" + callsOff + " → " + AngelUnknownLure.Calls + ")");
+            Flick(lure, true);
+            // (no further real call here: with "ignore the monolith level" a call can pick a horror vanilla cannot place yet)
+            t.Check(AngelDlcbComp.Works(lure) && AngelDlcbComp.IsLeader(lure, AngelDlcbTiers.Defs("AngelUnknown", "VoidLure")),
+                "switched on again: it works and leads the map's lures again");
             // a second lure of a lower tier is not the leader
             var lure2 = Keep(Put(map, U("VoidLure", 1), r.Min + new IntVec3(6, 0, 6)));
             t.Check(AngelDlcbComp.IsLeader(lure, AngelDlcbTiers.Defs("AngelUnknown", "VoidLure")) && !AngelDlcbComp.IsLeader(lure2, AngelDlcbTiers.Defs("AngelUnknown", "VoidLure")),

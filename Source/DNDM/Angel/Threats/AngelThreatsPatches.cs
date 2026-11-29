@@ -80,27 +80,31 @@ namespace DNDM
             depth++;
             try
             {
+                // an extra raid that finds nothing on its first try (its pawn group or spawn point are random) gets two more: the Choir
+                // promises its number of raids
                 for (int i = 0; i < __state.extra; i++)
                 {
-                    var c = parms.ShallowCopy();
-                    c.spawnCenter = IntVec3.Invalid;
-                    c.spawnRotation = Rot4.South;
-                    c.pawnGroups = null;
-                    c.pawnGroupMakerSeed = null;
-                    c.pawnCount = 0;
-                    c.lord = null;
-                    c.gifts = null;
-                    c.storeGeneratedNeutralPawns = null;
-                    c.infestationLocOverride = null;
-                    c.mechClusterSketch = null;
-                    c.points = pts;
-                    c.customLetterText = __state.oldText;
-                    c.sendLetter = parms.sendLetter && m != null && m.choirAllLetters;
-                    try
+                    for (int attempt = 0; attempt < 3; attempt++)
                     {
-                        if ((bool)execWorker.Invoke(__instance, new object[] { c })) ok++;
+                        var c = parms.ShallowCopy();
+                        c.spawnCenter = IntVec3.Invalid;
+                        c.spawnRotation = Rot4.South;
+                        c.pawnGroups = null;
+                        c.pawnGroupMakerSeed = null;
+                        c.pawnCount = 0;
+                        c.lord = null;
+                        c.gifts = null;
+                        c.storeGeneratedNeutralPawns = null;
+                        c.infestationLocOverride = null;
+                        c.mechClusterSketch = null;
+                        c.points = pts;
+                        c.customLetterText = __state.oldText;
+                        c.sendLetter = parms.sendLetter && m != null && m.choirAllLetters;
+                        bool done = false;
+                        try { done = (bool)execWorker.Invoke(__instance, new object[] { c }); }
+                        catch (Exception e) { OtherMods.Once("choir extra", "Angel's Choir: an extra raid failed: " + (e.InnerException ?? e).Message); }
+                        if (done) { ok++; break; }
                     }
-                    catch (Exception e) { OtherMods.Once("choir extra", "Angel's Choir: an extra raid failed: " + (e.InnerException ?? e).Message); }
                 }
             }
             finally { depth--; }

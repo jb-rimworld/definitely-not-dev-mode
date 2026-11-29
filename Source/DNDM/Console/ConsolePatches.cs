@@ -21,6 +21,19 @@ namespace DNDM
         }
     }
 
+    /// <summary>Kept-full needs stay full: right after the needs' own 150-tick fall (vanilla runs it in this method), the Console's
+    /// kept-full needs of that pawn are full again (cost for everyone else: one count check, and only on the pawn's need interval).</summary>
+    [HarmonyPatch(typeof(Pawn_NeedsTracker), nameof(Pawn_NeedsTracker.NeedsTrackerTickInterval))]
+    static class Patch_ConsoleFrozenNeedsInterval
+    {
+        static void Postfix(Pawn ___pawn, int delta)
+        {
+            var st = ConsoleState.Instance;
+            if (st == null || st.frozen.Count == 0 || ___pawn == null || !___pawn.IsHashIntervalTick(150, delta)) return;
+            st.TopUpNow(___pawn);
+        }
+    }
+
     [HarmonyPatch(typeof(Pawn), nameof(Pawn.GetDisabledWorkTypes))]
     static class Patch_ConsoleFreedWorkTypes
     {

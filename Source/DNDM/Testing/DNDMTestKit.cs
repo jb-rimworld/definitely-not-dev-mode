@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
+using HarmonyLib;
 using JBFramework;
 using JBFramework.Testing;
 using RimWorld;
@@ -147,6 +148,21 @@ namespace DNDM.Testing
 
         /// <summary>The first thing of a def on a cell.</summary>
         public static Thing At(Map map, IntVec3 c, ThingDef def) => c.GetThingList(map).FirstOrDefault(t => t.def == def);
+
+        static readonly FieldInfo wantSwitchOnField = AccessTools.Field(typeof(CompFlickable), "wantSwitchOn");
+
+        /// <summary>
+        /// Switches a building's CompFlickable like a colonist who walked over (switch and wish both, so no flick job is left behind).
+        /// Returns false when the thing has no off switch.
+        /// </summary>
+        public static bool Flick(Thing th, bool on)
+        {
+            var fl = (th as ThingWithComps)?.GetComp<CompFlickable>();
+            if (fl == null) return false;
+            fl.SwitchIsOn = on;
+            wantSwitchOnField?.SetValue(fl, on);
+            return true;
+        }
 
         // settings that are put back ---------------------------------------------------------------------------------------
         /// <summary>Remembers values and section switches, restores them with <see cref="Restore"/>.</summary>

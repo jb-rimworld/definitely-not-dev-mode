@@ -21,7 +21,8 @@ namespace DNDM
         int Tier => Mathf.Max(1, AngelHomeModule.TierOf(parent.def));
         float Radius => AngelHomeModule.At(AngelHomeModule.Instance.mercyRadius, Tier);
         float HpPerHour => AngelHomeModule.At(AngelHomeModule.Instance.mercyHeal, Tier);
-        bool Working => parent.Spawned && AngelHomeModule.Instance != null && DNDMAreas.DefWorks(parent.def);
+        /// <summary>Spawned, the area works and the off switch is on.</summary>
+        public bool Working => AngelHomeModule.Instance != null && DNDMAngel.On(parent);
 
         public override void CompTickRare()
         {
@@ -31,7 +32,7 @@ namespace DNDM
             catch (Exception e) { OtherMods.Once("angelmercy", "Mercy Beacon failed: " + e.Message); }
         }
 
-        readonly List<Pawn> buf = new List<Pawn>();
+        [JBFramework.KitTransient("scratch list of one pulse, empty between pulses")] readonly List<Pawn> buf = new List<Pawn>();
 
         /// <summary>One pass: every hostile pawn in range gets this pass's share of the hourly healing.</summary>
         public void Pulse()
@@ -86,8 +87,7 @@ namespace DNDM
         {
             if (AngelHomeModule.Instance == null) return null;
             string s = AngelHomeModule.Fmt("DNDM_AngelHome_Inspect_Mercy", DNDMText.Dec(HpPerHour, "0.#"), DNDMText.Dec(Radius, "0.#"));
-            if (!DNDMAreas.DefWorks(parent.def)) s += " (" + "DNDM_AngelAreaOffStopped".Translate() + ")";
-            return s;
+            return s + DNDMAngel.OffSuffix(parent);
         }
     }
 }

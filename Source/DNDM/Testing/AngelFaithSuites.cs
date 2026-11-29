@@ -145,6 +145,14 @@ namespace DNDM.Testing
             FaithUtil.SetCertainty(p, m.certaintyFloor + 0.002f);
             yield return 1000;
             t.Check(p.ideo.Certainty >= m.certaintyFloor - 0.003f, "the floor holds: " + p.ideo.Certainty.ToStringPercent("0.0") + " (floor " + m.certaintyFloor.ToStringPercent() + ")");
+            // the off switch: both pulpits off, nothing falls and conversions are vanilla; on again, Mk. III counts
+            t.Check(Flick(pulpit3, false) && Flick(second, false), "the pulpits have an off switch");
+            t.Check(m.HeresyOn(map) == 0 && Mathf.Abs(worker.RandomSelectionWeight(preacher, p) - w0) < 0.0001f, "switched off: conversion weight back to vanilla");
+            FaithUtil.SetCertainty(p, 0.8f);
+            yield return 1000;
+            t.Check(Mathf.Abs(p.ideo.Certainty - 0.8f) < 0.01f, "switched off: certainty only drifts as in vanilla (" + p.ideo.Certainty.ToStringPercent("0.0") + ")");
+            Flick(pulpit3, true); Flick(second, true);
+            t.Check(m.HeresyOn(map) == 3, "switched on again: Mk. III counts");
             Gone(pulpit3); Gone(second);
             t.Check(m.HeresyOn(map) == 0 && Mathf.Abs(worker.RandomSelectionWeight(preacher, p) - w0) < 0.0001f, "pulpits gone: conversion weight back to vanilla");
             FaithUtil.SetCertainty(p, 0.8f);

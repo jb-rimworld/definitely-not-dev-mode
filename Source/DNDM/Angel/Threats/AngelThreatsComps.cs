@@ -271,7 +271,7 @@ namespace DNDM
         protected override int Interval => M?.TrumpetTicks(Tier) ?? GenDate.TicksPerDay * 6;
         protected override int FirstDelay => M?.TrumpetFirstTicks ?? GenDate.TicksPerDay;
         /// <summary>The last threat this trumpet called (inspect, tests).</summary>
-        public IncidentDef last;
+        [JBFramework.KitTransient("diagnosis (inspect, tests): the last call since the game was loaded")] public IncidentDef last;
 
         public override bool Act()
         {

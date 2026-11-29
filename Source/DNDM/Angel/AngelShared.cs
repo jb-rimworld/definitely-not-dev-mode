@@ -99,7 +99,7 @@ namespace DNDM
             return where;
         }
 
-        readonly List<Pawn> buf = new List<Pawn>();
+        [JBFramework.KitTransient("scratch list of one pulse, empty between pulses")] readonly List<Pawn> buf = new List<Pawn>();
 
         void Pulse()
         {
@@ -346,6 +346,24 @@ namespace DNDM
                 try { a(); }
                 catch (Exception e) { OtherMods.Once("angelreset " + a.Method?.DeclaringType?.Name, "Angel's reset of " + a.Method?.DeclaringType?.Name + " failed: " + e.Message); }
             }
+        }
+
+        /// <summary>True when the thing has an off switch (CompFlickable) and it is switched off.</summary>
+        public static bool FlickedOff(Thing t) => t is ThingWithComps tw && tw.GetComp<CompFlickable>() is CompFlickable f && !f.SwitchIsOn;
+
+        /// <summary>Spawned, its area works (switch-off rule) and its off switch, if it has one, is on.</summary>
+        public static bool On(Thing t) => t != null && t.Spawned && DNDMAreas.DefWorks(t.def) && !FlickedOff(t);
+
+        /// <summary>A flick signal (CompFlickable.FlickedOnSignal / FlickedOffSignal).</summary>
+        public static bool IsFlickSignal(string signal) => signal == CompFlickable.FlickedOnSignal || signal == CompFlickable.FlickedOffSignal;
+
+        /// <summary>" (switched off)" / " (area stopped)" for an inspect line, or "" while the thing works.</summary>
+        public static string OffSuffix(Thing t)
+        {
+            if (t == null) return "";
+            if (!DNDMAreas.DefWorks(t.def)) return " (" + "DNDM_AngelAreaOffStopped".Translate().Resolve() + ")";
+            if (FlickedOff(t)) return "\n" + "DNDM_AngelSwitchedOff".Translate().Resolve();
+            return "";
         }
 
         /// <summary>The Angel's factor of a tier (settings; default x3 / x5 / x10).</summary>

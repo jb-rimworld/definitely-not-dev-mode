@@ -344,6 +344,19 @@ namespace DNDM.Testing
             if (p.needs.joy != null) p.needs.joy.CurLevelPercentage = 0.1f;
             yield return 130;
             t.Check(p.needs.food.CurLevelPercentage > 0.99f && p.needs.rest.CurLevelPercentage > 0.99f && (p.needs.joy == null || p.needs.joy.CurLevelPercentage > 0.99f), "63: food, rest, joy topped up on the map");
+            // kept-full means full, also under a big hunger rate (Angel's Glutton Bell Mk. III, x4): the needs' own fall is undone at once,
+            // not only at the next 60-tick top-up (dndm.consolesave failed on that with the Angel's buildings of dndm.saveload around)
+            var glut = DefDatabase<HediffDef>.GetNamedSilentFail("DNDM_AngelMind_GluttonHediff");
+            if (glut != null)
+            {
+                var gh = HediffMaker.MakeHediff(glut, p);
+                gh.Severity = 3f;
+                p.health.AddHediff(gh);
+                float lowest = 1f;
+                for (int i = 0; i < 20; i++) { yield return 17; lowest = Mathf.Min(lowest, p.needs.food.CurLevelPercentage); }
+                t.Check(lowest > 0.999f, "63: with the hunger rate x" + p.health.hediffSet.HungerRateFactor.ToString("0.#") + " the kept-full food never shows less than full (lowest " + lowest.ToString("0.0000") + " in 340 ticks)");
+                if (p.health.hediffSet.hediffs.Contains(gh)) p.health.RemoveHediff(gh);
+            }
             // caravan
             p.DeSpawn();
             var car = CaravanMaker.MakeCaravan(new[] { p }, Faction.OfPlayer, map.Tile, true);

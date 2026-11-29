@@ -178,9 +178,9 @@ namespace DNDM
         public bool clear = true;
         public List<string> spared = new List<string>();
         List<int> keptIds = new List<int>();
-        DNDMConditionKeeper.Result status;
-        GameCondition statusCond;
-        public int ended;
+        [JBFramework.KitTransient("inspect line of the last pulse, set again by the next pulse")] DNDMConditionKeeper.Result status;
+        [JBFramework.KitTransient("inspect line of the last pulse, set again by the next pulse")] GameCondition statusCond;
+        [JBFramework.KitTransient("diagnosis counter (tests) of the conditions this altar ended since it spawned")] public int ended;
 
         protected override void Pulse()
         {

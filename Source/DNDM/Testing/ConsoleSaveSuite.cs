@@ -33,7 +33,10 @@ namespace DNDM.Testing
         IEnumerable<int> Build(TestContext t, Map map)
         {
             if (File.Exists(ListFile)) File.Delete(ListFile);
-            var cell = t.FreeCellNearCenter();
+            // a free rectangle for the whole console (dndm.saveload ran before and filled the middle of the map: a free centre cell
+            // alone let the console's footprint wipe one of its buildings)
+            var size = ConsoleKit.Console.Size;
+            var cell = Rect(map, size.x + 4, size.z + 4, out var free) ? free.CenterCell : t.FreeCellNearCenter();
             var con = Spawn(map, ConsoleKit.Console, null, cell, Rot4.North) as Building_DNDMConsole;
             Pawn p = null;
             for (int i = 0; i < 200 && p == null; i++)

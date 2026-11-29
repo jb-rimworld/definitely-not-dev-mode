@@ -21,7 +21,8 @@ namespace DNDM
         int lastDay = -1;
 
         int Tier => Mathf.Max(1, AngelHomeModule.TierOf(parent.def));
-        bool Working => parent.Spawned && AngelHomeModule.Instance != null && DNDMAreas.DefWorks(parent.def);
+        /// <summary>Spawned, the area works and the off switch is on.</summary>
+        public bool Working => AngelHomeModule.Instance != null && DNDMAngel.On(parent);
 
         public override void PostExposeData()
         {
@@ -45,11 +46,14 @@ namespace DNDM
         public override void CompTickRare()
         {
             base.CompTickRare();
-            if (!Working || !parent.Map.IsPlayerHome) return;
+            if (!parent.Spawned || AngelHomeModule.Instance == null || !parent.Map.IsPlayerHome) return;
             if (GenLocalDate.HourInteger(parent.Map) != 0) return;
             int key = DayKey(parent.Map);
             if (lastDay == key) return;
+            // the day counts as done even for a box that is switched off (or stopped) at midnight: switching it on later in the
+            // midnight hour does not take a share the working boxes may already have taken
             lastDay = key;
+            if (!Working) return;
             // only the oldest working box of the map collects, with the strongest tier among them
             Thing oldest = null;
             int tier = 0;
@@ -115,8 +119,7 @@ namespace DNDM
             var m = AngelHomeModule.Instance;
             if (m == null) return null;
             string s = AngelHomeModule.Fmt(m.titheGold ? "DNDM_AngelHome_Inspect_TitheGold" : "DNDM_AngelHome_Inspect_Tithe", DNDMText.Dec(AngelHomeModule.At(m.tithePercent, Tier) * 100f, "0.#") + " %");
-            if (!DNDMAreas.DefWorks(parent.def)) s += " (" + "DNDM_AngelAreaOffStopped".Translate() + ")";
-            return s;
+            return s + DNDMAngel.OffSuffix(parent);
         }
     }
 }

@@ -27,9 +27,9 @@ namespace DNDM
         public CompProperties_DNDMAngelSource Props => (CompProperties_DNDMAngelSource)props;
 
         int lastEvent = int.MinValue;
-        int workTick = -99999;
-        bool workVal;
-        float radiusVal;
+        [JBFramework.KitTransient("cache of Working/Radius, refreshed at most every 30 ticks (dropped on spawn)")] int workTick = -99999;
+        [JBFramework.KitTransient("cache of Working, refreshed at most every 30 ticks")] bool workVal;
+        [JBFramework.KitTransient("cache of Radius, refreshed at most every 30 ticks")] float radiusVal;
 
         public int Tier
         {
@@ -74,7 +74,7 @@ namespace DNDM
         }
 
         /// <summary>How often the building's rare tick came (tests, diagnosis).</summary>
-        public int Pulses;
+        [JBFramework.KitTransient("diagnosis counter of rare ticks since the building spawned")] public int Pulses;
 
         public override void CompTickRare()
         {

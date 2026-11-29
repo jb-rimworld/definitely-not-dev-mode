@@ -17,11 +17,32 @@ namespace DNDM
     {
         protected override bool CanSetForcedTarget => false;
 
+        /// <summary>Spawned, its family and area work and its off switch is on.</summary>
+        public bool Works => Spawned && AngelHomeModule.Instance != null && AngelHomeModule.FamWorks(AngelHomeModule.Turret) && DNDMAngel.On(this);
+
+        protected override void Tick()
+        {
+            // switched off (or stopped): drop the target, an aimed shot and a running burst, then let vanilla tick on without one
+            // (TryFindNewTarget finds nobody while off, so it never starts a new one)
+            if (!Works && Spawned)
+            {
+                currentTargetInt = LocalTargetInfo.Invalid;
+                burstWarmupTicksLeft = 0;
+                Verb v = AttackVerb;
+                if (v != null && v.state == VerbState.Bursting)
+                {
+                    v.Reset();
+                    v.castCompleteCallback = BurstComplete;   // Reset clears it; vanilla sets it only once (UpdateGunVerbs)
+                }
+            }
+            base.Tick();
+        }
+
         public override LocalTargetInfo TryFindNewTarget()
         {
             var m = AngelHomeModule.Instance;
             Verb verb = AttackVerb;
-            if (m == null || verb == null || !Spawned || !AngelHomeModule.FamWorks(AngelHomeModule.Turret) || !DNDMAreas.DefWorks(def)) return LocalTargetInfo.Invalid;
+            if (m == null || verb == null || !Works) return LocalTargetInfo.Invalid;
             Faction player = Faction.OfPlayerSilentFail;
             if (player == null) return LocalTargetInfo.Invalid;
             float range = verb.EffectiveRange;
@@ -56,7 +77,8 @@ namespace DNDM
         {
             string s = base.GetInspectString();
             var m = AngelHomeModule.Instance;
-            string line = AngelHomeModule.Fmt(m != null && m.turretRealBullets ? "DNDM_AngelHome_Inspect_TurretReal" : "DNDM_AngelHome_Inspect_TurretCorrective");
+            string line = AngelHomeModule.Fmt(m != null && m.turretRealBullets ? "DNDM_AngelHome_Inspect_TurretReal" : "DNDM_AngelHome_Inspect_TurretCorrective")
+                          + DNDMAngel.OffSuffix(this);
             return string.IsNullOrEmpty(s) ? line : s + "\n" + line;
         }
     }

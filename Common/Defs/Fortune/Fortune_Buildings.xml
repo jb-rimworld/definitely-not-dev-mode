@@ -58,6 +58,7 @@
       <li Class="DNDM.CompProperties_DNDMSky">
         <compClass>DNDM.CompDNDMFortuneAltar</compClass>
       </li>
+      <li Class="CompProperties_Flickable"/>
     </comps>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension">
@@ -83,6 +84,7 @@
       <li Class="DNDM.CompProperties_DNDMSky">
         <compClass>DNDM.CompDNDMFortuneAltar</compClass>
       </li>
+      <li Class="CompProperties_Flickable"/>
     </comps>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension">
@@ -108,6 +110,7 @@
       <li Class="DNDM.CompProperties_DNDMSky">
         <compClass>DNDM.CompDNDMFortuneAltar</compClass>
       </li>
+      <li Class="CompProperties_Flickable"/>
     </comps>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension">

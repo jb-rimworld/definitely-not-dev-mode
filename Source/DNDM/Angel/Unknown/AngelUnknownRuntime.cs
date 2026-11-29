@@ -45,6 +45,9 @@ namespace DNDM
         {
             bool forced = AngelUnknownModule.Instance?.lureIgnoreMonolith == true;
             var left = Pool.ToList();
+            // even "ignore the monolith level" leaves out the horrors that come as a quest (unnatural darkness): their quest builds its
+            // raid from the entities of the current level, and below theirs vanilla finds none and logs a red error
+            if (forced) left.RemoveAll(d => d.Worker is IncidentWorker_GiveQuest && Find.Anomaly != null && Find.Anomaly.LevelDef.anomalyThreatTier < d.minAnomalyThreatLevel);
             while (left.Count > 0)
             {
                 var d = left.RandomElementByWeightWithFallback(x => Mathf.Max(0.05f, x.Worker.BaseChanceThisGame));
@@ -107,7 +110,7 @@ namespace DNDM
         public CompProperties_DNDMAngelBreach() { compClass = typeof(CompDNDMAngelBreach); }
     }
 
-    public class CompDNDMAngelBreach : ThingComp
+    public class CompDNDMAngelBreach : AngelDlcbComp.TierComp
     {
         public override string CompInspectStringExtra()
         {

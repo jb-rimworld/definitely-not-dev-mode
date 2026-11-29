@@ -18,8 +18,8 @@ namespace DNDM
     public class CompDNDMAngelPlague : CompDNDMAngelSource
     {
         /// <summary>Tests: who caught what last.</summary>
-        public Pawn LastVictim;
-        public HediffDef LastDisease;
+        [JBFramework.KitTransient("diagnosis (tests): the last victim since the game was loaded")] public Pawn LastVictim;
+        [JBFramework.KitTransient("diagnosis (tests): the last disease since the game was loaded")] public HediffDef LastDisease;
 
         protected override string TimerLine()
         {

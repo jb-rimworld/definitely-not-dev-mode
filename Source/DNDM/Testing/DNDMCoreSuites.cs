@@ -600,6 +600,9 @@ namespace DNDM.Testing
     /// <summary>
     /// dndm.saveload (test 22, explicit): phase 1 spawns one of every Devil's building of the available areas (with a material where
     /// it needs one) and writes the list; phase 2 (after the load) finds every one of them again with the same def and material.
+    /// The Angel's buildings (2.1) are switched off right after spawning: switched on they would act on the colony during the round
+    /// trip (turrets shoot the colonists, raids come, needs fall faster) and make the other suites of the run depend on chance. Their
+    /// switch state goes through the save too.
     /// Run: jbmod DefinitelyNotDevMode _two dndm_sl dndm.saveload,kit.saveload
     /// </summary>
     sealed class SaveLoadSuite : KitTestSuite
@@ -611,6 +614,8 @@ namespace DNDM.Testing
 
         static string ListFile => Path.Combine(Path.GetTempPath(), "dndm_saveload_things.txt");   // same in both phases (each phase has its own fake HOME)
 
+        static bool IsAngel(ThingDef d) => DNDMRegistry.ById(d.GetModExtension<DNDMDefExtension>()?.category)?.IsAngel == true;
+
         public override IEnumerable<int> Run(TestContext t)
         {
             var map = t.Map;
@@ -619,19 +624,35 @@ namespace DNDM.Testing
             {
                 var defs = DefDatabase<ThingDef>.AllDefsListForReading.Where(d => d.GetModExtension<DNDMDefExtension>() != null && d.BuildableByPlayer && d.category == ThingCategory.Building).ToList();
                 var lines = new List<string>();
-                int placed = 0, failed = 0;
+                int placed = 0, failed = 0, angelOff = 0;
+                var noSwitch = new List<string>();
                 foreach (var d in defs)
                 {
                     bool done = false;
-                    for (int tries = 0; tries < 400 && !done; tries++)
+                    bool Free(IntVec3 c)
                     {
-                        var c = CellFinder.RandomClosewalkCellNear(t.Center, map, 45);
                         var rect = GenAdj.OccupiedRect(c, Rot4.North, d.Size).ExpandedBy(1);
-                        if (!rect.InBounds(map) || rect.Cells.Any(x => !x.Standable(map) || x.GetFirstBuilding(map) != null || x.GetFirstPawn(map) != null || x.GetFirstItem(map) != null)) continue;
+                        return rect.InBounds(map) && !rect.Cells.Any(x => !x.Standable(map) || x.GetFirstBuilding(map) != null || x.GetFirstPawn(map) != null || x.GetFirstItem(map) != null);
+                    }
+                    // random cells near the middle first; a map with mountains or water near the middle gets an ordered scan of the
+                    // whole map (nearest first) instead of a failed check
+                    IEnumerable<IntVec3> Cells()
+                    {
+                        for (int tries = 0; tries < 400; tries++) yield return CellFinder.RandomClosewalkCellNear(t.Center, map, 45);
+                        foreach (var c in map.AllCells.Where(x => !x.Fogged(map)).OrderBy(x => x.DistanceToSquared(t.Center))) yield return c;
+                    }
+                    foreach (var c in Cells())
+                    {
+                        if (done) break;
+                        if (!Free(c)) continue;
                         try
                         {
                             var th = Spawn(map, d, null, c, Rot4.North);
-                            lines.Add(th.def.defName + "|" + (th.Stuff?.defName ?? "-") + "|" + th.Position.x + "," + th.Position.z);
+                            if (IsAngel(d))
+                            {
+                                if (Flick(th, false)) angelOff++; else noSwitch.Add(d.defName);
+                            }
+                            lines.Add(th.def.defName + "|" + (th.Stuff?.defName ?? "-") + "|" + th.Position.x + "," + th.Position.z + "|" + (IsAngel(d) ? "off" : "-"));
                             done = true; placed++;
                         }
                         catch (Exception e) { t.Note("could not spawn " + d.defName + ": " + e.Message); break; }
@@ -640,6 +661,8 @@ namespace DNDM.Testing
                 }
                 File.WriteAllLines(ListFile, lines);
                 t.Check(placed > 0 && failed == 0, "phase 1: one of every Devil's building spawned (" + placed + " of " + defs.Count + ")");
+                t.Check(angelOff > 0 && noSwitch.Count == 0, "phase 1: every Angel's building has an off switch and is switched off for the round trip (" + angelOff
+                    + (noSwitch.Count > 0 ? "; without a switch: " + string.Join(", ", noSwitch) : "") + ")");
                 yield return 60;
                 yield break;
             }
@@ -647,14 +670,22 @@ namespace DNDM.Testing
             var want = File.Exists(ListFile) ? File.ReadAllLines(ListFile).ToList() : new List<string>();
             t.Check(want.Count > 0, "the list of phase 1 exists (" + want.Count + ")");
             var missing = new List<string>();
+            var turnedOn = new List<string>();
+            int wantOff = 0;
             foreach (var l in want)
             {
                 var p = l.Split('|'); var xy = p[2].Split(',');
                 var c = new IntVec3(int.Parse(xy[0]), 0, int.Parse(xy[1]));
                 var th = c.GetThingList(map).FirstOrDefault(x => x.def.defName == p[0]);
-                if (th == null || (th.Stuff?.defName ?? "-") != p[1]) missing.Add(l);
+                if (th == null || (th.Stuff?.defName ?? "-") != p[1]) { missing.Add(l); continue; }
+                if (p.Length > 3 && p[3] == "off")
+                {
+                    wantOff++;
+                    if (!DNDMAngel.FlickedOff(th)) turnedOn.Add(p[0]);
+                }
             }
             t.Check(missing.Count == 0, "every Devil's building came back with its def, tier and material (" + (want.Count - missing.Count) + "/" + want.Count + (missing.Count > 0 ? "; missing " + string.Join(", ", missing.Take(8)) : "") + ")");
+            t.Check(wantOff > 0 && turnedOn.Count == 0, "the Angel's buildings came back switched off (" + (wantOff - turnedOn.Count) + "/" + wantOff + (turnedOn.Count > 0 ? "; on: " + string.Join(", ", turnedOn.Take(8)) : "") + ")");
             yield return 600;
             t.Note("red errors after the load are counted by the harness for the whole run (exit code)");
         }

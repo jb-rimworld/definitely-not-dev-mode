@@ -1320,7 +1320,7 @@
   <DNDM.Setting.dndm.angelunknownLureDays3>Tage zwischen zwei Rufen, Mk. III</DNDM.Setting.dndm.angelunknownLureDays3>
   <DNDM.Setting.dndm.angelunknownLureDays3.Desc>Ein Köder Mk. III ruft so oft eine Anomaly-Bedrohung (Standard alle 1 Tage).</DNDM.Setting.dndm.angelunknownLureDays3.Desc>
   <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>Monolith-Stufe ignorieren</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>
-  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Aus (Standard): Es antworten nur Bedrohungen, die die Monolith-Stufe erlaubt (ein schlafender Monolith schickt Schlurfer und Kultisten); an: jede Anomaly-Bedrohung, ab Tag eins.</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Aus (Standard): Es antworten nur Bedrohungen, die die Monolith-Stufe erlaubt (ein schlafender Monolith schickt Schlurfer und Kultisten); an: jede Anomaly-Bedrohung, ab Tag eins (außer denen, die als Quest kommen, etwa unnatürliche Dunkelheit: die kann das Spiel so früh nicht aufbauen).</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
   <DNDM.Setting.dndm.angelunknownBreachStrength1>Eindämmungsstärke, Mk. I</DNDM.Setting.dndm.angelunknownBreachStrength1>
   <DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>Halteplattformen auf einer Karte mit einem Leck Mk. I behalten diesen Anteil ihrer Eindämmungsstärke (Standard 70 %).</DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>
   <DNDM.Setting.dndm.angelunknownBreachStrength2>Eindämmungsstärke, Mk. II</DNDM.Setting.dndm.angelunknownBreachStrength2>

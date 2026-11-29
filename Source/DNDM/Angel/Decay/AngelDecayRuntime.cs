@@ -22,7 +22,7 @@ namespace DNDM
     public class CompDNDMAngelRust : CompDNDMAngelSource
     {
         /// <summary>Hit points this halo has taken from buildings since it was spawned (tests, diagnosis).</summary>
-        public int Worn;
+        [JBFramework.KitTransient("diagnosis counter since the halo spawned")] public int Worn;
 
         public override void CompTickRare()
         {

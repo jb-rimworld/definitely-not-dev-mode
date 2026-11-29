@@ -85,6 +85,16 @@ namespace DNDM.Testing
             var cmdOff = comp.CompGetGizmosExtra().OfType<Command_Action>().FirstOrDefault();
             t.Check(none.Count == 0 && p.genes.Xenogenes.Count == x3 && cmdOff != null && cmdOff.Disabled, "area off and stopped: no gene, gizmo disabled");
             g.Section("angelgenes", true); g.Set("dndm.offStopsStanding", false); Apply();
+            // the off switch on the chamber: no gene, gizmo disabled; switched on again the gizmo works
+            t.Check(Flick(ch2, false), "the chamber has an off switch");
+            int x4 = p.genes.Xenogenes.Count;
+            var noneOff = comp.MutateNow(p);
+            var cmdFl = comp.CompGetGizmosExtra().OfType<Command_Action>().FirstOrDefault();
+            t.Check(noneOff.Count == 0 && p.genes.Xenogenes.Count == x4 && cmdFl != null && cmdFl.Disabled && cmdFl.disabledReason == "DNDM_AngelSwitchedOff".Translate().ToString(),
+                "switched off: no gene, gizmo disabled (\"" + cmdFl?.disabledReason + "\")");
+            Flick(ch2, true);
+            var cmdOn = comp.CompGetGizmosExtra().OfType<Command_Action>().FirstOrDefault();
+            t.Check(cmdOn != null && !cmdOn.Disabled, "switched on again: the gizmo works");
             Gone(p);
 
             // ---------------- Smog Stack ----------------------------------------------------------------------------------------------
@@ -99,6 +109,13 @@ namespace DNDM.Testing
             int tot1 = map.pollutionGrid.TotalPollution;
             var near = GenRadial.RadialCellsAround(smog.Position, 3f, true).Count(c => c.IsPolluted(map) && !before.Contains(c));
             t.Check(tot1 - tot0 >= 40 && near >= 10, "polluted cells " + tot0 + " → " + tot1 + " in 600 ticks at 4,800 a day (" + near + " new ones within 3 cells of the stack)");
+            t.Check(Flick(smog, false), "the stack has an off switch");
+            int totOff = map.pollutionGrid.TotalPollution;
+            yield return 600;
+            t.Check(map.pollutionGrid.TotalPollution == totOff, "switched off: no more pollution in 600 ticks (" + totOff + " → " + map.pollutionGrid.TotalPollution + ")");
+            Flick(smog, true);
+            yield return 600;
+            t.Check(map.pollutionGrid.TotalPollution - totOff >= 40, "switched on again: it pollutes again (" + totOff + " → " + map.pollutionGrid.TotalPollution + ")");
             Gone(smog);
             int tot2 = map.pollutionGrid.TotalPollution;
             yield return 300;
@@ -130,6 +147,16 @@ namespace DNDM.Testing
             AngelDlcbTiers.Clear();
             float bw3 = mech.GetStatValue(StatDefOf.MechBandwidth);
             t.Check(Mathf.Abs(bw3 - Mathf.Max(0f, bw0 - 10f)) < 0.01f, "Mk. III beside it: the strongest counts, bandwidth " + bw3 + " (-10, not below 0)");
+            // the off switch: the flick alone refreshes the cached tier (no Clear here)
+            t.Check(Flick(l3, false), "the leech has an off switch");
+            float bwF3 = mech.GetStatValue(StatDefOf.MechBandwidth);
+            Flick(l1, false);
+            float bwF0 = mech.GetStatValue(StatDefOf.MechBandwidth);
+            float wsF0 = lifter?.GetStatValue(StatDefOf.WorkSpeedGlobal) ?? 0f;
+            t.Check(Mathf.Abs(bwF3 - (bw0 - 2f)) < 0.01f && Mathf.Abs(bwF0 - bw0) < 0.01f && (lifter == null || Mathf.Abs(wsF0 - ws0) < 0.01f),
+                "Mk. III switched off: Mk. I counts (" + bwF3 + "); both off: bandwidth " + bwF0 + " and mech work speed back");
+            Flick(l1, true); Flick(l3, true);
+            t.Check(Mathf.Abs(mech.GetStatValue(StatDefOf.MechBandwidth) - Mathf.Max(0f, bw0 - 10f)) < 0.01f, "both on again: Mk. III counts again");
             if (lifter != null)
             {
                 mech.relations.AddDirectRelation(PawnRelationDefOf.Overseer, lifter);

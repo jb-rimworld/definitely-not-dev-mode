@@ -12,6 +12,9 @@
 - New "World rules" (off by default, no building needed): global factors for work, research, learning, yields, move speed, damage taken by colonists and by enemies, healing, immunity, needs, mood, mental breaks, threat points, plant growth, food rot and trade prices. Each one goes both ways; presets "easier", "as intended", "harder", "brutal".
 - Settings window: the areas are now sorted under headings: Rules without buildings, Devil's buildings, Devil's DLC and mod areas, Angel's buildings, Angel's DLC and mod areas. Needs JB Framework 1.1.
 - Every Angel's and Fortune thing is removed by "Prepare this save for removal" like the rest of the mod, and switching an area off follows the same rule as the Devil's areas.
+- Every Angel's building and the Devil's Fortune Altar has an off switch: switched off, it really does nothing (no shots, no healing of enemies, no tithe, no inverted beauty, no mutation, no pollution, no lure) until a colonist switches it on again.
+- Devil's Console: kept-full needs now stay exactly full, also under a faster hunger or rest fall (Angel's Glutton Bell, world rules, genes).
+- Angel's Choir: an extra raid that finds no place on its first try gets two more, so the promised number of raids arrives. Void Lure with "ignore the monolith level" no longer calls horrors that come as a quest (unnatural darkness): vanilla cannot stage those early and logged an error.
 
 ## 2.0.0 (2026-11-25)
 - Everything now sits in its own architect tab, "Devil's", with one entry per family instead of 69 buttons in eight tabs. Each family entry shows its own summary.

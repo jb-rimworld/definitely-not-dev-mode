@@ -234,6 +234,12 @@ namespace DNDM.Testing
             float rec3 = psy.GetStatValue(StatDefOf.PsychicEntropyRecoveryRate);
             float drop3 = PsyDrop(psy);
             t.Check(Mathf.Abs(rec3 - rec0 * 0.1f) < 0.0005f && Mathf.Abs(drop3 - drop0 * 5f) < drop0 * 0.1f, "Static Mk. III: recovery x0.1 (" + rec3.ToString("0.####") + "), psyfocus x5 (" + drop3.ToString("0.000000") + ")");
+            // the off switch on the static
+            t.Check(Flick(st3, false), "the static has an off switch");
+            float recOff = psy.GetStatValue(StatDefOf.PsychicEntropyRecoveryRate), dropOff = PsyDrop(psy);
+            t.Check(m.StaticOn(map) == 0 && Mathf.Abs(recOff - rec0) < 0.0005f && Mathf.Abs(dropOff - drop0) < drop0 * 0.05f, "switched off: recovery and psyfocus back to vanilla (" + recOff.ToString("0.####") + ")");
+            Flick(st3, true);
+            t.Check(Mathf.Abs(psy.GetStatValue(StatDefOf.PsychicEntropyRecoveryRate) - rec0 * 0.1f) < 0.0005f, "switched on again: x0.1 again");
             Gone(st3);
             float recB = psy.GetStatValue(StatDefOf.PsychicEntropyRecoveryRate);
             t.Check(Mathf.Abs(recB - rec0) < 0.0005f && Mathf.Abs(PsyDrop(psy) - drop0) < drop0 * 0.05f, "static gone: recovery and psyfocus back to vanilla");

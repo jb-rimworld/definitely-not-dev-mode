@@ -101,7 +101,10 @@ namespace DNDM.Testing
                 if (s.key == "WorkSpeed") { if (!Near(v, baseline[s.key])) bad.Add("WorkSpeed at 1 changed " + baseline[s.key].ToString("0.###") + " -> " + v.ToString("0.###")); continue; }
                 // a stat's own maximum (or minimum) can stop the doubling: accept "doubled" or "at the limit"
                 bool atMax = s.stat.maxValue < 9999f && v >= s.stat.maxValue - 0.0005f;
-                if (!(Near(v, baseline[s.key] * 2f) || atMax)) bad.Add(s.key + " " + baseline[s.key].ToString("0.###") + " -> " + v.ToString("0.###"));
+                // a baseline held up by the stat's minimum (a colonist with almost no skill: research 0.1) only shows the doubling of the
+                // raw value below it, so anything at least the minimum and above it counts
+                bool fromMin = baseline[s.key] <= s.stat.minValue + 0.0005f && v > baseline[s.key] + 0.0005f;
+                if (!(Near(v, baseline[s.key] * 2f) || atMax || fromMin)) bad.Add(s.key + " " + baseline[s.key].ToString("0.###") + " -> " + v.ToString("0.###"));
             }
             t.Check(bad.Count == 0, "every colonist stat rule doubles its stat" + (bad.Count > 0 ? ": " + string.Join(", ", bad) : ""));
             var bm = DefDatabase<StatDef>.GetNamed("ButcheryMechanoidEfficiency");
@@ -180,14 +183,17 @@ namespace DNDM.Testing
             var statesBefore = col.needs.mood.thoughts.situational != null;
             g.Set("dndm.worldrulesMoodOffset", 20f); Apply();
 
-            // break threshold: offset on the stat, and the breaker follows
+            // break threshold: offset on the stat, and the breaker follows (the breaker reads the stat through a 5-tick cache: wait 6)
             float br = col.mindState.mentalBreaker.BreakThresholdMinor;
             g.Set("dndm.worldrulesBreakOffset", 0f); Apply();
+            yield return 6;
             float br0 = col.mindState.mentalBreaker.BreakThresholdMinor;
             g.Set("dndm.worldrulesBreakOffset", 0.1f); Apply();
+            yield return 6;
             float br1 = col.mindState.mentalBreaker.BreakThresholdMinor;
             t.Check(Near(br1 - br0, 0.1f, 0.01f) || br1 >= 0.99f, "break threshold +0.1: the breaker's minor threshold goes " + br0.ToString("0.###") + " -> " + br1.ToString("0.###"));
             g.Set("dndm.worldrulesBreakOffset", -0.1f); Apply();
+            yield return 6;
             float br2 = col.mindState.mentalBreaker.BreakThresholdMinor;
             t.Check(br2 < br0 - 0.05f || br0 <= 0.11f, "break threshold -0.1: lower (" + br2.ToString("0.###") + ")");
             g.Set("dndm.worldrulesBreakOffset", 0.1f);
@@ -341,6 +347,8 @@ namespace DNDM.Testing
         /// <summary>Sum of the wounds that <paramref name="n"/> cuts of 4 on the torso make (wounds are removed after each).</summary>
         static float Cuts(Pawn p, int n)
         {
+            // no armour: its deflection dice weigh more on small cuts than on big ones and bend the ratio (a raider's x1 vs x3 came out x3.9)
+            p.apparel?.DestroyAll();
             float sum = 0f;
             for (int i = 0; i < n; i++)
             {

@@ -103,8 +103,8 @@ namespace DNDM
     {
         public List<string> picks = new List<string>();
         List<int> keptIds = new List<int>();
-        readonly List<DNDMConditionKeeper.Result> status = new List<DNDMConditionKeeper.Result>();
-        readonly List<GameCondition> statusCond = new List<GameCondition>();
+        [JBFramework.KitTransient("inspect line of the last pulse, filled again by the next pulse")] readonly List<DNDMConditionKeeper.Result> status = new List<DNDMConditionKeeper.Result>();
+        [JBFramework.KitTransient("inspect line of the last pulse, filled again by the next pulse")] readonly List<GameCondition> statusCond = new List<GameCondition>();
         bool picksMade;
 
         int Slots => AngelSkyModule.Instance?.Slots(Tier) ?? Tier;

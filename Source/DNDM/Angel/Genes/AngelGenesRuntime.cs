@@ -32,7 +32,23 @@ namespace DNDM
             return best == self;
         }
 
-        public static string Stopped(Thing t) => DNDMAreas.DefWorks(t.def) ? null : "\n" + "DNDM_AngelAreaOffStopped".Translate().Resolve();
+        public static string Stopped(Thing t)
+        {
+            if (!DNDMAreas.DefWorks(t.def)) return "\n" + "DNDM_AngelAreaOffStopped".Translate().Resolve();
+            if (DNDMAngel.FlickedOff(t)) return "\n" + "DNDM_AngelSwitchedOff".Translate().Resolve();
+            return null;
+        }
+
+        /// <summary>
+        /// Base of the W6b comps whose effect sits in a stat rule or patch that asks the cached tier of the map (<see cref="AngelDlcbTiers"/>):
+        /// the cache is dropped when one of them spawns, leaves the map or is switched on or off, so the effect follows at once.
+        /// </summary>
+        public abstract class TierComp : ThingComp
+        {
+            public override void PostSpawnSetup(bool respawningAfterLoad) { base.PostSpawnSetup(respawningAfterLoad); AngelDlcbTiers.Clear(); }
+            public override void PostDeSpawn(Map map, DestroyMode mode = DestroyMode.Vanish) { base.PostDeSpawn(map, mode); AngelDlcbTiers.Clear(); }
+            public override void ReceiveCompSignal(string signal) { base.ReceiveCompSignal(signal); if (DNDMAngel.IsFlickSignal(signal)) AngelDlcbTiers.Clear(); }
+        }
     }
 
     // ================================================================ Mutation Chamber
@@ -115,13 +131,15 @@ namespace DNDM
         {
             foreach (var g in base.CompGetGizmosExtra()) yield return g;
             if (parent.Faction != Faction.OfPlayer) yield break;
-            yield return DNDMAreas.Gate(new Command_Action
+            var cmd = DNDMAreas.Gate(new Command_Action
             {
                 defaultLabel = "DNDM_AngelGenes_Mutate".Translate(),
                 defaultDesc = "DNDM_AngelGenes_Mutate_Desc".Translate(Count),
                 icon = parent.def.uiIcon,
                 action = Choose
             }, parent);
+            if (!cmd.Disabled && DNDMAngel.FlickedOff(parent)) cmd.Disable("DNDM_AngelSwitchedOff".Translate());
+            yield return cmd;
         }
 
         void Choose()
@@ -153,10 +171,16 @@ namespace DNDM
     }
 
     /// <summary>Pollutes cells around it through the vanilla pollution grid (GrowPollutionAt: the nearest cells first, then outward,
-    /// like a dissolving wastepack). Rare tick, a running fraction (not saved: at most one cell is lost on load).</summary>
+    /// like a dissolving wastepack). Rare tick, a running fraction of the next cell (saved with the stack).</summary>
     public class CompDNDMAngelSmog : ThingComp
     {
         float acc = -1f;
+
+        public override void PostExposeData()
+        {
+            base.PostExposeData();
+            Scribe_Values.Look(ref acc, "dndmSmogAcc", -1f);
+        }
         public int Tier => AngelDlcbComp.TierOf(parent);
         public float PerDay => AngelGenesModule.Instance?.SmogPerDay(Tier) ?? 0f;
 
@@ -189,7 +213,7 @@ namespace DNDM
         public CompProperties_DNDMAngelLeech() { compClass = typeof(CompDNDMAngelLeech); }
     }
 
-    public class CompDNDMAngelLeech : ThingComp
+    public class CompDNDMAngelLeech : AngelDlcbComp.TierComp
     {
         public override string CompInspectStringExtra()
         {

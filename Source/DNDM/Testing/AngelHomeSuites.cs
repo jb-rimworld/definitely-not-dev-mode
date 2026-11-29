@@ -22,7 +22,7 @@ namespace DNDM.Testing
     sealed class AngelHomeSuite : KitTestSuite
     {
         public override string Name => "dndm.angelhome";
-        public override int MaxTicks => 120000;
+        public override int MaxTicks => 300000;   // the clock jumps of the Tithe Box steps (to midnight, a day on) count too
 
         readonly List<Thing> made = new List<Thing>();
         readonly List<(IntVec3 c, TerrainDef t)> terrain = new List<(IntVec3, TerrainDef)>();
@@ -293,6 +293,25 @@ namespace DNDM.Testing
             yield return 2500;
             t.Check(!colonist.Dead && !colonist.Downed, "after 4,000 ticks of 'correction' the colonist is still up (health " + colonist.health.summaryHealth.SummaryHealthPercent.ToString("0.00") + ", pain " + colonist.health.hediffSet.PainTotal.ToString("0.00") + ")");
 
+            // the off switch: no target, no shot; switched on again it aims again
+            t.Check(Flick(turret, false), "the turret has an off switch");
+            yield return 60;
+            float wOff = Wounds(colonist);
+            t.Check(!turret.TryFindNewTarget().IsValid && !turret.CurrentTarget.IsValid, "switched off: no target (" + turret.CurrentTarget + ")");
+            bool shotWhileOff = false;
+            for (int i = 0; i < 20; i++) { yield return 30; if (colonist.stances.stunner.Stunned || Wounds(colonist) > wOff + 0.01f) shotWhileOff = true; }
+            t.Check(!shotWhileOff && !turret.CurrentTarget.IsValid, "switched off: no stun, no new bruise in 600 ticks (wounds " + wOff.ToString("0.0") + " → " + Wounds(colonist).ToString("0.0") + ")");
+            Flick(turret, true);
+            // the colonist may have wandered off in a mental break meanwhile (pain, being shot): back in front of the turret
+            if (colonist.InMentalState) colonist.MentalState.RecoverFromState();
+            colonist.Position = cell + new IntVec3(3, 0, 0); colonist.Notify_Teleported(false, true);
+            colonist.jobs.StopAll(); colonist.drafter.Drafted = true;
+            // (the nearest of its targets: the colonist, or a colony animal of the map that wandered closer)
+            var again = turret.TryFindNewTarget();
+            foreach (var y in wait.Until(() => turret.CurrentTarget.Thing is Pawn tp && Building_DNDMRighteousTurret.Wanted(tp, m), 700)) yield return y;
+            t.Check(again.Thing is Pawn ap && Building_DNDMRighteousTurret.Wanted(ap, m) && wait.Ok,
+                "switched on again: it finds and aims at one of yours again (" + again.Thing + ", " + wait.Ticks + " ticks)");
+
             // real bullets
             foreach (var h in colonist.health.hediffSet.hediffs.Where(h => h is Hediff_Injury).ToList()) colonist.health.RemoveHediff(h);
             g.Set("dndm.angelhomeTurretRealBullets", true); Apply();
@@ -370,6 +389,17 @@ namespace DNDM.Testing
                     yield return 600;
                     t.Check(b3 - Wounds(enemy) < 0.2f, "family off + 'also stop': the beacon stops (" + (b3 - Wounds(enemy)).ToString("0.00") + ")");
                     g.Set("dndm.offStopsStanding", false); g.Set("dndm.angelhomeOnMercy", true); Apply();
+                    // the off switch on the beacon
+                    t.Check(Flick(beacon, false), "the beacon has an off switch");
+                    float b4 = Wounds(enemy);
+                    yield return 600;
+                    t.Check(b4 - Wounds(enemy) < 0.2f && beacon.GetInspectString().Contains("DNDM_AngelSwitchedOff".Translate().Resolve()),
+                        "switched off: the beacon heals nothing and says so (" + (b4 - Wounds(enemy)).ToString("0.00") + ")");
+                    Flick(beacon, true);
+                    float b5 = Wounds(enemy);
+                    yield return 600;
+                    t.Check(b5 - Wounds(enemy) > 0.5f, "switched on again: it heals again (" + (b5 - Wounds(enemy)).ToString("0.00") + " HP in 600 ticks)");
+                    ownBefore = Wounds(own);   // the own colonist heals by itself meanwhile (natural healing, not the beacon)
                 }
                 Gone(enemy); made.Remove(enemy); Gone(beacon); made.Remove(beacon);
             }
@@ -455,6 +485,31 @@ namespace DNDM.Testing
             g.Set("dndm.angelhomeTitheGold", false); Apply();
             Gone(fresh); made.Remove(fresh);
 
+            // the off switch: a box switched off at midnight takes nothing (and switching it on in the same hour does not either);
+            // switched on, it takes its share at the next midnight
+            {
+                int hh = GenLocalDate.HourInteger(map);
+                int toEve = ((23 - hh + 24) % 24) * 2500;
+                if (toEve > 0) { Find.TickManager.DebugSetTicksGame(Find.TickManager.TicksGame + toEve); jumpTotal += toEve; jumped(jumpTotal); }
+                var offBox = Keep(Put(map, Th("Tithe", 2), cell + new IntVec3(3, 0, 3)));
+                var oc = offBox.TryGetComp<CompDNDMTithe>();
+                t.Check(Flick(offBox, false), "the tithe box has an off switch");
+                Find.TickManager.DebugSetTicksGame(Find.TickManager.TicksGame + 2500); jumpTotal += 2500; jumped(jumpTotal);
+                int sOff = Count(map, ThingDefOf.Silver);
+                oc.CompTickRare();
+                t.Check(GenLocalDate.HourInteger(map) == 0 && Count(map, ThingDefOf.Silver) == sOff && oc.LastDay == CompDNDMTithe.DayKey(map),
+                    "switched off at midnight (" + GenLocalDate.HourInteger(map) + ":xx): the box takes nothing (" + sOff + " → " + Count(map, ThingDefOf.Silver) + ")");
+                Flick(offBox, true);
+                oc.CompTickRare();
+                t.Check(Count(map, ThingDefOf.Silver) == sOff, "switched on in the same midnight hour: still nothing taken that day");
+                Find.TickManager.DebugSetTicksGame(Find.TickManager.TicksGame + 24 * 2500); jumpTotal += 24 * 2500; jumped(jumpTotal);
+                int sOn = Count(map, ThingDefOf.Silver);
+                oc.CompTickRare();
+                int wantOn = (int)Math.Floor(sOn * 0.15);
+                t.Check(Math.Abs((sOn - Count(map, ThingDefOf.Silver)) - wantOn) <= 1, "switched on: the next midnight it takes 15 % again (" + (sOn - Count(map, ThingDefOf.Silver)) + " of " + sOn + ")");
+                Gone(offBox); made.Remove(offBox);
+            }
+
             // at midnight, by itself, once a day: jump the clock to the evening, then let the hours pass
             var box = Keep(Put(map, Th("Tithe", 1), cell + new IntVec3(0, 0, -3)));
             int hour = GenLocalDate.HourInteger(map);
@@ -508,6 +563,15 @@ namespace DNDM.Testing
             g.Set("dndm.offStopsStanding", false); g.Set("dndm.angelhomeOnVanity", true); Apply();
             yield return 600;
             t.Check(BeautyUtility.CellBeauty(probe, map) < 0f, "and flips again when the family is back on");
+
+            // the off switch: beauty is back at once (rooms included), and flips again when switched on
+            t.Check(Flick(mirror, false), "the mirror has an off switch");
+            yield return 2;
+            t.Check(Mathf.Abs(BeautyUtility.CellBeauty(probe, map) - b0) < 0.001f && probe.GetRoom(map).GetStat(RoomStatDefOf.Beauty) > 0f,
+                "switched off: the mirror no longer inverts, the room is beautiful again (" + BeautyUtility.CellBeauty(probe, map) + ")");
+            Flick(mirror, true);
+            yield return 2;
+            t.Check(BeautyUtility.CellBeauty(probe, map) < 0f && probe.GetRoom(map).GetStat(RoomStatDefOf.Beauty) < 0f, "switched on again: it inverts again");
 
             // Mk. III reaches 16 cells: a cell 12 away flips with Mk. III but not with Mk. I
             Gone(mirror); made.Remove(mirror);

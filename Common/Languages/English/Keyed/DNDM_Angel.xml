@@ -4,4 +4,5 @@
   <DNDM_Aura_Radius>Reaches {0} cells.</DNDM_Aura_Radius>
   <DNDM_Aura_WholeMap>Reaches the whole map.</DNDM_Aura_WholeMap>
   <DNDM_AngelAreaOffStopped>This Angel's area is switched off and stopped working (Mod settings, "Switched-off areas also stop what already stands").</DNDM_AngelAreaOffStopped>
+  <DNDM_AngelSwitchedOff>Switched off: it does nothing until a colonist switches it on again. The Angels are disappointed, but patient.</DNDM_AngelSwitchedOff>
 </LanguageData>
