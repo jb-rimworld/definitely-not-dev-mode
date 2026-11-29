@@ -18,6 +18,15 @@
     <li IfModActiveAll="juliusberger.jbframework,Dubwise.Rimatomics">Areas/Rimatomics</li>
     <li IfModActiveAll="juliusberger.jbframework,SmashPhil.VehicleFramework">Areas/Vehicles</li>
     <li IfModActiveAll="juliusberger.jbframework,vanillaracesexpanded.android">Areas/Androids</li>
+    <!-- 2.1: the Angel's DLC and mod areas -->
+    <li IfModActiveAll="juliusberger.jbframework,Ludeon.RimWorld.Royalty">Areas/AngelCrown</li>
+    <li IfModActiveAll="juliusberger.jbframework,Ludeon.RimWorld.Ideology">Areas/AngelFaith</li>
+    <li IfModActiveAll="juliusberger.jbframework,Ludeon.RimWorld.Biotech">Areas/AngelGenes</li>
+    <li IfModActiveAll="juliusberger.jbframework,Ludeon.RimWorld.Anomaly">Areas/AngelUnknown</li>
+    <li IfModActiveAll="juliusberger.jbframework,Ludeon.RimWorld.Odyssey">Areas/AngelGravship</li>
+    <li IfModActiveAll="juliusberger.jbframework,Dubwise.DubsBadHygiene">Areas/AngelDBH</li>
+    <li IfModActiveAll="juliusberger.jbframework,VanillaExpanded.VPsycastsE">Areas/AngelVPE</li>
+    <li IfModActiveAll="juliusberger.jbframework,CETeam.CombatExtended">Areas/AngelCE</li>
     <!-- Without JB Framework only the guard loads: one window at the main menu offers to install it (README of JB Framework) -->
     <li IfModNotActive="juliusberger.jbframework">Guard</li>
     <li IfModNotActive="juliusberger.jbframework">Guard/1.7</li>

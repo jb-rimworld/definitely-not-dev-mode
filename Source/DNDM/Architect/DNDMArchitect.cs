@@ -27,10 +27,23 @@ namespace DNDM
     public static class DNDMArchitect
     {
         public const string TabDefName = "DNDM_Devils";
+        /// <summary>The "Angel's" tab: buildings of the Angel's areas (<see cref="DNDMModule.IsAngel"/>), right of the Devil's tab.</summary>
+        public const string AngelTabDefName = "DNDM_Angels";
         static bool prepared;
-        static DesignationCategoryDef devils;
+        static DesignationCategoryDef devils, angels;
 
         public static DesignationCategoryDef Devils => devils ?? (devils = DefDatabase<DesignationCategoryDef>.GetNamedSilentFail(TabDefName));
+        public static DesignationCategoryDef Angels => angels ?? (angels = DefDatabase<DesignationCategoryDef>.GetNamedSilentFail(AngelTabDefName));
+
+        /// <summary>The DNDM tab a buildable belongs to: the Angel's tab for the Angel's areas, else the Devil's tab.</summary>
+        public static DesignationCategoryDef TabOf(BuildableDef d)
+        {
+            var ext = d?.GetModExtension<DNDMDefExtension>();
+            if (ext != null && DNDMRegistry.ById(ext.category)?.IsAngel == true && Angels != null) return Angels;
+            return Devils;
+        }
+
+        static bool IsDndmTab(DesignationCategoryDef c) => c != null && (c == Devils || c == Angels);
 
         /// <summary>The Devil's tab is in the architect menu (setting, default on).</summary>
         public static bool ShowDevilsTab => DNDMMod.Settings == null || DNDMMod.Settings.useDevilsTab;
@@ -60,15 +73,16 @@ namespace DNDM
             {
                 var ext = d.GetModExtension<DNDMDefExtension>();
                 if (d.designationCategory == null) continue; // not buildable (helper defs)
-                if (d.designationCategory != tab)
+                var want = TabOf(d) ?? tab;
+                if (d.designationCategory != want)
                 {
-                    ext.vanillaTab = d.designationCategory;
-                    d.designationCategory = tab;
+                    if (!IsDndmTab(d.designationCategory)) ext.vanillaTab = d.designationCategory;
+                    d.designationCategory = want;
                     moved++;
                 }
                 AddGate(d);
             }
-            DNDMLog.Msg("architect: " + moved + " buildables in the Devil's tab.");
+            DNDMLog.Msg("architect: " + moved + " buildables moved into the Devil's and Angel's tabs.");
         }
 
         static void AddGate(BuildableDef d)
@@ -124,7 +138,7 @@ namespace DNDM
             var tab = Devils;
             if (tab == null || cat == null) return;
             List<Designator> list = cat.AllResolvedDesignators;
-            if (cat == tab)
+            if (cat == tab || (Angels != null && cat == Angels))
             {
                 for (int i = 0; i < list.Count; i++)
                 {
@@ -148,7 +162,7 @@ namespace DNDM
                 return;
             }
             // vanilla tab: hidden mirrors of the DNDM entries that used to live here
-            var own = OwnBuildables().Where(d => d.GetModExtension<DNDMDefExtension>().vanillaTab == cat && d.designationCategory == tab).ToList();
+            var own = OwnBuildables().Where(d => d.GetModExtension<DNDMDefExtension>().vanillaTab == cat && d.designationCategory == tab).ToList();   // Angel's things have no vanilla tab: no mirrors
             if (own.Count == 0) return;
             var groups = new Dictionary<DesignatorDropdownGroupDef, Designator_DNDMDropdown>();
             foreach (var d in own)

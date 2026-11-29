@@ -42,6 +42,17 @@ namespace DNDM
             ("Rimatomics", "Dubwise.Rimatomics"),
             ("Vehicles", "SmashPhil.VehicleFramework"),
             ("Androids", "vanillaracesexpanded.android"),
+            // 2.1: Devil's luck, the world rules and the Angel's side (harder)
+            ("Fortune", null), ("WorldRules", null),
+            ("AngelThreats", null), ("AngelSky", null), ("AngelMind", null), ("AngelBody", null), ("AngelHome", null), ("AngelDecay", null),
+            ("AngelCrown", "Ludeon.RimWorld.Royalty"),
+            ("AngelFaith", "Ludeon.RimWorld.Ideology"),
+            ("AngelGenes", "Ludeon.RimWorld.Biotech"),
+            ("AngelUnknown", "Ludeon.RimWorld.Anomaly"),
+            ("AngelGravship", "Ludeon.RimWorld.Odyssey"),
+            ("AngelDBH", "Dubwise.DubsBadHygiene"),
+            ("AngelVPE", "VanillaExpanded.VPsycastsE"),
+            ("AngelCE", "CETeam.CombatExtended"),
         };
 
         /// <summary>True when the area's DLC/mod is present (its module is registered and <see cref="DNDMModule.Available"/>).</summary>

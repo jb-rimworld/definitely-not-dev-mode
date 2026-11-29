@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1: shared texts of the Angel's areas and the new generic auras -->
+  <DNDM_Aura_Radius>Reaches {0} cells.</DNDM_Aura_Radius>
+  <DNDM_Aura_WholeMap>Reaches the whole map.</DNDM_Aura_WholeMap>
+  <DNDM_AngelAreaOffStopped>This Angel's area is switched off and stopped working (Mod settings, "Switched-off areas also stop what already stands").</DNDM_AngelAreaOffStopped>
+</LanguageData>

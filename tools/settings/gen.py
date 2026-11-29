@@ -74,7 +74,9 @@ W("")
 W("        internal static void Sections(KitRegistry r, Dictionary<string, KitSection> into)")
 W("        {")
 for sec in S.SECTIONS:
-    W("            into[%s] = r.Section(%s, %s, %s).WithIcon(%s);" % (cs(sec["id"]), cs(sec["id"]), cs(sec["en"]), cs(sec["en_desc"]), cs(sec["icon"])))
+    g = S.SECTION_GROUPS[sec["group"]]
+    W("            into[%s] = r.Section(%s, %s, %s).WithIcon(%s).InGroup(%s, %s, %d);" % (cs(sec["id"]), cs(sec["id"]), cs(sec["en"]), cs(sec["en_desc"]), cs(sec["icon"]),
+                                                                              cs(sec["group"]), cs(g[1]), g[0]))
 W("        }")
 W("")
 W("        internal static void Settings(KitRegistry r)")
@@ -162,6 +164,8 @@ def keyed(lang):
         add(P + ".Section." + sec["id"], sec["en"], sec["de"])
         add(P + ".Section." + sec["id"] + ".Desc", sec["en_desc"], sec["de_desc"])
         if sec.get("requires"): add(P + ".Section." + sec["id"] + ".Requires", sec["requires"][0], sec["requires"][1])
+    for gid, (_o, gen_, gde) in sorted(S.SECTION_GROUPS.items()):
+        add(P + ".SectionGroup." + gid, gen_, gde)
     for r in S.ROWS:
         k = key_of(r)
         add(P + ".Setting." + k, r["en"], r["de"])

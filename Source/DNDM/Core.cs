@@ -92,6 +92,8 @@ namespace DNDM
         public virtual bool SubAreaOn(string sub) => true;
         /// <summary>Section in the Devil's architect tab for modules the core does not know yet (new areas sort after the old ones).</summary>
         public virtual int ArchitectSection => 20 + Order / 100;
+        /// <summary>True for the Angel's areas: their buildings sit in the "Angel's" architect tab and use the Angel's tier factors.</summary>
+        public virtual bool IsAngel => false;
 
         /// <summary>Called once when all defs are loaded (before the first Apply). Resolve defs, cache things here.</summary>
         public virtual void OnDefsLoaded() { }
@@ -156,7 +158,12 @@ namespace DNDM
         /// <summary>G13a: switched-off areas also stop what already stands (default off: off only hides new buildings).</summary>
         public bool offStopsStanding = false;
 
+        /// <summary>Angel's tier factors for Mk. I / II / III (how much harder). Defaults: x3, x5, x10.</summary>
+        public float[] angelTierFactor = { 3f, 5f, 10f };
+
         public float Tier(int tier) => tier >= 1 && tier <= 3 ? tierFactor[tier - 1] : 1f;
+        /// <summary>The Angel's factor of a tier (1 outside 1..3).</summary>
+        public float AngelTier(int tier) => tier >= 1 && tier <= 3 ? angelTierFactor[tier - 1] : 1f;
 
         protected override void ExposeExtra()
         {

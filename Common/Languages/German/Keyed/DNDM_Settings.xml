@@ -54,12 +54,57 @@
   <DNDM.Section.vehicles.Desc>Teufels-Fuhrpark: tankt und repariert deine Fahrzeuge (Vehicle Framework).</DNDM.Section.vehicles.Desc>
   <DNDM.Section.androids>Androiden</DNDM.Section.androids>
   <DNDM.Section.androids.Desc>Teufels-Androidenbucht: Energie, Speicher und Reparaturen für deine Androiden (Vanilla Races Expanded - Android).</DNDM.Section.androids.Desc>
+  <DNDM.Section.angelbody>Engel: Körper</DNDM.Section.angelbody>
+  <DNDM.Section.angelbody.Desc>Kolonisten, die zerbrechlich, ungeschickt und kränklich sind, und Böden, die wehtun.</DNDM.Section.angelbody.Desc>
+  <DNDM.Section.angelce>Engel: Quartiermeister</DNDM.Section.angelce>
+  <DNDM.Section.angelce.Desc>Combat Extended: Munition, die aus deinen Lagern verschwindet.</DNDM.Section.angelce.Desc>
+  <DNDM.Section.angelcrown>Engel: Krone</DNDM.Section.angelcrown>
+  <DNDM.Section.angelcrown.Desc>Royalty: strengere Adlige und psychisches Rauschen für alle Psycaster.</DNDM.Section.angelcrown.Desc>
+  <DNDM.Section.angeldbh>Engel: Sanitär</DNDM.Section.angeldbh>
+  <DNDM.Section.angeldbh.Desc>Dubs Bad Hygiene: Kolonisten, die viel öfter aufs Klo und unter die Dusche müssen.</DNDM.Section.angeldbh.Desc>
+  <DNDM.Section.angeldecay>Engel: Verfall</DNDM.Section.angeldecay>
+  <DNDM.Section.angeldecay.Desc>Rost, Fäulnis, Mehltau, Funken und Tiere, die ihre Ausbildung vergessen.</DNDM.Section.angeldecay.Desc>
+  <DNDM.Section.angelfaith>Engel: Glaube</DNDM.Section.angelfaith>
+  <DNDM.Section.angelfaith.Desc>Ideology: Zweifel, Spaltungen und Rituale, die nie ganz gelingen.</DNDM.Section.angelfaith.Desc>
+  <DNDM.Section.angelgenes>Engel: Gene</DNDM.Section.angelgenes>
+  <DNDM.Section.angelgenes.Desc>Biotech: schlechte Gene auf Wunsch, Smog und schwächere Mechanitoren.</DNDM.Section.angelgenes.Desc>
+  <DNDM.Section.angelgravship>Engel: Gravschiff</DNDM.Section.angelgravship>
+  <DNDM.Section.angelgravship.Desc>Odyssey: langsamere Triebwerke und durstigere Tanks.</DNDM.Section.angelgravship.Desc>
+  <DNDM.Section.angelhome>Engel: Zuhause</DNDM.Section.angelhome>
+  <DNDM.Section.angelhome.Desc>Böden, die nur deine Leute bremsen, Geschütze, die nur auf sie zielen, ein Leuchtfeuer, das Feinde heilt, ein Zehnt und ein hässlicher Spiegel.</DNDM.Section.angelhome.Desc>
+  <DNDM.Section.angelmind>Engel: Geist</DNDM.Section.angelmind>
+  <DNDM.Section.angelmind.Desc>Kolonisten, die trauriger sind, langsamer lernen, nicht schlafen, immer Hunger haben, schneller zusammenbrechen und gern streiten.</DNDM.Section.angelmind.Desc>
+  <DNDM.Section.angelsky>Engel: Himmel</DNDM.Section.angelsky>
+  <DNDM.Section.angelsky.Desc>Kartenzustände und Wetter, die nie enden, eine kältere oder heißere Karte, Blitze, die wissen, wo du wohnst.</DNDM.Section.angelsky.Desc>
+  <DNDM.Section.angelthreats>Engel: Bedrohungen</DNDM.Section.angelthreats>
+  <DNDM.Section.angelthreats.Desc>Größere Raids, Raids mit Begleitung, Bedrohungen auf Bestellung und ab und zu etwas Extra-Gefahr.</DNDM.Section.angelthreats.Desc>
+  <DNDM.Section.angelunknown>Engel: Das Unbekannte</DNDM.Section.angelunknown>
+  <DNDM.Section.angelunknown.Desc>Anomaly: mehr Schrecken und Eindämmung, die ein bisschen weniger hält.</DNDM.Section.angelunknown.Desc>
+  <DNDM.Section.angelvpe>Engel: Psycasts</DNDM.Section.angelvpe>
+  <DNDM.Section.angelvpe.Desc>Vanilla Psycasts Expanded: Psycaster, die langsamer lernen und heiß laufen.</DNDM.Section.angelvpe.Desc>
+  <DNDM.Section.fortune>Glück</DNDM.Section.fortune>
+  <DNDM.Section.fortune.Desc>Teufelsglück auf Bestellung: gute Ereignisse, wann du willst, freundlicherer Himmel, kleinere Raids.</DNDM.Section.fortune.Desc>
+  <DNDM.Section.worldrules>Weltregeln</DNDM.Section.worldrules>
+  <DNDM.Section.worldrules.Desc>Globale Faktoren ganz ohne Gebäude: Arbeit, Erträge, Forschung, Lernen, Schaden, Heilung, Bedürfnisse, Stimmung, Raids und Preise. Jeder geht in beide Richtungen, das Spiel wird also leichter oder schwerer.</DNDM.Section.worldrules.Desc>
+  <DNDM.SectionGroup.angel>Engels-Gebäude (schwerer)</DNDM.SectionGroup.angel>
+  <DNDM.SectionGroup.angeldlc>Engelskram der DLCs</DNDM.SectionGroup.angeldlc>
+  <DNDM.SectionGroup.angelmods>Engelskram für andere Mods</DNDM.SectionGroup.angelmods>
+  <DNDM.SectionGroup.devil>Teufels-Gebäude</DNDM.SectionGroup.devil>
+  <DNDM.SectionGroup.devildlc>Teufelskram der DLCs</DNDM.SectionGroup.devildlc>
+  <DNDM.SectionGroup.devilmods>Teufelskram für andere Mods</DNDM.SectionGroup.devilmods>
+  <DNDM.SectionGroup.rules>Regeln ohne Gebäude</DNDM.SectionGroup.rules>
   <DNDM.Setting.dndm.tierFactor1>Faktor Mk. I</DNDM.Setting.dndm.tierFactor1>
   <DNDM.Setting.dndm.tierFactor1.Desc>Die meisten Gebäude, die es in drei Stärken gibt, multiplizieren ihre Vanilla-Werte bei Mk. I mit diesem Faktor. Reaktoren und die Bereiche Gene &amp; Mechs, Gravschiff und Das Unbekannte haben eigene Werte (auf ihren Bereichsseiten).</DNDM.Setting.dndm.tierFactor1.Desc>
   <DNDM.Setting.dndm.tierFactor2>Faktor Mk. II</DNDM.Setting.dndm.tierFactor2>
   <DNDM.Setting.dndm.tierFactor2.Desc>Die meisten Gebäude, die es in drei Stärken gibt, multiplizieren ihre Vanilla-Werte bei Mk. II mit diesem Faktor. Reaktoren und die Bereiche Gene &amp; Mechs, Gravschiff und Das Unbekannte haben eigene Werte (auf ihren Bereichsseiten).</DNDM.Setting.dndm.tierFactor2.Desc>
   <DNDM.Setting.dndm.tierFactor3>Faktor Mk. III</DNDM.Setting.dndm.tierFactor3>
   <DNDM.Setting.dndm.tierFactor3.Desc>Die meisten Gebäude, die es in drei Stärken gibt, multiplizieren ihre Vanilla-Werte bei Mk. III mit diesem Faktor. Reaktoren und die Bereiche Gene &amp; Mechs, Gravschiff und Das Unbekannte haben eigene Werte (auf ihren Bereichsseiten).</DNDM.Setting.dndm.tierFactor3.Desc>
+  <DNDM.Setting.dndm.angelTierFactor1>Engels-Faktor Mk. I</DNDM.Setting.dndm.angelTierFactor1>
+  <DNDM.Setting.dndm.angelTierFactor1.Desc>Wie viel schwerer ein Engels-Gebäude Mk. I die Dinge macht, wo seine Familie „x Engels-Faktor“ sagt (Raid-Punkte, Raten, Chancen); die Bereichsseiten können die Einzelheiten ändern.</DNDM.Setting.dndm.angelTierFactor1.Desc>
+  <DNDM.Setting.dndm.angelTierFactor2>Engels-Faktor Mk. II</DNDM.Setting.dndm.angelTierFactor2>
+  <DNDM.Setting.dndm.angelTierFactor2.Desc>Wie viel schwerer ein Engels-Gebäude Mk. II die Dinge macht, wo seine Familie „x Engels-Faktor“ sagt (Raid-Punkte, Raten, Chancen); die Bereichsseiten können die Einzelheiten ändern.</DNDM.Setting.dndm.angelTierFactor2.Desc>
+  <DNDM.Setting.dndm.angelTierFactor3>Engels-Faktor Mk. III</DNDM.Setting.dndm.angelTierFactor3>
+  <DNDM.Setting.dndm.angelTierFactor3.Desc>Wie viel schwerer ein Engels-Gebäude Mk. III die Dinge macht, wo seine Familie „x Engels-Faktor“ sagt (Raid-Punkte, Raten, Chancen); die Bereichsseiten können die Einzelheiten ändern.</DNDM.Setting.dndm.angelTierFactor3.Desc>
   <DNDM.Setting.dndm.useDevilsTab>Eigener Architekt-Reiter „Teufelskram“</DNDM.Setting.dndm.useDevilsTab>
   <DNDM.Setting.dndm.useDevilsTab.Desc>Alles Teufels-Zeug steht in einem Reiter, ein Eintrag pro Familie; aus stellt es zurück in die Vanilla-Reiter, aus denen es kam.</DNDM.Setting.dndm.useDevilsTab.Desc>
   <DNDM.Setting.dndm.alsoInVanillaTabs>Zusätzlich in den Vanilla-Reitern zeigen</DNDM.Setting.dndm.alsoInVanillaTabs>
@@ -659,6 +704,7 @@
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
   <DNDM.SettingCat.Beds>Betten</DNDM.SettingCat.Beds>

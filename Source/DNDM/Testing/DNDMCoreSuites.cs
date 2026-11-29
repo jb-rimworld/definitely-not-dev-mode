@@ -34,13 +34,24 @@ namespace DNDM.Testing
             var tab = DNDMArchitect.Devils;
             t.Check(tab != null, "the Devil's tab exists (" + DNDMArchitect.TabDefName + ")");
             if (tab == null) yield break;
-            int lowest = DefDatabase<DesignationCategoryDef>.AllDefsListForReading.Where(c => c != tab).Min(c => c.order);
-            t.Check(tab.order < lowest, "the Devil's tab is the last tab (order " + tab.order + ", the other tabs from " + lowest + " up; higher order = further left)");
+            var angels = DNDMArchitect.Angels;
+            t.Check(angels != null, "the Angel's tab exists (" + DNDMArchitect.AngelTabDefName + ")");
+            int lowest = DefDatabase<DesignationCategoryDef>.AllDefsListForReading.Where(c => c != tab && c != angels).Min(c => c.order);
+            t.Check(tab.order < lowest, "the Devil's tab is right of every vanilla and DLC tab (order " + tab.order + ", the other tabs from " + lowest + " up; higher order = further left)");
+            t.Check(angels == null || angels.order < tab.order, "the Angel's tab is the last tab, right of the Devil's (order " + angels?.order + ")");
 
             // 1. entries: one per family of every available area, nothing of ours in the vanilla tabs
             var entries = VisibleEntries().Where(d => d is Designator_Place || d is Designator_Dropdown).ToList();   // not Cancel / Deconstruct / Remove floor
             var own = DefDatabase<ThingDef>.AllDefsListForReading.Cast<BuildableDef>().Concat(DefDatabase<TerrainDef>.AllDefsListForReading)
                 .Where(d => d.GetModExtension<DNDMDefExtension>() != null && d.designationCategory == tab && d.canGenerateDefaultDesignator && DNDMAreas.DefOn(d)).ToList();
+            var ownAngel = DefDatabase<ThingDef>.AllDefsListForReading.Cast<BuildableDef>().Concat(DefDatabase<TerrainDef>.AllDefsListForReading)
+                .Where(d => d.GetModExtension<DNDMDefExtension>() != null && angels != null && d.designationCategory == angels && d.canGenerateDefaultDesignator && DNDMAreas.DefOn(d)).ToList();
+            var angelEntries = VisibleEntries(angels).Where(d => d is Designator_Place || d is Designator_Dropdown).ToList();
+            int angelFamilies = ownAngel.Select(d => (object)d.designatorDropdown ?? d).Distinct().Count();
+            t.Check(angelEntries.Count == angelFamilies, "Angel's tab: one entry per family (" + angelEntries.Count + " entries, " + angelFamilies + " families)");
+            t.Check(ownAngel.All(d => DNDMRegistry.ById(d.GetModExtension<DNDMDefExtension>().category)?.IsAngel == true)
+                    && own.All(d => DNDMRegistry.ById(d.GetModExtension<DNDMDefExtension>().category)?.IsAngel != true),
+                "Angel's buildings sit only in the Angel's tab, Devil's buildings only in the Devil's tab");
             var families = own.Select(d => (object)d.designatorDropdown ?? d).Distinct().Count();
             t.Note("Devil's tab: " + entries.Count + " visible entries for " + own.Count + " buildables (" + families + " families); modules: " + string.Join(", ", DNDMRegistry.Modules.Select(m => m.Id)));
             foreach (var e in entries)
@@ -55,10 +66,10 @@ namespace DNDM.Testing
             t.Check(wallEntry != null && !wallEntry.Label.Contains("Mk. I...") && wallEntry.Label.EndsWith("..."), "a family entry shows its family name before a tier is picked: \"" + wallEntry?.Label + "\"");
             t.Check(entries.Count <= 72, "at most 72 entries even with every DLC and mod (" + entries.Count + ")");
             var withBuildings = DNDMRegistry.Modules.Where(m => m.HasBuildables && own.Any(d => d.GetModExtension<DNDMDefExtension>().category == m.Id)).Select(m => m.Id).ToList();
-            var noEntry = DNDMRegistry.Modules.Where(m => m.HasBuildables && DNDMAreas.On(m.Id) && !own.Any(d => d.GetModExtension<DNDMDefExtension>().category == m.Id)).Select(m => m.Id).ToList();
+            var noEntry = DNDMRegistry.Modules.Where(m => m.HasBuildables && DNDMAreas.On(m.Id) && !own.Concat(ownAngel).Any(d => d.GetModExtension<DNDMDefExtension>().category == m.Id)).Select(m => m.Id).ToList();
             t.Check(noEntry.Count == 0 || noEntry.All(id => id == "Hospitality"), "every available area with buildings has entries" + (noEntry.Count > 0 ? " (none for " + string.Join(", ", noEntry) + ")" : ""));
             int leaked = 0;
-            foreach (var cat in DefDatabase<DesignationCategoryDef>.AllDefsListForReading.Where(c => c != tab))
+            foreach (var cat in DefDatabase<DesignationCategoryDef>.AllDefsListForReading.Where(c => c != tab && c != angels))
                 foreach (var d in cat.AllResolvedDesignators)
                     if (d.Visible && (d is Designator_DNDMDropdown || (d as Designator_Place)?.PlacingDef?.GetModExtension<DNDMDefExtension>() != null)) leaked++;
             t.Check(leaked == 0, "no Devil's entry visible in a vanilla tab by default (" + leaked + ")");

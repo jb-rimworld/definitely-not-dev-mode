@@ -54,12 +54,57 @@
   <DNDM.Section.vehicles.Desc>Devil's Motor Pool: refuels and repairs your vehicles (Vehicle Framework).</DNDM.Section.vehicles.Desc>
   <DNDM.Section.androids>Androids</DNDM.Section.androids>
   <DNDM.Section.androids.Desc>Devil's Android Bay: power, memory and repairs for your androids (Vanilla Races Expanded - Android).</DNDM.Section.androids.Desc>
+  <DNDM.Section.angelbody>Angel: body</DNDM.Section.angelbody>
+  <DNDM.Section.angelbody.Desc>Colonists who are fragile, clumsy and sickly, and floors that hurt.</DNDM.Section.angelbody.Desc>
+  <DNDM.Section.angelce>Angel: quartermaster</DNDM.Section.angelce>
+  <DNDM.Section.angelce.Desc>Combat Extended: ammunition that goes missing from your stores.</DNDM.Section.angelce.Desc>
+  <DNDM.Section.angelcrown>Angel: crown</DNDM.Section.angelcrown>
+  <DNDM.Section.angelcrown.Desc>Royalty: stricter nobles and psychic static for every psycaster.</DNDM.Section.angelcrown.Desc>
+  <DNDM.Section.angeldbh>Angel: plumbing</DNDM.Section.angeldbh>
+  <DNDM.Section.angeldbh.Desc>Dubs Bad Hygiene: colonists who need the toilet and the shower far more often.</DNDM.Section.angeldbh.Desc>
+  <DNDM.Section.angeldecay>Angel: decay</DNDM.Section.angeldecay>
+  <DNDM.Section.angeldecay.Desc>Rust, rot, blight, sparks and animals that forget their training.</DNDM.Section.angeldecay.Desc>
+  <DNDM.Section.angelfaith>Angel: faith</DNDM.Section.angelfaith>
+  <DNDM.Section.angelfaith.Desc>Ideology: doubt, schisms and rituals that never quite work.</DNDM.Section.angelfaith.Desc>
+  <DNDM.Section.angelgenes>Angel: genes</DNDM.Section.angelgenes>
+  <DNDM.Section.angelgenes.Desc>Biotech: bad genes on request, smog and weaker mechanitors.</DNDM.Section.angelgenes.Desc>
+  <DNDM.Section.angelgravship>Angel: gravship</DNDM.Section.angelgravship>
+  <DNDM.Section.angelgravship.Desc>Odyssey: slower engines and thirstier fuel tanks.</DNDM.Section.angelgravship.Desc>
+  <DNDM.Section.angelhome>Angel: home</DNDM.Section.angelhome>
+  <DNDM.Section.angelhome.Desc>Floors that slow only your people, turrets that aim only at them, a beacon that heals your enemies, a tithe and an ugly mirror.</DNDM.Section.angelhome.Desc>
+  <DNDM.Section.angelmind>Angel: mind</DNDM.Section.angelmind>
+  <DNDM.Section.angelmind.Desc>Colonists who are sadder, slower to learn, sleepless, always hungry, closer to breaking and quick to quarrel.</DNDM.Section.angelmind.Desc>
+  <DNDM.Section.angelsky>Angel: sky</DNDM.Section.angelsky>
+  <DNDM.Section.angelsky.Desc>Map conditions and weather that never end, a colder or hotter map, lightning that knows where you live.</DNDM.Section.angelsky.Desc>
+  <DNDM.Section.angelthreats>Angel: threats</DNDM.Section.angelthreats>
+  <DNDM.Section.angelthreats.Desc>Bigger raids, raids that bring company, threats on request and a little extra danger now and then.</DNDM.Section.angelthreats.Desc>
+  <DNDM.Section.angelunknown>Angel: the unknown</DNDM.Section.angelunknown>
+  <DNDM.Section.angelunknown.Desc>Anomaly: more horrors and containment that holds a little less.</DNDM.Section.angelunknown.Desc>
+  <DNDM.Section.angelvpe>Angel: psycasts</DNDM.Section.angelvpe>
+  <DNDM.Section.angelvpe.Desc>Vanilla Psycasts Expanded: psycasters who learn slower and run hot.</DNDM.Section.angelvpe.Desc>
+  <DNDM.Section.fortune>Fortune</DNDM.Section.fortune>
+  <DNDM.Section.fortune.Desc>Devil's luck on demand: good events whenever you like, kinder skies, smaller raids.</DNDM.Section.fortune.Desc>
+  <DNDM.Section.worldrules>World rules</DNDM.Section.worldrules>
+  <DNDM.Section.worldrules.Desc>Global factors without any building: work, yields, research, learning, damage, healing, needs, mood, raids and prices. Each one goes both ways, so the game gets easier or harder.</DNDM.Section.worldrules.Desc>
+  <DNDM.SectionGroup.angel>Angel's buildings (harder)</DNDM.SectionGroup.angel>
+  <DNDM.SectionGroup.angeldlc>Angel's: DLC areas</DNDM.SectionGroup.angeldlc>
+  <DNDM.SectionGroup.angelmods>Angel's: other mods</DNDM.SectionGroup.angelmods>
+  <DNDM.SectionGroup.devil>Devil's buildings</DNDM.SectionGroup.devil>
+  <DNDM.SectionGroup.devildlc>Devil's: DLC areas</DNDM.SectionGroup.devildlc>
+  <DNDM.SectionGroup.devilmods>Devil's: other mods</DNDM.SectionGroup.devilmods>
+  <DNDM.SectionGroup.rules>Rules without buildings</DNDM.SectionGroup.rules>
   <DNDM.Setting.dndm.tierFactor1>Mk. I factor</DNDM.Setting.dndm.tierFactor1>
   <DNDM.Setting.dndm.tierFactor1.Desc>Most buildings that come in three strengths multiply their vanilla numbers by this factor at Mk. I. Reactors and the Genes &amp; Mechs, Gravship and The Unknown areas keep their own numbers (set on their area pages).</DNDM.Setting.dndm.tierFactor1.Desc>
   <DNDM.Setting.dndm.tierFactor2>Mk. II factor</DNDM.Setting.dndm.tierFactor2>
   <DNDM.Setting.dndm.tierFactor2.Desc>Most buildings that come in three strengths multiply their vanilla numbers by this factor at Mk. II. Reactors and the Genes &amp; Mechs, Gravship and The Unknown areas keep their own numbers (set on their area pages).</DNDM.Setting.dndm.tierFactor2.Desc>
   <DNDM.Setting.dndm.tierFactor3>Mk. III factor</DNDM.Setting.dndm.tierFactor3>
   <DNDM.Setting.dndm.tierFactor3.Desc>Most buildings that come in three strengths multiply their vanilla numbers by this factor at Mk. III. Reactors and the Genes &amp; Mechs, Gravship and The Unknown areas keep their own numbers (set on their area pages).</DNDM.Setting.dndm.tierFactor3.Desc>
+  <DNDM.Setting.dndm.angelTierFactor1>Angel's Mk. I factor</DNDM.Setting.dndm.angelTierFactor1>
+  <DNDM.Setting.dndm.angelTierFactor1.Desc>How much harder an Angel's building of Mk. I makes things where its family says "x Angel's factor" (raid points, rates, chances); each area page can change the details.</DNDM.Setting.dndm.angelTierFactor1.Desc>
+  <DNDM.Setting.dndm.angelTierFactor2>Angel's Mk. II factor</DNDM.Setting.dndm.angelTierFactor2>
+  <DNDM.Setting.dndm.angelTierFactor2.Desc>How much harder an Angel's building of Mk. II makes things where its family says "x Angel's factor" (raid points, rates, chances); each area page can change the details.</DNDM.Setting.dndm.angelTierFactor2.Desc>
+  <DNDM.Setting.dndm.angelTierFactor3>Angel's Mk. III factor</DNDM.Setting.dndm.angelTierFactor3>
+  <DNDM.Setting.dndm.angelTierFactor3.Desc>How much harder an Angel's building of Mk. III makes things where its family says "x Angel's factor" (raid points, rates, chances); each area page can change the details.</DNDM.Setting.dndm.angelTierFactor3.Desc>
   <DNDM.Setting.dndm.useDevilsTab>Own architect tab "Devil's"</DNDM.Setting.dndm.useDevilsTab>
   <DNDM.Setting.dndm.useDevilsTab.Desc>All Devil's things sit in one tab, one entry per family; off puts them back into the vanilla tabs they came from.</DNDM.Setting.dndm.useDevilsTab.Desc>
   <DNDM.Setting.dndm.alsoInVanillaTabs>Also list them in the vanilla tabs</DNDM.Setting.dndm.alsoInVanillaTabs>
@@ -659,6 +704,7 @@
   <DNDM.Setting.dndm.androidsHealPerPulse>Repair per pulse</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wound severity healed per android every 250 ticks.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
   <DNDM.SettingCat.AndroidBay>Android Bay</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>
   <DNDM.SettingCat.Beds>Beds</DNDM.SettingCat.Beds>

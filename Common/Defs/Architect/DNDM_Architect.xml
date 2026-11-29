@@ -15,6 +15,20 @@
     </specialDesignatorClasses>
   </DesignationCategoryDef>
 
+  <!-- 2.1: the "Angel's" tab, right of the Devil's tab (order 2: the last tab): the game the way the developers really meant it (harder). Buildings of the
+       Angel's areas name it directly; DNDMArchitect sorts them like the Devil's families. -->
+  <DesignationCategoryDef>
+    <defName>DNDM_Angels</defName>
+    <label>Angel's</label>
+    <description>The Angel's side of Definitely Not Dev Mode: buildings that make the game harder, one entry per family.</description>
+    <order>2</order>
+    <specialDesignatorClasses>
+      <li>Designator_Cancel</li>
+      <li>Designator_Deconstruct</li>
+      <li>Designator_RemoveFloor</li>
+    </specialDesignatorClasses>
+  </DesignationCategoryDef>
+
   <!-- M1: one architect entry per family. Tiers keep their own defNames and art; the entry opens a tier menu, and for
        walls and doors the material menu right after it (Designator_DNDMDropdown). -->
   <DesignatorDropdownGroupDef>

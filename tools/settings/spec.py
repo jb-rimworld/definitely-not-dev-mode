@@ -18,9 +18,9 @@ PAGES = []
 _cur = {"sec": None, "cls": None, "grp": None}
 
 
-def section(id, cls, en, en_desc, de, de_desc, icon, only=None, only_name=None, off=False, legacy=None):
+def section(id, cls, en, en_desc, de, de_desc, icon, only=None, only_name=None, off=False, legacy=None, group=None):
     SECTIONS.append(dict(id=id, cls=cls, en=en, en_desc=en_desc, de=de, de_desc=de_desc, icon=icon, only=only,
-                         only_name=only_name, off=off, legacy=legacy))
+                         only_name=only_name, off=off, legacy=legacy, group=group))
     _cur["sec"], _cur["cls"], _cur["grp"] = id, cls, None
 
 
@@ -48,6 +48,28 @@ def b(field, legacy, en, en_desc, de, de_desc, *flags):
     row("B", field, legacy, None, en, en_desc, de, de_desc, *flags)
 
 
+def nrow(kind, field, key, rng, en, en_desc, de, de_desc, *flags):
+    """A setting new in 2.x (no 1.x Scribe name): explicit key "dndm.<area><Name>"."""
+    row(kind, field, None, rng, en, en_desc, de, de_desc, "key=" + key, *flags)
+
+
+def nb(field, key, en, en_desc, de, de_desc, *flags):
+    row("B", field, None, None, en, en_desc, de, de_desc, "key=" + key, *flags)
+
+
+# Section groups of the settings window (JB Framework 1.1 KitSection.InGroup): id -> (order, English, German).
+# Sections without group= get theirs from GROUP_OF at the end of this file.
+SECTION_GROUPS = {
+    "rules": (10, "Rules without buildings", "Regeln ohne Gebäude"),
+    "devil": (20, "Devil's buildings", "Teufels-Gebäude"),
+    "devildlc": (30, "Devil's: DLC areas", "Teufelskram der DLCs"),
+    "devilmods": (40, "Devil's: other mods", "Teufelskram für andere Mods"),
+    "angel": (50, "Angel's buildings (harder)", "Engels-Gebäude (schwerer)"),
+    "angeldlc": (60, "Angel's: DLC areas", "Engelskram der DLCs"),
+    "angelmods": (70, "Angel's: other mods", "Engelskram für andere Mods"),
+}
+
+
 R = ("I", "II", "III")
 
 # =====================================================================================================================
@@ -62,6 +84,14 @@ for i in range(3):
         "Faktor Mk. %s" % R[i],
         "Die meisten Gebäude, die es in drei Stärken gibt, multiplizieren ihre Vanilla-Werte bei Mk. %s mit diesem Faktor. Reaktoren und die Bereiche Gene & Mechs, Gravschiff und Das Unbekannte haben eigene Werte (auf ihren Bereichsseiten)." % R[i],
         "hard=0.1,100000")
+group("Angel's tier strength", "Engels-Stufenstärke")
+for i in range(3):
+    row("L", "angelTierFactor[%d]" % i, None, (1, 100),
+        "Angel's Mk. %s factor" % R[i],
+        "How much harder an Angel's building of Mk. %s makes things where its family says \"x Angel's factor\" (raid points, rates, chances); each area page can change the details." % R[i],
+        "Engels-Faktor Mk. %s" % R[i],
+        "Wie viel schwerer ein Engels-Gebäude Mk. %s die Dinge macht, wo seine Familie „x Engels-Faktor“ sagt (Raid-Punkte, Raten, Chancen); die Bereichsseiten können die Einzelheiten ändern." % R[i],
+        "key=dndm.angelTierFactor%d" % (i + 1), "hard=1,1000")
 group("Architect menu", "Architektenmenü")
 b("useDevilsTab", "useDevilsTab", "Own architect tab \"Devil's\"",
   "All Devil's things sit in one tab, one entry per family; off puts them back into the vanilla tabs they came from.",
@@ -1011,3 +1041,23 @@ EXTRA_KEYS = [
      "Cheat-Gebäude in einem eigenen Architekt-Reiter „Teufelskram“. Wähle, wie stark Mk. I / II / III sind; jeder Bereich lässt sich später in den Mod-Einstellungen ausschalten."),
     ("Page.removal", "Remove the mod", "Mod entfernen"),
 ]
+
+# =====================================================================================================================
+# 2.x areas, one file each: tools/settings/parts/<area>.py (sections, rows, presets, compat entries, extra keys). They run here,
+# in name order, with this module's globals (section, group, row, nrow, nb, b, PRESETS, COMPAT, EXTRA_KEYS, ENUMS, R ...).
+import glob as _glob, os as _os
+for _f in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "parts", "*.py"))):
+    exec(compile(open(_f, encoding="utf-8").read(), _f, "exec"), globals())
+
+GROUP_OF = {
+    "production": "rules", "zerobuild": "rules",
+    "light": "devil", "floors": "devil", "walls": "devil", "furniture": "devil", "power": "devil", "temperature": "devil",
+    "defense": "devil", "extras": "devil", "replicator": "devil", "console": "devil",
+    "genes": "devildlc", "ideology": "devildlc", "royalty": "devildlc", "gravship": "devildlc", "anomaly": "devildlc",
+    "hospitality": "devilmods", "vef": "devilmods", "miscrobots": "devilmods", "dbh": "devilmods", "vpe": "devilmods",
+    "rimefeller": "devilmods", "rimatomics": "devilmods", "vehicles": "devilmods", "androids": "devilmods",
+}
+for _sec in SECTIONS:
+    if not _sec.get("group"): _sec["group"] = GROUP_OF.get(_sec["id"])
+    if _sec["group"] not in SECTION_GROUPS:
+        raise SystemExit("section %s has no known group (%r)" % (_sec["id"], _sec["group"]))

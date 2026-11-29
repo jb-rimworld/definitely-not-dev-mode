@@ -194,7 +194,9 @@ namespace DNDM.Testing
         }
 
         /// <summary>Visible entries in the Devil's tab.</summary>
-        public static List<Designator> VisibleEntries() => DNDMArchitect.Devils?.AllResolvedDesignators.Where(d => d.Visible).ToList() ?? new List<Designator>();
+        public static List<Designator> VisibleEntries() => VisibleEntries(DNDMArchitect.Devils);
+        /// <summary>Visible designators of one DNDM tab (Devil's or Angel's).</summary>
+        public static List<Designator> VisibleEntries(DesignationCategoryDef tab) => tab?.AllResolvedDesignators.Where(d => d.Visible).ToList() ?? new List<Designator>();
     }
 }
 #endif

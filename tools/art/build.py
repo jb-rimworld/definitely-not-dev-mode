@@ -24,6 +24,9 @@ import dndmart.gravship, dndmart.anomaly  # noqa: F401  [areas Gravship/Anomaly]
 import dndmart.console  # noqa: F401  (area Console)
 import dndmart.vef, dndmart.miscrobots  # noqa: F401,E401  (Other mods areas: VEF, MiscRobots)
 import dndmart.dbh, dndmart.vpe, dndmart.rimefeller, dndmart.rimatomics, dndmart.vehicles, dndmart.androids  # noqa: F401,E401  (Other mods areas, wave 2)
+import importlib as _il  # 2.1: every dndmart/angel_*.py and fortune*.py / worldrules*.py module registers itself (one per area)
+for _m in sorted(p.stem for p in (HERE / "dndmart").glob("*.py") if p.stem.startswith(("angel_", "fortune", "worldrules"))):
+    _il.import_module("dndmart." + _m)
 
 ROOT = HERE.parents[1]
 TEX = ROOT / "Common" / "Textures"
