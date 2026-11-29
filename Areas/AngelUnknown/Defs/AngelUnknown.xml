@@ -1,3 +1,244 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+  <!-- AngelUnknown (Definitely Not Dev Mode 2.1, Angel's side). Only loaded with its DLC (LoadFolders). Cheap on purpose: they are cheats.
+       No trade, no thing set makers: nothing here reaches traders, quests or NPCs. -->
+  <ThingDef Name="DNDM_AngelUnknownBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>DNDM_Angels</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelUnknown_VoidLure</defName>
+    <label>Angel's Void Lure</label>
+    <description>Mk. I to III. Calls one Anomaly threat every 6 / 3 / 1 days, as far as the monolith allows.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef ParentName="DNDM_AngelUnknownBase">
+    <defName>DNDM_AngelUnknown_VoidLure_MkI</defName>
+    <label>Angel's Void Lure Mk. I</label>
+    <description>The void appreciates being invited. Calls one Anomaly threat onto this map every 6 days, through the storyteller's own channels. While the monolith sleeps only the small horrors answer (shamblers, psychic ritual sieges); once it is awake, everything the monolith level allows does (mod settings: any of them). Several lures: the strongest calls.</description>
+    <designatorDropdown>DNDM_Group_AngelUnknown_VoidLure</designatorDropdown>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Unknown/VoidLure_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <uiOrder>4141</uiOrder>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelVoidLure" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelUnknown</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelUnknownBase">
+    <defName>DNDM_AngelUnknown_VoidLure_MkII</defName>
+    <label>Angel's Void Lure Mk. II</label>
+    <description>The void appreciates being invited. Calls one Anomaly threat onto this map every 3 days, through the storyteller's own channels. While the monolith sleeps only the small horrors answer (shamblers, psychic ritual sieges); once it is awake, everything the monolith level allows does (mod settings: any of them). Several lures: the strongest calls.</description>
+    <designatorDropdown>DNDM_Group_AngelUnknown_VoidLure</designatorDropdown>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Unknown/VoidLure_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <uiOrder>4141</uiOrder>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelVoidLure" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelUnknown</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelUnknownBase">
+    <defName>DNDM_AngelUnknown_VoidLure_MkIII</defName>
+    <label>Angel's Void Lure Mk. III</label>
+    <description>The void appreciates being invited. Calls one Anomaly threat onto this map every 1 day, through the storyteller's own channels. While the monolith sleeps only the small horrors answer (shamblers, psychic ritual sieges); once it is awake, everything the monolith level allows does (mod settings: any of them). Several lures: the strongest calls.</description>
+    <designatorDropdown>DNDM_Group_AngelUnknown_VoidLure</designatorDropdown>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Unknown/VoidLure_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <uiOrder>4141</uiOrder>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelVoidLure" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelUnknown</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelUnknown_Breach</defName>
+    <label>Angel's Containment Breach</label>
+    <description>Mk. I to III. Holding platforms on this map hold at 70 / 50 / 25 % strength, entities try to escape 2 / 4 / 8 times as often.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef ParentName="DNDM_AngelUnknownBase">
+    <defName>DNDM_AngelUnknown_Breach_MkI</defName>
+    <label>Angel's Containment Breach Mk. I</label>
+    <description>Captivity is a privilege, not a right. Every holding platform on this map works at 70 % of its containment strength, and every entity held here tries to escape 2 times as often. Several breaches: the strongest counts.</description>
+    <designatorDropdown>DNDM_Group_AngelUnknown_Breach</designatorDropdown>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Unknown/Breach_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <tickerType>Never</tickerType>
+    <uiOrder>4142</uiOrder>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>250</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelBreach" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelUnknown</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelUnknownBase">
+    <defName>DNDM_AngelUnknown_Breach_MkII</defName>
+    <label>Angel's Containment Breach Mk. II</label>
+    <description>Captivity is a privilege, not a right. Every holding platform on this map works at 50 % of its containment strength, and every entity held here tries to escape 4 times as often. Several breaches: the strongest counts.</description>
+    <designatorDropdown>DNDM_Group_AngelUnknown_Breach</designatorDropdown>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Unknown/Breach_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <tickerType>Never</tickerType>
+    <uiOrder>4142</uiOrder>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>250</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelBreach" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelUnknown</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelUnknownBase">
+    <defName>DNDM_AngelUnknown_Breach_MkIII</defName>
+    <label>Angel's Containment Breach Mk. III</label>
+    <description>Captivity is a privilege, not a right. Every holding platform on this map works at 25 % of its containment strength, and every entity held here tries to escape 8 times as often. Several breaches: the strongest counts.</description>
+    <designatorDropdown>DNDM_Group_AngelUnknown_Breach</designatorDropdown>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Unknown/Breach_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <tickerType>Never</tickerType>
+    <uiOrder>4142</uiOrder>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>250</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelBreach" />
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelUnknown</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+
 </Defs>

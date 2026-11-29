@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelGenes_Mutate>Improve someone</DNDM_AngelGenes_Mutate>
+  <DNDM_AngelGenes_Mutate_Desc>Pick a colonist, slave or prisoner on this map: they get {0} random bad gene(s) as xenogenes, right now. No consent needed. No refunds.</DNDM_AngelGenes_Mutate_Desc>
+  <DNDM_AngelGenes_NoSubject>Nobody on this map can be improved.</DNDM_AngelGenes_NoSubject>
+  <DNDM_AngelGenes_NothingLeft>{0} already has every flaw the chamber knows. Remarkable.</DNDM_AngelGenes_NothingLeft>
+  <DNDM_AngelGenes_Mutated>{0} was improved: {1}.</DNDM_AngelGenes_Mutated>
+  <DNDM_AngelGenes_MutationInspect>Bad genes per use: {0}. Flaws on file: {1}.</DNDM_AngelGenes_MutationInspect>
+  <DNDM_AngelGenes_SmogInspect>Pollutes {0} cells a day.</DNDM_AngelGenes_SmogInspect>
+  <DNDM_AngelGenes_LeechInspect>Your mechanitors here: -{0} bandwidth. Your mechs work at {1}.</DNDM_AngelGenes_LeechInspect>
+  <DNDM_AngelGenes_LeechKeepUsed>(spare bandwidth only)</DNDM_AngelGenes_LeechKeepUsed>
+  <DNDM_AngelGenes_LeechLabel>Angel's Bandwidth Leech</DNDM_AngelGenes_LeechLabel>
+  <DNDM_AngelGenes_Stronger>A stronger leech on this map does the leeching.</DNDM_AngelGenes_Stronger>
+</LanguageData>
