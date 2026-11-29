@@ -265,6 +265,7 @@ for (t, n), d in defs.items():
             bad.append(f"{n}: rotating Graphic_Single with defaultPlacingRot South (the sprite would start upside down)")
     if gc == "Graphic_Multi":
         tp = d.findtext("graphicData/texPath")
+        if not tp.startswith("Things/DNDM"): continue  # another mod's art (Misc. Robots stations): othermods_check looks at it
         nmulti += 1
         sizes = {}
         for v in ("south", "east", "north"):
