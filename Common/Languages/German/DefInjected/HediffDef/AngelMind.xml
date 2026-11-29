@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelMind_DimwitHediff.label>engelhafte Schlichtheit</DNDM_AngelMind_DimwitHediff.label>
+  <DNDM_AngelMind_DimwitHediff.description>Das Denken überlassen wir jetzt den Engeln. Das Lernen wird zäh, der Kopf leert sich, und alles ist wunderbar einfach.</DNDM_AngelMind_DimwitHediff.description>
+  <DNDM_AngelMind_DimwitHediff.stages.0.label>gedämpft</DNDM_AngelMind_DimwitHediff.stages.0.label>
+  <DNDM_AngelMind_DimwitHediff.stages.1.label>dumpf</DNDM_AngelMind_DimwitHediff.stages.1.label>
+  <DNDM_AngelMind_DimwitHediff.stages.2.label>selig dumpf</DNDM_AngelMind_DimwitHediff.stages.2.label>
+  <DNDM_AngelMind_InsomniaHediff.label>wachgeläutet</DNDM_AngelMind_InsomniaHediff.label>
+  <DNDM_AngelMind_InsomniaHediff.description>Ein angenehmes Glöckchen, alle paar Minuten. Die Müdigkeit kommt schneller als sonst, und der Schlaf lässt sich schwerer halten.</DNDM_AngelMind_InsomniaHediff.description>
+  <DNDM_AngelMind_InsomniaHediff.stages.0.label>unruhig</DNDM_AngelMind_InsomniaHediff.stages.0.label>
+  <DNDM_AngelMind_InsomniaHediff.stages.1.label>schlaflos</DNDM_AngelMind_InsomniaHediff.stages.1.label>
+  <DNDM_AngelMind_InsomniaHediff.stages.2.label>hellwach</DNDM_AngelMind_InsomniaHediff.stages.2.label>
+  <DNDM_AngelMind_GluttonHediff.label>Essensglocke</DNDM_AngelMind_GluttonHediff.label>
+  <DNDM_AngelMind_GluttonHediff.description>Die Glocke läutet zum Essen. Der Magen hat Meinungen zur Glocke.</DNDM_AngelMind_GluttonHediff.description>
+  <DNDM_AngelMind_GluttonHediff.stages.0.label>knurrend</DNDM_AngelMind_GluttonHediff.stages.0.label>
+  <DNDM_AngelMind_GluttonHediff.stages.1.label>ausgehungert</DNDM_AngelMind_GluttonHediff.stages.1.label>
+  <DNDM_AngelMind_GluttonHediff.stages.2.label>hohl</DNDM_AngelMind_GluttonHediff.stages.2.label>
+  <DNDM_AngelMind_BreakingPointHediff.label>zerrissene Nerven</DNDM_AngelMind_BreakingPointHediff.label>
+  <DNDM_AngelMind_BreakingPointHediff.description>Jeder hat eine Grenze. Ein kleiner Schrein in der Nähe hat das sehr deutlich gemacht.</DNDM_AngelMind_BreakingPointHediff.description>
+  <DNDM_AngelMind_BreakingPointHediff.stages.0.label>ausgefranst</DNDM_AngelMind_BreakingPointHediff.stages.0.label>
+  <DNDM_AngelMind_BreakingPointHediff.stages.1.label>gespannt</DNDM_AngelMind_BreakingPointHediff.stages.1.label>
+  <DNDM_AngelMind_BreakingPointHediff.stages.2.label>haarfein</DNDM_AngelMind_BreakingPointHediff.stages.2.label>
+  <DNDM_AngelMind_GossipHediff.label>tratschfreudig</DNDM_AngelMind_GossipHediff.label>
+  <DNDM_AngelMind_GossipHediff.description>Eine Bank in der Nähe lädt dazu ein, sich hinzusetzen und über Leute zu reden. Die Lunten sind kürzer, als sie sein sollten.</DNDM_AngelMind_GossipHediff.description>
+  <DNDM_AngelMind_GossipHediff.stages.0.label>gesprächig</DNDM_AngelMind_GossipHediff.stages.0.label>
+  <DNDM_AngelMind_GossipHediff.stages.1.label>bissig</DNDM_AngelMind_GossipHediff.stages.1.label>
+  <DNDM_AngelMind_GossipHediff.stages.2.label>wild</DNDM_AngelMind_GossipHediff.stages.2.label>
+</LanguageData>

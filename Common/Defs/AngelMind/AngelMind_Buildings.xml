@@ -1,0 +1,678 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Angel's mind: six families, Mk. I / II / III =====
+       No power, no fuel, a little steel. The work is done by DNDM.CompDNDMAngelAura (one pulse every 250 ticks, strongest in reach wins, nothing stacks)
+       and the shared hediffs / thoughts in AngelMind_Effects.xml. Labels and descriptions are rewritten by AngelMindModule from the Keyed texts with the live numbers. -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelMind_Sermon</defName>
+    <label>Angel's Sermon Speaker</label>
+    <description>Mk. I to III. A sermon nobody asked for: mood penalty in earshot.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelMind_Dimwit</defName>
+    <label>Angel's Dimwit Field</label>
+    <description>Mk. I to III. Slower learning and a duller head in reach.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelMind_Insomnia</defName>
+    <label>Angel's Insomnia Chime</label>
+    <description>Mk. I to III. Tired faster, and now and then woken in the middle of the night.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelMind_Glutton</defName>
+    <label>Angel's Glutton Bell</label>
+    <description>Mk. I to III. Hunger comes round faster. Dinner is never enough.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelMind_BreakingPoint</defName>
+    <label>Angel's Breaking Point Shrine</label>
+    <description>Mk. I to III. Nerves snap earlier.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelMind_Gossip</defName>
+    <label>Angel's Gossip Bench</label>
+    <description>Mk. I to III. Insults, grudges and fistfights, conveniently seated.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef Name="DNDM_AngelMindBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <tradeability>None</tradeability>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <tickerType>Rare</tickerType>
+    <uiIconScale>0.85</uiIconScale>
+    <specialDisplayRadius>8</specialDisplayRadius>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>8</Mass>
+    </statBases>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.5,1.5)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0.0, 0.0, -0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Sermon_MkI</defName>
+    <label>Angel's Sermon Speaker Mk. I</label>
+    <description>Preaches to everyone within 10 cells about the character-building power of suffering: mood -6 while they are in earshot. Overlapping speakers never stack, the loudest wins. The Angels call it uplifting.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Sermon</designatorDropdown>
+    <uiOrder>20301</uiOrder>
+    <specialDisplayRadius>10</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Sermon_MkI</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Sermon</family>
+        <thought>DNDM_AngelMind_SermonThought</thought>
+        <who>Colonists</who>
+        <radius>10</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Sermon_MkII</defName>
+    <label>Angel's Sermon Speaker Mk. II</label>
+    <description>Preaches to everyone within 10 cells about the character-building power of suffering: mood -6 while they are in earshot. Overlapping speakers never stack, the loudest wins. The Angels call it uplifting.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Sermon</designatorDropdown>
+    <uiOrder>20302</uiOrder>
+    <specialDisplayRadius>16</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Sermon_MkII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Sermon</family>
+        <thought>DNDM_AngelMind_SermonThought</thought>
+        <who>Colonists</who>
+        <radius>16</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Sermon_MkIII</defName>
+    <label>Angel's Sermon Speaker Mk. III</label>
+    <description>Preaches to everyone within 10 cells about the character-building power of suffering: mood -6 while they are in earshot. Overlapping speakers never stack, the loudest wins. The Angels call it uplifting.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Sermon</designatorDropdown>
+    <uiOrder>20303</uiOrder>
+    <specialDisplayRadius>0</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Sermon_MkIII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Sermon</family>
+        <thought>DNDM_AngelMind_SermonThought</thought>
+        <who>Colonists</who>
+        <radius>0</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Dimwit_MkI</defName>
+    <label>Angel's Dimwit Field Mk. I</label>
+    <description>Takes the burden of thinking off everyone within 8 cells: learning speed x0.5, consciousness -5%. Overlapping fields never stack.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Dimwit</designatorDropdown>
+    <uiOrder>20311</uiOrder>
+    <specialDisplayRadius>8</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Dimwit_MkI</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Dimwit</family>
+        <hediff>DNDM_AngelMind_DimwitHediff</hediff>
+        <who>Colonists</who>
+        <radius>8</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Dimwit_MkII</defName>
+    <label>Angel's Dimwit Field Mk. II</label>
+    <description>Takes the burden of thinking off everyone within 8 cells: learning speed x0.5, consciousness -5%. Overlapping fields never stack.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Dimwit</designatorDropdown>
+    <uiOrder>20312</uiOrder>
+    <specialDisplayRadius>14</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Dimwit_MkII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Dimwit</family>
+        <hediff>DNDM_AngelMind_DimwitHediff</hediff>
+        <who>Colonists</who>
+        <radius>14</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Dimwit_MkIII</defName>
+    <label>Angel's Dimwit Field Mk. III</label>
+    <description>Takes the burden of thinking off everyone within 8 cells: learning speed x0.5, consciousness -5%. Overlapping fields never stack.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Dimwit</designatorDropdown>
+    <uiOrder>20313</uiOrder>
+    <specialDisplayRadius>0</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Dimwit_MkIII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Dimwit</family>
+        <hediff>DNDM_AngelMind_DimwitHediff</hediff>
+        <who>Colonists</who>
+        <radius>0</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Insomnia_MkI</defName>
+    <label>Angel's Insomnia Chime Mk. I</label>
+    <description>A pleasant chime, every few minutes, forever. Everyone within 10 cells gets tired x1.5 as fast while awake.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Insomnia</designatorDropdown>
+    <uiOrder>20321</uiOrder>
+    <specialDisplayRadius>10</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Insomnia_MkI</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Insomnia</family>
+        <hediff>DNDM_AngelMind_InsomniaHediff</hediff>
+        <who>Colonists</who>
+        <radius>10</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Insomnia_MkII</defName>
+    <label>Angel's Insomnia Chime Mk. II</label>
+    <description>A pleasant chime, every few minutes, forever. Everyone within 10 cells gets tired x1.5 as fast while awake.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Insomnia</designatorDropdown>
+    <uiOrder>20322</uiOrder>
+    <specialDisplayRadius>16</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Insomnia_MkII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Insomnia</family>
+        <hediff>DNDM_AngelMind_InsomniaHediff</hediff>
+        <who>Colonists</who>
+        <radius>16</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Insomnia_MkIII</defName>
+    <label>Angel's Insomnia Chime Mk. III</label>
+    <description>A pleasant chime, every few minutes, forever. Everyone within 10 cells gets tired x1.5 as fast while awake.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Insomnia</designatorDropdown>
+    <uiOrder>20323</uiOrder>
+    <specialDisplayRadius>0</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Insomnia_MkIII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Insomnia</family>
+        <hediff>DNDM_AngelMind_InsomniaHediff</hediff>
+        <who>Colonists</who>
+        <radius>0</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Glutton_MkI</defName>
+    <label>Angel's Glutton Bell Mk. I</label>
+    <description>Rings for dinner, and for second dinner. Everyone within 10 cells gets hungry x1.5 as fast. Feeding them is, as the Angels say, a rewarding challenge.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Glutton</designatorDropdown>
+    <uiOrder>20331</uiOrder>
+    <specialDisplayRadius>10</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Glutton_MkI</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Glutton</family>
+        <hediff>DNDM_AngelMind_GluttonHediff</hediff>
+        <who>Colonists</who>
+        <radius>10</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Glutton_MkII</defName>
+    <label>Angel's Glutton Bell Mk. II</label>
+    <description>Rings for dinner, and for second dinner. Everyone within 10 cells gets hungry x1.5 as fast. Feeding them is, as the Angels say, a rewarding challenge.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Glutton</designatorDropdown>
+    <uiOrder>20332</uiOrder>
+    <specialDisplayRadius>16</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Glutton_MkII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Glutton</family>
+        <hediff>DNDM_AngelMind_GluttonHediff</hediff>
+        <who>Colonists</who>
+        <radius>16</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Glutton_MkIII</defName>
+    <label>Angel's Glutton Bell Mk. III</label>
+    <description>Rings for dinner, and for second dinner. Everyone within 10 cells gets hungry x1.5 as fast. Feeding them is, as the Angels say, a rewarding challenge.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Glutton</designatorDropdown>
+    <uiOrder>20333</uiOrder>
+    <specialDisplayRadius>0</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Glutton_MkIII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Glutton</family>
+        <hediff>DNDM_AngelMind_GluttonHediff</hediff>
+        <who>Colonists</who>
+        <radius>0</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_BreakingPoint_MkI</defName>
+    <label>Angel's Breaking Point Shrine Mk. I</label>
+    <description>A small shrine to the idea that everyone has a limit. Everyone within 8 cells snaps earlier: mental break threshold +5 points of mood (the game caps it at 50%). Character building.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_BreakingPoint</designatorDropdown>
+    <uiOrder>20341</uiOrder>
+    <specialDisplayRadius>8</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/BreakingPoint_MkI</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.BreakingPoint</family>
+        <hediff>DNDM_AngelMind_BreakingPointHediff</hediff>
+        <who>Colonists</who>
+        <radius>8</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_BreakingPoint_MkII</defName>
+    <label>Angel's Breaking Point Shrine Mk. II</label>
+    <description>A small shrine to the idea that everyone has a limit. Everyone within 8 cells snaps earlier: mental break threshold +5 points of mood (the game caps it at 50%). Character building.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_BreakingPoint</designatorDropdown>
+    <uiOrder>20342</uiOrder>
+    <specialDisplayRadius>14</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/BreakingPoint_MkII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.BreakingPoint</family>
+        <hediff>DNDM_AngelMind_BreakingPointHediff</hediff>
+        <who>Colonists</who>
+        <radius>14</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_BreakingPoint_MkIII</defName>
+    <label>Angel's Breaking Point Shrine Mk. III</label>
+    <description>A small shrine to the idea that everyone has a limit. Everyone within 8 cells snaps earlier: mental break threshold +5 points of mood (the game caps it at 50%). Character building.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_BreakingPoint</designatorDropdown>
+    <uiOrder>20343</uiOrder>
+    <specialDisplayRadius>0</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/BreakingPoint_MkIII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.BreakingPoint</family>
+        <hediff>DNDM_AngelMind_BreakingPointHediff</hediff>
+        <who>Colonists</who>
+        <radius>0</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Gossip_MkI</defName>
+    <label>Angel's Gossip Bench Mk. I</label>
+    <description>A bench for sitting and talking about people. Colonists within 8 cells insult each other about every 8 hours each, social fights are x3 as likely, and whoever hears the gossip likes the gossiper 5 less.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Gossip</designatorDropdown>
+    <uiOrder>20351</uiOrder>
+    <specialDisplayRadius>8</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Gossip_MkI</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Gossip</family>
+        <hediff>DNDM_AngelMind_GossipHediff</hediff>
+        <who>Colonists</who>
+        <radius>8</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Gossip_MkII</defName>
+    <label>Angel's Gossip Bench Mk. II</label>
+    <description>A bench for sitting and talking about people. Colonists within 8 cells insult each other about every 8 hours each, social fights are x3 as likely, and whoever hears the gossip likes the gossiper 5 less.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Gossip</designatorDropdown>
+    <uiOrder>20352</uiOrder>
+    <specialDisplayRadius>12</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Gossip_MkII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Gossip</family>
+        <hediff>DNDM_AngelMind_GossipHediff</hediff>
+        <who>Colonists</who>
+        <radius>12</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelMindBase">
+    <defName>DNDM_AngelMind_Gossip_MkIII</defName>
+    <label>Angel's Gossip Bench Mk. III</label>
+    <description>A bench for sitting and talking about people. Colonists within 8 cells insult each other about every 8 hours each, social fights are x3 as likely, and whoever hears the gossip likes the gossiper 5 less.</description>
+    <designatorDropdown>DNDM_Group_AngelMind_Gossip</designatorDropdown>
+    <uiOrder>20353</uiOrder>
+    <specialDisplayRadius>18</specialDisplayRadius>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Mind/Gossip_MkIII</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+    </costList>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMAngelAura">
+        <family>AngelMind.Gossip</family>
+        <hediff>DNDM_AngelMind_GossipHediff</hediff>
+        <who>Colonists</who>
+        <radius>18</radius>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelMind</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

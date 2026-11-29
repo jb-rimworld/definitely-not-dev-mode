@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Angel's mind: the effects the buildings hand out =====
+       Hediffs: severity = tier (stages 0 / 1.5 / 2.5), refreshed every 250 ticks by DNDM.CompDNDMAngelAura, gone 600 ticks after the colonist leaves the reach.
+       The numbers here are the defaults; AngelMindModule.Apply writes the live settings into the stages. -->
+
+  <HediffDef>
+    <defName>DNDM_AngelMind_DimwitHediff</defName>
+    <label>angelic simplicity</label>
+    <description>Thinking is for the Angels now. Learning slows, the head empties, and everything is wonderfully simple.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.62, 0.78, 0.95)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>dimmed</label>
+          <statFactors><GlobalLearningFactor>0.5</GlobalLearningFactor></statFactors>
+          <capMods><li><capacity>Consciousness</capacity><offset>-0.05</offset></li></capMods>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>dim</label>
+          <statFactors><GlobalLearningFactor>0.25</GlobalLearningFactor></statFactors>
+          <capMods><li><capacity>Consciousness</capacity><offset>-0.15</offset></li></capMods>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>blissfully dim</label>
+          <statFactors><GlobalLearningFactor>0.1</GlobalLearningFactor></statFactors>
+          <capMods><li><capacity>Consciousness</capacity><offset>-0.3</offset></li></capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>DNDM_AngelMind_InsomniaHediff</defName>
+    <label>chimed awake</label>
+    <description>A pleasant chime, every few minutes. Tiredness arrives faster than before, and sleep is harder to keep.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.62, 0.78, 0.95)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>restless</label>
+          <statFactors><RestFallRateFactor>1.5</RestFallRateFactor></statFactors>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>sleepless</label>
+          <statFactors><RestFallRateFactor>2.5</RestFallRateFactor></statFactors>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>wide awake</label>
+          <statFactors><RestFallRateFactor>4</RestFallRateFactor></statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>DNDM_AngelMind_GluttonHediff</defName>
+    <label>dinner bell</label>
+    <description>The bell rings for dinner. The stomach has opinions about the bell.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.62, 0.78, 0.95)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>peckish</label>
+          <hungerRateFactor>1.5</hungerRateFactor>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>ravenous</label>
+          <hungerRateFactor>2.5</hungerRateFactor>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>hollow</label>
+          <hungerRateFactor>4</hungerRateFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>DNDM_AngelMind_BreakingPointHediff</defName>
+    <label>frayed nerves</label>
+    <description>Everyone has a limit. A small shrine nearby has made this very clear.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.62, 0.78, 0.95)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>frayed</label>
+          <statOffsets><MentalBreakThreshold>0.05</MentalBreakThreshold></statOffsets>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>taut</label>
+          <statOffsets><MentalBreakThreshold>0.12</MentalBreakThreshold></statOffsets>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>hairline</label>
+          <statOffsets><MentalBreakThreshold>0.25</MentalBreakThreshold></statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>DNDM_AngelMind_GossipHediff</defName>
+    <label>gossip-prone</label>
+    <description>A bench nearby invites sitting down and saying things about people. Tempers are shorter than they should be.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.62, 0.78, 0.95)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>chatty</label>
+          <socialFightChanceFactor>3</socialFightChanceFactor>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>vicious</label>
+          <socialFightChanceFactor>10</socialFightChanceFactor>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>feral</label>
+          <socialFightChanceFactor>30</socialFightChanceFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>DNDM_AngelMind_SermonThought</defName>
+    <label>endless sermon</label>
+    <durationDays>0.05</durationDays>
+    <stackLimit>1</stackLimit>
+    <showBubble>false</showBubble>
+    <stages>
+      <li>
+        <label>sermon on a loop</label>
+        <description>The speaker says suffering builds character. It has been saying so for an hour.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>endless sermon</label>
+        <description>The sermon began before I woke up. It will continue after I die.</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>sermon without mercy</label>
+        <description>I have heard the same sentence four hundred times and understood it less each time.</description>
+        <baseMoodEffect>-40</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>DNDM_AngelMind_HeardGossip</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <label>heard gossip</label>
+    <durationDays>4</durationDays>
+    <stackLimit>20</stackLimit>
+    <stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+    <lerpOpinionToZeroAfterDurationPct>0.7</lerpOpinionToZeroAfterDurationPct>
+    <stages>
+      <li>
+        <label>heard gossip</label>
+        <baseOpinionOffset>-5</baseOpinionOffset>
+      </li>
+      <li>
+        <label>heard nasty gossip</label>
+        <baseOpinionOffset>-10</baseOpinionOffset>
+      </li>
+      <li>
+        <label>heard unforgivable gossip</label>
+        <baseOpinionOffset>-20</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

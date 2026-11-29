@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1: Angel's mind (labels, descriptions with live numbers) -->
+  <DNDM_AngelMind_Label_Sermon>Engels-Predigtlautsprecher</DNDM_AngelMind_Label_Sermon>
+  <DNDM_AngelMind_Label_Dimwit>Engels-Dummfeld</DNDM_AngelMind_Label_Dimwit>
+  <DNDM_AngelMind_Label_Insomnia>Engels-Schlaflos-Glöckchen</DNDM_AngelMind_Label_Insomnia>
+  <DNDM_AngelMind_Label_Glutton>Engels-Gierglocke</DNDM_AngelMind_Label_Glutton>
+  <DNDM_AngelMind_Label_BreakingPoint>Engels-Bruchpunkt-Schrein</DNDM_AngelMind_Label_BreakingPoint>
+  <DNDM_AngelMind_Label_Gossip>Engels-Tratschbank</DNDM_AngelMind_Label_Gossip>
+  <DNDM_AngelMind_Where_Cells>im Umkreis von {0} Feldern</DNDM_AngelMind_Where_Cells>
+  <DNDM_AngelMind_Where_Map>auf der ganzen Karte</DNDM_AngelMind_Where_Map>
+  <DNDM_AngelMind_Desc_Sermon>Predigt allen {0} über die charakterbildende Kraft des Leidens: Stimmung -{1}, solange sie in Hörweite sind. Überlappende Lautsprecher stapeln sich nie, der lauteste gewinnt. Die Engel nennen das erbaulich.</DNDM_AngelMind_Desc_Sermon>
+  <DNDM_AngelMind_Desc_Dimwit>Nimmt allen {0} die Last des Denkens ab: Lerntempo x{1}, Bewusstsein -{2} %. Überlappende Felder stapeln sich nie.</DNDM_AngelMind_Desc_Dimwit>
+  <DNDM_AngelMind_Desc_DimwitDecay> Fertigkeiten ab Stufe 10 verfallen außerdem x{0} so schnell.</DNDM_AngelMind_Desc_DimwitDecay>
+  <DNDM_AngelMind_Desc_Insomnia>Ein angenehmes Glöckchen, alle paar Minuten, für immer. Alle {0} werden wach x{1} so schnell müde.</DNDM_AngelMind_Desc_Insomnia>
+  <DNDM_AngelMind_Desc_InsomniaWake> Schlafende werden etwa alle {0} Stunden Schlaf geweckt.</DNDM_AngelMind_Desc_InsomniaWake>
+  <DNDM_AngelMind_Desc_Glutton>Läutet zum Abendessen und zum zweiten Abendessen. Alle {0} werden x{1} so schnell hungrig. Sie satt zu bekommen ist, wie die Engel sagen, eine lohnende Herausforderung.</DNDM_AngelMind_Desc_Glutton>
+  <DNDM_AngelMind_Desc_BreakingPoint>Ein kleiner Schrein für den Gedanken, dass jeder eine Grenze hat. Alle {0} brechen früher: Schwelle für psychische Zusammenbrüche +{1} Stimmungspunkte (das Spiel begrenzt sie auf 50 %). Charakterbildend.</DNDM_AngelMind_Desc_BreakingPoint>
+  <DNDM_AngelMind_Desc_Gossip>Eine Bank zum Sitzen und Reden über andere. Kolonisten {0} beleidigen einander etwa alle {1} Stunden, Schlägereien sind x{2} so wahrscheinlich, und wer den Tratsch hört, mag den Tratschenden um {3} weniger.</DNDM_AngelMind_Desc_Gossip>
+</LanguageData>

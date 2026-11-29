@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1: Angel's mind (labels, descriptions with live numbers) -->
+  <DNDM_AngelMind_Label_Sermon>Angel's Sermon Speaker</DNDM_AngelMind_Label_Sermon>
+  <DNDM_AngelMind_Label_Dimwit>Angel's Dimwit Field</DNDM_AngelMind_Label_Dimwit>
+  <DNDM_AngelMind_Label_Insomnia>Angel's Insomnia Chime</DNDM_AngelMind_Label_Insomnia>
+  <DNDM_AngelMind_Label_Glutton>Angel's Glutton Bell</DNDM_AngelMind_Label_Glutton>
+  <DNDM_AngelMind_Label_BreakingPoint>Angel's Breaking Point Shrine</DNDM_AngelMind_Label_BreakingPoint>
+  <DNDM_AngelMind_Label_Gossip>Angel's Gossip Bench</DNDM_AngelMind_Label_Gossip>
+  <DNDM_AngelMind_Where_Cells>within {0} cells</DNDM_AngelMind_Where_Cells>
+  <DNDM_AngelMind_Where_Map>on the whole map</DNDM_AngelMind_Where_Map>
+  <DNDM_AngelMind_Desc_Sermon>Preaches to everyone {0} about the character-building power of suffering: mood -{1} while they are in earshot. Overlapping speakers never stack, the loudest wins. The Angels call it uplifting.</DNDM_AngelMind_Desc_Sermon>
+  <DNDM_AngelMind_Desc_Dimwit>Takes the burden of thinking off everyone {0}: learning speed x{1}, consciousness -{2}%. Overlapping fields never stack.</DNDM_AngelMind_Desc_Dimwit>
+  <DNDM_AngelMind_Desc_DimwitDecay> Skills from level 10 up also fade x{0} as fast.</DNDM_AngelMind_Desc_DimwitDecay>
+  <DNDM_AngelMind_Desc_Insomnia>A pleasant chime, every few minutes, forever. Everyone {0} gets tired x{1} as fast while awake.</DNDM_AngelMind_Desc_Insomnia>
+  <DNDM_AngelMind_Desc_InsomniaWake> Sleepers are woken about every {0} hours of sleep.</DNDM_AngelMind_Desc_InsomniaWake>
+  <DNDM_AngelMind_Desc_Glutton>Rings for dinner, and for second dinner. Everyone {0} gets hungry x{1} as fast. Feeding them is, as the Angels say, a rewarding challenge.</DNDM_AngelMind_Desc_Glutton>
+  <DNDM_AngelMind_Desc_BreakingPoint>A small shrine to the idea that everyone has a limit. Everyone {0} snaps earlier: mental break threshold +{1} points of mood (the game caps it at 50%). Character building.</DNDM_AngelMind_Desc_BreakingPoint>
+  <DNDM_AngelMind_Desc_Gossip>A bench for sitting and talking about people. Colonists {0} insult each other about every {1} hours each, social fights are x{2} as likely, and whoever hears the gossip likes the gossiper {3} less.</DNDM_AngelMind_Desc_Gossip>
+</LanguageData>
