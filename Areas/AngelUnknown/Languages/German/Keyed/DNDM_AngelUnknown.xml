@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_AngelUnknown_LureInspect>Ruft alle {0} Tage eine Anomaly-Bedrohung. Nächster Ruf in {1}.</DNDM_AngelUnknown_LureInspect>
+  <DNDM_AngelUnknown_LureNotLeader>Ein stärkerer (oder älterer) Köder auf dieser Karte übernimmt das Rufen.</DNDM_AngelUnknown_LureNotLeader>
+  <DNDM_AngelUnknown_LureSilent>Der Leerenköder hat gerufen, aber gerade konnte nichts kommen. Er versucht es wieder.</DNDM_AngelUnknown_LureSilent>
+  <DNDM_AngelUnknown_BreachInspect>Halteplattformen hier: {0} Stärke, Ausbrüche x{1}. Plattformen auf dieser Karte: {2}.</DNDM_AngelUnknown_BreachInspect>
+  <DNDM_AngelUnknown_BreachLabel>Engels-Eindämmungsleck</DNDM_AngelUnknown_BreachLabel>
+  <DNDM_AngelUnknown_Stronger>Ein stärkeres Leck auf dieser Karte zählt stattdessen.</DNDM_AngelUnknown_Stronger>
+</LanguageData>

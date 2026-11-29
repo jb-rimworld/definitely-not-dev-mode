@@ -703,7 +703,74 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroloss is removed.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Repair per pulse</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wound severity healed per android every 250 ticks.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelgenesOnMutation>Angel's Mutation Chamber</DNDM.Setting.dndm.angelgenesOnMutation>
+  <DNDM.Setting.dndm.angelgenesOnMutation.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgenesOnMutation.Desc>
+  <DNDM.Setting.dndm.angelgenesOnSmog>Angel's Smog Stack</DNDM.Setting.dndm.angelgenesOnSmog>
+  <DNDM.Setting.dndm.angelgenesOnSmog.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgenesOnSmog.Desc>
+  <DNDM.Setting.dndm.angelgenesOnLeech>Angel's Bandwidth Leech</DNDM.Setting.dndm.angelgenesOnLeech>
+  <DNDM.Setting.dndm.angelgenesOnLeech.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgenesOnLeech.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1>Bad genes per use, Mk. I</DNDM.Setting.dndm.angelgenesMutationGenes1>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>How many random bad genes one use of a Mk. I chamber writes into the picked pawn (fewer if they already have the rest).</DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2>Bad genes per use, Mk. II</DNDM.Setting.dndm.angelgenesMutationGenes2>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>How many random bad genes one use of a Mk. II chamber writes into the picked pawn (fewer if they already have the rest).</DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3>Bad genes per use, Mk. III</DNDM.Setting.dndm.angelgenesMutationGenes3>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>How many random bad genes one use of a Mk. III chamber writes into the picked pawn (fewer if they already have the rest).</DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes>Also bad genes of other mods</DNDM.Setting.dndm.angelgenesMutationModGenes>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>On (default): every gene with a metabolism bonus counts as a flaw, also those of other mods; off: only official genes.</DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners>Prisoners and slaves can be picked</DNDM.Setting.dndm.angelgenesMutationPrisoners>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>On (default): the chamber also improves prisoners and slaves of the colony.</DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationMood>Mood memory "angelically improved"</DNDM.Setting.dndm.angelgenesMutationMood>
+  <DNDM.Setting.dndm.angelgenesMutationMood.Desc>On (default): the improved pawn feels it for 5 days (-4 / -8 / -15 mood by the chamber's tier).</DNDM.Setting.dndm.angelgenesMutationMood.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>Polluted cells a day, Mk. I</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>Cells a Mk. I stack pollutes per day, nearest first (default 3).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>Polluted cells a day, Mk. II</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>Cells a Mk. II stack pollutes per day, nearest first (default 8).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>Polluted cells a day, Mk. III</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>Cells a Mk. III stack pollutes per day, nearest first (default 20).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1>Bandwidth taken, Mk. I</DNDM.Setting.dndm.angelgenesLeechBandwidth1>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>Mech bandwidth every mechanitor of yours on the map loses to a Mk. I leech (default 2).</DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2>Bandwidth taken, Mk. II</DNDM.Setting.dndm.angelgenesLeechBandwidth2>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>Mech bandwidth every mechanitor of yours on the map loses to a Mk. II leech (default 5).</DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3>Bandwidth taken, Mk. III</DNDM.Setting.dndm.angelgenesLeechBandwidth3>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>Mech bandwidth every mechanitor of yours on the map loses to a Mk. III leech (default 10).</DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1>Mech work speed, Mk. I</DNDM.Setting.dndm.angelgenesLeechWorkFactor1>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>Global work speed of your mechs on a map with a Mk. I leech (default 80 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2>Mech work speed, Mk. II</DNDM.Setting.dndm.angelgenesLeechWorkFactor2>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>Global work speed of your mechs on a map with a Mk. II leech (default 60 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3>Mech work speed, Mk. III</DNDM.Setting.dndm.angelgenesLeechWorkFactor3>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>Global work speed of your mechs on a map with a Mk. III leech (default 40 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed>Only spare bandwidth</DNDM.Setting.dndm.angelgenesLeechKeepUsed>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>On (default): the leech never takes bandwidth that controlled mechs use, so nobody loses a mech to it; off: it takes everything, and mechs without bandwidth lose their overseer.</DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure>Angel's Void Lure</DNDM.Setting.dndm.angelunknownOnVoidLure>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>
+  <DNDM.Setting.dndm.angelunknownOnBreach>Angel's Containment Breach</DNDM.Setting.dndm.angelunknownOnBreach>
+  <DNDM.Setting.dndm.angelunknownOnBreach.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelunknownOnBreach.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays1>Days between calls, Mk. I</DNDM.Setting.dndm.angelunknownLureDays1>
+  <DNDM.Setting.dndm.angelunknownLureDays1.Desc>A Mk. I lure calls one Anomaly threat this often (default every 6 days).</DNDM.Setting.dndm.angelunknownLureDays1.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays2>Days between calls, Mk. II</DNDM.Setting.dndm.angelunknownLureDays2>
+  <DNDM.Setting.dndm.angelunknownLureDays2.Desc>A Mk. II lure calls one Anomaly threat this often (default every 3 days).</DNDM.Setting.dndm.angelunknownLureDays2.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays3>Days between calls, Mk. III</DNDM.Setting.dndm.angelunknownLureDays3>
+  <DNDM.Setting.dndm.angelunknownLureDays3.Desc>A Mk. III lure calls one Anomaly threat this often (default every 1 days).</DNDM.Setting.dndm.angelunknownLureDays3.Desc>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>Ignore the monolith level</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Off (default): only threats the monolith level allows answer (a sleeping monolith sends shamblers and cultists); on: any Anomaly threat, from day one.</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1>Containment strength, Mk. I</DNDM.Setting.dndm.angelunknownBreachStrength1>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>Holding platforms on a map with a Mk. I breach keep this share of their containment strength (default 70 %).</DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2>Containment strength, Mk. II</DNDM.Setting.dndm.angelunknownBreachStrength2>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>Holding platforms on a map with a Mk. II breach keep this share of their containment strength (default 50 %).</DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3>Containment strength, Mk. III</DNDM.Setting.dndm.angelunknownBreachStrength3>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>Holding platforms on a map with a Mk. III breach keep this share of their containment strength (default 25 %).</DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1>Escape attempts, Mk. I</DNDM.Setting.dndm.angelunknownBreachEscape1>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>Held entities on a map with a Mk. I breach try to escape this many times as often (default x2).</DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2>Escape attempts, Mk. II</DNDM.Setting.dndm.angelunknownBreachEscape2>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>Held entities on a map with a Mk. II breach try to escape this many times as often (default x4).</DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3>Escape attempts, Mk. III</DNDM.Setting.dndm.angelunknownBreachEscape3>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>Held entities on a map with a Mk. III breach try to escape this many times as often (default x8).</DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>
   <DNDM.SettingCat.AndroidBay>Android Bay</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsBandwidthLeech>Angel's Bandwidth Leech</DNDM.SettingCat.AngelsBandwidthLeech>
+  <DNDM.SettingCat.AngelsContainmentBreach>Angel's Containment Breach</DNDM.SettingCat.AngelsContainmentBreach>
+  <DNDM.SettingCat.AngelsMutationChamber>Angel's Mutation Chamber</DNDM.SettingCat.AngelsMutationChamber>
+  <DNDM.SettingCat.AngelsSmogStack>Angel's Smog Stack</DNDM.SettingCat.AngelsSmogStack>
+  <DNDM.SettingCat.AngelsVoidLure>Angel's Void Lure</DNDM.SettingCat.AngelsVoidLure>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>

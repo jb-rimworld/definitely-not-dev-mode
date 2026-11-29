@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_AngelGenes_Mutation.label>Engels-Mutationskammer</DNDM_Group_AngelGenes_Mutation.label>
+  <DNDM_Group_AngelGenes_Mutation.description>Mk. I bis III. Such dir Kolonist, Sklave oder Gefangenen aus: Sie gehen mit 1 / 2 / 4 zufälligen schlechten Genen. Ohne Einverständniserklärung.</DNDM_Group_AngelGenes_Mutation.description>
+  <DNDM_Group_AngelGenes_Smog.label>Engels-Smogschlot</DNDM_Group_AngelGenes_Smog.label>
+  <DNDM_Group_AngelGenes_Smog.description>Mk. I bis III. Verschmutzt 3 / 8 / 20 Felder am Tag um sich herum, über das normale Verschmutzungssystem.</DNDM_Group_AngelGenes_Smog.description>
+  <DNDM_Group_AngelGenes_Leech.label>Engels-Bandbreitenegel</DNDM_Group_AngelGenes_Leech.label>
+  <DNDM_Group_AngelGenes_Leech.description>Mk. I bis III. Deine Mechanitoren auf dieser Karte verlieren 2 / 5 / 10 Bandbreite, deine Mechs arbeiten mit 80 / 60 / 40 % Tempo.</DNDM_Group_AngelGenes_Leech.description>
+</LanguageData>

@@ -703,7 +703,74 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelgenesOnMutation>Engels-Mutationskammer</DNDM.Setting.dndm.angelgenesOnMutation>
+  <DNDM.Setting.dndm.angelgenesOnMutation.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgenesOnMutation.Desc>
+  <DNDM.Setting.dndm.angelgenesOnSmog>Engels-Smogschlot</DNDM.Setting.dndm.angelgenesOnSmog>
+  <DNDM.Setting.dndm.angelgenesOnSmog.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgenesOnSmog.Desc>
+  <DNDM.Setting.dndm.angelgenesOnLeech>Engels-Bandbreitenegel</DNDM.Setting.dndm.angelgenesOnLeech>
+  <DNDM.Setting.dndm.angelgenesOnLeech.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgenesOnLeech.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1>Schlechte Gene je Anwendung, Mk. I</DNDM.Setting.dndm.angelgenesMutationGenes1>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>Wie viele zufällige schlechte Gene eine Anwendung der Kammer Mk. I dem gewählten Pawn einschreibt (weniger, wenn er den Rest schon hat).</DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2>Schlechte Gene je Anwendung, Mk. II</DNDM.Setting.dndm.angelgenesMutationGenes2>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>Wie viele zufällige schlechte Gene eine Anwendung der Kammer Mk. II dem gewählten Pawn einschreibt (weniger, wenn er den Rest schon hat).</DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3>Schlechte Gene je Anwendung, Mk. III</DNDM.Setting.dndm.angelgenesMutationGenes3>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>Wie viele zufällige schlechte Gene eine Anwendung der Kammer Mk. III dem gewählten Pawn einschreibt (weniger, wenn er den Rest schon hat).</DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes>Auch schlechte Gene anderer Mods</DNDM.Setting.dndm.angelgenesMutationModGenes>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>An (Standard): Jedes Gen mit Stoffwechsel-Bonus gilt als Makel, auch die anderer Mods; aus: nur offizielle Gene.</DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners>Gefangene und Sklaven wählbar</DNDM.Setting.dndm.angelgenesMutationPrisoners>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>An (Standard): Die Kammer verbessert auch Gefangene und Sklaven der Kolonie.</DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationMood>Erinnerung „engelhaft verbessert“</DNDM.Setting.dndm.angelgenesMutationMood>
+  <DNDM.Setting.dndm.angelgenesMutationMood.Desc>An (Standard): Der verbesserte Pawn spürt es 5 Tage lang (-4 / -8 / -15 Stimmung je nach Stufe der Kammer).</DNDM.Setting.dndm.angelgenesMutationMood.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>Verschmutzte Felder am Tag, Mk. I</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>Felder, die ein Schlot Mk. I pro Tag verschmutzt, die nächsten zuerst (Standard 3).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>Verschmutzte Felder am Tag, Mk. II</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>Felder, die ein Schlot Mk. II pro Tag verschmutzt, die nächsten zuerst (Standard 8).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>Verschmutzte Felder am Tag, Mk. III</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>Felder, die ein Schlot Mk. III pro Tag verschmutzt, die nächsten zuerst (Standard 20).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1>Abgezogene Bandbreite, Mk. I</DNDM.Setting.dndm.angelgenesLeechBandwidth1>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>Mech-Bandbreite, die jeder deiner Mechanitoren auf der Karte an einen Egel Mk. I verliert (Standard 2).</DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2>Abgezogene Bandbreite, Mk. II</DNDM.Setting.dndm.angelgenesLeechBandwidth2>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>Mech-Bandbreite, die jeder deiner Mechanitoren auf der Karte an einen Egel Mk. II verliert (Standard 5).</DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3>Abgezogene Bandbreite, Mk. III</DNDM.Setting.dndm.angelgenesLeechBandwidth3>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>Mech-Bandbreite, die jeder deiner Mechanitoren auf der Karte an einen Egel Mk. III verliert (Standard 10).</DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1>Mech-Arbeitstempo, Mk. I</DNDM.Setting.dndm.angelgenesLeechWorkFactor1>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>Globales Arbeitstempo deiner Mechs auf einer Karte mit einem Egel Mk. I (Standard 80 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2>Mech-Arbeitstempo, Mk. II</DNDM.Setting.dndm.angelgenesLeechWorkFactor2>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>Globales Arbeitstempo deiner Mechs auf einer Karte mit einem Egel Mk. II (Standard 60 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3>Mech-Arbeitstempo, Mk. III</DNDM.Setting.dndm.angelgenesLeechWorkFactor3>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>Globales Arbeitstempo deiner Mechs auf einer Karte mit einem Egel Mk. III (Standard 40 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed>Nur freie Bandbreite</DNDM.Setting.dndm.angelgenesLeechKeepUsed>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>An (Standard): Der Egel nimmt nie Bandbreite, die gesteuerte Mechs brauchen, niemand verliert also einen Mech; aus: Er nimmt alles, und Mechs ohne Bandbreite verlieren ihren Aufseher.</DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure>Engels-Leerenköder</DNDM.Setting.dndm.angelunknownOnVoidLure>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>
+  <DNDM.Setting.dndm.angelunknownOnBreach>Engels-Eindämmungsleck</DNDM.Setting.dndm.angelunknownOnBreach>
+  <DNDM.Setting.dndm.angelunknownOnBreach.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelunknownOnBreach.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays1>Tage zwischen zwei Rufen, Mk. I</DNDM.Setting.dndm.angelunknownLureDays1>
+  <DNDM.Setting.dndm.angelunknownLureDays1.Desc>Ein Köder Mk. I ruft so oft eine Anomaly-Bedrohung (Standard alle 6 Tage).</DNDM.Setting.dndm.angelunknownLureDays1.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays2>Tage zwischen zwei Rufen, Mk. II</DNDM.Setting.dndm.angelunknownLureDays2>
+  <DNDM.Setting.dndm.angelunknownLureDays2.Desc>Ein Köder Mk. II ruft so oft eine Anomaly-Bedrohung (Standard alle 3 Tage).</DNDM.Setting.dndm.angelunknownLureDays2.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays3>Tage zwischen zwei Rufen, Mk. III</DNDM.Setting.dndm.angelunknownLureDays3>
+  <DNDM.Setting.dndm.angelunknownLureDays3.Desc>Ein Köder Mk. III ruft so oft eine Anomaly-Bedrohung (Standard alle 1 Tage).</DNDM.Setting.dndm.angelunknownLureDays3.Desc>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>Monolith-Stufe ignorieren</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Aus (Standard): Es antworten nur Bedrohungen, die die Monolith-Stufe erlaubt (ein schlafender Monolith schickt Schlurfer und Kultisten); an: jede Anomaly-Bedrohung, ab Tag eins.</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1>Eindämmungsstärke, Mk. I</DNDM.Setting.dndm.angelunknownBreachStrength1>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>Halteplattformen auf einer Karte mit einem Leck Mk. I behalten diesen Anteil ihrer Eindämmungsstärke (Standard 70 %).</DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2>Eindämmungsstärke, Mk. II</DNDM.Setting.dndm.angelunknownBreachStrength2>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>Halteplattformen auf einer Karte mit einem Leck Mk. II behalten diesen Anteil ihrer Eindämmungsstärke (Standard 50 %).</DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3>Eindämmungsstärke, Mk. III</DNDM.Setting.dndm.angelunknownBreachStrength3>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>Halteplattformen auf einer Karte mit einem Leck Mk. III behalten diesen Anteil ihrer Eindämmungsstärke (Standard 25 %).</DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1>Ausbruchsversuche, Mk. I</DNDM.Setting.dndm.angelunknownBreachEscape1>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>Gehaltene Wesen auf einer Karte mit einem Leck Mk. I versuchen so viel öfter auszubrechen (Standard x2).</DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2>Ausbruchsversuche, Mk. II</DNDM.Setting.dndm.angelunknownBreachEscape2>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>Gehaltene Wesen auf einer Karte mit einem Leck Mk. II versuchen so viel öfter auszubrechen (Standard x4).</DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3>Ausbruchsversuche, Mk. III</DNDM.Setting.dndm.angelunknownBreachEscape3>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>Gehaltene Wesen auf einer Karte mit einem Leck Mk. III versuchen so viel öfter auszubrechen (Standard x8).</DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsBandwidthLeech>Engels-Bandbreitenegel</DNDM.SettingCat.AngelsBandwidthLeech>
+  <DNDM.SettingCat.AngelsContainmentBreach>Engels-Eindämmungsleck</DNDM.SettingCat.AngelsContainmentBreach>
+  <DNDM.SettingCat.AngelsMutationChamber>Engels-Mutationskammer</DNDM.SettingCat.AngelsMutationChamber>
+  <DNDM.SettingCat.AngelsSmogStack>Engels-Smogschlot</DNDM.SettingCat.AngelsSmogStack>
+  <DNDM.SettingCat.AngelsVoidLure>Engels-Leerenköder</DNDM.SettingCat.AngelsVoidLure>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
