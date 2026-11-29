@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 Bereich AngelSky (und die gemeinsamen Himmelstexte, die auch der Teufels-Bereich Glück nutzt) -->
+  <DNDM_Sky_None>(nichts)</DNDM_Sky_None>
+  <DNDM_Sky_NotHarmful>nicht schädlich</DNDM_Sky_NotHarmful>
+  <DNDM_Sky_NotHere>kann auf dieser Karte nicht vorkommen</DNDM_Sky_NotHere>
+  <DNDM_Sky_SwitchedOff>Ausgeschaltet.</DNDM_Sky_SwitchedOff>
+  <DNDM_Sky_StatusKept>wird gehalten</DNDM_Sky_StatusKept>
+  <DNDM_Sky_StatusWaiting>der eigene des Spiels läuft, wartet auf sein Ende</DNDM_Sky_StatusWaiting>
+  <DNDM_Sky_StatusBlockedBy>verträgt sich nicht mit {0}</DNDM_Sky_StatusBlockedBy>
+  <DNDM_Sky_StatusBlocked>kann auf dieser Karte nicht vorkommen</DNDM_Sky_StatusBlocked>
+  <DNDM_Sky_StatusFailed>wollte hier nicht beginnen (später neuer Versuch)</DNDM_Sky_StatusFailed>
+  <DNDM_Sky_OtherLeads>{0} ist stärker und erledigt das auf dieser Karte.</DNDM_Sky_OtherLeads>
+
+  <DNDM_AngelSky_AltarSlot>Zustand {0}: {1}</DNDM_AngelSky_AltarSlot>
+  <DNDM_AngelSky_AltarSlotDesc>Wähle den Kartenzustand, den dieser Platz am Laufen hält. Jeder Zustand des Spiels, seiner DLCs und deiner Mods, der auf dieser Karte laufen kann, steht auf der Liste. Er endet, wenn der Altar geht oder du etwas anderes wählst.</DNDM_AngelSky_AltarSlotDesc>
+  <DNDM_AngelSky_AltarLine>Zustand {0}: {1} ({2})</DNDM_AngelSky_AltarLine>
+  <DNDM_AngelSky_BellPick>Wetter: {0}</DNDM_AngelSky_BellPick>
+  <DNDM_AngelSky_BellPickDesc>Wähle das Wetter, das die Glocke herbeiläutet. ⚡ markiert Wetter mit Blitzen.</DNDM_AngelSky_BellPickDesc>
+  <DNDM_AngelSky_BellLine>Läutet herbei: {0}</DNDM_AngelSky_BellLine>
+  <DNDM_AngelSky_BellOverruled>Ein Zustand erzwingt gerade sein eigenes Wetter ({0}); die Glocke wartet.</DNDM_AngelSky_BellOverruled>
+  <DNDM_AngelSky_BellLightning>Zusätzliche Blitze nahe deinen Gebäuden bei Gewitter: x{0}</DNDM_AngelSky_BellLightning>
+  <DNDM_AngelSky_SealCold>Siegel: kalt</DNDM_AngelSky_SealCold>
+  <DNDM_AngelSky_SealHot>Siegel: heiß</DNDM_AngelSky_SealHot>
+  <DNDM_AngelSky_SealToggleDesc>Zwischen einer kälteren und einer heißeren Karte umschalten.</DNDM_AngelSky_SealToggleDesc>
+  <DNDM_AngelSky_SealLine>Außentemperatur: {0}</DNDM_AngelSky_SealLine>
+  <DNDM_AngelSky_SealMap>Alle Siegel dieser Karte zusammen: {0}</DNDM_AngelSky_SealMap>
+  <DNDM_AngelSky_RodLine>Bei Regen und Gewitter: alle {0} h ein Einschlag in deinem Heimbereich</DNDM_AngelSky_RodLine>
+  <DNDM_AngelSky_RodWet>Es regnet. Der Ableiter ist entzückt.</DNDM_AngelSky_RodWet>
+  <DNDM_AngelSky_RodDry>Gerade trocken; der Ableiter wartet auf Regen.</DNDM_AngelSky_RodDry>
+
+  <DNDM_AngelSky_Desc_WeatherAltar>Hält {0} Kartenzustand/-zustände deiner Wahl am Laufen, solange er steht (Auswahl über die Schaltflächen): toxischer Niederschlag, Sonnenfinsternis, vulkanischer Winter, Blitzsturm, psychisches Dröhnen, alles, was das Spiel, seine DLCs und deine Mods hergeben. Die Engel nennen das Klimapflege. Die Zustände enden, wenn der Altar geht.</DNDM_AngelSky_Desc_WeatherAltar>
+  <DNDM_AngelSky_Desc_StormBell>Läutet das Wetter deiner Wahl herbei (Standard: Gewitter mit Regen) und hält es. Zustände, die ihr eigenes Wetter mitbringen, gewinnen trotzdem.</DNDM_AngelSky_Desc_StormBell>
+  <DNDM_AngelSky_Desc_StormBellLightning>Läutet das Wetter deiner Wahl herbei (Standard: Gewitter mit Regen) und hält es. Zustände, die ihr eigenes Wetter mitbringen, gewinnen trotzdem. Bei Gewitter schlagen Blitze in der Nähe deiner Gebäude {0}-mal so oft ein, wie es das Gewitter allein schaffen würde. Charakterbildung, wörtlich.</DNDM_AngelSky_Desc_StormBellLightning>
+  <DNDM_AngelSky_Desc_ThermalSeal>Versiegelt das Klima der Karte so, wie es gedacht war: Die Außentemperatur liegt {0} °C tiefer, oder {1} °C höher, wenn auf heiß gestellt. Mehrere Siegel: Es zählen das stärkste kalte und das stärkste heiße.</DNDM_AngelSky_Desc_ThermalSeal>
+  <DNDM_AngelSky_Desc_LightningRod>Zieht Blitze an, statt sie abzuleiten: Bei jedem Regen und Gewitter schlägt alle {0} Stunden ein Blitz in deinen Heimbereich ein, nie in den Ableiter selbst. Wer dort steht, prüft er nicht mehr.</DNDM_AngelSky_Desc_LightningRod>
+  <DNDM_AngelSky_Desc_LightningRodSpare>Zieht Blitze an, statt sie abzuleiten: Bei jedem Regen und Gewitter schlägt alle {0} Stunden ein Blitz in deinen Heimbereich ein, nie in den Ableiter selbst. Er meidet höflich Felder, neben denen jemand steht.</DNDM_AngelSky_Desc_LightningRodSpare>
+</LanguageData>

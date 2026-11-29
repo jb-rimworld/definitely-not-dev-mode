@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 2.1 AngelSky. Generated once from a table; edit freely. Behaviour: Source/DNDM/Angel/Sky. -->
+  <ThingDef Name="DNDM_AngelSkyBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <tradeability>None</tradeability>
+    <uiIconScale>0.9</uiIconScale>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>250</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.4, 0.5, 0.4)</volume>
+      </shadowData>
+      <damageData>
+        <rect>(0.1,0.1,0.8,0.8)</rect>
+      </damageData>
+    </graphicData>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_WeatherAltar_MkI</defName>
+    <label>Angel's Weather Altar Mk. I</label>
+    <description>Keeps 1 map condition of your choice going for as long as it stands (pick it with the gizmo). The Angels call it climate stewardship. The conditions end when the altar goes.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_WeatherAltar</designatorDropdown>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/WeatherAltar_MkI</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>3701</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMWeatherAltar</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_WeatherAltar_MkII</defName>
+    <label>Angel's Weather Altar Mk. II</label>
+    <description>Keeps 2 map conditions of your choice going for as long as it stands (pick them with the gizmos). The Angels call it climate stewardship. The conditions end when the altar goes.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_WeatherAltar</designatorDropdown>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/WeatherAltar_MkII</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>3702</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMWeatherAltar</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_WeatherAltar_MkIII</defName>
+    <label>Angel's Weather Altar Mk. III</label>
+    <description>Keeps 3 map conditions of your choice going for as long as it stands (pick them with the gizmos). The Angels call it climate stewardship. The conditions end when the altar goes.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_WeatherAltar</designatorDropdown>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/WeatherAltar_MkIII</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiOrder>3703</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMWeatherAltar</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_StormBell_MkI</defName>
+    <label>Angel's Storm Bell Mk. I</label>
+    <description>Rings in the weather of your choice (default: the rainy thunderstorm) and keeps it. Conditions that bring their own weather still win.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_StormBell</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/StormBell_MkI</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3711</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMStormBell</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_StormBell_MkII</defName>
+    <label>Angel's Storm Bell Mk. II</label>
+    <description>Rings in the weather of your choice (default: the rainy thunderstorm) and keeps it. Conditions that bring their own weather still win. During storms lightning strikes near your buildings x2 as often as the storm alone would manage. Character building, literally.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_StormBell</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/StormBell_MkII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3712</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMStormBell</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_StormBell_MkIII</defName>
+    <label>Angel's Storm Bell Mk. III</label>
+    <description>Rings in the weather of your choice (default: the rainy thunderstorm) and keeps it. Conditions that bring their own weather still win. During storms lightning strikes near your buildings x5 as often as the storm alone would manage. Character building, literally.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_StormBell</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/StormBell_MkIII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3713</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMStormBell</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_ThermalSeal_MkI</defName>
+    <label>Angel's Thermal Seal Mk. I</label>
+    <description>Seals the map's climate the way it was intended: the outdoor temperature is 10 °C lower, or 10 °C higher when switched to hot. Several seals: the strongest cold and the strongest hot one count.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_ThermalSeal</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/ThermalSeal_MkI</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3721</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMThermalSeal</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_ThermalSeal_MkII</defName>
+    <label>Angel's Thermal Seal Mk. II</label>
+    <description>Seals the map's climate the way it was intended: the outdoor temperature is 25 °C lower, or 20 °C higher when switched to hot. Several seals: the strongest cold and the strongest hot one count.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_ThermalSeal</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/ThermalSeal_MkII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3722</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMThermalSeal</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_ThermalSeal_MkIII</defName>
+    <label>Angel's Thermal Seal Mk. III</label>
+    <description>Seals the map's climate the way it was intended: the outdoor temperature is 50 °C lower, or 40 °C higher when switched to hot. Several seals: the strongest cold and the strongest hot one count.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_ThermalSeal</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/ThermalSeal_MkIII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3723</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMThermalSeal</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_LightningRod_MkI</defName>
+    <label>Angel's Lightning Rod Mk. I</label>
+    <description>Draws lightning instead of diverting it: during any rain or storm a bolt strikes your home area every 2 hours, never the rod itself. It politely avoids cells with someone standing nearby.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_LightningRod</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/LightningRod_MkI</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3731</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMLightningRod</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_LightningRod_MkII</defName>
+    <label>Angel's Lightning Rod Mk. II</label>
+    <description>Draws lightning instead of diverting it: during any rain or storm a bolt strikes your home area every 1 hours, never the rod itself. It no longer checks who is standing there.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_LightningRod</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/LightningRod_MkII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3732</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMLightningRod</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelSkyBase">
+    <defName>DNDM_AngelSky_LightningRod_MkIII</defName>
+    <label>Angel's Lightning Rod Mk. III</label>
+    <description>Draws lightning instead of diverting it: during any rain or storm a bolt strikes your home area every 0.25 hours, never the rod itself. It no longer checks who is standing there.</description>
+    <designatorDropdown>DNDM_Group_AngelSky_LightningRod</designatorDropdown>
+    <size>(1,1)</size>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Sky/LightningRod_MkIII</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiOrder>3733</uiOrder>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMSky">
+        <compClass>DNDM.CompDNDMLightningRod</compClass>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelSky</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelSky_WeatherAltar</defName>
+    <label>Angel's Weather Altar</label>
+    <description>Mk. I to III. Keeps one, two or three map conditions of your choice going for as long as it stands: toxic fallout, eclipse, volcanic winter, flashstorm, psychic drone, whatever the sky (and your DLCs and mods) can do.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelSky_StormBell</defName>
+    <label>Angel's Storm Bell</label>
+    <description>Mk. I to III. The weather on the map is the one you pick (default: the rainy thunderstorm), for as long as it rings. Mk. II and III bring extra lightning near your buildings during storms.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelSky_ThermalSeal</defName>
+    <label>Angel's Thermal Seal</label>
+    <description>Mk. I to III. The whole map's outdoor temperature is lower (or, switched to hot, higher) by 10 / 25 / 50 °C (hot: 10 / 20 / 40 °C).</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelSky_LightningRod</defName>
+    <label>Angel's Lightning Rod</label>
+    <description>Mk. I to III. A lightning rod that works the other way round: during rain and storms lightning strikes your home area every 2 / 1 / 0.25 hours. Never the rod itself.</description>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+</Defs>

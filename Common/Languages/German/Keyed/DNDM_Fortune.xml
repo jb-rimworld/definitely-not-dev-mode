@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 Bereich Glück (Teufel) -->
+  <DNDM_Fortune_Call>Glück herbeirufen</DNDM_Fortune_Call>
+  <DNDM_Fortune_CallDesc>Zeigt jedes gute Ereignis, das gerade auf dieser Karte passieren kann (aus dem Spiel, seinen DLCs und deinen Mods). Wähle eins, und es passiert jetzt.</DNDM_Fortune_CallDesc>
+  <DNDM_Fortune_Cooldown>Glück lädt nach: {0}</DNDM_Fortune_Cooldown>
+  <DNDM_Fortune_Ready>Bereit. Glück ist vorrätig.</DNDM_Fortune_Ready>
+  <DNDM_Fortune_Nothing>{0} kam diesmal nicht. Es wurde kein Glück verbraucht.</DNDM_Fortune_Nothing>
+  <DNDM_Fortune_Fired>Der Teufels-Glücksaltar schickt: {0}.</DNDM_Fortune_Fired>
+  <DNDM_Fortune_NoneNow>Gerade kann nichts Gutes passieren. Später noch einmal versuchen.</DNDM_Fortune_NoneNow>
+  <DNDM_Fortune_SkyEnded>Der Teufels-Himmelsaltar hat {0} beendet.</DNDM_Fortune_SkyEnded>
+  <DNDM_Fortune_SkyBlocked>Der Teufels-Himmelsaltar hat {0} abgewiesen.</DNDM_Fortune_SkyBlocked>
+  <DNDM_Fortune_SkyGood>Hält: {0}</DNDM_Fortune_SkyGood>
+  <DNDM_Fortune_SkyGoodDesc>Wähle den guten Zustand, den der Altar am Laufen hält (Polarlicht, psychische Beruhigung und die guten Himmel aus DLCs und Mods).</DNDM_Fortune_SkyGoodDesc>
+  <DNDM_Fortune_SkyClear>Klares Wetter</DNDM_Fortune_SkyClear>
+  <DNDM_Fortune_SkyClearDesc>An: Das Wetter auf dieser Karte bleibt klar (eine Engels-Sturmglocke oder ein Zustand mit eigenem Wetter gewinnt trotzdem).</DNDM_Fortune_SkyClearDesc>
+  <DNDM_Fortune_SkySpare>Verschonte Zustände: {0}</DNDM_Fortune_SkySpare>
+  <DNDM_Fortune_SkySpareDesc>Schädliche Zustände, die dieser Altar in Ruhe lässt. Ein Klick schaltet zwischen beendet und verschont um.</DNDM_Fortune_SkySpareDesc>
+  <DNDM_Fortune_Spared>{0}: verschont</DNDM_Fortune_Spared>
+  <DNDM_Fortune_Ended>{0}: wird beendet</DNDM_Fortune_Ended>
+  <DNDM_Fortune_SkyLine>Hält: {0} ({1})</DNDM_Fortune_SkyLine>
+  <DNDM_Fortune_SkyClearLine>Klares Wetter auf dieser Karte.</DNDM_Fortune_SkyClearLine>
+  <DNDM_Fortune_SkyEndLine>Beendet schädliche Zustände auf dieser Karte.</DNDM_Fortune_SkyEndLine>
+  <DNDM_Fortune_SkyBlockLine>Beendet schädliche Zustände auf dieser Karte und weist neue ab.</DNDM_Fortune_SkyBlockLine>
+  <DNDM_Fortune_PipeLine>Bedrohungspunkte auf dieser Karte: x{0}</DNDM_Fortune_PipeLine>
+  <DNDM_Fortune_PipeAll>Alle Quellen zusammen: x{0}</DNDM_Fortune_PipeAll>
+
+  <DNDM_Fortune_Desc_FortuneAltar>Wähle ein gutes Ereignis, das gerade passieren kann (Wanderer, Frachtkapseln, Händler, Polarlicht, Thrumbos, Aufträge, Ereignisse aus DLCs und Mods), und es passiert jetzt. Glück ist eine erneuerbare Ressource; diese erneuert sich nach {0}.</DNDM_Fortune_Desc_FortuneAltar>
+  <DNDM_Fortune_Desc_FortuneAltarFree>Wähle ein gutes Ereignis, das gerade passieren kann (Wanderer, Frachtkapseln, Händler, Polarlicht, Thrumbos, Aufträge, Ereignisse aus DLCs und Mods), und es passiert jetzt. Keine Abklingzeit. Glück ist, was du sagst.</DNDM_Fortune_Desc_FortuneAltarFree>
+  <DNDM_Fortune_Desc_SkyAltar>Hält einen guten Zustand deiner Wahl (Standard: Polarlicht) und klares Wetter, solange er steht.</DNDM_Fortune_Desc_SkyAltar>
+  <DNDM_Fortune_Desc_SkyAltarEnds>Beendet schädliche Zustände auf der Karte (nicht die von Aufträgen oder einem Schiffsteil).</DNDM_Fortune_Desc_SkyAltarEnds>
+  <DNDM_Fortune_Desc_SkyAltarBlocks>Schädliche Zustände, die beginnen, werden sofort abgewiesen.</DNDM_Fortune_Desc_SkyAltarBlocks>
+  <DNDM_Fortune_Desc_PeacePipe>Jede Bedrohung auf dieser Karte kommt mit x{0} der Punkte. Raider riechen es aus dem Orbit und bringen weniger Freunde mit. Mehrere Pfeifen: Die stärkste zählt.</DNDM_Fortune_Desc_PeacePipe>
+</LanguageData>

@@ -703,7 +703,78 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelskyOnWeatherAltar>Engels-Wetteraltar</DNDM.Setting.dndm.angelskyOnWeatherAltar>
+  <DNDM.Setting.dndm.angelskyOnWeatherAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnWeatherAltar.Desc>
+  <DNDM.Setting.dndm.angelskyOnStormBell>Engels-Sturmglocke</DNDM.Setting.dndm.angelskyOnStormBell>
+  <DNDM.Setting.dndm.angelskyOnStormBell.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnStormBell.Desc>
+  <DNDM.Setting.dndm.angelskyOnThermalSeal>Engels-Wärmesiegel</DNDM.Setting.dndm.angelskyOnThermalSeal>
+  <DNDM.Setting.dndm.angelskyOnThermalSeal.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnThermalSeal.Desc>
+  <DNDM.Setting.dndm.angelskyOnLightningRod>Engels-Blitzableiter</DNDM.Setting.dndm.angelskyOnLightningRod>
+  <DNDM.Setting.dndm.angelskyOnLightningRod.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnLightningRod.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsI>Zustände gleichzeitig Mk. I</DNDM.Setting.dndm.angelskyAltarSlotsI>
+  <DNDM.Setting.dndm.angelskyAltarSlotsI.Desc>Wie viele Kartenzustände der Wetteraltar Mk. I gleichzeitig am Laufen hält (Standard 1).</DNDM.Setting.dndm.angelskyAltarSlotsI.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsII>Zustände gleichzeitig Mk. II</DNDM.Setting.dndm.angelskyAltarSlotsII>
+  <DNDM.Setting.dndm.angelskyAltarSlotsII.Desc>Wie viele Kartenzustände der Wetteraltar Mk. II gleichzeitig am Laufen hält (Standard 2).</DNDM.Setting.dndm.angelskyAltarSlotsII.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsIII>Zustände gleichzeitig Mk. III</DNDM.Setting.dndm.angelskyAltarSlotsIII>
+  <DNDM.Setting.dndm.angelskyAltarSlotsIII.Desc>Wie viele Kartenzustände der Wetteraltar Mk. III gleichzeitig am Laufen hält (Standard 3).</DNDM.Setting.dndm.angelskyAltarSlotsIII.Desc>
+  <DNDM.Setting.dndm.angelskyAltarFlashstormHome>Blitzstürme sammeln sich über dem Altar</DNDM.Setting.dndm.angelskyAltarFlashstormHome>
+  <DNDM.Setting.dndm.angelskyAltarFlashstormHome.Desc>Ein gehaltener Blitzsturm ist auf den Wetteraltar ausgerichtet statt auf eine zufällige Stelle; aus: wo der Himmel will.</DNDM.Setting.dndm.angelskyAltarFlashstormHome.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningI>Blitz-Faktor Mk. I</DNDM.Setting.dndm.angelskyBellLightningI>
+  <DNDM.Setting.dndm.angelskyBellLightningI.Desc>Bei Gewitter schlagen Blitze nahe deinen Gebäuden so viel öfter ein, als es das Gewitter allein täte (1 = keine zusätzlichen; Standard 1).</DNDM.Setting.dndm.angelskyBellLightningI.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningII>Blitz-Faktor Mk. II</DNDM.Setting.dndm.angelskyBellLightningII>
+  <DNDM.Setting.dndm.angelskyBellLightningII.Desc>Bei Gewitter schlagen Blitze nahe deinen Gebäuden so viel öfter ein, als es das Gewitter allein täte (1 = keine zusätzlichen; Standard 2).</DNDM.Setting.dndm.angelskyBellLightningII.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningIII>Blitz-Faktor Mk. III</DNDM.Setting.dndm.angelskyBellLightningIII>
+  <DNDM.Setting.dndm.angelskyBellLightningIII.Desc>Bei Gewitter schlagen Blitze nahe deinen Gebäuden so viel öfter ein, als es das Gewitter allein täte (1 = keine zusätzlichen; Standard 5).</DNDM.Setting.dndm.angelskyBellLightningIII.Desc>
+  <DNDM.Setting.dndm.angelskyBellRadius>Blitz-Abstand (Felder)</DNDM.Setting.dndm.angelskyBellRadius>
+  <DNDM.Setting.dndm.angelskyBellRadius.Desc>Die zusätzlichen Einschläge landen höchstens so viele Felder von einem deiner Gebäude entfernt.</DNDM.Setting.dndm.angelskyBellRadius.Desc>
+  <DNDM.Setting.dndm.angelskySealColdI>Kälter um Mk. I (°C)</DNDM.Setting.dndm.angelskySealColdI>
+  <DNDM.Setting.dndm.angelskySealColdI.Desc>Ein kaltes Wärmesiegel Mk. I senkt die Außentemperatur der Karte um so viel (Standard 10 °C).</DNDM.Setting.dndm.angelskySealColdI.Desc>
+  <DNDM.Setting.dndm.angelskySealColdII>Kälter um Mk. II (°C)</DNDM.Setting.dndm.angelskySealColdII>
+  <DNDM.Setting.dndm.angelskySealColdII.Desc>Ein kaltes Wärmesiegel Mk. II senkt die Außentemperatur der Karte um so viel (Standard 25 °C).</DNDM.Setting.dndm.angelskySealColdII.Desc>
+  <DNDM.Setting.dndm.angelskySealColdIII>Kälter um Mk. III (°C)</DNDM.Setting.dndm.angelskySealColdIII>
+  <DNDM.Setting.dndm.angelskySealColdIII.Desc>Ein kaltes Wärmesiegel Mk. III senkt die Außentemperatur der Karte um so viel (Standard 50 °C).</DNDM.Setting.dndm.angelskySealColdIII.Desc>
+  <DNDM.Setting.dndm.angelskySealHotI>Wärmer um Mk. I (°C)</DNDM.Setting.dndm.angelskySealHotI>
+  <DNDM.Setting.dndm.angelskySealHotI.Desc>Ein heißes Wärmesiegel Mk. I hebt die Außentemperatur der Karte um so viel (Standard 10 °C).</DNDM.Setting.dndm.angelskySealHotI.Desc>
+  <DNDM.Setting.dndm.angelskySealHotII>Wärmer um Mk. II (°C)</DNDM.Setting.dndm.angelskySealHotII>
+  <DNDM.Setting.dndm.angelskySealHotII.Desc>Ein heißes Wärmesiegel Mk. II hebt die Außentemperatur der Karte um so viel (Standard 20 °C).</DNDM.Setting.dndm.angelskySealHotII.Desc>
+  <DNDM.Setting.dndm.angelskySealHotIII>Wärmer um Mk. III (°C)</DNDM.Setting.dndm.angelskySealHotIII>
+  <DNDM.Setting.dndm.angelskySealHotIII.Desc>Ein heißes Wärmesiegel Mk. III hebt die Außentemperatur der Karte um so viel (Standard 40 °C).</DNDM.Setting.dndm.angelskySealHotIII.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursI>Stunden zwischen Einschlägen Mk. I</DNDM.Setting.dndm.angelskyRodHoursI>
+  <DNDM.Setting.dndm.angelskyRodHoursI.Desc>Bei Regen und Gewitter schickt der Blitzableiter Mk. I so oft einen Einschlag in deinen Heimbereich (Standard 2 h).</DNDM.Setting.dndm.angelskyRodHoursI.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursII>Stunden zwischen Einschlägen Mk. II</DNDM.Setting.dndm.angelskyRodHoursII>
+  <DNDM.Setting.dndm.angelskyRodHoursII.Desc>Bei Regen und Gewitter schickt der Blitzableiter Mk. II so oft einen Einschlag in deinen Heimbereich (Standard 1 h).</DNDM.Setting.dndm.angelskyRodHoursII.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursIII>Stunden zwischen Einschlägen Mk. III</DNDM.Setting.dndm.angelskyRodHoursIII>
+  <DNDM.Setting.dndm.angelskyRodHoursIII.Desc>Bei Regen und Gewitter schickt der Blitzableiter Mk. III so oft einen Einschlag in deinen Heimbereich (Standard 0,25 h).</DNDM.Setting.dndm.angelskyRodHoursIII.Desc>
+  <DNDM.Setting.dndm.angelskyRodSpareTier>Verschont Personen bis Mk.</DNDM.Setting.dndm.angelskyRodSpareTier>
+  <DNDM.Setting.dndm.angelskyRodSpareTier.Desc>Ableiter bis zu dieser Mk. schlagen nie in ein Feld ein, neben dem jemand im Umkreis von 4 Feldern steht (0 = keiner verschont, 3 = alle; Standard 1).</DNDM.Setting.dndm.angelskyRodSpareTier.Desc>
+  <DNDM.Setting.dndm.fortuneOnFortuneAltar>Teufels-Glücksaltar</DNDM.Setting.dndm.fortuneOnFortuneAltar>
+  <DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>
+  <DNDM.Setting.dndm.fortuneOnSkyAltar>Teufels-Himmelsaltar</DNDM.Setting.dndm.fortuneOnSkyAltar>
+  <DNDM.Setting.dndm.fortuneOnSkyAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.fortuneOnSkyAltar.Desc>
+  <DNDM.Setting.dndm.fortuneOnPeacePipe>Teufels-Friedenspfeife</DNDM.Setting.dndm.fortuneOnPeacePipe>
+  <DNDM.Setting.dndm.fortuneOnPeacePipe.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.fortuneOnPeacePipe.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownI>Abklingzeit Mk. I (Tage)</DNDM.Setting.dndm.fortuneAltarCooldownI>
+  <DNDM.Setting.dndm.fortuneAltarCooldownI.Desc>Tage, die der Glücksaltar Mk. I zwischen zwei Ereignissen braucht (0 = keine; Standard 3).</DNDM.Setting.dndm.fortuneAltarCooldownI.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownII>Abklingzeit Mk. II (Tage)</DNDM.Setting.dndm.fortuneAltarCooldownII>
+  <DNDM.Setting.dndm.fortuneAltarCooldownII.Desc>Tage, die der Glücksaltar Mk. II zwischen zwei Ereignissen braucht (0 = keine; Standard 1).</DNDM.Setting.dndm.fortuneAltarCooldownII.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownIII>Abklingzeit Mk. III (Tage)</DNDM.Setting.dndm.fortuneAltarCooldownIII>
+  <DNDM.Setting.dndm.fortuneAltarCooldownIII.Desc>Tage, die der Glücksaltar Mk. III zwischen zwei Ereignissen braucht (0 = keine; Standard 0).</DNDM.Setting.dndm.fortuneAltarCooldownIII.Desc>
+  <DNDM.Setting.dndm.fortuneAltarQuests>Bietet auch neue Aufträge an</DNDM.Setting.dndm.fortuneAltarQuests>
+  <DNDM.Setting.dndm.fortuneAltarQuests.Desc>Die Liste enthält auch die Ereignisse, die Aufträge verteilen (Geflüchtete, Bettler, Pilger und dergleichen); aus: nur Ereignisse, die sofort passieren.</DNDM.Setting.dndm.fortuneAltarQuests.Desc>
+  <DNDM.Setting.dndm.fortuneSkyEndFromTier>Beendet schädliche Zustände ab Mk.</DNDM.Setting.dndm.fortuneSkyEndFromTier>
+  <DNDM.Setting.dndm.fortuneSkyEndFromTier.Desc>Ab dieser Mk. beendet der Himmelsaltar schädliche Zustände auf seiner Karte (4 = nie; Standard 2).</DNDM.Setting.dndm.fortuneSkyEndFromTier.Desc>
+  <DNDM.Setting.dndm.fortuneSkyBlockFromTier>Weist neue ab ab Mk.</DNDM.Setting.dndm.fortuneSkyBlockFromTier>
+  <DNDM.Setting.dndm.fortuneSkyBlockFromTier.Desc>Ab dieser Mk. wird ein schädlicher Zustand abgewiesen, sobald er beginnt (4 = nie; Standard 3).</DNDM.Setting.dndm.fortuneSkyBlockFromTier.Desc>
+  <DNDM.Setting.dndm.fortuneSkyWorld>Auch weltweite Zustände</DNDM.Setting.dndm.fortuneSkyWorld>
+  <DNDM.Setting.dndm.fortuneSkyWorld.Desc>Sonnenfinsternisse und Sonneneruptionen hängen über der ganzen Welt; an: Der Altar beendet oder verhindert auch sie, wenn sie seine Karte erreichen (für alle Karten, der Teufel macht keine halben Sachen).</DNDM.Setting.dndm.fortuneSkyWorld.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorI>Bedrohungspunkte Mk. I</DNDM.Setting.dndm.fortunePipeFactorI>
+  <DNDM.Setting.dndm.fortunePipeFactorI.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. I kommt mit diesem Anteil ihrer Punkte (Standard x0,5).</DNDM.Setting.dndm.fortunePipeFactorI.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorII>Bedrohungspunkte Mk. II</DNDM.Setting.dndm.fortunePipeFactorII>
+  <DNDM.Setting.dndm.fortunePipeFactorII.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. II kommt mit diesem Anteil ihrer Punkte (Standard x0,25).</DNDM.Setting.dndm.fortunePipeFactorII.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorIII>Bedrohungspunkte Mk. III</DNDM.Setting.dndm.fortunePipeFactorIII>
+  <DNDM.Setting.dndm.fortunePipeFactorIII.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. III kommt mit diesem Anteil ihrer Punkte (Standard x0,1).</DNDM.Setting.dndm.fortunePipeFactorIII.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.Angelsbuildingssky>Engels-Gebäude: Himmel</DNDM.SettingCat.Angelsbuildingssky>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
@@ -712,8 +783,10 @@
   <DNDM.SettingCat.Buildings>Gebäude</DNDM.SettingCat.Buildings>
   <DNDM.SettingCat.Colourandschedule>Farbe und Zeitplan</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Deckung</DNDM.SettingCat.Cover>
+  <DNDM.SettingCat.Devilsbuildingsfortune>Teufels-Gebäude: Glück</DNDM.SettingCat.Devilsbuildingsfortune>
   <DNDM.SettingCat.FertileFloor>Fruchtboden</DNDM.SettingCat.FertileFloor>
   <DNDM.SettingCat.Flight>Flug</DNDM.SettingCat.Flight>
+  <DNDM.SettingCat.FortuneAltar>Glücksaltar</DNDM.SettingCat.FortuneAltar>
   <DNDM.SettingCat.GeneBank>Genbank</DNDM.SettingCat.GeneBank>
   <DNDM.SettingCat.GenePrinter>Gendrucker</DNDM.SettingCat.GenePrinter>
   <DNDM.SettingCat.Generators>Erzeuger</DNDM.SettingCat.Generators>
@@ -727,6 +800,7 @@
   <DNDM.SettingCat.InstantDoor>Sofort-Tür</DNDM.SettingCat.InstantDoor>
   <DNDM.SettingCat.Lifesupport>Lebenserhaltung</DNDM.SettingCat.Lifesupport>
   <DNDM.SettingCat.Light>Licht</DNDM.SettingCat.Light>
+  <DNDM.SettingCat.LightningRod>Blitzableiter</DNDM.SettingCat.LightningRod>
   <DNDM.SettingCat.Limits>Grenzen</DNDM.SettingCat.Limits>
   <DNDM.SettingCat.Mechs>Mechs</DNDM.SettingCat.Mechs>
   <DNDM.SettingCat.MoodAura>Stimmungsaura</DNDM.SettingCat.MoodAura>
@@ -738,6 +812,7 @@
   <DNDM.SettingCat.Numbers>Werte</DNDM.SettingCat.Numbers>
   <DNDM.SettingCat.Oilrig>Ölanlage</DNDM.SettingCat.Oilrig>
   <DNDM.SettingCat.Pages>Seiten</DNDM.SettingCat.Pages>
+  <DNDM.SettingCat.PeacePipe>Friedenspfeife</DNDM.SettingCat.PeacePipe>
   <DNDM.SettingCat.PlasteelTile>Plastahlfliese</DNDM.SettingCat.PlasteelTile>
   <DNDM.SettingCat.PrisonFloor>Gefängnisboden</DNDM.SettingCat.PrisonFloor>
   <DNDM.SettingCat.PsycasterShrine>Psycasterschrein</DNDM.SettingCat.PsycasterShrine>
@@ -751,15 +826,19 @@
   <DNDM.SettingCat.RobotStation>Roboterstation</DNDM.SettingCat.RobotStation>
   <DNDM.SettingCat.Roomfurniture>Raummöbel</DNDM.SettingCat.Roomfurniture>
   <DNDM.SettingCat.Rules>Regeln</DNDM.SettingCat.Rules>
+  <DNDM.SettingCat.SkyAltar>Himmelsaltar</DNDM.SettingCat.SkyAltar>
   <DNDM.SettingCat.Spiketraps>Stachelfallen</DNDM.SettingCat.Spiketraps>
+  <DNDM.SettingCat.StormBell>Sturmglocke</DNDM.SettingCat.StormBell>
   <DNDM.SettingCat.Strength>Stärke</DNDM.SettingCat.Strength>
   <DNDM.SettingCat.Switchedoffareas>Ausgeschaltete Bereiche</DNDM.SettingCat.Switchedoffareas>
   <DNDM.SettingCat.Tap>Zapfhahn</DNDM.SettingCat.Tap>
   <DNDM.SettingCat.TargettemperaturesC>Zieltemperaturen (°C)</DNDM.SettingCat.TargettemperaturesC>
+  <DNDM.SettingCat.ThermalSeal>Wärmesiegel</DNDM.SettingCat.ThermalSeal>
   <DNDM.SettingCat.Tierstrength>Stufenstärke</DNDM.SettingCat.Tierstrength>
   <DNDM.SettingCat.Turrets>Geschütze</DNDM.SettingCat.Turrets>
   <DNDM.SettingCat.WaterTower>Wasserturm</DNDM.SettingCat.WaterTower>
   <DNDM.SettingCat.Wealthandtexts>Wohlstand und Texte</DNDM.SettingCat.Wealthandtexts>
+  <DNDM.SettingCat.WeatherAltar>Wetteraltar</DNDM.SettingCat.WeatherAltar>
   <DNDM.SettingCat.Window>Fenster</DNDM.SettingCat.Window>
   <DNDM.SettingCat.Workandpower>Arbeit und Strom</DNDM.SettingCat.Workandpower>
   <DNDM.Preset.subtle>Dezent</DNDM.Preset.subtle>
