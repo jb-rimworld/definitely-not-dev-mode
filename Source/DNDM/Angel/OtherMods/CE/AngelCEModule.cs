@@ -38,10 +38,10 @@ namespace DNDM
         public override void OnDefsLoaded()
         {
             HookReload(DefDatabase<StatDef>.GetNamedSilentFail("ReloadSpeed"));
-            AngelSources.InspectText("AngelCE", "Quartermaster", t => "DNDM_AngelCE_Status".Translate(DNDMText.Dec(AngelSources.At(auditShare, t) * 100f, "0.#"), DNDMText.Dec(AngelSources.At(reloadSlower, t), "0.##")).Resolve());
+            AngelModSources.InspectText("AngelCE", "Quartermaster", t => "DNDM_AngelCE_Status".Translate(DNDMText.Dec(AngelModSources.At(auditShare, t) * 100f, "0.#"), DNDMText.Dec(AngelModSources.At(reloadSlower, t), "0.##")).Resolve());
         }
 
-        public override void Apply() => AngelSources.Reset();
+        public override void Apply() => AngelModSources.Reset();
 
         /// <summary>Puts the "slower reloads" rule on CE's ReloadSpeed stat (tests pass a stand-in stat).</summary>
         internal static void HookReload(StatDef reloadSpeed)
@@ -52,7 +52,7 @@ namespace DNDM
                 return;
             }
             ReloadHooked = true;
-            AngelSources.StatRule(reloadSpeed, "AngelCE.Reload", "AngelCE", "Quartermaster", "DNDM_AngelCE_Label", t => 1f / Mathf.Max(1f, AngelSources.At(Instance.reloadSlower, t)));
+            AngelModSources.StatRule(reloadSpeed, "AngelCE.Reload", "AngelCE", "Quartermaster", "DNDM_AngelCE_Label", t => 1f / Mathf.Max(1f, AngelModSources.At(Instance.reloadSlower, t)));
         }
 
         /// <summary>Test hook: when set, replaces "is this def Combat Extended ammunition" (CE itself is not loadable on 1.7 yet).</summary>
@@ -89,10 +89,10 @@ namespace DNDM
             if (m == null || map == null || hour != 0) return -1;
             int day = GenLocalDate.Year(map) * 1000 + GenLocalDate.DayOfYear(map);
             if (lastDay.TryGetValue(map.uniqueID, out int d) && d == day) return -1;
-            int tier = AngelSources.TierOn(map, "AngelCE", "Quartermaster");
+            int tier = AngelModSources.TierOn(map, "AngelCE", "Quartermaster");
             if (tier <= 0) return -1;
             lastDay[map.uniqueID] = day;
-            return Audit(map, AngelSources.At(m.auditShare, tier), source);
+            return Audit(map, AngelModSources.At(m.auditShare, tier), source);
         }
 
         /// <summary>Takes <paramref name="share"/> (0..1) of every ammunition stack on the map, rounded at random so small stacks lose their share on average.</summary>
@@ -125,7 +125,7 @@ namespace DNDM
     }
 
     /// <summary>The Quartermaster building: the shared source comp plus the daily audit.</summary>
-    public class CompDNDMQuartermaster : CompDNDMAngelSource
+    public class CompDNDMQuartermaster : CompDNDMAngelModSource
     {
         public override void CompTickRare()
         {

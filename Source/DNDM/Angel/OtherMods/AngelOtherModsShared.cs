@@ -13,7 +13,7 @@ namespace DNDM
     /// dropped as soon as a building of the family spawns or despawns. Stat rules and patches ask <see cref="TierOn"/> many times a
     /// second, so the map is scanned at most once a second per family.
     /// </summary>
-    public static class AngelSources
+    public static class AngelModSources
     {
         struct Entry { public int tick, tier; }
         static readonly Dictionary<(int map, string fam), Entry> cache = new Dictionary<(int, string), Entry>();
@@ -76,20 +76,20 @@ namespace DNDM
     }
 
     /// <summary>
-    /// The building comp of a stat- or patch-based Angel's family of an other-mod area: it only tells <see cref="AngelSources"/> when the
+    /// The building comp of a stat- or patch-based Angel's family of an other-mod area: it only tells <see cref="AngelModSources"/> when the
     /// family appears or goes, shows what the building does right now, and (subclasses) can do a pulse. Whether it works at all is
     /// <see cref="DNDMAreas.DefWorks"/> plus its switch.
     /// </summary>
-    public class CompProperties_DNDMAngelSource : CompProperties
+    public class CompProperties_DNDMAngelModSource : CompProperties
     {
         public string area;
         public string family;
-        public CompProperties_DNDMAngelSource() { compClass = typeof(CompDNDMAngelSource); }
+        public CompProperties_DNDMAngelModSource() { compClass = typeof(CompDNDMAngelModSource); }
     }
 
-    public class CompDNDMAngelSource : ThingComp
+    public class CompDNDMAngelModSource : ThingComp
     {
-        public CompProperties_DNDMAngelSource Props => (CompProperties_DNDMAngelSource)props;
+        public CompProperties_DNDMAngelModSource Props => (CompProperties_DNDMAngelModSource)props;
 
         public int Tier
         {
@@ -105,20 +105,20 @@ namespace DNDM
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
-            AngelSources.Dirty(parent.Map);
+            AngelModSources.Dirty(parent.Map);
         }
 
         public override void PostDeSpawn(Map map, DestroyMode mode = DestroyMode.Vanish)
         {
             base.PostDeSpawn(map, mode);
-            AngelSources.Dirty(map);
+            AngelModSources.Dirty(map);
         }
 
         public override string CompInspectStringExtra()
         {
             if (!DNDMAreas.DefWorks(parent.def)) return "DNDM_AngelAreaOffStopped".Translate().Resolve();
             if (!SwitchedOn) return "DNDM_AngelSource_Off".Translate().Resolve();
-            return AngelSources.InspectOf(Props.area, Props.family, Tier);
+            return AngelModSources.InspectOf(Props.area, Props.family, Tier);
         }
     }
 }

@@ -144,7 +144,7 @@ def thing(a, t):
         <commandLabelKey>DNDM_%(area)s_Toggle</commandLabelKey>
         <commandDescKey>DNDM_%(area)s_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         %(comp)s
         <area>%(area)s</area>
         <family>%(fam)s</family>

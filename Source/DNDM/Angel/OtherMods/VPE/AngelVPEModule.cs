@@ -38,18 +38,18 @@ namespace DNDM
         public override void OnDefsLoaded()
         {
             AngelVPEHooks.Init();
-            AngelSources.InspectText("AngelVPE", "Censor", t => "DNDM_AngelVPE_Status".Translate(DNDMText.Dec(AngelSources.At(xpFactor, t), "0.##"), DNDMText.Dec(AngelSources.At(heatFactor, t), "0.##")).Resolve());
+            AngelModSources.InspectText("AngelVPE", "Censor", t => "DNDM_AngelVPE_Status".Translate(DNDMText.Dec(AngelModSources.At(xpFactor, t), "0.##"), DNDMText.Dec(AngelModSources.At(heatFactor, t), "0.##")).Resolve());
         }
 
-        public override void Apply() => AngelSources.Reset();
+        public override void Apply() => AngelModSources.Reset();
 
         /// <summary>The factor on a colonist's psycaster experience right now (1 = nothing).</summary>
         public static float XpFactorFor(Pawn p)
         {
             var m = Instance;
             if (m == null || p == null || !p.IsColonist) return 1f;
-            int t = AngelSources.TierOn(p.MapHeld, "AngelVPE", "Censor");
-            return t <= 0 ? 1f : AngelSources.At(m.xpFactor, t);
+            int t = AngelModSources.TierOn(p.MapHeld, "AngelVPE", "Censor");
+            return t <= 0 ? 1f : AngelModSources.At(m.xpFactor, t);
         }
 
         /// <summary>The factor on the neural heat of a colonist's psycast right now (1 = nothing).</summary>
@@ -57,8 +57,8 @@ namespace DNDM
         {
             var m = Instance;
             if (m == null || p == null || !p.IsColonist) return 1f;
-            int t = AngelSources.TierOn(p.MapHeld, "AngelVPE", "Censor");
-            return t <= 0 ? 1f : AngelSources.At(m.heatFactor, t);
+            int t = AngelModSources.TierOn(p.MapHeld, "AngelVPE", "Censor");
+            return t <= 0 ? 1f : AngelModSources.At(m.heatFactor, t);
         }
     }
 

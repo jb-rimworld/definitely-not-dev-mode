@@ -35,12 +35,12 @@ namespace DNDM
             if (bladder == null || hygiene == null)
                 OtherMods.Once("angeldbh", "Angel's Leaky Pipe: Dubs Bad Hygiene's stats BladderRateMultiplier / HygieneRateMultiplier not found" +
                                            " (a DBH update?): the pipe does nothing until the mod is fixed.");
-            AngelSources.StatRule(bladder, "AngelDBH.Leaky.Bladder", "AngelDBH", "LeakyPipe", "DNDM_AngelDBH_Label", t => AngelSources.At(leakFactor, t), () => leakBladder);
-            AngelSources.StatRule(hygiene, "AngelDBH.Leaky.Hygiene", "AngelDBH", "LeakyPipe", "DNDM_AngelDBH_Label", t => AngelSources.At(leakFactor, t), () => leakHygiene);
-            AngelSources.InspectText("AngelDBH", "LeakyPipe", t => "DNDM_AngelDBH_Status".Translate(DNDMText.Dec(AngelSources.At(leakFactor, t), "0.##"),
+            AngelModSources.StatRule(bladder, "AngelDBH.Leaky.Bladder", "AngelDBH", "LeakyPipe", "DNDM_AngelDBH_Label", t => AngelModSources.At(leakFactor, t), () => leakBladder);
+            AngelModSources.StatRule(hygiene, "AngelDBH.Leaky.Hygiene", "AngelDBH", "LeakyPipe", "DNDM_AngelDBH_Label", t => AngelModSources.At(leakFactor, t), () => leakHygiene);
+            AngelModSources.InspectText("AngelDBH", "LeakyPipe", t => "DNDM_AngelDBH_Status".Translate(DNDMText.Dec(AngelModSources.At(leakFactor, t), "0.##"),
                 (leakBladder ? "DNDM_AngelDBH_Bladder".Translate().Resolve() : "") + (leakBladder && leakHygiene ? " + " : "") + (leakHygiene ? "DNDM_AngelDBH_Hygiene".Translate().Resolve() : "")).Resolve());
         }
 
-        public override void Apply() => AngelSources.Reset();
+        public override void Apply() => AngelModSources.Reset();
     }
 }

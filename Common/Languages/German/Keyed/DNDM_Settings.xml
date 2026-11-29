@@ -703,6 +703,546 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelbodyOnFragility>Engels-Zerbrechlichkeitsfeld</DNDM.Setting.dndm.angelbodyOnFragility>
+  <DNDM.Setting.dndm.angelbodyOnFragility.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnFragility.Desc>
+  <DNDM.Setting.dndm.angelbodyOnClumsy>Engels-Tollpatsch-Totem</DNDM.Setting.dndm.angelbodyOnClumsy>
+  <DNDM.Setting.dndm.angelbodyOnClumsy.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnClumsy.Desc>
+  <DNDM.Setting.dndm.angelbodyOnPlague>Engels-Seuchen-Räucherfass</DNDM.Setting.dndm.angelbodyOnPlague>
+  <DNDM.Setting.dndm.angelbodyOnPlague.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnPlague.Desc>
+  <DNDM.Setting.dndm.angelbodyOnStubbingStone>Engels-Stolperpflaster</DNDM.Setting.dndm.angelbodyOnStubbingStone>
+  <DNDM.Setting.dndm.angelbodyOnStubbingStone.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelbodyOnStubbingStone.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageI>Erlittener Schaden Mk. I</DNDM.Setting.dndm.angelbodyFragDamageI>
+  <DNDM.Setting.dndm.angelbodyFragDamageI.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. I erleiden so viel mal den Schaden (Standard 1,5 / 2,5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageII>Erlittener Schaden Mk. II</DNDM.Setting.dndm.angelbodyFragDamageII>
+  <DNDM.Setting.dndm.angelbodyFragDamageII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. II erleiden so viel mal den Schaden (Standard 1,5 / 2,5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageIII>Erlittener Schaden Mk. III</DNDM.Setting.dndm.angelbodyFragDamageIII>
+  <DNDM.Setting.dndm.angelbodyFragDamageIII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. III erleiden so viel mal den Schaden (Standard 1,5 / 2,5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageIII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingI>Heilungstempo Mk. I</DNDM.Setting.dndm.angelbodyFragHealingI>
+  <DNDM.Setting.dndm.angelbodyFragHealingI.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. I heilen Wunden mit diesem Anteil ihres normalen Tempos (Standard 0,5 / 0,25 / 0,1).</DNDM.Setting.dndm.angelbodyFragHealingI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingII>Heilungstempo Mk. II</DNDM.Setting.dndm.angelbodyFragHealingII>
+  <DNDM.Setting.dndm.angelbodyFragHealingII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. II heilen Wunden mit diesem Anteil ihres normalen Tempos (Standard 0,5 / 0,25 / 0,1).</DNDM.Setting.dndm.angelbodyFragHealingII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingIII>Heilungstempo Mk. III</DNDM.Setting.dndm.angelbodyFragHealingIII>
+  <DNDM.Setting.dndm.angelbodyFragHealingIII.Desc>Kolonisten in Reichweite des Zerbrechlichkeitsfelds Mk. III heilen Wunden mit diesem Anteil ihres normalen Tempos (Standard 0,5 / 0,25 / 0,1).</DNDM.Setting.dndm.angelbodyFragHealingIII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyFragRadiusI>
+  <DNDM.Setting.dndm.angelbodyFragRadiusI.Desc>Felder um das Zerbrechlichkeitsfeld Mk. I, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyFragRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyFragRadiusII>
+  <DNDM.Setting.dndm.angelbodyFragRadiusII.Desc>Felder um das Zerbrechlichkeitsfeld Mk. II, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyFragRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyFragRadiusIII>
+  <DNDM.Setting.dndm.angelbodyFragRadiusIII.Desc>Felder um das Zerbrechlichkeitsfeld Mk. III, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyFragRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkI>Arbeitstempo Mk. I</DNDM.Setting.dndm.angelbodyClumsyWorkI>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkI.Desc>Kolonisten in Reichweite des Tollpatsch-Totems Mk. I arbeiten mit diesem Anteil ihres Tempos (Standard 0,75 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyClumsyWorkI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkII>Arbeitstempo Mk. II</DNDM.Setting.dndm.angelbodyClumsyWorkII>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkII.Desc>Kolonisten in Reichweite des Tollpatsch-Totems Mk. II arbeiten mit diesem Anteil ihres Tempos (Standard 0,75 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyClumsyWorkII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkIII>Arbeitstempo Mk. III</DNDM.Setting.dndm.angelbodyClumsyWorkIII>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkIII.Desc>Kolonisten in Reichweite des Tollpatsch-Totems Mk. III arbeiten mit diesem Anteil ihres Tempos (Standard 0,75 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyClumsyWorkIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipI>Verlorene Fingerfertigkeit Mk. I</DNDM.Setting.dndm.angelbodyClumsyManipI>
+  <DNDM.Setting.dndm.angelbodyClumsyManipI.Desc>Anteil der Fingerfertigkeit, den Kolonisten in Reichweite des Tollpatsch-Totems Mk. I verlieren (Standard 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipII>Verlorene Fingerfertigkeit Mk. II</DNDM.Setting.dndm.angelbodyClumsyManipII>
+  <DNDM.Setting.dndm.angelbodyClumsyManipII.Desc>Anteil der Fingerfertigkeit, den Kolonisten in Reichweite des Tollpatsch-Totems Mk. II verlieren (Standard 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipIII>Verlorene Fingerfertigkeit Mk. III</DNDM.Setting.dndm.angelbodyClumsyManipIII>
+  <DNDM.Setting.dndm.angelbodyClumsyManipIII.Desc>Anteil der Fingerfertigkeit, den Kolonisten in Reichweite des Tollpatsch-Totems Mk. III verlieren (Standard 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityI>Verlorene Qualitätsstufen Mk. I</DNDM.Setting.dndm.angelbodyClumsyQualityI>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityI.Desc>Alles, was Kolonisten in Reichweite des Tollpatsch-Totems Mk. I herstellen oder bauen, wird so viele Qualitätsstufen schlechter (Standard 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityII>Verlorene Qualitätsstufen Mk. II</DNDM.Setting.dndm.angelbodyClumsyQualityII>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityII.Desc>Alles, was Kolonisten in Reichweite des Tollpatsch-Totems Mk. II herstellen oder bauen, wird so viele Qualitätsstufen schlechter (Standard 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityIII>Verlorene Qualitätsstufen Mk. III</DNDM.Setting.dndm.angelbodyClumsyQualityIII>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityIII.Desc>Alles, was Kolonisten in Reichweite des Tollpatsch-Totems Mk. III herstellen oder bauen, wird so viele Qualitätsstufen schlechter (Standard 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyClumsyRadiusI>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusI.Desc>Felder um das Tollpatsch-Totem Mk. I, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyClumsyRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyClumsyRadiusII>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusII.Desc>Felder um das Tollpatsch-Totem Mk. II, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyClumsyRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyClumsyRadiusIII>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusIII.Desc>Felder um das Tollpatsch-Totem Mk. III, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyClumsyRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityI>Immunitätsaufbau Mk. I</DNDM.Setting.dndm.angelbodyPlagueImmunityI>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityI.Desc>Kolonisten in Reichweite des Seuchen-Räucherfasses Mk. I bauen Immunität mit diesem Anteil ihres Tempos auf (Standard 0,7 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyPlagueImmunityI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityII>Immunitätsaufbau Mk. II</DNDM.Setting.dndm.angelbodyPlagueImmunityII>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityII.Desc>Kolonisten in Reichweite des Seuchen-Räucherfasses Mk. II bauen Immunität mit diesem Anteil ihres Tempos auf (Standard 0,7 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyPlagueImmunityII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityIII>Immunitätsaufbau Mk. III</DNDM.Setting.dndm.angelbodyPlagueImmunityIII>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityIII.Desc>Kolonisten in Reichweite des Seuchen-Räucherfasses Mk. III bauen Immunität mit diesem Anteil ihres Tempos auf (Standard 0,7 / 0,5 / 0,25).</DNDM.Setting.dndm.angelbodyPlagueImmunityIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysI>Tage zwischen Krankheiten Mk. I</DNDM.Setting.dndm.angelbodyPlagueDaysI>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysI.Desc>Alle so viele Tage fängt sich ein Kolonist in Reichweite des Seuchen-Räucherfasses Mk. I eine Krankheit ein (Standard 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysII>Tage zwischen Krankheiten Mk. II</DNDM.Setting.dndm.angelbodyPlagueDaysII>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysII.Desc>Alle so viele Tage fängt sich ein Kolonist in Reichweite des Seuchen-Räucherfasses Mk. II eine Krankheit ein (Standard 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysIII>Tage zwischen Krankheiten Mk. III</DNDM.Setting.dndm.angelbodyPlagueDaysIII>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysIII.Desc>Alle so viele Tage fängt sich ein Kolonist in Reichweite des Seuchen-Räucherfasses Mk. III eine Krankheit ein (Standard 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyPlagueRadiusI>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusI.Desc>Felder um das Seuchen-Räucherfass Mk. I, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyPlagueRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyPlagueRadiusII>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusII.Desc>Felder um das Seuchen-Räucherfass Mk. II, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyPlagueRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angelbodyPlagueRadiusIII>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusIII.Desc>Felder um das Seuchen-Räucherfass Mk. III, deren Kolonisten betroffen sind; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angelbodyPlagueRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier>Tödliche Krankheiten ab Mk.</DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier>
+  <DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier.Desc>Ab dieser Mk. kann das Räucherfass auch Pest und Malaria verteilen (4 = nie; Standard 3). Darunter: Grippe, Darmwürmer, Muskelparasiten, Schlafkrankheit und was Mods sonst hinzufügen.</DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageI>Schaden pro Stoß Mk. I</DNDM.Setting.dndm.angelbodyStubDamageI>
+  <DNDM.Setting.dndm.angelbodyStubDamageI.Desc>Wuchtschaden an Fuß oder Zeh, wenn sich ein Kolonist am Stolperpflaster Mk. I stößt (Standard 0,5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageI.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageII>Schaden pro Stoß Mk. II</DNDM.Setting.dndm.angelbodyStubDamageII>
+  <DNDM.Setting.dndm.angelbodyStubDamageII.Desc>Wuchtschaden an Fuß oder Zeh, wenn sich ein Kolonist am Stolperpflaster Mk. II stößt (Standard 0,5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageIII>Schaden pro Stoß Mk. III</DNDM.Setting.dndm.angelbodyStubDamageIII>
+  <DNDM.Setting.dndm.angelbodyStubDamageIII.Desc>Wuchtschaden an Fuß oder Zeh, wenn sich ein Kolonist am Stolperpflaster Mk. III stößt (Standard 0,5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageIII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceI>Chance pro Feld Mk. I</DNDM.Setting.dndm.angelbodyStubChanceI>
+  <DNDM.Setting.dndm.angelbodyStubChanceI.Desc>Chance, dass sich ein Kolonist bei jedem Schritt auf ein Feld Stolperpflaster Mk. I den Zeh stößt (Standard 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceI.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceII>Chance pro Feld Mk. II</DNDM.Setting.dndm.angelbodyStubChanceII>
+  <DNDM.Setting.dndm.angelbodyStubChanceII.Desc>Chance, dass sich ein Kolonist bei jedem Schritt auf ein Feld Stolperpflaster Mk. II den Zeh stößt (Standard 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceIII>Chance pro Feld Mk. III</DNDM.Setting.dndm.angelbodyStubChanceIII>
+  <DNDM.Setting.dndm.angelbodyStubChanceIII.Desc>Chance, dass sich ein Kolonist bei jedem Schritt auf ein Feld Stolperpflaster Mk. III den Zeh stößt (Standard 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceIII.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare1>Mk. I: Munition pro Tag</DNDM.Setting.dndm.angelceAuditShare1>
+  <DNDM.Setting.dndm.angelceAuditShare1.Desc>Anteil jedes Munitionsstapels auf der Karte, der um Mitternacht „zur Prüfung“ verschwindet, solange ein Quartiermeister Mk. I arbeitet (Standard 3 %).</DNDM.Setting.dndm.angelceAuditShare1.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare2>Mk. II: Munition pro Tag</DNDM.Setting.dndm.angelceAuditShare2>
+  <DNDM.Setting.dndm.angelceAuditShare2.Desc>Anteil jedes Munitionsstapels auf der Karte, der um Mitternacht „zur Prüfung“ verschwindet, solange ein Quartiermeister Mk. II arbeitet (Standard 8 %).</DNDM.Setting.dndm.angelceAuditShare2.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare3>Mk. III: Munition pro Tag</DNDM.Setting.dndm.angelceAuditShare3>
+  <DNDM.Setting.dndm.angelceAuditShare3.Desc>Anteil jedes Munitionsstapels auf der Karte, der um Mitternacht „zur Prüfung“ verschwindet, solange ein Quartiermeister Mk. III arbeitet (Standard 20 %).</DNDM.Setting.dndm.angelceAuditShare3.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower1>Mk. I: Nachladen dauert x</DNDM.Setting.dndm.angelceReloadSlower1>
+  <DNDM.Setting.dndm.angelceReloadSlower1.Desc>Wie viel länger deine Kolonisten zum Nachladen brauchen, solange ein Quartiermeister Mk. I auf der Karte arbeitet (Standard 1,5).</DNDM.Setting.dndm.angelceReloadSlower1.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower2>Mk. II: Nachladen dauert x</DNDM.Setting.dndm.angelceReloadSlower2>
+  <DNDM.Setting.dndm.angelceReloadSlower2.Desc>Wie viel länger deine Kolonisten zum Nachladen brauchen, solange ein Quartiermeister Mk. II auf der Karte arbeitet (Standard 2).</DNDM.Setting.dndm.angelceReloadSlower2.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower3>Mk. III: Nachladen dauert x</DNDM.Setting.dndm.angelceReloadSlower3>
+  <DNDM.Setting.dndm.angelceReloadSlower3.Desc>Wie viel länger deine Kolonisten zum Nachladen brauchen, solange ein Quartiermeister Mk. III auf der Karte arbeitet (Standard 3).</DNDM.Setting.dndm.angelceReloadSlower3.Desc>
+  <DNDM.Setting.dndm.angelceAuditCarried>Auch Getragenes prüfen</DNDM.Setting.dndm.angelceAuditCarried>
+  <DNDM.Setting.dndm.angelceAuditCarried.Desc>Aus (Standard): Nur Munition, die herumliegt oder im Lager ist, verschwindet; an: Auch was deine Kolonisten im Inventar tragen, wird geprüft.</DNDM.Setting.dndm.angelceAuditCarried.Desc>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette>Engels-Etikettentafel</DNDM.Setting.dndm.angelcrownOnEtiquette>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>Im Architektenmenü sichtbar; aus blendet sie aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk1>Mk. I: nötige Eindrücklichkeit x</DNDM.Setting.dndm.angelcrownRoomMk1>
+  <DNDM.Setting.dndm.angelcrownRoomMk1.Desc>Die Anforderungen königlicher Titel an die Eindrücklichkeit von Thronsaal und Schlafzimmer auf der Karte der Tafel werden damit multipliziert (aufgerundet); Räume aus Geboten bleiben unberührt.</DNDM.Setting.dndm.angelcrownRoomMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk2>Mk. II: nötige Eindrücklichkeit x</DNDM.Setting.dndm.angelcrownRoomMk2>
+  <DNDM.Setting.dndm.angelcrownRoomMk2.Desc>Die Anforderungen königlicher Titel an die Eindrücklichkeit von Thronsaal und Schlafzimmer auf der Karte der Tafel werden damit multipliziert (aufgerundet); Räume aus Geboten bleiben unberührt.</DNDM.Setting.dndm.angelcrownRoomMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk3>Mk. III: nötige Eindrücklichkeit x</DNDM.Setting.dndm.angelcrownRoomMk3>
+  <DNDM.Setting.dndm.angelcrownRoomMk3.Desc>Die Anforderungen königlicher Titel an die Eindrücklichkeit von Thronsaal und Schlafzimmer auf der Karte der Tafel werden damit multipliziert (aufgerundet); Räume aus Geboten bleiben unberührt.</DNDM.Setting.dndm.angelcrownRoomMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodScale>Stimmungsabzüge der Titel: Anteil am Engels-Faktor</DNDM.Setting.dndm.angelcrownMoodScale>
+  <DNDM.Setting.dndm.angelcrownMoodScale.Desc>Negative Titel-Gedanken deiner Kolonisten (Kleidung, Thronsaal, Schlafzimmer, Essen, Erlasse) werden mit dem Engels-Faktor der Stufe mal diesem Wert multipliziert (1 = x3 / x5 / x10 mit den Standard-Faktoren; 0 = keine Änderung).</DNDM.Setting.dndm.angelcrownMoodScale.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodCap>Stimmungsabzüge der Titel: höchstens (pro Gedanke)</DNDM.Setting.dndm.angelcrownMoodCap>
+  <DNDM.Setting.dndm.angelcrownMoodCap.Desc>Kein einzelner Titel-Gedanke kostet durch die Tafel mehr Stimmung als das; ein Gedanke, der schon schlimmer war, bleibt, wie er war (0 = keine Grenze).</DNDM.Setting.dndm.angelcrownMoodCap.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk1>Mk. I: Abklingzeit der Ermächtigungen x</DNDM.Setting.dndm.angelcrownPermitMk1>
+  <DNDM.Setting.dndm.angelcrownPermitMk1.Desc>Solange eine Tafel dieser Stufe auf einer deiner Heimatkarten steht, braucht jede königliche Ermächtigung deiner Kolonisten so viel Mal länger, bis sie wieder bereit ist.</DNDM.Setting.dndm.angelcrownPermitMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk2>Mk. II: Abklingzeit der Ermächtigungen x</DNDM.Setting.dndm.angelcrownPermitMk2>
+  <DNDM.Setting.dndm.angelcrownPermitMk2.Desc>Solange eine Tafel dieser Stufe auf einer deiner Heimatkarten steht, braucht jede königliche Ermächtigung deiner Kolonisten so viel Mal länger, bis sie wieder bereit ist.</DNDM.Setting.dndm.angelcrownPermitMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk3>Mk. III: Abklingzeit der Ermächtigungen x</DNDM.Setting.dndm.angelcrownPermitMk3>
+  <DNDM.Setting.dndm.angelcrownPermitMk3.Desc>Solange eine Tafel dieser Stufe auf einer deiner Heimatkarten steht, braucht jede königliche Ermächtigung deiner Kolonisten so viel Mal länger, bis sie wieder bereit ist.</DNDM.Setting.dndm.angelcrownPermitMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownOnStatic>Engels-Psychorauschen</DNDM.Setting.dndm.angelcrownOnStatic>
+  <DNDM.Setting.dndm.angelcrownOnStatic.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelcrownOnStatic.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1>Mk. I: Psyfokus sinkt x</DNDM.Setting.dndm.angelcrownPsyfocusMk1>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>Der Psyfokus deiner Kolonisten auf der Karte des Pylons sinkt so viel Mal schneller (Meditation füllt ihn weiter wie gewohnt).</DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2>Mk. II: Psyfokus sinkt x</DNDM.Setting.dndm.angelcrownPsyfocusMk2>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>Der Psyfokus deiner Kolonisten auf der Karte des Pylons sinkt so viel Mal schneller (Meditation füllt ihn weiter wie gewohnt).</DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3>Mk. III: Psyfokus sinkt x</DNDM.Setting.dndm.angelcrownPsyfocusMk3>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>Der Psyfokus deiner Kolonisten auf der Karte des Pylons sinkt so viel Mal schneller (Meditation füllt ihn weiter wie gewohnt).</DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk1>Mk. I: Abbau der Neuralhitze</DNDM.Setting.dndm.angelcrownHeatMk1>
+  <DNDM.Setting.dndm.angelcrownHeatMk1.Desc>Anteil des üblichen Abbaus der Neuralhitze, den deine Kolonisten auf der Karte des Pylons behalten (100 % = keine Änderung).</DNDM.Setting.dndm.angelcrownHeatMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk2>Mk. II: Abbau der Neuralhitze</DNDM.Setting.dndm.angelcrownHeatMk2>
+  <DNDM.Setting.dndm.angelcrownHeatMk2.Desc>Anteil des üblichen Abbaus der Neuralhitze, den deine Kolonisten auf der Karte des Pylons behalten (100 % = keine Änderung).</DNDM.Setting.dndm.angelcrownHeatMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk3>Mk. III: Abbau der Neuralhitze</DNDM.Setting.dndm.angelcrownHeatMk3>
+  <DNDM.Setting.dndm.angelcrownHeatMk3.Desc>Anteil des üblichen Abbaus der Neuralhitze, den deine Kolonisten auf der Karte des Pylons behalten (100 % = keine Änderung).</DNDM.Setting.dndm.angelcrownHeatMk3.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1>Mk. I: Blase und Hygiene fallen x</DNDM.Setting.dndm.angeldbhLeakFactor1>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>Wie viel schneller Blase und Hygiene deiner Kolonisten fallen, solange ein Leckrohr Mk. I auf der Karte arbeitet (Standard 1,5). Das stärkste Rohr zählt, Rohre addieren sich nie.</DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2>Mk. II: Blase und Hygiene fallen x</DNDM.Setting.dndm.angeldbhLeakFactor2>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>Wie viel schneller Blase und Hygiene deiner Kolonisten fallen, solange ein Leckrohr Mk. II auf der Karte arbeitet (Standard 2,5). Das stärkste Rohr zählt, Rohre addieren sich nie.</DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3>Mk. III: Blase und Hygiene fallen x</DNDM.Setting.dndm.angeldbhLeakFactor3>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>Wie viel schneller Blase und Hygiene deiner Kolonisten fallen, solange ein Leckrohr Mk. III auf der Karte arbeitet (Standard 4). Das stärkste Rohr zählt, Rohre addieren sich nie.</DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakBladder>Betrifft die Blase</DNDM.Setting.dndm.angeldbhLeakBladder>
+  <DNDM.Setting.dndm.angeldbhLeakBladder.Desc>Das Rohr beschleunigt das Bedürfnis Blase; aus überlässt es Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakBladder.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene>Betrifft die Hygiene</DNDM.Setting.dndm.angeldbhLeakHygiene>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>Das Rohr beschleunigt das Bedürfnis Hygiene; aus überlässt es Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>
+  <DNDM.Setting.dndm.angeldecayOnRust>Engels-Rostnimbus</DNDM.Setting.dndm.angeldecayOnRust>
+  <DNDM.Setting.dndm.angeldecayOnRust.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnRust.Desc>
+  <DNDM.Setting.dndm.angeldecayOnBlight>Engels-Mehltaulampe</DNDM.Setting.dndm.angeldecayOnBlight>
+  <DNDM.Setting.dndm.angeldecayOnBlight.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnBlight.Desc>
+  <DNDM.Setting.dndm.angeldecayOnSpark>Engels-Funkenbrunnen</DNDM.Setting.dndm.angeldecayOnSpark>
+  <DNDM.Setting.dndm.angeldecayOnSpark.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnSpark.Desc>
+  <DNDM.Setting.dndm.angeldecayOnWildness>Engels-Wildnispfeife</DNDM.Setting.dndm.angeldecayOnWildness>
+  <DNDM.Setting.dndm.angeldecayOnWildness.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angeldecayOnWildness.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayRustRadiusI>
+  <DNDM.Setting.dndm.angeldecayRustRadiusI.Desc>Felder um den Rostnimbus Mk. I, in denen Dinge rosten; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayRustRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayRustRadiusII>
+  <DNDM.Setting.dndm.angeldecayRustRadiusII.Desc>Felder um den Rostnimbus Mk. II, in denen Dinge rosten; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayRustRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayRustRadiusIII>
+  <DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>Felder um den Rostnimbus Mk. III, in denen Dinge rosten; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI>Verfall x Mk. I</DNDM.Setting.dndm.angeldecayRustDeteriorationI>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>Gegenstände in Reichweite des Rostnimbus Mk. I verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII>Verfall x Mk. II</DNDM.Setting.dndm.angeldecayRustDeteriorationII>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. II verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII>Verfall x Mk. III</DNDM.Setting.dndm.angeldecayRustDeteriorationIII>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>Gegenstände in Reichweite des Rostnimbus Mk. III verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotI>Fäulnis x Mk. I</DNDM.Setting.dndm.angeldecayRustRotI>
+  <DNDM.Setting.dndm.angeldecayRustRotI.Desc>Essen und Leichen in Reichweite des Rostnimbus Mk. I verderben so viel mal schneller (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotII>Fäulnis x Mk. II</DNDM.Setting.dndm.angeldecayRustRotII>
+  <DNDM.Setting.dndm.angeldecayRustRotII.Desc>Essen und Leichen in Reichweite des Rostnimbus Mk. II verderben so viel mal schneller (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotIII>Fäulnis x Mk. III</DNDM.Setting.dndm.angeldecayRustRotIII>
+  <DNDM.Setting.dndm.angeldecayRustRotIII.Desc>Essen und Leichen in Reichweite des Rostnimbus Mk. III verderben so viel mal schneller (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustBuildings>Gebäude rosten auch</DNDM.Setting.dndm.angeldecayRustBuildings>
+  <DNDM.Setting.dndm.angeldecayRustBuildings.Desc>Vanilla-Gebäude verfallen nie; mit dieser Einstellung verliert jedes deiner Gebäude in Reichweite langsam Trefferpunkte. Aus: Nur Gegenstände und Essen sind betroffen.</DNDM.Setting.dndm.angeldecayRustBuildings.Desc>
+  <DNDM.Setting.dndm.angeldecayRustBuildingBase>Gebäudeverschleiß bei x1 (TP pro Tag)</DNDM.Setting.dndm.angeldecayRustBuildingBase>
+  <DNDM.Setting.dndm.angeldecayRustBuildingBase.Desc>Trefferpunkte pro Tag, die ein Gebäude in Reichweite bei Faktor x1 verliert, mal Verfallsfaktor der Stufe (Standard 0,5 ergibt 1,5 / 5 / 15 pro Tag).</DNDM.Setting.dndm.angeldecayRustBuildingBase.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayBlightRadiusI>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusI.Desc>Felder um die Mehltaulampe Mk. I, in denen Pflanzen leiden; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayBlightRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayBlightRadiusII>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusII.Desc>Felder um die Mehltaulampe Mk. II, in denen Pflanzen leiden; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayBlightRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayBlightRadiusIII>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusIII.Desc>Felder um die Mehltaulampe Mk. III, in denen Pflanzen leiden; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayBlightRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthI>Wachstumstempo Mk. I</DNDM.Setting.dndm.angeldecayBlightGrowthI>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthI.Desc>Pflanzen in Reichweite der Mehltaulampe Mk. I wachsen mit diesem Anteil ihres Tempos (Standard 0,6 / 0,3 / 0,1).</DNDM.Setting.dndm.angeldecayBlightGrowthI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthII>Wachstumstempo Mk. II</DNDM.Setting.dndm.angeldecayBlightGrowthII>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthII.Desc>Pflanzen in Reichweite der Mehltaulampe Mk. II wachsen mit diesem Anteil ihres Tempos (Standard 0,6 / 0,3 / 0,1).</DNDM.Setting.dndm.angeldecayBlightGrowthII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthIII>Wachstumstempo Mk. III</DNDM.Setting.dndm.angeldecayBlightGrowthIII>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthIII.Desc>Pflanzen in Reichweite der Mehltaulampe Mk. III wachsen mit diesem Anteil ihres Tempos (Standard 0,6 / 0,3 / 0,1).</DNDM.Setting.dndm.angeldecayBlightGrowthIII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysI>Tage zwischen Mehltau Mk. I</DNDM.Setting.dndm.angeldecayBlightDaysI>
+  <DNDM.Setting.dndm.angeldecayBlightDaysI.Desc>Alle so viele Tage bekommt eine gesäte Pflanze in Reichweite der Mehltaulampe Mk. I Mehltau (Standard 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysII>Tage zwischen Mehltau Mk. II</DNDM.Setting.dndm.angeldecayBlightDaysII>
+  <DNDM.Setting.dndm.angeldecayBlightDaysII.Desc>Alle so viele Tage bekommt eine gesäte Pflanze in Reichweite der Mehltaulampe Mk. II Mehltau (Standard 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysIII>Tage zwischen Mehltau Mk. III</DNDM.Setting.dndm.angeldecayBlightDaysIII>
+  <DNDM.Setting.dndm.angeldecayBlightDaysIII.Desc>Alle so viele Tage bekommt eine gesäte Pflanze in Reichweite der Mehltaulampe Mk. III Mehltau (Standard 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysI>Tage zwischen Kurzschlüssen Mk. I</DNDM.Setting.dndm.angeldecaySparkDaysI>
+  <DNDM.Setting.dndm.angeldecaySparkDaysI.Desc>Alle so viele Tage löst der Funkenbrunnen Mk. I einen Kurzschluss an einer unter Strom stehenden Leitung der Karte aus (Standard 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysI.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysII>Tage zwischen Kurzschlüssen Mk. II</DNDM.Setting.dndm.angeldecaySparkDaysII>
+  <DNDM.Setting.dndm.angeldecaySparkDaysII.Desc>Alle so viele Tage löst der Funkenbrunnen Mk. II einen Kurzschluss an einer unter Strom stehenden Leitung der Karte aus (Standard 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysIII>Tage zwischen Kurzschlüssen Mk. III</DNDM.Setting.dndm.angeldecaySparkDaysIII>
+  <DNDM.Setting.dndm.angeldecaySparkDaysIII.Desc>Alle so viele Tage löst der Funkenbrunnen Mk. III einen Kurzschluss an einer unter Strom stehenden Leitung der Karte aus (Standard 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusI>Brandreichweite Mk. I</DNDM.Setting.dndm.angeldecaySparkRadiusI>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusI.Desc>Felder um den Funkenbrunnen Mk. I, in denen seine kleinen Brände entstehen (Standard 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusII>Brandreichweite Mk. II</DNDM.Setting.dndm.angeldecaySparkRadiusII>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusII.Desc>Felder um den Funkenbrunnen Mk. II, in denen seine kleinen Brände entstehen (Standard 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusIII>Brandreichweite Mk. III</DNDM.Setting.dndm.angeldecaySparkRadiusIII>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusIII.Desc>Felder um den Funkenbrunnen Mk. III, in denen seine kleinen Brände entstehen (Standard 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkFireDays>Tage zwischen kleinen Bränden (0 = keine)</DNDM.Setting.dndm.angeldecaySparkFireDays>
+  <DNDM.Setting.dndm.angeldecaySparkFireDays.Desc>Ab der Stufe unten entfacht der Funkenbrunnen außerdem so oft ein kleines Feuer auf einem brennbaren Feld in Reichweite (Standard 1 Tag).</DNDM.Setting.dndm.angeldecaySparkFireDays.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkFireFromTier>Brände ab Mk.</DNDM.Setting.dndm.angeldecaySparkFireFromTier>
+  <DNDM.Setting.dndm.angeldecaySparkFireFromTier.Desc>Ab dieser Mk. entfacht der Funkenbrunnen auch kleine Brände (4 = nie; Standard 3).</DNDM.Setting.dndm.angeldecaySparkFireFromTier.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusI>Reichweite Mk. I (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayWildRadiusI>
+  <DNDM.Setting.dndm.angeldecayWildRadiusI.Desc>Felder um die Wildnispfeife Mk. I, in denen zahme Tiere vergessen; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayWildRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusII>Reichweite Mk. II (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayWildRadiusII>
+  <DNDM.Setting.dndm.angeldecayWildRadiusII.Desc>Felder um die Wildnispfeife Mk. II, in denen zahme Tiere vergessen; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayWildRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusIII>Reichweite Mk. III (0 = ganze Karte)</DNDM.Setting.dndm.angeldecayWildRadiusIII>
+  <DNDM.Setting.dndm.angeldecayWildRadiusIII.Desc>Felder um die Wildnispfeife Mk. III, in denen zahme Tiere vergessen; 0 reicht über die ganze Karte.</DNDM.Setting.dndm.angeldecayWildRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildForgetDays>Tage zwischen dem Vergessen</DNDM.Setting.dndm.angeldecayWildForgetDays>
+  <DNDM.Setting.dndm.angeldecayWildForgetDays.Desc>Alle so viele Tage vergisst jedes zahme Tier in Reichweite einen Dressurschritt (Standard 1).</DNDM.Setting.dndm.angeldecayWildForgetDays.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeI>Rachechance x Mk. I</DNDM.Setting.dndm.angeldecayWildRevengeI>
+  <DNDM.Setting.dndm.angeldecayWildRevengeI.Desc>Die Chance, dass ein verletztes Wildtier durchdreht, wird auf der ganzen Karte damit malgenommen, solange eine Wildnispfeife Mk. I steht (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeI.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeII>Rachechance x Mk. II</DNDM.Setting.dndm.angeldecayWildRevengeII>
+  <DNDM.Setting.dndm.angeldecayWildRevengeII.Desc>Die Chance, dass ein verletztes Wildtier durchdreht, wird auf der ganzen Karte damit malgenommen, solange eine Wildnispfeife Mk. II steht (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeIII>Rachechance x Mk. III</DNDM.Setting.dndm.angeldecayWildRevengeIII>
+  <DNDM.Setting.dndm.angeldecayWildRevengeIII.Desc>Die Chance, dass ein verletztes Wildtier durchdreht, wird auf der ganzen Karte damit malgenommen, solange eine Wildnispfeife Mk. III steht (Standard 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeIII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildManhunterChance>Menschenjäger-Chance pro Tier</DNDM.Setting.dndm.angeldecayWildManhunterChance>
+  <DNDM.Setting.dndm.angeldecayWildManhunterChance.Desc>Jedes Mal, wenn Tiere vergessen, besteht für jedes zahme Tier in Reichweite diese Chance, zum Menschenjäger zu werden (Standard 2 %).</DNDM.Setting.dndm.angeldecayWildManhunterChance.Desc>
+  <DNDM.Setting.dndm.angeldecayWildManhunterFromTier>Menschenjäger ab Mk.</DNDM.Setting.dndm.angeldecayWildManhunterFromTier>
+  <DNDM.Setting.dndm.angeldecayWildManhunterFromTier.Desc>Ab dieser Mk. können zahme Tiere zu Menschenjägern werden (4 = nie; Standard 3).</DNDM.Setting.dndm.angeldecayWildManhunterFromTier.Desc>
+  <DNDM.Setting.dndm.angelfaithOnHeresy>Engels-Ketzerkanzel</DNDM.Setting.dndm.angelfaithOnHeresy>
+  <DNDM.Setting.dndm.angelfaithOnHeresy.Desc>Im Architektenmenü sichtbar; aus blendet sie aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelfaithOnHeresy.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1>Mk. I: Gewissheit weniger pro Tag</DNDM.Setting.dndm.angelfaithCertaintyMk1>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>Gewissheit in die eigene Ideologie, die deine Kolonisten und Sklaven auf der Karte der Kanzel jeden Tag verlieren.</DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2>Mk. II: Gewissheit weniger pro Tag</DNDM.Setting.dndm.angelfaithCertaintyMk2>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>Gewissheit in die eigene Ideologie, die deine Kolonisten und Sklaven auf der Karte der Kanzel jeden Tag verlieren.</DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3>Mk. III: Gewissheit weniger pro Tag</DNDM.Setting.dndm.angelfaithCertaintyMk3>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>Gewissheit in die eigene Ideologie, die deine Kolonisten und Sklaven auf der Karte der Kanzel jeden Tag verlieren.</DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor>Untergrenze der Gewissheit</DNDM.Setting.dndm.angelfaithCertaintyFloor>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>Die Kanzel drückt die Gewissheit nie unter diesen Wert; Bekehrungen durch andere Gläubige können wie in Vanilla tiefer gehen.</DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertOften>Andere Gläubige bekehren öfter</DNDM.Setting.dndm.angelfaithConvertOften>
+  <DNDM.Setting.dndm.angelfaithConvertOften.Desc>Auf einer Karte mit Kanzel wählen Personen einer anderen Ideologie öfter einen Bekehrungsversuch bei deinen Kolonisten (Faktor je Stufe unten).</DNDM.Setting.dndm.angelfaithConvertOften.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk1>Mk. I: Bekehrungsversuche x</DNDM.Setting.dndm.angelfaithConvertMk1>
+  <DNDM.Setting.dndm.angelfaithConvertMk1.Desc>So viel Mal öfter versuchen andere Gläubige, deine Kolonisten auf der Karte der Kanzel zu bekehren.</DNDM.Setting.dndm.angelfaithConvertMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk2>Mk. II: Bekehrungsversuche x</DNDM.Setting.dndm.angelfaithConvertMk2>
+  <DNDM.Setting.dndm.angelfaithConvertMk2.Desc>So viel Mal öfter versuchen andere Gläubige, deine Kolonisten auf der Karte der Kanzel zu bekehren.</DNDM.Setting.dndm.angelfaithConvertMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk3>Mk. III: Bekehrungsversuche x</DNDM.Setting.dndm.angelfaithConvertMk3>
+  <DNDM.Setting.dndm.angelfaithConvertMk3.Desc>So viel Mal öfter versuchen andere Gläubige, deine Kolonisten auf der Karte der Kanzel zu bekehren.</DNDM.Setting.dndm.angelfaithConvertMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithOnSchism>Engels-Schismastein</DNDM.Setting.dndm.angelfaithOnSchism>
+  <DNDM.Setting.dndm.angelfaithOnSchism.Desc>Im Architektenmenü sichtbar; aus blendet ihn aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelfaithOnSchism.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodScale>Stimmungsabzüge der Gebote: Anteil am Engels-Faktor</DNDM.Setting.dndm.angelfaithMoodScale>
+  <DNDM.Setting.dndm.angelfaithMoodScale.Desc>Negative Gedanken aus Geboten der eigenen Ideologie deiner Kolonisten werden mit dem Engels-Faktor der Stufe mal diesem Wert multipliziert (1 = x3 / x5 / x10 mit den Standard-Faktoren; 0 = keine Änderung).</DNDM.Setting.dndm.angelfaithMoodScale.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodCap>Stimmungsabzüge der Gebote: höchstens (pro Gedanke)</DNDM.Setting.dndm.angelfaithMoodCap>
+  <DNDM.Setting.dndm.angelfaithMoodCap.Desc>Kein einzelner Gebots-Gedanke kostet durch den Stein mehr Stimmung als das; ein Gedanke, der schon schlimmer war, bleibt, wie er war (0 = keine Grenze).</DNDM.Setting.dndm.angelfaithMoodCap.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk1>Mk. I: Ritualqualität minus</DNDM.Setting.dndm.angelfaithRitualMk1>
+  <DNDM.Setting.dndm.angelfaithRitualMk1.Desc>Qualitätspunkte, die jedes Ritual auf der Karte des Steins am Ende verliert (nie unter das Minimum des Rituals); das Ritualfenster zeigt es an.</DNDM.Setting.dndm.angelfaithRitualMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk2>Mk. II: Ritualqualität minus</DNDM.Setting.dndm.angelfaithRitualMk2>
+  <DNDM.Setting.dndm.angelfaithRitualMk2.Desc>Qualitätspunkte, die jedes Ritual auf der Karte des Steins am Ende verliert (nie unter das Minimum des Rituals); das Ritualfenster zeigt es an.</DNDM.Setting.dndm.angelfaithRitualMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk3>Mk. III: Ritualqualität minus</DNDM.Setting.dndm.angelfaithRitualMk3>
+  <DNDM.Setting.dndm.angelfaithRitualMk3.Desc>Qualitätspunkte, die jedes Ritual auf der Karte des Steins am Ende verliert (nie unter das Minimum des Rituals); das Ritualfenster zeigt es an.</DNDM.Setting.dndm.angelfaithRitualMk3.Desc>
+  <DNDM.Setting.dndm.angelgenesOnMutation>Engels-Mutationskammer</DNDM.Setting.dndm.angelgenesOnMutation>
+  <DNDM.Setting.dndm.angelgenesOnMutation.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgenesOnMutation.Desc>
+  <DNDM.Setting.dndm.angelgenesOnSmog>Engels-Smogschlot</DNDM.Setting.dndm.angelgenesOnSmog>
+  <DNDM.Setting.dndm.angelgenesOnSmog.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgenesOnSmog.Desc>
+  <DNDM.Setting.dndm.angelgenesOnLeech>Engels-Bandbreitenegel</DNDM.Setting.dndm.angelgenesOnLeech>
+  <DNDM.Setting.dndm.angelgenesOnLeech.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgenesOnLeech.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1>Schlechte Gene je Anwendung, Mk. I</DNDM.Setting.dndm.angelgenesMutationGenes1>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>Wie viele zufällige schlechte Gene eine Anwendung der Kammer Mk. I dem gewählten Pawn einschreibt (weniger, wenn er den Rest schon hat).</DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2>Schlechte Gene je Anwendung, Mk. II</DNDM.Setting.dndm.angelgenesMutationGenes2>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>Wie viele zufällige schlechte Gene eine Anwendung der Kammer Mk. II dem gewählten Pawn einschreibt (weniger, wenn er den Rest schon hat).</DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3>Schlechte Gene je Anwendung, Mk. III</DNDM.Setting.dndm.angelgenesMutationGenes3>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>Wie viele zufällige schlechte Gene eine Anwendung der Kammer Mk. III dem gewählten Pawn einschreibt (weniger, wenn er den Rest schon hat).</DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes>Auch schlechte Gene anderer Mods</DNDM.Setting.dndm.angelgenesMutationModGenes>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>An (Standard): Jedes Gen mit Stoffwechsel-Bonus gilt als Makel, auch die anderer Mods; aus: nur offizielle Gene.</DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners>Gefangene und Sklaven wählbar</DNDM.Setting.dndm.angelgenesMutationPrisoners>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>An (Standard): Die Kammer verbessert auch Gefangene und Sklaven der Kolonie.</DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationMood>Erinnerung „engelhaft verbessert“</DNDM.Setting.dndm.angelgenesMutationMood>
+  <DNDM.Setting.dndm.angelgenesMutationMood.Desc>An (Standard): Der verbesserte Pawn spürt es 5 Tage lang (-4 / -8 / -15 Stimmung je nach Stufe der Kammer).</DNDM.Setting.dndm.angelgenesMutationMood.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>Verschmutzte Felder am Tag, Mk. I</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>Felder, die ein Schlot Mk. I pro Tag verschmutzt, die nächsten zuerst (Standard 3).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>Verschmutzte Felder am Tag, Mk. II</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>Felder, die ein Schlot Mk. II pro Tag verschmutzt, die nächsten zuerst (Standard 8).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>Verschmutzte Felder am Tag, Mk. III</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>Felder, die ein Schlot Mk. III pro Tag verschmutzt, die nächsten zuerst (Standard 20).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1>Abgezogene Bandbreite, Mk. I</DNDM.Setting.dndm.angelgenesLeechBandwidth1>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>Mech-Bandbreite, die jeder deiner Mechanitoren auf der Karte an einen Egel Mk. I verliert (Standard 2).</DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2>Abgezogene Bandbreite, Mk. II</DNDM.Setting.dndm.angelgenesLeechBandwidth2>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>Mech-Bandbreite, die jeder deiner Mechanitoren auf der Karte an einen Egel Mk. II verliert (Standard 5).</DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3>Abgezogene Bandbreite, Mk. III</DNDM.Setting.dndm.angelgenesLeechBandwidth3>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>Mech-Bandbreite, die jeder deiner Mechanitoren auf der Karte an einen Egel Mk. III verliert (Standard 10).</DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1>Mech-Arbeitstempo, Mk. I</DNDM.Setting.dndm.angelgenesLeechWorkFactor1>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>Globales Arbeitstempo deiner Mechs auf einer Karte mit einem Egel Mk. I (Standard 80 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2>Mech-Arbeitstempo, Mk. II</DNDM.Setting.dndm.angelgenesLeechWorkFactor2>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>Globales Arbeitstempo deiner Mechs auf einer Karte mit einem Egel Mk. II (Standard 60 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3>Mech-Arbeitstempo, Mk. III</DNDM.Setting.dndm.angelgenesLeechWorkFactor3>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>Globales Arbeitstempo deiner Mechs auf einer Karte mit einem Egel Mk. III (Standard 40 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed>Nur freie Bandbreite</DNDM.Setting.dndm.angelgenesLeechKeepUsed>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>An (Standard): Der Egel nimmt nie Bandbreite, die gesteuerte Mechs brauchen, niemand verliert also einen Mech; aus: Er nimmt alles, und Mechs ohne Bandbreite verlieren ihren Aufseher.</DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>
+  <DNDM.Setting.dndm.angelgravshipOnSnag>Engels-Schwerkrafthaken</DNDM.Setting.dndm.angelgravshipOnSnag>
+  <DNDM.Setting.dndm.angelgravshipOnSnag.Desc>Im Architektenmenü sichtbar; aus blendet ihn aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelgravshipOnSnag.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1>Mk. I: Abklingzeit des Triebwerks x</DNDM.Setting.dndm.angelgravshipCooldownMk1>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>Nach einem Start von der Karte des Hakens braucht das Gravtriebwerk so viel Mal länger, bis es wieder starten kann.</DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2>Mk. II: Abklingzeit des Triebwerks x</DNDM.Setting.dndm.angelgravshipCooldownMk2>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>Nach einem Start von der Karte des Hakens braucht das Gravtriebwerk so viel Mal länger, bis es wieder starten kann.</DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3>Mk. III: Abklingzeit des Triebwerks x</DNDM.Setting.dndm.angelgravshipCooldownMk3>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>Nach einem Start von der Karte des Hakens braucht das Gravtriebwerk so viel Mal länger, bis es wieder starten kann.</DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1>Mk. I: Treibstoff pro Flug x</DNDM.Setting.dndm.angelgravshipFuelMk1>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>Ein Flug von der Karte des Hakens verbraucht so viel Mal den Treibstoff; Reichweite und Kosten in der Zielwahl ziehen mit.</DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2>Mk. II: Treibstoff pro Flug x</DNDM.Setting.dndm.angelgravshipFuelMk2>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>Ein Flug von der Karte des Hakens verbraucht so viel Mal den Treibstoff; Reichweite und Kosten in der Zielwahl ziehen mit.</DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3>Mk. III: Treibstoff pro Flug x</DNDM.Setting.dndm.angelgravshipFuelMk3>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>Ein Flug von der Karte des Hakens verbraucht so viel Mal den Treibstoff; Reichweite und Kosten in der Zielwahl ziehen mit.</DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor>Engels-Federboden</DNDM.Setting.dndm.angelhomeOnFeatherFloor>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTurret>Engels-Mahngeschütz</DNDM.Setting.dndm.angelhomeOnTurret>
+  <DNDM.Setting.dndm.angelhomeOnTurret.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnTurret.Desc>
+  <DNDM.Setting.dndm.angelhomeOnMercy>Engels-Gnadenleuchte</DNDM.Setting.dndm.angelhomeOnMercy>
+  <DNDM.Setting.dndm.angelhomeOnMercy.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnMercy.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTithe>Engels-Zehntkasten</DNDM.Setting.dndm.angelhomeOnTithe>
+  <DNDM.Setting.dndm.angelhomeOnTithe.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnTithe.Desc>
+  <DNDM.Setting.dndm.angelhomeOnVanity>Engels-Eitelkeitsspiegel</DNDM.Setting.dndm.angelhomeOnVanity>
+  <DNDM.Setting.dndm.angelhomeOnVanity.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelhomeOnVanity.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI>Lauftempo Mk. I</DNDM.Setting.dndm.angelhomeFeatherSpeedI>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>Wie schnell deine Kolonist:innen auf dem Federboden Mk. I laufen, als Anteil ihres normalen Tempos (Standard 0,6 / 0,4 / 0,2). Alle anderen laufen normal.</DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII>Lauftempo Mk. II</DNDM.Setting.dndm.angelhomeFeatherSpeedII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>Wie schnell deine Kolonist:innen auf dem Federboden Mk. II laufen, als Anteil ihres normalen Tempos (Standard 0,6 / 0,4 / 0,2). Alle anderen laufen normal.</DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII>Lauftempo Mk. III</DNDM.Setting.dndm.angelhomeFeatherSpeedIII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>Wie schnell deine Kolonist:innen auf dem Federboden Mk. III laufen, als Anteil ihres normalen Tempos (Standard 0,6 / 0,4 / 0,2). Alle anderen laufen normal.</DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals>Auch Haus- und Nutztiere bremsen</DNDM.Setting.dndm.angelhomeFeatherAnimals>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>Deine eigenen Tiere waten ebenfalls durch die Federn; Wildtiere und alle anderen nicht.</DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelhomeTurretRangeI>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>Schussweite des Mahngeschützes Mk. I (Standard 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelhomeTurretRangeII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>Schussweite des Mahngeschützes Mk. II (Standard 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelhomeTurretRangeIII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>Schussweite des Mahngeschützes Mk. III (Standard 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI>Salvenpause Mk. I (s)</DNDM.Setting.dndm.angelhomeTurretCooldownI>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>Sekunden zwischen den Salven des Mahngeschützes Mk. I (Standard 2 / 1,6 / 1,2).</DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII>Salvenpause Mk. II (s)</DNDM.Setting.dndm.angelhomeTurretCooldownII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>Sekunden zwischen den Salven des Mahngeschützes Mk. II (Standard 2 / 1,6 / 1,2).</DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII>Salvenpause Mk. III (s)</DNDM.Setting.dndm.angelhomeTurretCooldownIII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>Sekunden zwischen den Salven des Mahngeschützes Mk. III (Standard 2 / 1,6 / 1,2).</DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI>Mahnschaden Mk. I</DNDM.Setting.dndm.angelhomeTurretBruiseI>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII>Mahnschaden Mk. II</DNDM.Setting.dndm.angelhomeTurretBruiseII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII>Mahnschaden Mk. III</DNDM.Setting.dndm.angelhomeTurretBruiseIII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Prellungsschaden pro Treffer im Mahnmodus (Standard 2 / 4 / 8); die Betäubung dauert halb so viele halbe Sekunden. Trifft nie jemanden unter 60 % Gesundheit oder über 40 % Schmerz.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets>Echte Kugeln</DNDM.Setting.dndm.angelhomeTurretRealBullets>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Aus (Standard): Mahnschüsse betäuben und prellen nur und können nie töten. An: gewöhnliche Kugeln mit dem Schaden darunter. Deine Kolonist:innen werden es dir nicht danken.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealI>Kugelschaden Mk. I</DNDM.Setting.dndm.angelhomeTurretRealI>
+  <DNDM.Setting.dndm.angelhomeTurretRealI.Desc>Schaden einer echten Kugel des Geschützes Mk. I (Standard 10 / 20 / 40); nur mit „Echte Kugeln“.</DNDM.Setting.dndm.angelhomeTurretRealI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealII>Kugelschaden Mk. II</DNDM.Setting.dndm.angelhomeTurretRealII>
+  <DNDM.Setting.dndm.angelhomeTurretRealII.Desc>Schaden einer echten Kugel des Geschützes Mk. II (Standard 10 / 20 / 40); nur mit „Echte Kugeln“.</DNDM.Setting.dndm.angelhomeTurretRealII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII>Kugelschaden Mk. III</DNDM.Setting.dndm.angelhomeTurretRealIII>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>Schaden einer echten Kugel des Geschützes Mk. III (Standard 10 / 20 / 40); nur mit „Echte Kugeln“.</DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretDowned>Auch auf Kampfunfähige schießen</DNDM.Setting.dndm.angelhomeTurretDowned>
+  <DNDM.Setting.dndm.angelhomeTurretDowned.Desc>Mit echten Kugeln schießt das Geschütz weiter auf Kolonist:innen, die schon am Boden liegen. Aus (Standard): Kampfunfähige bleiben verschont.</DNDM.Setting.dndm.angelhomeTurretDowned.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals>Auch auf Haus- und Nutztiere schießen</DNDM.Setting.dndm.angelhomeTurretAnimals>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>Deine eigenen Tiere zählen ebenfalls als Ziele. Wildtiere und alle anderen nie.</DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealI>Heilung Mk. I (TP pro Stunde)</DNDM.Setting.dndm.angelhomeMercyHealI>
+  <DNDM.Setting.dndm.angelhomeMercyHealI.Desc>Trefferpunkte von Wunden, die ein feindlicher Pawn in Reichweite der Gnadenleuchte Mk. I pro Stunde heilt (Standard 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealII>Heilung Mk. II (TP pro Stunde)</DNDM.Setting.dndm.angelhomeMercyHealII>
+  <DNDM.Setting.dndm.angelhomeMercyHealII.Desc>Trefferpunkte von Wunden, die ein feindlicher Pawn in Reichweite der Gnadenleuchte Mk. II pro Stunde heilt (Standard 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII>Heilung Mk. III (TP pro Stunde)</DNDM.Setting.dndm.angelhomeMercyHealIII>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>Trefferpunkte von Wunden, die ein feindlicher Pawn in Reichweite der Gnadenleuchte Mk. III pro Stunde heilt (Standard 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeMercyRadiusI>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>Felder um die Gnadenleuchte Mk. I, in denen feindliche Pawns heilen (Standard 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeMercyRadiusII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>Felder um die Gnadenleuchte Mk. II, in denen feindliche Pawns heilen (Standard 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeMercyRadiusIII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>Felder um die Gnadenleuchte Mk. III, in denen feindliche Pawns heilen (Standard 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRevive>Mk. III stellt Kampfunfähige wieder auf</DNDM.Setting.dndm.angelhomeMercyRevive>
+  <DNDM.Setting.dndm.angelhomeMercyRevive.Desc>Ein kampfunfähiger Feind in der Nähe einer Gnadenleuchte Mk. III heilt zehnmal schneller, bis er wieder stehen kann.</DNDM.Setting.dndm.angelhomeMercyRevive.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentI>Anteil Mk. I</DNDM.Setting.dndm.angelhomeTithePercentI>
+  <DNDM.Setting.dndm.angelhomeTithePercentI.Desc>Anteil des Silbers auf der Karte, der mit einem Zehntkasten Mk. I jede Mitternacht verschwindet (Standard 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentI.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentII>Anteil Mk. II</DNDM.Setting.dndm.angelhomeTithePercentII>
+  <DNDM.Setting.dndm.angelhomeTithePercentII.Desc>Anteil des Silbers auf der Karte, der mit einem Zehntkasten Mk. II jede Mitternacht verschwindet (Standard 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentII.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII>Anteil Mk. III</DNDM.Setting.dndm.angelhomeTithePercentIII>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>Anteil des Silbers auf der Karte, der mit einem Zehntkasten Mk. III jede Mitternacht verschwindet (Standard 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheKeep>Immer behalten</DNDM.Setting.dndm.angelhomeTitheKeep>
+  <DNDM.Setting.dndm.angelhomeTitheKeep.Desc>Der Zehnt nimmt nie den letzten Anteil dessen, was da war (Standard 10 %).</DNDM.Setting.dndm.angelhomeTitheKeep.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheGold>Auch Gold zehnten</DNDM.Setting.dndm.angelhomeTitheGold>
+  <DNDM.Setting.dndm.angelhomeTitheGold.Desc>Von Gold auf der Karte wird derselbe Anteil genommen. Aus (Standard): nur Silber.</DNDM.Setting.dndm.angelhomeTitheGold.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeVanityRadiusI>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>Felder um den Eitelkeitsspiegel Mk. I, in denen Schönheit rückwärts zählt (Standard 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeVanityRadiusII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>Felder um den Eitelkeitsspiegel Mk. II, in denen Schönheit rückwärts zählt (Standard 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeVanityRadiusIII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>Felder um den Eitelkeitsspiegel Mk. III, in denen Schönheit rückwärts zählt (Standard 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindOnSermon>Engels-Predigtlautsprecher</DNDM.Setting.dndm.angelmindOnSermon>
+  <DNDM.Setting.dndm.angelmindOnSermon.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnSermon.Desc>
+  <DNDM.Setting.dndm.angelmindOnDimwit>Engels-Dummfeld</DNDM.Setting.dndm.angelmindOnDimwit>
+  <DNDM.Setting.dndm.angelmindOnDimwit.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnDimwit.Desc>
+  <DNDM.Setting.dndm.angelmindOnInsomnia>Engels-Schlaflos-Glöckchen</DNDM.Setting.dndm.angelmindOnInsomnia>
+  <DNDM.Setting.dndm.angelmindOnInsomnia.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnInsomnia.Desc>
+  <DNDM.Setting.dndm.angelmindOnGlutton>Engels-Gierglocke</DNDM.Setting.dndm.angelmindOnGlutton>
+  <DNDM.Setting.dndm.angelmindOnGlutton.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnGlutton.Desc>
+  <DNDM.Setting.dndm.angelmindOnBreakingPoint>Engels-Bruchpunkt-Schrein</DNDM.Setting.dndm.angelmindOnBreakingPoint>
+  <DNDM.Setting.dndm.angelmindOnBreakingPoint.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnBreakingPoint.Desc>
+  <DNDM.Setting.dndm.angelmindOnGossip>Engels-Tratschbank</DNDM.Setting.dndm.angelmindOnGossip>
+  <DNDM.Setting.dndm.angelmindOnGossip.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelmindOnGossip.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindSermonRadiusI>
+  <DNDM.Setting.dndm.angelmindSermonRadiusI.Desc>Felder um den Predigtlautsprecher Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 10.</DNDM.Setting.dndm.angelmindSermonRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindSermonRadiusII>
+  <DNDM.Setting.dndm.angelmindSermonRadiusII.Desc>Felder um den Predigtlautsprecher Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 16.</DNDM.Setting.dndm.angelmindSermonRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindSermonRadiusIII>
+  <DNDM.Setting.dndm.angelmindSermonRadiusIII.Desc>Felder um den Predigtlautsprecher Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindSermonRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodI>Stimmungsabzug Mk. I</DNDM.Setting.dndm.angelmindSermonMoodI>
+  <DNDM.Setting.dndm.angelmindSermonMoodI.Desc>Stimmungspunkte, die alle in Reichweite durch die endlose Predigt bei Mk. I verlieren (Standard 6).</DNDM.Setting.dndm.angelmindSermonMoodI.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodII>Stimmungsabzug Mk. II</DNDM.Setting.dndm.angelmindSermonMoodII>
+  <DNDM.Setting.dndm.angelmindSermonMoodII.Desc>Stimmungspunkte, die alle in Reichweite durch die endlose Predigt bei Mk. II verlieren (Standard 15).</DNDM.Setting.dndm.angelmindSermonMoodII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodIII>Stimmungsabzug Mk. III</DNDM.Setting.dndm.angelmindSermonMoodIII>
+  <DNDM.Setting.dndm.angelmindSermonMoodIII.Desc>Stimmungspunkte, die alle in Reichweite durch die endlose Predigt bei Mk. III verlieren (Standard 40).</DNDM.Setting.dndm.angelmindSermonMoodIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindDimwitRadiusI>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusI.Desc>Felder um das Dummfeld Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 8.</DNDM.Setting.dndm.angelmindDimwitRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindDimwitRadiusII>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusII.Desc>Felder um das Dummfeld Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 14.</DNDM.Setting.dndm.angelmindDimwitRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindDimwitRadiusIII>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusIII.Desc>Felder um das Dummfeld Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindDimwitRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnI>Lerntempo Mk. I</DNDM.Setting.dndm.angelmindDimwitLearnI>
+  <DNDM.Setting.dndm.angelmindDimwitLearnI.Desc>Faktor auf das Lerntempo (Fertigkeits-Erfahrung) aller in Reichweite bei Mk. I (Standard 0,5).</DNDM.Setting.dndm.angelmindDimwitLearnI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnII>Lerntempo Mk. II</DNDM.Setting.dndm.angelmindDimwitLearnII>
+  <DNDM.Setting.dndm.angelmindDimwitLearnII.Desc>Faktor auf das Lerntempo (Fertigkeits-Erfahrung) aller in Reichweite bei Mk. II (Standard 0,25).</DNDM.Setting.dndm.angelmindDimwitLearnII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnIII>Lerntempo Mk. III</DNDM.Setting.dndm.angelmindDimwitLearnIII>
+  <DNDM.Setting.dndm.angelmindDimwitLearnIII.Desc>Faktor auf das Lerntempo (Fertigkeits-Erfahrung) aller in Reichweite bei Mk. III (Standard 0,1).</DNDM.Setting.dndm.angelmindDimwitLearnIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscI>Bewusstsein verloren Mk. I</DNDM.Setting.dndm.angelmindDimwitConscI>
+  <DNDM.Setting.dndm.angelmindDimwitConscI.Desc>Bewusstsein, das allen in Reichweite bei Mk. I genommen wird, in Prozentpunkten (Standard 5 %).</DNDM.Setting.dndm.angelmindDimwitConscI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscII>Bewusstsein verloren Mk. II</DNDM.Setting.dndm.angelmindDimwitConscII>
+  <DNDM.Setting.dndm.angelmindDimwitConscII.Desc>Bewusstsein, das allen in Reichweite bei Mk. II genommen wird, in Prozentpunkten (Standard 15 %).</DNDM.Setting.dndm.angelmindDimwitConscII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscIII>Bewusstsein verloren Mk. III</DNDM.Setting.dndm.angelmindDimwitConscIII>
+  <DNDM.Setting.dndm.angelmindDimwitConscIII.Desc>Bewusstsein, das allen in Reichweite bei Mk. III genommen wird, in Prozentpunkten (Standard 30 %).</DNDM.Setting.dndm.angelmindDimwitConscIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecay>Fertigkeiten verfallen auch schneller</DNDM.Setting.dndm.angelmindDimwitDecay>
+  <DNDM.Setting.dndm.angelmindDimwitDecay.Desc>Aus (Standard): Das Feld bremst nur das Lernen. An: Der Vanilla-Verfall der Fertigkeiten (ab Stufe 10) läuft für alle in Reichweite auch mehrfach schneller.</DNDM.Setting.dndm.angelmindDimwitDecay.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorI>Verfallsfaktor Fertigkeiten Mk. I</DNDM.Setting.dndm.angelmindDimwitDecayFactorI>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorI.Desc>Um wie viel schneller Fertigkeiten bei Mk. I verfallen, wenn „Fertigkeiten verfallen auch schneller“ an ist (Standard x2).</DNDM.Setting.dndm.angelmindDimwitDecayFactorI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorII>Verfallsfaktor Fertigkeiten Mk. II</DNDM.Setting.dndm.angelmindDimwitDecayFactorII>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorII.Desc>Um wie viel schneller Fertigkeiten bei Mk. II verfallen, wenn „Fertigkeiten verfallen auch schneller“ an ist (Standard x5).</DNDM.Setting.dndm.angelmindDimwitDecayFactorII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorIII>Verfallsfaktor Fertigkeiten Mk. III</DNDM.Setting.dndm.angelmindDimwitDecayFactorIII>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorIII.Desc>Um wie viel schneller Fertigkeiten bei Mk. III verfallen, wenn „Fertigkeiten verfallen auch schneller“ an ist (Standard x10).</DNDM.Setting.dndm.angelmindDimwitDecayFactorIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindInsomniaRadiusI>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusI.Desc>Felder um das Schlaflos-Glöckchen Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 10.</DNDM.Setting.dndm.angelmindInsomniaRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindInsomniaRadiusII>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusII.Desc>Felder um das Schlaflos-Glöckchen Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 16.</DNDM.Setting.dndm.angelmindInsomniaRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindInsomniaRadiusIII>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusIII.Desc>Felder um das Schlaflos-Glöckchen Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindInsomniaRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestI>Müdigkeitsfaktor Mk. I</DNDM.Setting.dndm.angelmindInsomniaRestI>
+  <DNDM.Setting.dndm.angelmindInsomniaRestI.Desc>Um wie viel schneller alle in Reichweite wach müde werden bei Mk. I (Standard x1,5).</DNDM.Setting.dndm.angelmindInsomniaRestI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestII>Müdigkeitsfaktor Mk. II</DNDM.Setting.dndm.angelmindInsomniaRestII>
+  <DNDM.Setting.dndm.angelmindInsomniaRestII.Desc>Um wie viel schneller alle in Reichweite wach müde werden bei Mk. II (Standard x2,5).</DNDM.Setting.dndm.angelmindInsomniaRestII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestIII>Müdigkeitsfaktor Mk. III</DNDM.Setting.dndm.angelmindInsomniaRestIII>
+  <DNDM.Setting.dndm.angelmindInsomniaRestIII.Desc>Um wie viel schneller alle in Reichweite wach müde werden bei Mk. III (Standard x4).</DNDM.Setting.dndm.angelmindInsomniaRestIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeI>Weckt Schlafende etwa alle ... Stunden, Mk. I</DNDM.Setting.dndm.angelmindInsomniaWakeI>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeI.Desc>Im Mittel ein Aufwecken pro so vielen Stunden Schlaf für alle Schlafenden in Reichweite bei Mk. I (0 = nie; Standard 0).</DNDM.Setting.dndm.angelmindInsomniaWakeI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeII>Weckt Schlafende etwa alle ... Stunden, Mk. II</DNDM.Setting.dndm.angelmindInsomniaWakeII>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeII.Desc>Im Mittel ein Aufwecken pro so vielen Stunden Schlaf für alle Schlafenden in Reichweite bei Mk. II (0 = nie; Standard 12).</DNDM.Setting.dndm.angelmindInsomniaWakeII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeIII>Weckt Schlafende etwa alle ... Stunden, Mk. III</DNDM.Setting.dndm.angelmindInsomniaWakeIII>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeIII.Desc>Im Mittel ein Aufwecken pro so vielen Stunden Schlaf für alle Schlafenden in Reichweite bei Mk. III (0 = nie; Standard 4).</DNDM.Setting.dndm.angelmindInsomniaWakeIII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindGluttonRadiusI>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusI.Desc>Felder um die Gierglocke Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 10.</DNDM.Setting.dndm.angelmindGluttonRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindGluttonRadiusII>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusII.Desc>Felder um die Gierglocke Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 16.</DNDM.Setting.dndm.angelmindGluttonRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindGluttonRadiusIII>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusIII.Desc>Felder um die Gierglocke Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindGluttonRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateI>Hungerfaktor Mk. I</DNDM.Setting.dndm.angelmindGluttonRateI>
+  <DNDM.Setting.dndm.angelmindGluttonRateI.Desc>Um wie viel schneller alle in Reichweite bei Mk. I hungrig werden (Standard x1,5).</DNDM.Setting.dndm.angelmindGluttonRateI.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateII>Hungerfaktor Mk. II</DNDM.Setting.dndm.angelmindGluttonRateII>
+  <DNDM.Setting.dndm.angelmindGluttonRateII.Desc>Um wie viel schneller alle in Reichweite bei Mk. II hungrig werden (Standard x2,5).</DNDM.Setting.dndm.angelmindGluttonRateII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateIII>Hungerfaktor Mk. III</DNDM.Setting.dndm.angelmindGluttonRateIII>
+  <DNDM.Setting.dndm.angelmindGluttonRateIII.Desc>Um wie viel schneller alle in Reichweite bei Mk. III hungrig werden (Standard x4).</DNDM.Setting.dndm.angelmindGluttonRateIII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindBreakRadiusI>
+  <DNDM.Setting.dndm.angelmindBreakRadiusI.Desc>Felder um den Bruchpunkt-Schrein Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 8.</DNDM.Setting.dndm.angelmindBreakRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindBreakRadiusII>
+  <DNDM.Setting.dndm.angelmindBreakRadiusII.Desc>Felder um den Bruchpunkt-Schrein Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 14.</DNDM.Setting.dndm.angelmindBreakRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindBreakRadiusIII>
+  <DNDM.Setting.dndm.angelmindBreakRadiusIII.Desc>Felder um den Bruchpunkt-Schrein Mk. III, die erreicht werden (0 = die ganze Karte). Standard: die ganze Karte.</DNDM.Setting.dndm.angelmindBreakRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetI>Bruchschwelle angehoben Mk. I</DNDM.Setting.dndm.angelmindBreakOffsetI>
+  <DNDM.Setting.dndm.angelmindBreakOffsetI.Desc>Wie weit die Schwelle für psychische Zusammenbrüche bei Mk. I für alle in Reichweite steigt, in Stimmungspunkten von 100 (Standard 5 %). Das Spiel selbst begrenzt die Schwelle auf 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetI.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetII>Bruchschwelle angehoben Mk. II</DNDM.Setting.dndm.angelmindBreakOffsetII>
+  <DNDM.Setting.dndm.angelmindBreakOffsetII.Desc>Wie weit die Schwelle für psychische Zusammenbrüche bei Mk. II für alle in Reichweite steigt, in Stimmungspunkten von 100 (Standard 12 %). Das Spiel selbst begrenzt die Schwelle auf 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetIII>Bruchschwelle angehoben Mk. III</DNDM.Setting.dndm.angelmindBreakOffsetIII>
+  <DNDM.Setting.dndm.angelmindBreakOffsetIII.Desc>Wie weit die Schwelle für psychische Zusammenbrüche bei Mk. III für alle in Reichweite steigt, in Stimmungspunkten von 100 (Standard 25 %). Das Spiel selbst begrenzt die Schwelle auf 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusI>Reichweite Mk. I (Felder)</DNDM.Setting.dndm.angelmindGossipRadiusI>
+  <DNDM.Setting.dndm.angelmindGossipRadiusI.Desc>Felder um die Tratschbank Mk. I, die erreicht werden (0 = die ganze Karte). Standard: 8.</DNDM.Setting.dndm.angelmindGossipRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusII>Reichweite Mk. II (Felder)</DNDM.Setting.dndm.angelmindGossipRadiusII>
+  <DNDM.Setting.dndm.angelmindGossipRadiusII.Desc>Felder um die Tratschbank Mk. II, die erreicht werden (0 = die ganze Karte). Standard: 12.</DNDM.Setting.dndm.angelmindGossipRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusIII>Reichweite Mk. III (Felder)</DNDM.Setting.dndm.angelmindGossipRadiusIII>
+  <DNDM.Setting.dndm.angelmindGossipRadiusIII.Desc>Felder um die Tratschbank Mk. III, die erreicht werden (0 = die ganze Karte). Standard: 18.</DNDM.Setting.dndm.angelmindGossipRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursI>Beleidigung etwa alle ... Stunden, Mk. I</DNDM.Setting.dndm.angelmindGossipHoursI>
+  <DNDM.Setting.dndm.angelmindGossipHoursI.Desc>Im Mittel beleidigt pro so vielen Stunden eine Kolonistin oder ein Kolonist in Reichweite bei Mk. I eine Nachbarin oder einen Nachbarn (Standard 8).</DNDM.Setting.dndm.angelmindGossipHoursI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursII>Beleidigung etwa alle ... Stunden, Mk. II</DNDM.Setting.dndm.angelmindGossipHoursII>
+  <DNDM.Setting.dndm.angelmindGossipHoursII.Desc>Im Mittel beleidigt pro so vielen Stunden eine Kolonistin oder ein Kolonist in Reichweite bei Mk. II eine Nachbarin oder einen Nachbarn (Standard 4).</DNDM.Setting.dndm.angelmindGossipHoursII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursIII>Beleidigung etwa alle ... Stunden, Mk. III</DNDM.Setting.dndm.angelmindGossipHoursIII>
+  <DNDM.Setting.dndm.angelmindGossipHoursIII.Desc>Im Mittel beleidigt pro so vielen Stunden eine Kolonistin oder ein Kolonist in Reichweite bei Mk. III eine Nachbarin oder einen Nachbarn (Standard 2).</DNDM.Setting.dndm.angelmindGossipHoursIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightI>Faktor Schlägereichance Mk. I</DNDM.Setting.dndm.angelmindGossipFightI>
+  <DNDM.Setting.dndm.angelmindGossipFightI.Desc>Faktor auf die Chance, dass eine Beleidigung für alle in Reichweite bei Mk. I zur Schlägerei wird (Standard x3).</DNDM.Setting.dndm.angelmindGossipFightI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightII>Faktor Schlägereichance Mk. II</DNDM.Setting.dndm.angelmindGossipFightII>
+  <DNDM.Setting.dndm.angelmindGossipFightII.Desc>Faktor auf die Chance, dass eine Beleidigung für alle in Reichweite bei Mk. II zur Schlägerei wird (Standard x10).</DNDM.Setting.dndm.angelmindGossipFightII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightIII>Faktor Schlägereichance Mk. III</DNDM.Setting.dndm.angelmindGossipFightIII>
+  <DNDM.Setting.dndm.angelmindGossipFightIII.Desc>Faktor auf die Chance, dass eine Beleidigung für alle in Reichweite bei Mk. III zur Schlägerei wird (Standard x30).</DNDM.Setting.dndm.angelmindGossipFightIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionI>Meinung durch Tratsch verloren Mk. I</DNDM.Setting.dndm.angelmindGossipOpinionI>
+  <DNDM.Setting.dndm.angelmindGossipOpinionI.Desc>Meinung über den Tratschenden, die der Zuhörer bei Mk. I verliert (Standard 5).</DNDM.Setting.dndm.angelmindGossipOpinionI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionII>Meinung durch Tratsch verloren Mk. II</DNDM.Setting.dndm.angelmindGossipOpinionII>
+  <DNDM.Setting.dndm.angelmindGossipOpinionII.Desc>Meinung über den Tratschenden, die der Zuhörer bei Mk. II verliert (Standard 10).</DNDM.Setting.dndm.angelmindGossipOpinionII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionIII>Meinung durch Tratsch verloren Mk. III</DNDM.Setting.dndm.angelmindGossipOpinionIII>
+  <DNDM.Setting.dndm.angelmindGossipOpinionIII.Desc>Meinung über den Tratschenden, die der Zuhörer bei Mk. III verliert (Standard 20).</DNDM.Setting.dndm.angelmindGossipOpinionIII.Desc>
+  <DNDM.Setting.dndm.angelskyOnWeatherAltar>Engels-Wetteraltar</DNDM.Setting.dndm.angelskyOnWeatherAltar>
+  <DNDM.Setting.dndm.angelskyOnWeatherAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnWeatherAltar.Desc>
+  <DNDM.Setting.dndm.angelskyOnStormBell>Engels-Sturmglocke</DNDM.Setting.dndm.angelskyOnStormBell>
+  <DNDM.Setting.dndm.angelskyOnStormBell.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnStormBell.Desc>
+  <DNDM.Setting.dndm.angelskyOnThermalSeal>Engels-Wärmesiegel</DNDM.Setting.dndm.angelskyOnThermalSeal>
+  <DNDM.Setting.dndm.angelskyOnThermalSeal.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnThermalSeal.Desc>
+  <DNDM.Setting.dndm.angelskyOnLightningRod>Engels-Blitzableiter</DNDM.Setting.dndm.angelskyOnLightningRod>
+  <DNDM.Setting.dndm.angelskyOnLightningRod.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.angelskyOnLightningRod.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsI>Zustände gleichzeitig Mk. I</DNDM.Setting.dndm.angelskyAltarSlotsI>
+  <DNDM.Setting.dndm.angelskyAltarSlotsI.Desc>Wie viele Kartenzustände der Wetteraltar Mk. I gleichzeitig am Laufen hält (Standard 1).</DNDM.Setting.dndm.angelskyAltarSlotsI.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsII>Zustände gleichzeitig Mk. II</DNDM.Setting.dndm.angelskyAltarSlotsII>
+  <DNDM.Setting.dndm.angelskyAltarSlotsII.Desc>Wie viele Kartenzustände der Wetteraltar Mk. II gleichzeitig am Laufen hält (Standard 2).</DNDM.Setting.dndm.angelskyAltarSlotsII.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsIII>Zustände gleichzeitig Mk. III</DNDM.Setting.dndm.angelskyAltarSlotsIII>
+  <DNDM.Setting.dndm.angelskyAltarSlotsIII.Desc>Wie viele Kartenzustände der Wetteraltar Mk. III gleichzeitig am Laufen hält (Standard 3).</DNDM.Setting.dndm.angelskyAltarSlotsIII.Desc>
+  <DNDM.Setting.dndm.angelskyAltarFlashstormHome>Blitzstürme sammeln sich über dem Altar</DNDM.Setting.dndm.angelskyAltarFlashstormHome>
+  <DNDM.Setting.dndm.angelskyAltarFlashstormHome.Desc>Ein gehaltener Blitzsturm ist auf den Wetteraltar ausgerichtet statt auf eine zufällige Stelle; aus: wo der Himmel will.</DNDM.Setting.dndm.angelskyAltarFlashstormHome.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningI>Blitz-Faktor Mk. I</DNDM.Setting.dndm.angelskyBellLightningI>
+  <DNDM.Setting.dndm.angelskyBellLightningI.Desc>Bei Gewitter schlagen Blitze nahe deinen Gebäuden so viel öfter ein, als es das Gewitter allein täte (1 = keine zusätzlichen; Standard 1).</DNDM.Setting.dndm.angelskyBellLightningI.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningII>Blitz-Faktor Mk. II</DNDM.Setting.dndm.angelskyBellLightningII>
+  <DNDM.Setting.dndm.angelskyBellLightningII.Desc>Bei Gewitter schlagen Blitze nahe deinen Gebäuden so viel öfter ein, als es das Gewitter allein täte (1 = keine zusätzlichen; Standard 2).</DNDM.Setting.dndm.angelskyBellLightningII.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningIII>Blitz-Faktor Mk. III</DNDM.Setting.dndm.angelskyBellLightningIII>
+  <DNDM.Setting.dndm.angelskyBellLightningIII.Desc>Bei Gewitter schlagen Blitze nahe deinen Gebäuden so viel öfter ein, als es das Gewitter allein täte (1 = keine zusätzlichen; Standard 5).</DNDM.Setting.dndm.angelskyBellLightningIII.Desc>
+  <DNDM.Setting.dndm.angelskyBellRadius>Blitz-Abstand (Felder)</DNDM.Setting.dndm.angelskyBellRadius>
+  <DNDM.Setting.dndm.angelskyBellRadius.Desc>Die zusätzlichen Einschläge landen höchstens so viele Felder von einem deiner Gebäude entfernt.</DNDM.Setting.dndm.angelskyBellRadius.Desc>
+  <DNDM.Setting.dndm.angelskySealColdI>Kälter um Mk. I (°C)</DNDM.Setting.dndm.angelskySealColdI>
+  <DNDM.Setting.dndm.angelskySealColdI.Desc>Ein kaltes Wärmesiegel Mk. I senkt die Außentemperatur der Karte um so viel (Standard 10 °C).</DNDM.Setting.dndm.angelskySealColdI.Desc>
+  <DNDM.Setting.dndm.angelskySealColdII>Kälter um Mk. II (°C)</DNDM.Setting.dndm.angelskySealColdII>
+  <DNDM.Setting.dndm.angelskySealColdII.Desc>Ein kaltes Wärmesiegel Mk. II senkt die Außentemperatur der Karte um so viel (Standard 25 °C).</DNDM.Setting.dndm.angelskySealColdII.Desc>
+  <DNDM.Setting.dndm.angelskySealColdIII>Kälter um Mk. III (°C)</DNDM.Setting.dndm.angelskySealColdIII>
+  <DNDM.Setting.dndm.angelskySealColdIII.Desc>Ein kaltes Wärmesiegel Mk. III senkt die Außentemperatur der Karte um so viel (Standard 50 °C).</DNDM.Setting.dndm.angelskySealColdIII.Desc>
+  <DNDM.Setting.dndm.angelskySealHotI>Wärmer um Mk. I (°C)</DNDM.Setting.dndm.angelskySealHotI>
+  <DNDM.Setting.dndm.angelskySealHotI.Desc>Ein heißes Wärmesiegel Mk. I hebt die Außentemperatur der Karte um so viel (Standard 10 °C).</DNDM.Setting.dndm.angelskySealHotI.Desc>
+  <DNDM.Setting.dndm.angelskySealHotII>Wärmer um Mk. II (°C)</DNDM.Setting.dndm.angelskySealHotII>
+  <DNDM.Setting.dndm.angelskySealHotII.Desc>Ein heißes Wärmesiegel Mk. II hebt die Außentemperatur der Karte um so viel (Standard 20 °C).</DNDM.Setting.dndm.angelskySealHotII.Desc>
+  <DNDM.Setting.dndm.angelskySealHotIII>Wärmer um Mk. III (°C)</DNDM.Setting.dndm.angelskySealHotIII>
+  <DNDM.Setting.dndm.angelskySealHotIII.Desc>Ein heißes Wärmesiegel Mk. III hebt die Außentemperatur der Karte um so viel (Standard 40 °C).</DNDM.Setting.dndm.angelskySealHotIII.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursI>Stunden zwischen Einschlägen Mk. I</DNDM.Setting.dndm.angelskyRodHoursI>
+  <DNDM.Setting.dndm.angelskyRodHoursI.Desc>Bei Regen und Gewitter schickt der Blitzableiter Mk. I so oft einen Einschlag in deinen Heimbereich (Standard 2 h).</DNDM.Setting.dndm.angelskyRodHoursI.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursII>Stunden zwischen Einschlägen Mk. II</DNDM.Setting.dndm.angelskyRodHoursII>
+  <DNDM.Setting.dndm.angelskyRodHoursII.Desc>Bei Regen und Gewitter schickt der Blitzableiter Mk. II so oft einen Einschlag in deinen Heimbereich (Standard 1 h).</DNDM.Setting.dndm.angelskyRodHoursII.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursIII>Stunden zwischen Einschlägen Mk. III</DNDM.Setting.dndm.angelskyRodHoursIII>
+  <DNDM.Setting.dndm.angelskyRodHoursIII.Desc>Bei Regen und Gewitter schickt der Blitzableiter Mk. III so oft einen Einschlag in deinen Heimbereich (Standard 0,25 h).</DNDM.Setting.dndm.angelskyRodHoursIII.Desc>
+  <DNDM.Setting.dndm.angelskyRodSpareTier>Verschont Personen bis Mk.</DNDM.Setting.dndm.angelskyRodSpareTier>
+  <DNDM.Setting.dndm.angelskyRodSpareTier.Desc>Ableiter bis zu dieser Mk. schlagen nie in ein Feld ein, neben dem jemand im Umkreis von 4 Feldern steht (0 = keiner verschont, 3 = alle; Standard 1).</DNDM.Setting.dndm.angelskyRodSpareTier.Desc>
   <DNDM.Setting.dndm.angelthreatsOnHerald>Engels-Herold</DNDM.Setting.dndm.angelthreatsOnHerald>
   <DNDM.Setting.dndm.angelthreatsOnHerald.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelthreatsOnHerald.Desc>
   <DNDM.Setting.dndm.angelthreatsOnChoir>Engels-Chor</DNDM.Setting.dndm.angelthreatsOnChoir>
@@ -767,23 +1307,159 @@
   <DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>Die erste zusätzliche Bedrohung kommt so viele Tage nach dem Bau der Posaune (Standard 1).</DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>
   <DNDM.Setting.dndm.angelthreatsTrumpetBigChance>Chance auf eine große Bedrohung</DNDM.Setting.dndm.angelthreatsTrumpetBigChance>
   <DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>Chance, dass eine Fanfare eine große statt einer kleinen Bedrohung ist (Raid, Belagerung, Mech-Cluster ...); beachtet „große Bedrohungen“ der Schwierigkeit (Standard 40 %).</DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure>Engels-Leerenköder</DNDM.Setting.dndm.angelunknownOnVoidLure>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>
+  <DNDM.Setting.dndm.angelunknownOnBreach>Engels-Eindämmungsleck</DNDM.Setting.dndm.angelunknownOnBreach>
+  <DNDM.Setting.dndm.angelunknownOnBreach.Desc>Im Architektenmenü sichtbar; aus blendet es aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelunknownOnBreach.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays1>Tage zwischen zwei Rufen, Mk. I</DNDM.Setting.dndm.angelunknownLureDays1>
+  <DNDM.Setting.dndm.angelunknownLureDays1.Desc>Ein Köder Mk. I ruft so oft eine Anomaly-Bedrohung (Standard alle 6 Tage).</DNDM.Setting.dndm.angelunknownLureDays1.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays2>Tage zwischen zwei Rufen, Mk. II</DNDM.Setting.dndm.angelunknownLureDays2>
+  <DNDM.Setting.dndm.angelunknownLureDays2.Desc>Ein Köder Mk. II ruft so oft eine Anomaly-Bedrohung (Standard alle 3 Tage).</DNDM.Setting.dndm.angelunknownLureDays2.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays3>Tage zwischen zwei Rufen, Mk. III</DNDM.Setting.dndm.angelunknownLureDays3>
+  <DNDM.Setting.dndm.angelunknownLureDays3.Desc>Ein Köder Mk. III ruft so oft eine Anomaly-Bedrohung (Standard alle 1 Tage).</DNDM.Setting.dndm.angelunknownLureDays3.Desc>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>Monolith-Stufe ignorieren</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Aus (Standard): Es antworten nur Bedrohungen, die die Monolith-Stufe erlaubt (ein schlafender Monolith schickt Schlurfer und Kultisten); an: jede Anomaly-Bedrohung, ab Tag eins.</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1>Eindämmungsstärke, Mk. I</DNDM.Setting.dndm.angelunknownBreachStrength1>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>Halteplattformen auf einer Karte mit einem Leck Mk. I behalten diesen Anteil ihrer Eindämmungsstärke (Standard 70 %).</DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2>Eindämmungsstärke, Mk. II</DNDM.Setting.dndm.angelunknownBreachStrength2>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>Halteplattformen auf einer Karte mit einem Leck Mk. II behalten diesen Anteil ihrer Eindämmungsstärke (Standard 50 %).</DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3>Eindämmungsstärke, Mk. III</DNDM.Setting.dndm.angelunknownBreachStrength3>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>Halteplattformen auf einer Karte mit einem Leck Mk. III behalten diesen Anteil ihrer Eindämmungsstärke (Standard 25 %).</DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1>Ausbruchsversuche, Mk. I</DNDM.Setting.dndm.angelunknownBreachEscape1>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>Gehaltene Wesen auf einer Karte mit einem Leck Mk. I versuchen so viel öfter auszubrechen (Standard x2).</DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2>Ausbruchsversuche, Mk. II</DNDM.Setting.dndm.angelunknownBreachEscape2>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>Gehaltene Wesen auf einer Karte mit einem Leck Mk. II versuchen so viel öfter auszubrechen (Standard x4).</DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3>Ausbruchsversuche, Mk. III</DNDM.Setting.dndm.angelunknownBreachEscape3>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>Gehaltene Wesen auf einer Karte mit einem Leck Mk. III versuchen so viel öfter auszubrechen (Standard x8).</DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor1>Mk. I: Psycaster-Erfahrung x</DNDM.Setting.dndm.angelvpeXpFactor1>
+  <DNDM.Setting.dndm.angelvpeXpFactor1.Desc>Wie viel der Psycaster-Erfahrung, die deine Kolonisten sammeln, übrig bleibt, solange ein Psychozensor Mk. I auf der Karte arbeitet (Standard 0,5). Der stärkste Zensor zählt.</DNDM.Setting.dndm.angelvpeXpFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor2>Mk. II: Psycaster-Erfahrung x</DNDM.Setting.dndm.angelvpeXpFactor2>
+  <DNDM.Setting.dndm.angelvpeXpFactor2.Desc>Wie viel der Psycaster-Erfahrung, die deine Kolonisten sammeln, übrig bleibt, solange ein Psychozensor Mk. II auf der Karte arbeitet (Standard 0,25). Der stärkste Zensor zählt.</DNDM.Setting.dndm.angelvpeXpFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor3>Mk. III: Psycaster-Erfahrung x</DNDM.Setting.dndm.angelvpeXpFactor3>
+  <DNDM.Setting.dndm.angelvpeXpFactor3.Desc>Wie viel der Psycaster-Erfahrung, die deine Kolonisten sammeln, übrig bleibt, solange ein Psychozensor Mk. III auf der Karte arbeitet (Standard 0,1). Der stärkste Zensor zählt.</DNDM.Setting.dndm.angelvpeXpFactor3.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1>Mk. I: Neuralhitze je Psycast x</DNDM.Setting.dndm.angelvpeHeatFactor1>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. I auf der Karte arbeitet (Standard 1,5).</DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2>Mk. II: Neuralhitze je Psycast x</DNDM.Setting.dndm.angelvpeHeatFactor2>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. II auf der Karte arbeitet (Standard 2).</DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3>Mk. III: Neuralhitze je Psycast x</DNDM.Setting.dndm.angelvpeHeatFactor3>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>Wie viel mehr Neuralhitze jeder Psycast deiner Kolonisten erzeugt, solange ein Psychozensor Mk. III auf der Karte arbeitet (Standard 3).</DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>
+  <DNDM.Setting.dndm.fortuneOnFortuneAltar>Teufels-Glücksaltar</DNDM.Setting.dndm.fortuneOnFortuneAltar>
+  <DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>
+  <DNDM.Setting.dndm.fortuneOnSkyAltar>Teufels-Himmelsaltar</DNDM.Setting.dndm.fortuneOnSkyAltar>
+  <DNDM.Setting.dndm.fortuneOnSkyAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.fortuneOnSkyAltar.Desc>
+  <DNDM.Setting.dndm.fortuneOnPeacePipe>Teufels-Friedenspfeife</DNDM.Setting.dndm.fortuneOnPeacePipe>
+  <DNDM.Setting.dndm.fortuneOnPeacePipe.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter, außer ausgeschaltete Bereiche stoppen auch).</DNDM.Setting.dndm.fortuneOnPeacePipe.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownI>Abklingzeit Mk. I (Tage)</DNDM.Setting.dndm.fortuneAltarCooldownI>
+  <DNDM.Setting.dndm.fortuneAltarCooldownI.Desc>Tage, die der Glücksaltar Mk. I zwischen zwei Ereignissen braucht (0 = keine; Standard 3).</DNDM.Setting.dndm.fortuneAltarCooldownI.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownII>Abklingzeit Mk. II (Tage)</DNDM.Setting.dndm.fortuneAltarCooldownII>
+  <DNDM.Setting.dndm.fortuneAltarCooldownII.Desc>Tage, die der Glücksaltar Mk. II zwischen zwei Ereignissen braucht (0 = keine; Standard 1).</DNDM.Setting.dndm.fortuneAltarCooldownII.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownIII>Abklingzeit Mk. III (Tage)</DNDM.Setting.dndm.fortuneAltarCooldownIII>
+  <DNDM.Setting.dndm.fortuneAltarCooldownIII.Desc>Tage, die der Glücksaltar Mk. III zwischen zwei Ereignissen braucht (0 = keine; Standard 0).</DNDM.Setting.dndm.fortuneAltarCooldownIII.Desc>
+  <DNDM.Setting.dndm.fortuneAltarQuests>Bietet auch neue Aufträge an</DNDM.Setting.dndm.fortuneAltarQuests>
+  <DNDM.Setting.dndm.fortuneAltarQuests.Desc>Die Liste enthält auch die Ereignisse, die Aufträge verteilen (Geflüchtete, Bettler, Pilger und dergleichen); aus: nur Ereignisse, die sofort passieren.</DNDM.Setting.dndm.fortuneAltarQuests.Desc>
+  <DNDM.Setting.dndm.fortuneSkyEndFromTier>Beendet schädliche Zustände ab Mk.</DNDM.Setting.dndm.fortuneSkyEndFromTier>
+  <DNDM.Setting.dndm.fortuneSkyEndFromTier.Desc>Ab dieser Mk. beendet der Himmelsaltar schädliche Zustände auf seiner Karte (4 = nie; Standard 2).</DNDM.Setting.dndm.fortuneSkyEndFromTier.Desc>
+  <DNDM.Setting.dndm.fortuneSkyBlockFromTier>Weist neue ab ab Mk.</DNDM.Setting.dndm.fortuneSkyBlockFromTier>
+  <DNDM.Setting.dndm.fortuneSkyBlockFromTier.Desc>Ab dieser Mk. wird ein schädlicher Zustand abgewiesen, sobald er beginnt (4 = nie; Standard 3).</DNDM.Setting.dndm.fortuneSkyBlockFromTier.Desc>
+  <DNDM.Setting.dndm.fortuneSkyWorld>Auch weltweite Zustände</DNDM.Setting.dndm.fortuneSkyWorld>
+  <DNDM.Setting.dndm.fortuneSkyWorld.Desc>Sonnenfinsternisse und Sonneneruptionen hängen über der ganzen Welt; an: Der Altar beendet oder verhindert auch sie, wenn sie seine Karte erreichen (für alle Karten, der Teufel macht keine halben Sachen).</DNDM.Setting.dndm.fortuneSkyWorld.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorI>Bedrohungspunkte Mk. I</DNDM.Setting.dndm.fortunePipeFactorI>
+  <DNDM.Setting.dndm.fortunePipeFactorI.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. I kommt mit diesem Anteil ihrer Punkte (Standard x0,5).</DNDM.Setting.dndm.fortunePipeFactorI.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorII>Bedrohungspunkte Mk. II</DNDM.Setting.dndm.fortunePipeFactorII>
+  <DNDM.Setting.dndm.fortunePipeFactorII.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. II kommt mit diesem Anteil ihrer Punkte (Standard x0,25).</DNDM.Setting.dndm.fortunePipeFactorII.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorIII>Bedrohungspunkte Mk. III</DNDM.Setting.dndm.fortunePipeFactorIII>
+  <DNDM.Setting.dndm.fortunePipeFactorIII.Desc>Jede Bedrohung auf einer Karte mit einer Friedenspfeife Mk. III kommt mit diesem Anteil ihrer Punkte (Standard x0,1).</DNDM.Setting.dndm.fortunePipeFactorIII.Desc>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed>Arbeitstempo</DNDM.Setting.dndm.worldrulesWorkSpeed>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>Wie schnell deine Kolonisten und Sklaven bei allem arbeiten (der globale Arbeitstempo-Wert). 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed>Forschungstempo</DNDM.Setting.dndm.worldrulesResearchSpeed>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>Wie schnell deine Kolonisten forschen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed>Lerntempo</DNDM.Setting.dndm.worldrulesLearningSpeed>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>Wie schnell deine Kolonisten Fertigkeitserfahrung sammeln (der globale Lernfaktor). 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMiningYield>Bergbau-Ertrag</DNDM.Setting.dndm.worldrulesMiningYield>
+  <DNDM.Setting.dndm.worldrulesMiningYield.Desc>Wie viel Erz deine Kolonisten aus dem Fels holen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesMiningYield.Desc>
+  <DNDM.Setting.dndm.worldrulesHarvestYield>Ernte-Ertrag</DNDM.Setting.dndm.worldrulesHarvestYield>
+  <DNDM.Setting.dndm.worldrulesHarvestYield.Desc>Wie viel deine Kolonisten bei jeder Ernte bekommen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesHarvestYield.Desc>
+  <DNDM.Setting.dndm.worldrulesButcheryYield>Schlacht-Ertrag</DNDM.Setting.dndm.worldrulesButcheryYield>
+  <DNDM.Setting.dndm.worldrulesButcheryYield.Desc>Wie viel Fleisch und Material deine Kolonisten beim Schlachten bekommen (Fleisch und Mechanoiden). 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesButcheryYield.Desc>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed>Baugeschwindigkeit</DNDM.Setting.dndm.worldrulesBuildSpeed>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>Wie schnell deine Kolonisten bauen und abbauen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed>Lauftempo</DNDM.Setting.dndm.worldrulesMoveSpeed>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>Wie schnell deine Kolonisten laufen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageColonists>Schaden an Kolonisten</DNDM.Setting.dndm.worldrulesDamageColonists>
+  <DNDM.Setting.dndm.worldrulesDamageColonists.Desc>Wie viel Schaden deine Kolonisten bei jedem Treffer nehmen. Unter 1 sind sie zäher, über 1 zerbrechlicher.</DNDM.Setting.dndm.worldrulesDamageColonists.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies>Schaden an Feinden</DNDM.Setting.dndm.worldrulesDamageEnemies>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>Wie viel Schaden feindliche Wesen bei jedem Treffer nehmen (Plünderer, Rasende, Mechanoiden). Über 1 fallen sie schneller, unter 1 bleiben sie stehen.</DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>
+  <DNDM.Setting.dndm.worldrulesHealSpeed>Heiltempo</DNDM.Setting.dndm.worldrulesHealSpeed>
+  <DNDM.Setting.dndm.worldrulesHealSpeed.Desc>Wie schnell die Wunden deiner Kolonisten von selbst heilen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesHealSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesImmunityGain>Immunitätsaufbau</DNDM.Setting.dndm.worldrulesImmunityGain>
+  <DNDM.Setting.dndm.worldrulesImmunityGain.Desc>Wie schnell deine Kolonisten Immunität gegen Krankheiten aufbauen. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesImmunityGain.Desc>
+  <DNDM.Setting.dndm.worldrulesPainTolerance>Schmerztoleranz</DNDM.Setting.dndm.worldrulesPainTolerance>
+  <DNDM.Setting.dndm.worldrulesPainTolerance.Desc>Wie viel Schmerz deine Kolonisten aushalten, bevor sie umkippen (die Schmerzschock-Schwelle). Unter 1 klappen sie früher zusammen.</DNDM.Setting.dndm.worldrulesPainTolerance.Desc>
+  <DNDM.Setting.dndm.worldrulesHungerRate>Hungerrate</DNDM.Setting.dndm.worldrulesHungerRate>
+  <DNDM.Setting.dndm.worldrulesHungerRate.Desc>Wie schnell deine Kolonisten hungrig werden. Über 1 essen sie mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesHungerRate.Desc>
+  <DNDM.Setting.dndm.worldrulesRestFallRate>Müdigkeitsrate</DNDM.Setting.dndm.worldrulesRestFallRate>
+  <DNDM.Setting.dndm.worldrulesRestFallRate.Desc>Wie schnell deine Kolonisten müde werden. Über 1 brauchen sie mehr Schlaf, unter 1 weniger.</DNDM.Setting.dndm.worldrulesRestFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate>Langeweile-Rate</DNDM.Setting.dndm.worldrulesJoyFallRate>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>Wie schnell die Erholung deiner Kolonisten zur Neige geht. Über 1 brauchen sie mehr Spaß, unter 1 weniger.</DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesMoodOffset>Stimmungs-Zuschlag</DNDM.Setting.dndm.worldrulesMoodOffset>
+  <DNDM.Setting.dndm.worldrulesMoodOffset.Desc>Ein fester Stimmungs-Bonus (oder -Malus) für jeden Kolonisten, als ein Gedanke namens „Weltregeln“ sichtbar. 10 heißt +10 Stimmungspunkte, 0 tut nichts.</DNDM.Setting.dndm.worldrulesMoodOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesBreakOffset>Zusammenbruch-Schwelle verschieben</DNDM.Setting.dndm.worldrulesBreakOffset>
+  <DNDM.Setting.dndm.worldrulesBreakOffset.Desc>Wird zu der Stimmung addiert, bei der ein Kolonist zusammenbricht (0,05 = 5 Stimmungspunkte). Negativ: Sie halten länger durch; positiv: Sie platzen früher. 0 tut nichts.</DNDM.Setting.dndm.worldrulesBreakOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesThreatPoints>Bedrohungspunkte</DNDM.Setting.dndm.worldrulesThreatPoints>
+  <DNDM.Setting.dndm.worldrulesThreatPoints.Desc>Multipliziert die Punkte jedes Raids und jeder anderen Bedrohung auf jeder Karte. Über 1 größere Raids, unter 1 kleinere; der Engels-Herold und die Teufels-Friedenspfeife multiplizieren obendrauf.</DNDM.Setting.dndm.worldrulesThreatPoints.Desc>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth>Pflanzenwachstum</DNDM.Setting.dndm.worldrulesPlantGrowth>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>Wie schnell jede Pflanze wächst, wilde und gesäte. 1 = Vanilla, über 1 mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>
+  <DNDM.Setting.dndm.worldrulesBuyPrice>Kaufpreis</DNDM.Setting.dndm.worldrulesBuyPrice>
+  <DNDM.Setting.dndm.worldrulesBuyPrice.Desc>Was Händler dir berechnen (Silber selbst ändert sich nie). Unter 1 billiger, über 1 teurer.</DNDM.Setting.dndm.worldrulesBuyPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesSellPrice>Verkaufspreis</DNDM.Setting.dndm.worldrulesSellPrice>
+  <DNDM.Setting.dndm.worldrulesSellPrice.Desc>Was Händler dir zahlen (Silber selbst ändert sich nie). Über 1 verdienst du mehr, unter 1 weniger.</DNDM.Setting.dndm.worldrulesSellPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesFoodRot>Verderb-Tempo</DNDM.Setting.dndm.worldrulesFoodRot>
+  <DNDM.Setting.dndm.worldrulesFoodRot.Desc>Wie schnell Mahlzeiten, rohes Essen und Eier verderben (Leichen nicht). Über 1 faulen sie früher, unter 1 später.</DNDM.Setting.dndm.worldrulesFoodRot.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsBandwidthLeech>Engels-Bandbreitenegel</DNDM.SettingCat.AngelsBandwidthLeech>
+  <DNDM.SettingCat.AngelsBreakingPointShrine>Engels-Bruchpunkt-Schrein</DNDM.SettingCat.AngelsBreakingPointShrine>
   <DNDM.SettingCat.AngelsChoir>Engels-Chor</DNDM.SettingCat.AngelsChoir>
+  <DNDM.SettingCat.AngelsContainmentBreach>Engels-Eindämmungsleck</DNDM.SettingCat.AngelsContainmentBreach>
+  <DNDM.SettingCat.AngelsDimwitField>Engels-Dummfeld</DNDM.SettingCat.AngelsDimwitField>
   <DNDM.SettingCat.AngelsDoomAltar>Engels-Verhängnisaltar</DNDM.SettingCat.AngelsDoomAltar>
+  <DNDM.SettingCat.AngelsEtiquetteBoard>Engels-Etikettentafel</DNDM.SettingCat.AngelsEtiquetteBoard>
+  <DNDM.SettingCat.AngelsGluttonBell>Engels-Gierglocke</DNDM.SettingCat.AngelsGluttonBell>
+  <DNDM.SettingCat.AngelsGossipBench>Engels-Tratschbank</DNDM.SettingCat.AngelsGossipBench>
+  <DNDM.SettingCat.AngelsGravitySnag>Engels-Schwerkrafthaken</DNDM.SettingCat.AngelsGravitySnag>
   <DNDM.SettingCat.AngelsHerald>Engels-Herold</DNDM.SettingCat.AngelsHerald>
+  <DNDM.SettingCat.AngelsHeresyPulpit>Engels-Ketzerkanzel</DNDM.SettingCat.AngelsHeresyPulpit>
+  <DNDM.SettingCat.AngelsInsomniaChime>Engels-Schlaflos-Glöckchen</DNDM.SettingCat.AngelsInsomniaChime>
+  <DNDM.SettingCat.AngelsLeakyPipe>Engels-Leckrohr</DNDM.SettingCat.AngelsLeakyPipe>
+  <DNDM.SettingCat.AngelsMutationChamber>Engels-Mutationskammer</DNDM.SettingCat.AngelsMutationChamber>
+  <DNDM.SettingCat.AngelsPsychicCensor>Engels-Psychozensor</DNDM.SettingCat.AngelsPsychicCensor>
+  <DNDM.SettingCat.AngelsPsychicStatic>Engels-Psychorauschen</DNDM.SettingCat.AngelsPsychicStatic>
+  <DNDM.SettingCat.AngelsQuartermaster>Engels-Quartiermeister</DNDM.SettingCat.AngelsQuartermaster>
+  <DNDM.SettingCat.AngelsSchismStone>Engels-Schismastein</DNDM.SettingCat.AngelsSchismStone>
+  <DNDM.SettingCat.AngelsSermonSpeaker>Engels-Predigtlautsprecher</DNDM.SettingCat.AngelsSermonSpeaker>
+  <DNDM.SettingCat.AngelsSmogStack>Engels-Smogschlot</DNDM.SettingCat.AngelsSmogStack>
   <DNDM.SettingCat.AngelsSummoningCircle>Engels-Beschwörungskreis</DNDM.SettingCat.AngelsSummoningCircle>
   <DNDM.SettingCat.AngelsTrumpet>Engels-Posaune</DNDM.SettingCat.AngelsTrumpet>
+  <DNDM.SettingCat.AngelsVoidLure>Engels-Leerenköder</DNDM.SettingCat.AngelsVoidLure>
+  <DNDM.SettingCat.Angelsbuildingssky>Engels-Gebäude: Himmel</DNDM.SettingCat.Angelsbuildingssky>
   <DNDM.SettingCat.Angelsthreatsbuildings>Engels-Bedrohungen: Gebäude</DNDM.SettingCat.Angelsthreatsbuildings>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>
   <DNDM.SettingCat.Beds>Betten</DNDM.SettingCat.Beds>
   <DNDM.SettingCat.Behaviour>Verhalten</DNDM.SettingCat.Behaviour>
+  <DNDM.SettingCat.BlightLamp>Mehltaulampe</DNDM.SettingCat.BlightLamp>
+  <DNDM.SettingCat.Bodybuildings>Körper-Gebäude</DNDM.SettingCat.Bodybuildings>
   <DNDM.SettingCat.Buildings>Gebäude</DNDM.SettingCat.Buildings>
+  <DNDM.SettingCat.ClumsyTotem>Tollpatsch-Totem</DNDM.SettingCat.ClumsyTotem>
   <DNDM.SettingCat.Colourandschedule>Farbe und Zeitplan</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Deckung</DNDM.SettingCat.Cover>
+  <DNDM.SettingCat.Decaybuildings>Verfall-Gebäude</DNDM.SettingCat.Decaybuildings>
+  <DNDM.SettingCat.Devilsbuildingsfortune>Teufels-Gebäude: Glück</DNDM.SettingCat.Devilsbuildingsfortune>
+  <DNDM.SettingCat.FeatherFloor>Federboden</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fruchtboden</DNDM.SettingCat.FertileFloor>
   <DNDM.SettingCat.Flight>Flug</DNDM.SettingCat.Flight>
+  <DNDM.SettingCat.FortuneAltar>Glücksaltar</DNDM.SettingCat.FortuneAltar>
+  <DNDM.SettingCat.FragilityField>Zerbrechlichkeitsfeld</DNDM.SettingCat.FragilityField>
   <DNDM.SettingCat.GeneBank>Genbank</DNDM.SettingCat.GeneBank>
   <DNDM.SettingCat.GenePrinter>Gendrucker</DNDM.SettingCat.GenePrinter>
   <DNDM.SettingCat.Generators>Erzeuger</DNDM.SettingCat.Generators>
@@ -797,8 +1473,10 @@
   <DNDM.SettingCat.InstantDoor>Sofort-Tür</DNDM.SettingCat.InstantDoor>
   <DNDM.SettingCat.Lifesupport>Lebenserhaltung</DNDM.SettingCat.Lifesupport>
   <DNDM.SettingCat.Light>Licht</DNDM.SettingCat.Light>
+  <DNDM.SettingCat.LightningRod>Blitzableiter</DNDM.SettingCat.LightningRod>
   <DNDM.SettingCat.Limits>Grenzen</DNDM.SettingCat.Limits>
   <DNDM.SettingCat.Mechs>Mechs</DNDM.SettingCat.Mechs>
+  <DNDM.SettingCat.MercyBeacon>Gnadenleuchte</DNDM.SettingCat.MercyBeacon>
   <DNDM.SettingCat.MoodAura>Stimmungsaura</DNDM.SettingCat.MoodAura>
   <DNDM.SettingCat.MotorPool>Fuhrpark</DNDM.SettingCat.MotorPool>
   <DNDM.SettingCat.MudFloor>Schlammboden</DNDM.SettingCat.MudFloor>
@@ -808,6 +1486,8 @@
   <DNDM.SettingCat.Numbers>Werte</DNDM.SettingCat.Numbers>
   <DNDM.SettingCat.Oilrig>Ölanlage</DNDM.SettingCat.Oilrig>
   <DNDM.SettingCat.Pages>Seiten</DNDM.SettingCat.Pages>
+  <DNDM.SettingCat.PeacePipe>Friedenspfeife</DNDM.SettingCat.PeacePipe>
+  <DNDM.SettingCat.PlagueCenser>Seuchen-Räucherfass</DNDM.SettingCat.PlagueCenser>
   <DNDM.SettingCat.PlasteelTile>Plastahlfliese</DNDM.SettingCat.PlasteelTile>
   <DNDM.SettingCat.PrisonFloor>Gefängnisboden</DNDM.SettingCat.PrisonFloor>
   <DNDM.SettingCat.PsycasterShrine>Psycasterschrein</DNDM.SettingCat.PsycasterShrine>
@@ -818,26 +1498,50 @@
   <DNDM.SettingCat.RealityBreakingFloor>Realitätsbruch-Boden</DNDM.SettingCat.RealityBreakingFloor>
   <DNDM.SettingCat.Recipes>Rezepte</DNDM.SettingCat.Recipes>
   <DNDM.SettingCat.ResearchBank>Forschungsbank</DNDM.SettingCat.ResearchBank>
+  <DNDM.SettingCat.RighteousTurret>Mahngeschütz</DNDM.SettingCat.RighteousTurret>
   <DNDM.SettingCat.RobotStation>Roboterstation</DNDM.SettingCat.RobotStation>
   <DNDM.SettingCat.Roomfurniture>Raummöbel</DNDM.SettingCat.Roomfurniture>
   <DNDM.SettingCat.Rules>Regeln</DNDM.SettingCat.Rules>
+  <DNDM.SettingCat.RustHalo>Rostnimbus</DNDM.SettingCat.RustHalo>
+  <DNDM.SettingCat.SkyAltar>Himmelsaltar</DNDM.SettingCat.SkyAltar>
+  <DNDM.SettingCat.SparkFont>Funkenbrunnen</DNDM.SettingCat.SparkFont>
   <DNDM.SettingCat.Spiketraps>Stachelfallen</DNDM.SettingCat.Spiketraps>
+  <DNDM.SettingCat.StormBell>Sturmglocke</DNDM.SettingCat.StormBell>
   <DNDM.SettingCat.Strength>Stärke</DNDM.SettingCat.Strength>
+  <DNDM.SettingCat.StubbingStones>Stolperpflaster</DNDM.SettingCat.StubbingStones>
   <DNDM.SettingCat.Switchedoffareas>Ausgeschaltete Bereiche</DNDM.SettingCat.Switchedoffareas>
   <DNDM.SettingCat.Tap>Zapfhahn</DNDM.SettingCat.Tap>
   <DNDM.SettingCat.TargettemperaturesC>Zieltemperaturen (°C)</DNDM.SettingCat.TargettemperaturesC>
+  <DNDM.SettingCat.ThermalSeal>Wärmesiegel</DNDM.SettingCat.ThermalSeal>
   <DNDM.SettingCat.Tierstrength>Stufenstärke</DNDM.SettingCat.Tierstrength>
+  <DNDM.SettingCat.TitheBox>Zehntkasten</DNDM.SettingCat.TitheBox>
   <DNDM.SettingCat.Turrets>Geschütze</DNDM.SettingCat.Turrets>
+  <DNDM.SettingCat.VanityMirror>Eitelkeitsspiegel</DNDM.SettingCat.VanityMirror>
   <DNDM.SettingCat.WaterTower>Wasserturm</DNDM.SettingCat.WaterTower>
   <DNDM.SettingCat.Wealthandtexts>Wohlstand und Texte</DNDM.SettingCat.Wealthandtexts>
+  <DNDM.SettingCat.WeatherAltar>Wetteraltar</DNDM.SettingCat.WeatherAltar>
+  <DNDM.SettingCat.WildnessWhistle>Wildnispfeife</DNDM.SettingCat.WildnessWhistle>
   <DNDM.SettingCat.Window>Fenster</DNDM.SettingCat.Window>
   <DNDM.SettingCat.Workandpower>Arbeit und Strom</DNDM.SettingCat.Workandpower>
+  <DNDM.SettingCat.Worldrulesbodyandhealth>Weltregeln: Körper und Gesundheit</DNDM.SettingCat.Worldrulesbodyandhealth>
+  <DNDM.SettingCat.Worldrulesmind>Weltregeln: Psyche</DNDM.SettingCat.Worldrulesmind>
+  <DNDM.SettingCat.Worldrulesneeds>Weltregeln: Bedürfnisse</DNDM.SettingCat.Worldrulesneeds>
+  <DNDM.SettingCat.Worldrulesworkandoutput>Weltregeln: Arbeit und Ertrag</DNDM.SettingCat.Worldrulesworkandoutput>
+  <DNDM.SettingCat.Worldrulesworldandtrade>Weltregeln: Welt und Handel</DNDM.SettingCat.Worldrulesworldandtrade>
   <DNDM.Preset.subtle>Dezent</DNDM.Preset.subtle>
   <DNDM.Preset.subtle.Desc>Mk. I / II / III mal 1,5 / 3 / 10: immer noch geschummelt, aber man kann den Leuten in die Augen sehen.</DNDM.Preset.subtle.Desc>
   <DNDM.Preset.generous>Großzügig</DNDM.Preset.generous>
   <DNDM.Preset.generous.Desc>Mk. I / II / III mal 3 / 10 / 100: der Standard.</DNDM.Preset.generous.Desc>
   <DNDM.Preset.absurd>Absurd</DNDM.Preset.absurd>
   <DNDM.Preset.absurd.Desc>Mk. I / II / III mal 10 / 100 / 1000: Die Physik reicht Beschwerde ein.</DNDM.Preset.absurd.Desc>
+  <DNDM.Preset.worldeasier>Weltregeln: leichter</DNDM.Preset.worldeasier>
+  <DNDM.Preset.worldeasier.Desc>Alles, was eine Kolonie bekommt, läuft etwa 1,5-mal besser, alles, was beißt, etwa ein Drittel weniger (nur die Weltregel-Werte; der Schalter selbst bleibt, wie er ist).</DNDM.Preset.worldeasier.Desc>
+  <DNDM.Preset.worldintended>Weltregeln: wie gedacht</DNDM.Preset.worldintended>
+  <DNDM.Preset.worldintended.Desc>Jede Weltregel zurück auf 1 (Verschiebungen auf 0): das Spiel, wie es ausgeliefert wird.</DNDM.Preset.worldintended.Desc>
+  <DNDM.Preset.worldharder>Weltregeln: schwerer</DNDM.Preset.worldharder>
+  <DNDM.Preset.worldharder.Desc>Alles, was eine Kolonie bekommt, läuft etwa ein Drittel schlechter, alles, was beißt, etwa 1,5-mal stärker.</DNDM.Preset.worldharder.Desc>
+  <DNDM.Preset.worldbrutal>Weltregeln: brutal</DNDM.Preset.worldbrutal>
+  <DNDM.Preset.worldbrutal.Desc>Halber Ertrag, doppelter Schaden, doppelter Hunger, 2,5-fache Raids. Die Engel nennen das einen netten Nachmittag.</DNDM.Preset.worldbrutal.Desc>
   <DNDM.Compat.HearthHarbor.What>Fügt den Bereich Gastlichkeit hinzu: Teufels-Concierge, -Geldautomat, -Croupier und -Kritiker.</DNDM.Compat.HearthHarbor.What>
   <DNDM.Compat.VanillaExpandedFramework.What>Fügt den Teufels-Zapfhahn (jedes VE-Rohrnetz) und das Kriegstotem hinzu.</DNDM.Compat.VanillaExpandedFramework.What>
   <DNDM.Compat.MiscRobots.What>Fügt die Teufels-Roboterstation hinzu (auch für Bots aus Misc. Robots++).</DNDM.Compat.MiscRobots.What>

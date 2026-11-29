@@ -58,7 +58,7 @@
         <commandLabelKey>DNDM_AngelDBH_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelDBH_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         
         <area>AngelDBH</area>
         <family>LeakyPipe</family>
@@ -120,7 +120,7 @@
         <commandLabelKey>DNDM_AngelDBH_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelDBH_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         
         <area>AngelDBH</area>
         <family>LeakyPipe</family>
@@ -182,7 +182,7 @@
         <commandLabelKey>DNDM_AngelDBH_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelDBH_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         
         <area>AngelDBH</area>
         <family>LeakyPipe</family>

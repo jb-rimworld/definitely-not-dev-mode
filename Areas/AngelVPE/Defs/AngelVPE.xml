@@ -58,7 +58,7 @@
         <commandLabelKey>DNDM_AngelVPE_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelVPE_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         
         <area>AngelVPE</area>
         <family>Censor</family>
@@ -120,7 +120,7 @@
         <commandLabelKey>DNDM_AngelVPE_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelVPE_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         
         <area>AngelVPE</area>
         <family>Censor</family>
@@ -182,7 +182,7 @@
         <commandLabelKey>DNDM_AngelVPE_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelVPE_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         
         <area>AngelVPE</area>
         <family>Censor</family>

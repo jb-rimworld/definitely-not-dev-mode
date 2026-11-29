@@ -58,7 +58,7 @@
         <commandLabelKey>DNDM_AngelCE_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelCE_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         <compClass>DNDM.CompDNDMQuartermaster</compClass>
         <area>AngelCE</area>
         <family>Quartermaster</family>
@@ -120,7 +120,7 @@
         <commandLabelKey>DNDM_AngelCE_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelCE_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         <compClass>DNDM.CompDNDMQuartermaster</compClass>
         <area>AngelCE</area>
         <family>Quartermaster</family>
@@ -182,7 +182,7 @@
         <commandLabelKey>DNDM_AngelCE_Toggle</commandLabelKey>
         <commandDescKey>DNDM_AngelCE_Toggle_Desc</commandDescKey>
       </li>
-      <li Class="DNDM.CompProperties_DNDMAngelSource">
+      <li Class="DNDM.CompProperties_DNDMAngelModSource">
         <compClass>DNDM.CompDNDMQuartermaster</compClass>
         <area>AngelCE</area>
         <family>Quartermaster</family>

@@ -292,10 +292,10 @@ namespace DNDM.Testing
                 DNDMQuartermaster.ResetForTests();
                 var fl = qm.TryGetComp<CompFlickable>();
                 if (fl != null) fl.SwitchIsOn = false;
-                AngelSources.Reset();
+                AngelModSources.Reset();
                 t.Check(DNDMQuartermaster.Pulse(map, 0, qm) == -1, "switched off: no audit");
                 if (fl != null) fl.SwitchIsOn = true;
-                AngelSources.Reset();
+                AngelModSources.Reset();
                 g.Set("dndm.offStopsStanding", true); g.Section("angelce", false); Apply();
                 t.Check(DNDMQuartermaster.Pulse(map, 0, qm) == -1, "area off with \"also stop what stands\": no audit");
                 g.Section("angelce", true); g.Set("dndm.offStopsStanding", false); Apply();
@@ -311,7 +311,7 @@ namespace DNDM.Testing
                 AngelCEModule.HookReload(fake);
                 var col = Keep(Colonist(map, r.Min + new IntVec3(4, 0, 8)));
                 col.jobs.StopAll(); if (col.drafter != null) col.drafter.Drafted = true;
-                AngelSources.Reset();
+                AngelModSources.Reset();
                 t.Check(AngelKit.Near(col.GetStatValue(fake, true, -1), 1f / 2f), "Mk. II: reload speed x1/2 (reloading takes twice as long): " + col.GetStatValue(fake, true, -1).ToString("0.###"));
                 var q1 = Keep(Put(map, T("DNDM_AngelCE_Quartermaster_MkIII"), r.Min + new IntVec3(18, 0, 8)));
                 t.Check(AngelKit.Near(col.GetStatValue(fake, true, -1), 1f / 3f), "Mk. III beside Mk. II: x1/3, the strongest counts");
@@ -329,7 +329,7 @@ namespace DNDM.Testing
             {
                 AngelCEModule.IsAmmoTest = null;
                 if (fake != null) DNDMStatRules.Remove("AngelCE.Reload");
-                AngelSources.Reset();
+                AngelModSources.Reset();
             }
         }
     }

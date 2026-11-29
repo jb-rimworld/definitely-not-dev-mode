@@ -703,6 +703,546 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroloss is removed.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Repair per pulse</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wound severity healed per android every 250 ticks.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelbodyOnFragility>Angel's Fragility Field</DNDM.Setting.dndm.angelbodyOnFragility>
+  <DNDM.Setting.dndm.angelbodyOnFragility.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelbodyOnFragility.Desc>
+  <DNDM.Setting.dndm.angelbodyOnClumsy>Angel's Clumsy Totem</DNDM.Setting.dndm.angelbodyOnClumsy>
+  <DNDM.Setting.dndm.angelbodyOnClumsy.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelbodyOnClumsy.Desc>
+  <DNDM.Setting.dndm.angelbodyOnPlague>Angel's Plague Censer</DNDM.Setting.dndm.angelbodyOnPlague>
+  <DNDM.Setting.dndm.angelbodyOnPlague.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelbodyOnPlague.Desc>
+  <DNDM.Setting.dndm.angelbodyOnStubbingStone>Angel's Stubbing Stones</DNDM.Setting.dndm.angelbodyOnStubbingStone>
+  <DNDM.Setting.dndm.angelbodyOnStubbingStone.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelbodyOnStubbingStone.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageI>Damage taken Mk. I</DNDM.Setting.dndm.angelbodyFragDamageI>
+  <DNDM.Setting.dndm.angelbodyFragDamageI.Desc>Colonists in range of the Fragility Field Mk. I take this many times the damage (default 1.5 / 2.5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageII>Damage taken Mk. II</DNDM.Setting.dndm.angelbodyFragDamageII>
+  <DNDM.Setting.dndm.angelbodyFragDamageII.Desc>Colonists in range of the Fragility Field Mk. II take this many times the damage (default 1.5 / 2.5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragDamageIII>Damage taken Mk. III</DNDM.Setting.dndm.angelbodyFragDamageIII>
+  <DNDM.Setting.dndm.angelbodyFragDamageIII.Desc>Colonists in range of the Fragility Field Mk. III take this many times the damage (default 1.5 / 2.5 / 5).</DNDM.Setting.dndm.angelbodyFragDamageIII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingI>Wound healing speed Mk. I</DNDM.Setting.dndm.angelbodyFragHealingI>
+  <DNDM.Setting.dndm.angelbodyFragHealingI.Desc>Colonists in range of the Fragility Field Mk. I heal wounds at this share of their normal speed (default 0.5 / 0.25 / 0.1).</DNDM.Setting.dndm.angelbodyFragHealingI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingII>Wound healing speed Mk. II</DNDM.Setting.dndm.angelbodyFragHealingII>
+  <DNDM.Setting.dndm.angelbodyFragHealingII.Desc>Colonists in range of the Fragility Field Mk. II heal wounds at this share of their normal speed (default 0.5 / 0.25 / 0.1).</DNDM.Setting.dndm.angelbodyFragHealingII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragHealingIII>Wound healing speed Mk. III</DNDM.Setting.dndm.angelbodyFragHealingIII>
+  <DNDM.Setting.dndm.angelbodyFragHealingIII.Desc>Colonists in range of the Fragility Field Mk. III heal wounds at this share of their normal speed (default 0.5 / 0.25 / 0.1).</DNDM.Setting.dndm.angelbodyFragHealingIII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusI>Reach Mk. I (0 = whole map)</DNDM.Setting.dndm.angelbodyFragRadiusI>
+  <DNDM.Setting.dndm.angelbodyFragRadiusI.Desc>Cells around the Fragility Field Mk. I whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyFragRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusII>Reach Mk. II (0 = whole map)</DNDM.Setting.dndm.angelbodyFragRadiusII>
+  <DNDM.Setting.dndm.angelbodyFragRadiusII.Desc>Cells around the Fragility Field Mk. II whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyFragRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyFragRadiusIII>Reach Mk. III (0 = whole map)</DNDM.Setting.dndm.angelbodyFragRadiusIII>
+  <DNDM.Setting.dndm.angelbodyFragRadiusIII.Desc>Cells around the Fragility Field Mk. III whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyFragRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkI>Work speed Mk. I</DNDM.Setting.dndm.angelbodyClumsyWorkI>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkI.Desc>Colonists in range of the Clumsy Totem Mk. I work at this share of their speed (default 0.75 / 0.5 / 0.25).</DNDM.Setting.dndm.angelbodyClumsyWorkI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkII>Work speed Mk. II</DNDM.Setting.dndm.angelbodyClumsyWorkII>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkII.Desc>Colonists in range of the Clumsy Totem Mk. II work at this share of their speed (default 0.75 / 0.5 / 0.25).</DNDM.Setting.dndm.angelbodyClumsyWorkII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkIII>Work speed Mk. III</DNDM.Setting.dndm.angelbodyClumsyWorkIII>
+  <DNDM.Setting.dndm.angelbodyClumsyWorkIII.Desc>Colonists in range of the Clumsy Totem Mk. III work at this share of their speed (default 0.75 / 0.5 / 0.25).</DNDM.Setting.dndm.angelbodyClumsyWorkIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipI>Manipulation lost Mk. I</DNDM.Setting.dndm.angelbodyClumsyManipI>
+  <DNDM.Setting.dndm.angelbodyClumsyManipI.Desc>Share of manipulation (dexterity) colonists in range of the Clumsy Totem Mk. I lose (default 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipII>Manipulation lost Mk. II</DNDM.Setting.dndm.angelbodyClumsyManipII>
+  <DNDM.Setting.dndm.angelbodyClumsyManipII.Desc>Share of manipulation (dexterity) colonists in range of the Clumsy Totem Mk. II lose (default 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyManipIII>Manipulation lost Mk. III</DNDM.Setting.dndm.angelbodyClumsyManipIII>
+  <DNDM.Setting.dndm.angelbodyClumsyManipIII.Desc>Share of manipulation (dexterity) colonists in range of the Clumsy Totem Mk. III lose (default 10 / 20 / 35 %).</DNDM.Setting.dndm.angelbodyClumsyManipIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityI>Quality levels lost Mk. I</DNDM.Setting.dndm.angelbodyClumsyQualityI>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityI.Desc>Everything colonists in range of the Clumsy Totem Mk. I craft or build comes out this many quality levels lower (default 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityII>Quality levels lost Mk. II</DNDM.Setting.dndm.angelbodyClumsyQualityII>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityII.Desc>Everything colonists in range of the Clumsy Totem Mk. II craft or build comes out this many quality levels lower (default 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityIII>Quality levels lost Mk. III</DNDM.Setting.dndm.angelbodyClumsyQualityIII>
+  <DNDM.Setting.dndm.angelbodyClumsyQualityIII.Desc>Everything colonists in range of the Clumsy Totem Mk. III craft or build comes out this many quality levels lower (default 1 / 2 / 3).</DNDM.Setting.dndm.angelbodyClumsyQualityIII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusI>Reach Mk. I (0 = whole map)</DNDM.Setting.dndm.angelbodyClumsyRadiusI>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusI.Desc>Cells around the Clumsy Totem Mk. I whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyClumsyRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusII>Reach Mk. II (0 = whole map)</DNDM.Setting.dndm.angelbodyClumsyRadiusII>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusII.Desc>Cells around the Clumsy Totem Mk. II whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyClumsyRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusIII>Reach Mk. III (0 = whole map)</DNDM.Setting.dndm.angelbodyClumsyRadiusIII>
+  <DNDM.Setting.dndm.angelbodyClumsyRadiusIII.Desc>Cells around the Clumsy Totem Mk. III whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyClumsyRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityI>Immunity gain speed Mk. I</DNDM.Setting.dndm.angelbodyPlagueImmunityI>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityI.Desc>Colonists in range of the Plague Censer Mk. I build immunity at this share of their speed (default 0.7 / 0.5 / 0.25).</DNDM.Setting.dndm.angelbodyPlagueImmunityI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityII>Immunity gain speed Mk. II</DNDM.Setting.dndm.angelbodyPlagueImmunityII>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityII.Desc>Colonists in range of the Plague Censer Mk. II build immunity at this share of their speed (default 0.7 / 0.5 / 0.25).</DNDM.Setting.dndm.angelbodyPlagueImmunityII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityIII>Immunity gain speed Mk. III</DNDM.Setting.dndm.angelbodyPlagueImmunityIII>
+  <DNDM.Setting.dndm.angelbodyPlagueImmunityIII.Desc>Colonists in range of the Plague Censer Mk. III build immunity at this share of their speed (default 0.7 / 0.5 / 0.25).</DNDM.Setting.dndm.angelbodyPlagueImmunityIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysI>Days between diseases Mk. I</DNDM.Setting.dndm.angelbodyPlagueDaysI>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysI.Desc>Every this many days one colonist in range of the Plague Censer Mk. I catches a disease (default 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysII>Days between diseases Mk. II</DNDM.Setting.dndm.angelbodyPlagueDaysII>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysII.Desc>Every this many days one colonist in range of the Plague Censer Mk. II catches a disease (default 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysIII>Days between diseases Mk. III</DNDM.Setting.dndm.angelbodyPlagueDaysIII>
+  <DNDM.Setting.dndm.angelbodyPlagueDaysIII.Desc>Every this many days one colonist in range of the Plague Censer Mk. III catches a disease (default 5 / 3 / 1).</DNDM.Setting.dndm.angelbodyPlagueDaysIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusI>Reach Mk. I (0 = whole map)</DNDM.Setting.dndm.angelbodyPlagueRadiusI>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusI.Desc>Cells around the Plague Censer Mk. I whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyPlagueRadiusI.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusII>Reach Mk. II (0 = whole map)</DNDM.Setting.dndm.angelbodyPlagueRadiusII>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusII.Desc>Cells around the Plague Censer Mk. II whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyPlagueRadiusII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusIII>Reach Mk. III (0 = whole map)</DNDM.Setting.dndm.angelbodyPlagueRadiusIII>
+  <DNDM.Setting.dndm.angelbodyPlagueRadiusIII.Desc>Cells around the Plague Censer Mk. III whose colonists are affected; 0 reaches the whole map.</DNDM.Setting.dndm.angelbodyPlagueRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier>Deadly diseases from Mk.</DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier>
+  <DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier.Desc>From this Mk. on the censer may also hand out plague and malaria (4 = never; default 3). Below that: flu, gut worms, muscle parasites, sleeping sickness and whatever other mods add.</DNDM.Setting.dndm.angelbodyPlagueDeadlyFromTier.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageI>Damage per stub Mk. I</DNDM.Setting.dndm.angelbodyStubDamageI>
+  <DNDM.Setting.dndm.angelbodyStubDamageI.Desc>Blunt damage on a foot or toe when a colonist stubs it on the Stubbing Stones Mk. I (default 0.5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageI.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageII>Damage per stub Mk. II</DNDM.Setting.dndm.angelbodyStubDamageII>
+  <DNDM.Setting.dndm.angelbodyStubDamageII.Desc>Blunt damage on a foot or toe when a colonist stubs it on the Stubbing Stones Mk. II (default 0.5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubDamageIII>Damage per stub Mk. III</DNDM.Setting.dndm.angelbodyStubDamageIII>
+  <DNDM.Setting.dndm.angelbodyStubDamageIII.Desc>Blunt damage on a foot or toe when a colonist stubs it on the Stubbing Stones Mk. III (default 0.5 / 1 / 2).</DNDM.Setting.dndm.angelbodyStubDamageIII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceI>Chance per tile Mk. I</DNDM.Setting.dndm.angelbodyStubChanceI>
+  <DNDM.Setting.dndm.angelbodyStubChanceI.Desc>Chance that a colonist stubs a toe each time it steps onto a tile of the Stubbing Stones Mk. I (default 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceI.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceII>Chance per tile Mk. II</DNDM.Setting.dndm.angelbodyStubChanceII>
+  <DNDM.Setting.dndm.angelbodyStubChanceII.Desc>Chance that a colonist stubs a toe each time it steps onto a tile of the Stubbing Stones Mk. II (default 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceII.Desc>
+  <DNDM.Setting.dndm.angelbodyStubChanceIII>Chance per tile Mk. III</DNDM.Setting.dndm.angelbodyStubChanceIII>
+  <DNDM.Setting.dndm.angelbodyStubChanceIII.Desc>Chance that a colonist stubs a toe each time it steps onto a tile of the Stubbing Stones Mk. III (default 5 / 10 / 25 %).</DNDM.Setting.dndm.angelbodyStubChanceIII.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare1>Mk. I: ammunition taken a day</DNDM.Setting.dndm.angelceAuditShare1>
+  <DNDM.Setting.dndm.angelceAuditShare1.Desc>Share of every ammunition stack on the map that vanishes "for audit" at midnight while a Quartermaster Mk. I works (default 3 %).</DNDM.Setting.dndm.angelceAuditShare1.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare2>Mk. II: ammunition taken a day</DNDM.Setting.dndm.angelceAuditShare2>
+  <DNDM.Setting.dndm.angelceAuditShare2.Desc>Share of every ammunition stack on the map that vanishes "for audit" at midnight while a Quartermaster Mk. II works (default 8 %).</DNDM.Setting.dndm.angelceAuditShare2.Desc>
+  <DNDM.Setting.dndm.angelceAuditShare3>Mk. III: ammunition taken a day</DNDM.Setting.dndm.angelceAuditShare3>
+  <DNDM.Setting.dndm.angelceAuditShare3.Desc>Share of every ammunition stack on the map that vanishes "for audit" at midnight while a Quartermaster Mk. III works (default 20 %).</DNDM.Setting.dndm.angelceAuditShare3.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower1>Mk. I: reloading takes x</DNDM.Setting.dndm.angelceReloadSlower1>
+  <DNDM.Setting.dndm.angelceReloadSlower1.Desc>How many times longer your colonists need to reload while a Quartermaster Mk. I works on the map (default 1.5).</DNDM.Setting.dndm.angelceReloadSlower1.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower2>Mk. II: reloading takes x</DNDM.Setting.dndm.angelceReloadSlower2>
+  <DNDM.Setting.dndm.angelceReloadSlower2.Desc>How many times longer your colonists need to reload while a Quartermaster Mk. II works on the map (default 2).</DNDM.Setting.dndm.angelceReloadSlower2.Desc>
+  <DNDM.Setting.dndm.angelceReloadSlower3>Mk. III: reloading takes x</DNDM.Setting.dndm.angelceReloadSlower3>
+  <DNDM.Setting.dndm.angelceReloadSlower3.Desc>How many times longer your colonists need to reload while a Quartermaster Mk. III works on the map (default 3).</DNDM.Setting.dndm.angelceReloadSlower3.Desc>
+  <DNDM.Setting.dndm.angelceAuditCarried>Audit what colonists carry</DNDM.Setting.dndm.angelceAuditCarried>
+  <DNDM.Setting.dndm.angelceAuditCarried.Desc>Off (default): only ammunition lying around or in storage vanishes; on: what your colonists carry in their inventory is audited too.</DNDM.Setting.dndm.angelceAuditCarried.Desc>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette>Angel's Etiquette Board</DNDM.Setting.dndm.angelcrownOnEtiquette>
+  <DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelcrownOnEtiquette.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk1>Mk. I: room impressiveness needed x</DNDM.Setting.dndm.angelcrownRoomMk1>
+  <DNDM.Setting.dndm.angelcrownRoomMk1.Desc>Royal throne room and bedroom impressiveness requirements on the board's map are multiplied by this (rounded up); precept rooms are not touched.</DNDM.Setting.dndm.angelcrownRoomMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk2>Mk. II: room impressiveness needed x</DNDM.Setting.dndm.angelcrownRoomMk2>
+  <DNDM.Setting.dndm.angelcrownRoomMk2.Desc>Royal throne room and bedroom impressiveness requirements on the board's map are multiplied by this (rounded up); precept rooms are not touched.</DNDM.Setting.dndm.angelcrownRoomMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownRoomMk3>Mk. III: room impressiveness needed x</DNDM.Setting.dndm.angelcrownRoomMk3>
+  <DNDM.Setting.dndm.angelcrownRoomMk3.Desc>Royal throne room and bedroom impressiveness requirements on the board's map are multiplied by this (rounded up); precept rooms are not touched.</DNDM.Setting.dndm.angelcrownRoomMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodScale>Title mood penalties: share of the Angel's factor</DNDM.Setting.dndm.angelcrownMoodScale>
+  <DNDM.Setting.dndm.angelcrownMoodScale.Desc>Negative title thoughts (apparel, throne room, bedroom, food, decrees) of your colonists are multiplied by the Angel's factor of the board's tier times this (1 = x3 / x5 / x10 with the default factors; 0 = no change).</DNDM.Setting.dndm.angelcrownMoodScale.Desc>
+  <DNDM.Setting.dndm.angelcrownMoodCap>Title mood penalties: at most (per thought)</DNDM.Setting.dndm.angelcrownMoodCap>
+  <DNDM.Setting.dndm.angelcrownMoodCap.Desc>No single title thought costs more mood than this through the board; a thought that was already worse stays as it was (0 = no limit).</DNDM.Setting.dndm.angelcrownMoodCap.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk1>Mk. I: permit cooldowns x</DNDM.Setting.dndm.angelcrownPermitMk1>
+  <DNDM.Setting.dndm.angelcrownPermitMk1.Desc>While a board of this tier stands on one of your home maps, every royal permit of your colonists takes this many times as long to be ready again.</DNDM.Setting.dndm.angelcrownPermitMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk2>Mk. II: permit cooldowns x</DNDM.Setting.dndm.angelcrownPermitMk2>
+  <DNDM.Setting.dndm.angelcrownPermitMk2.Desc>While a board of this tier stands on one of your home maps, every royal permit of your colonists takes this many times as long to be ready again.</DNDM.Setting.dndm.angelcrownPermitMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPermitMk3>Mk. III: permit cooldowns x</DNDM.Setting.dndm.angelcrownPermitMk3>
+  <DNDM.Setting.dndm.angelcrownPermitMk3.Desc>While a board of this tier stands on one of your home maps, every royal permit of your colonists takes this many times as long to be ready again.</DNDM.Setting.dndm.angelcrownPermitMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownOnStatic>Angel's Psychic Static</DNDM.Setting.dndm.angelcrownOnStatic>
+  <DNDM.Setting.dndm.angelcrownOnStatic.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelcrownOnStatic.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1>Mk. I: psyfocus falls x</DNDM.Setting.dndm.angelcrownPsyfocusMk1>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>Psyfocus of your colonists on the pylon's map falls this many times as fast (meditation still fills it as usual).</DNDM.Setting.dndm.angelcrownPsyfocusMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2>Mk. II: psyfocus falls x</DNDM.Setting.dndm.angelcrownPsyfocusMk2>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>Psyfocus of your colonists on the pylon's map falls this many times as fast (meditation still fills it as usual).</DNDM.Setting.dndm.angelcrownPsyfocusMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3>Mk. III: psyfocus falls x</DNDM.Setting.dndm.angelcrownPsyfocusMk3>
+  <DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>Psyfocus of your colonists on the pylon's map falls this many times as fast (meditation still fills it as usual).</DNDM.Setting.dndm.angelcrownPsyfocusMk3.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk1>Mk. I: neural heat recovery</DNDM.Setting.dndm.angelcrownHeatMk1>
+  <DNDM.Setting.dndm.angelcrownHeatMk1.Desc>Share of the usual neural heat recovery your colonists keep on the pylon's map (100 % = no change).</DNDM.Setting.dndm.angelcrownHeatMk1.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk2>Mk. II: neural heat recovery</DNDM.Setting.dndm.angelcrownHeatMk2>
+  <DNDM.Setting.dndm.angelcrownHeatMk2.Desc>Share of the usual neural heat recovery your colonists keep on the pylon's map (100 % = no change).</DNDM.Setting.dndm.angelcrownHeatMk2.Desc>
+  <DNDM.Setting.dndm.angelcrownHeatMk3>Mk. III: neural heat recovery</DNDM.Setting.dndm.angelcrownHeatMk3>
+  <DNDM.Setting.dndm.angelcrownHeatMk3.Desc>Share of the usual neural heat recovery your colonists keep on the pylon's map (100 % = no change).</DNDM.Setting.dndm.angelcrownHeatMk3.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1>Mk. I: bladder and hygiene fall x</DNDM.Setting.dndm.angeldbhLeakFactor1>
+  <DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>How many times faster the bladder and hygiene of your colonists fall while a Leaky Pipe Mk. I works on the map (default 1.5). The strongest pipe counts, pipes never add up.</DNDM.Setting.dndm.angeldbhLeakFactor1.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2>Mk. II: bladder and hygiene fall x</DNDM.Setting.dndm.angeldbhLeakFactor2>
+  <DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>How many times faster the bladder and hygiene of your colonists fall while a Leaky Pipe Mk. II works on the map (default 2.5). The strongest pipe counts, pipes never add up.</DNDM.Setting.dndm.angeldbhLeakFactor2.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3>Mk. III: bladder and hygiene fall x</DNDM.Setting.dndm.angeldbhLeakFactor3>
+  <DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>How many times faster the bladder and hygiene of your colonists fall while a Leaky Pipe Mk. III works on the map (default 4). The strongest pipe counts, pipes never add up.</DNDM.Setting.dndm.angeldbhLeakFactor3.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakBladder>Affects the bladder</DNDM.Setting.dndm.angeldbhLeakBladder>
+  <DNDM.Setting.dndm.angeldbhLeakBladder.Desc>The pipe speeds up the bladder need; off leaves it to Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakBladder.Desc>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene>Affects hygiene</DNDM.Setting.dndm.angeldbhLeakHygiene>
+  <DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>The pipe speeds up the hygiene need; off leaves it to Dubs Bad Hygiene.</DNDM.Setting.dndm.angeldbhLeakHygiene.Desc>
+  <DNDM.Setting.dndm.angeldecayOnRust>Angel's Rust Halo</DNDM.Setting.dndm.angeldecayOnRust>
+  <DNDM.Setting.dndm.angeldecayOnRust.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angeldecayOnRust.Desc>
+  <DNDM.Setting.dndm.angeldecayOnBlight>Angel's Blight Lamp</DNDM.Setting.dndm.angeldecayOnBlight>
+  <DNDM.Setting.dndm.angeldecayOnBlight.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angeldecayOnBlight.Desc>
+  <DNDM.Setting.dndm.angeldecayOnSpark>Angel's Spark Font</DNDM.Setting.dndm.angeldecayOnSpark>
+  <DNDM.Setting.dndm.angeldecayOnSpark.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angeldecayOnSpark.Desc>
+  <DNDM.Setting.dndm.angeldecayOnWildness>Angel's Wildness Whistle</DNDM.Setting.dndm.angeldecayOnWildness>
+  <DNDM.Setting.dndm.angeldecayOnWildness.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angeldecayOnWildness.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusI>Reach Mk. I (0 = whole map)</DNDM.Setting.dndm.angeldecayRustRadiusI>
+  <DNDM.Setting.dndm.angeldecayRustRadiusI.Desc>Cells around the Rust Halo Mk. I whose things rust; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayRustRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusII>Reach Mk. II (0 = whole map)</DNDM.Setting.dndm.angeldecayRustRadiusII>
+  <DNDM.Setting.dndm.angeldecayRustRadiusII.Desc>Cells around the Rust Halo Mk. II whose things rust; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayRustRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRadiusIII>Reach Mk. III (0 = whole map)</DNDM.Setting.dndm.angeldecayRustRadiusIII>
+  <DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>Cells around the Rust Halo Mk. III whose things rust; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI>Deterioration x Mk. I</DNDM.Setting.dndm.angeldecayRustDeteriorationI>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>Items in range of the Rust Halo Mk. I deteriorate this many times as fast, also indoors under a roof (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII>Deterioration x Mk. II</DNDM.Setting.dndm.angeldecayRustDeteriorationII>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>Items in range of the Rust Halo Mk. II deteriorate this many times as fast, also indoors under a roof (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII>Deterioration x Mk. III</DNDM.Setting.dndm.angeldecayRustDeteriorationIII>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>Items in range of the Rust Halo Mk. III deteriorate this many times as fast, also indoors under a roof (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotI>Food rot x Mk. I</DNDM.Setting.dndm.angeldecayRustRotI>
+  <DNDM.Setting.dndm.angeldecayRustRotI.Desc>Food and corpses in range of the Rust Halo Mk. I rot this many times as fast (default 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotII>Food rot x Mk. II</DNDM.Setting.dndm.angeldecayRustRotII>
+  <DNDM.Setting.dndm.angeldecayRustRotII.Desc>Food and corpses in range of the Rust Halo Mk. II rot this many times as fast (default 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustRotIII>Food rot x Mk. III</DNDM.Setting.dndm.angeldecayRustRotIII>
+  <DNDM.Setting.dndm.angeldecayRustRotIII.Desc>Food and corpses in range of the Rust Halo Mk. III rot this many times as fast (default 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustBuildings>Buildings rust too</DNDM.Setting.dndm.angeldecayRustBuildings>
+  <DNDM.Setting.dndm.angeldecayRustBuildings.Desc>Vanilla buildings never deteriorate; with this on every building of yours in range loses hit points slowly. Off: only items and food are affected.</DNDM.Setting.dndm.angeldecayRustBuildings.Desc>
+  <DNDM.Setting.dndm.angeldecayRustBuildingBase>Building wear at x1 (HP a day)</DNDM.Setting.dndm.angeldecayRustBuildingBase>
+  <DNDM.Setting.dndm.angeldecayRustBuildingBase.Desc>Hit points per day a building in range loses at factor x1, times the deterioration factor of the tier (default 0.5 gives 1.5 / 5 / 15 a day).</DNDM.Setting.dndm.angeldecayRustBuildingBase.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusI>Reach Mk. I (0 = whole map)</DNDM.Setting.dndm.angeldecayBlightRadiusI>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusI.Desc>Cells around the Blight Lamp Mk. I whose plants suffer; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayBlightRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusII>Reach Mk. II (0 = whole map)</DNDM.Setting.dndm.angeldecayBlightRadiusII>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusII.Desc>Cells around the Blight Lamp Mk. II whose plants suffer; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayBlightRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusIII>Reach Mk. III (0 = whole map)</DNDM.Setting.dndm.angeldecayBlightRadiusIII>
+  <DNDM.Setting.dndm.angeldecayBlightRadiusIII.Desc>Cells around the Blight Lamp Mk. III whose plants suffer; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayBlightRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthI>Growth speed Mk. I</DNDM.Setting.dndm.angeldecayBlightGrowthI>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthI.Desc>Plants in range of the Blight Lamp Mk. I grow at this share of their speed (default 0.6 / 0.3 / 0.1).</DNDM.Setting.dndm.angeldecayBlightGrowthI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthII>Growth speed Mk. II</DNDM.Setting.dndm.angeldecayBlightGrowthII>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthII.Desc>Plants in range of the Blight Lamp Mk. II grow at this share of their speed (default 0.6 / 0.3 / 0.1).</DNDM.Setting.dndm.angeldecayBlightGrowthII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthIII>Growth speed Mk. III</DNDM.Setting.dndm.angeldecayBlightGrowthIII>
+  <DNDM.Setting.dndm.angeldecayBlightGrowthIII.Desc>Plants in range of the Blight Lamp Mk. III grow at this share of their speed (default 0.6 / 0.3 / 0.1).</DNDM.Setting.dndm.angeldecayBlightGrowthIII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysI>Days between blight Mk. I</DNDM.Setting.dndm.angeldecayBlightDaysI>
+  <DNDM.Setting.dndm.angeldecayBlightDaysI.Desc>Every this many days one sown crop in range of the Blight Lamp Mk. I catches blight (default 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysI.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysII>Days between blight Mk. II</DNDM.Setting.dndm.angeldecayBlightDaysII>
+  <DNDM.Setting.dndm.angeldecayBlightDaysII.Desc>Every this many days one sown crop in range of the Blight Lamp Mk. II catches blight (default 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysII.Desc>
+  <DNDM.Setting.dndm.angeldecayBlightDaysIII>Days between blight Mk. III</DNDM.Setting.dndm.angeldecayBlightDaysIII>
+  <DNDM.Setting.dndm.angeldecayBlightDaysIII.Desc>Every this many days one sown crop in range of the Blight Lamp Mk. III catches blight (default 3 / 2 / 1).</DNDM.Setting.dndm.angeldecayBlightDaysIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysI>Days between short circuits Mk. I</DNDM.Setting.dndm.angeldecaySparkDaysI>
+  <DNDM.Setting.dndm.angeldecaySparkDaysI.Desc>Every this many days the Spark Font Mk. I short-circuits a powered conduit of the map (default 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysI.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysII>Days between short circuits Mk. II</DNDM.Setting.dndm.angeldecaySparkDaysII>
+  <DNDM.Setting.dndm.angeldecaySparkDaysII.Desc>Every this many days the Spark Font Mk. II short-circuits a powered conduit of the map (default 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkDaysIII>Days between short circuits Mk. III</DNDM.Setting.dndm.angeldecaySparkDaysIII>
+  <DNDM.Setting.dndm.angeldecaySparkDaysIII.Desc>Every this many days the Spark Font Mk. III short-circuits a powered conduit of the map (default 5 / 2 / 1).</DNDM.Setting.dndm.angeldecaySparkDaysIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusI>Fire reach Mk. I</DNDM.Setting.dndm.angeldecaySparkRadiusI>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusI.Desc>Cells around the Spark Font Mk. I in which its small fires start (default 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusII>Fire reach Mk. II</DNDM.Setting.dndm.angeldecaySparkRadiusII>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusII.Desc>Cells around the Spark Font Mk. II in which its small fires start (default 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusIII>Fire reach Mk. III</DNDM.Setting.dndm.angeldecaySparkRadiusIII>
+  <DNDM.Setting.dndm.angeldecaySparkRadiusIII.Desc>Cells around the Spark Font Mk. III in which its small fires start (default 10 / 14 / 20).</DNDM.Setting.dndm.angeldecaySparkRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkFireDays>Days between small fires (0 = none)</DNDM.Setting.dndm.angeldecaySparkFireDays>
+  <DNDM.Setting.dndm.angeldecaySparkFireDays.Desc>From the tier below, the Spark Font also starts a small fire on a flammable tile in reach this often (default 1 day).</DNDM.Setting.dndm.angeldecaySparkFireDays.Desc>
+  <DNDM.Setting.dndm.angeldecaySparkFireFromTier>Fires from Mk.</DNDM.Setting.dndm.angeldecaySparkFireFromTier>
+  <DNDM.Setting.dndm.angeldecaySparkFireFromTier.Desc>From this Mk. on the Spark Font also starts small fires (4 = never; default 3).</DNDM.Setting.dndm.angeldecaySparkFireFromTier.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusI>Reach Mk. I (0 = whole map)</DNDM.Setting.dndm.angeldecayWildRadiusI>
+  <DNDM.Setting.dndm.angeldecayWildRadiusI.Desc>Cells around the Wildness Whistle Mk. I whose tame animals forget; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayWildRadiusI.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusII>Reach Mk. II (0 = whole map)</DNDM.Setting.dndm.angeldecayWildRadiusII>
+  <DNDM.Setting.dndm.angeldecayWildRadiusII.Desc>Cells around the Wildness Whistle Mk. II whose tame animals forget; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayWildRadiusII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRadiusIII>Reach Mk. III (0 = whole map)</DNDM.Setting.dndm.angeldecayWildRadiusIII>
+  <DNDM.Setting.dndm.angeldecayWildRadiusIII.Desc>Cells around the Wildness Whistle Mk. III whose tame animals forget; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayWildRadiusIII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildForgetDays>Days between forgetting</DNDM.Setting.dndm.angeldecayWildForgetDays>
+  <DNDM.Setting.dndm.angeldecayWildForgetDays.Desc>Every this many days each tame animal in range forgets one step of its training (default 1).</DNDM.Setting.dndm.angeldecayWildForgetDays.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeI>Revenge chance x Mk. I</DNDM.Setting.dndm.angeldecayWildRevengeI>
+  <DNDM.Setting.dndm.angeldecayWildRevengeI.Desc>The chance that a hurt wild animal goes manhunter is multiplied by this, on the whole map, while a Wildness Whistle Mk. I stands (default 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeI.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeII>Revenge chance x Mk. II</DNDM.Setting.dndm.angeldecayWildRevengeII>
+  <DNDM.Setting.dndm.angeldecayWildRevengeII.Desc>The chance that a hurt wild animal goes manhunter is multiplied by this, on the whole map, while a Wildness Whistle Mk. II stands (default 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildRevengeIII>Revenge chance x Mk. III</DNDM.Setting.dndm.angeldecayWildRevengeIII>
+  <DNDM.Setting.dndm.angeldecayWildRevengeIII.Desc>The chance that a hurt wild animal goes manhunter is multiplied by this, on the whole map, while a Wildness Whistle Mk. III stands (default 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayWildRevengeIII.Desc>
+  <DNDM.Setting.dndm.angeldecayWildManhunterChance>Manhunter chance per animal</DNDM.Setting.dndm.angeldecayWildManhunterChance>
+  <DNDM.Setting.dndm.angeldecayWildManhunterChance.Desc>Each time animals forget, every tame animal in range has this chance of going manhunter (default 2 %).</DNDM.Setting.dndm.angeldecayWildManhunterChance.Desc>
+  <DNDM.Setting.dndm.angeldecayWildManhunterFromTier>Manhunter from Mk.</DNDM.Setting.dndm.angeldecayWildManhunterFromTier>
+  <DNDM.Setting.dndm.angeldecayWildManhunterFromTier.Desc>From this Mk. on tame animals may go manhunter (4 = never; default 3).</DNDM.Setting.dndm.angeldecayWildManhunterFromTier.Desc>
+  <DNDM.Setting.dndm.angelfaithOnHeresy>Angel's Heresy Pulpit</DNDM.Setting.dndm.angelfaithOnHeresy>
+  <DNDM.Setting.dndm.angelfaithOnHeresy.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelfaithOnHeresy.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1>Mk. I: certainty lost per day</DNDM.Setting.dndm.angelfaithCertaintyMk1>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>Certainty in their own ideoligion your colonists and slaves on the pulpit's map lose every day.</DNDM.Setting.dndm.angelfaithCertaintyMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2>Mk. II: certainty lost per day</DNDM.Setting.dndm.angelfaithCertaintyMk2>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>Certainty in their own ideoligion your colonists and slaves on the pulpit's map lose every day.</DNDM.Setting.dndm.angelfaithCertaintyMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3>Mk. III: certainty lost per day</DNDM.Setting.dndm.angelfaithCertaintyMk3>
+  <DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>Certainty in their own ideoligion your colonists and slaves on the pulpit's map lose every day.</DNDM.Setting.dndm.angelfaithCertaintyMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor>Certainty floor</DNDM.Setting.dndm.angelfaithCertaintyFloor>
+  <DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>The pulpit never takes certainty below this; conversions by other believers can still go lower, as in vanilla.</DNDM.Setting.dndm.angelfaithCertaintyFloor.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertOften>Other believers try to convert more often</DNDM.Setting.dndm.angelfaithConvertOften>
+  <DNDM.Setting.dndm.angelfaithConvertOften.Desc>On a map with a pulpit, pawns of another ideoligion pick a conversion attempt on your colonists more often (factor per tier below).</DNDM.Setting.dndm.angelfaithConvertOften.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk1>Mk. I: conversion attempts x</DNDM.Setting.dndm.angelfaithConvertMk1>
+  <DNDM.Setting.dndm.angelfaithConvertMk1.Desc>How many times as often other believers try to convert your colonists on the pulpit's map.</DNDM.Setting.dndm.angelfaithConvertMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk2>Mk. II: conversion attempts x</DNDM.Setting.dndm.angelfaithConvertMk2>
+  <DNDM.Setting.dndm.angelfaithConvertMk2.Desc>How many times as often other believers try to convert your colonists on the pulpit's map.</DNDM.Setting.dndm.angelfaithConvertMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithConvertMk3>Mk. III: conversion attempts x</DNDM.Setting.dndm.angelfaithConvertMk3>
+  <DNDM.Setting.dndm.angelfaithConvertMk3.Desc>How many times as often other believers try to convert your colonists on the pulpit's map.</DNDM.Setting.dndm.angelfaithConvertMk3.Desc>
+  <DNDM.Setting.dndm.angelfaithOnSchism>Angel's Schism Stone</DNDM.Setting.dndm.angelfaithOnSchism>
+  <DNDM.Setting.dndm.angelfaithOnSchism.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelfaithOnSchism.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodScale>Precept mood penalties: share of the Angel's factor</DNDM.Setting.dndm.angelfaithMoodScale>
+  <DNDM.Setting.dndm.angelfaithMoodScale.Desc>Negative thoughts from precepts of your colonists' own ideoligion are multiplied by the Angel's factor of the stone's tier times this (1 = x3 / x5 / x10 with the default factors; 0 = no change).</DNDM.Setting.dndm.angelfaithMoodScale.Desc>
+  <DNDM.Setting.dndm.angelfaithMoodCap>Precept mood penalties: at most (per thought)</DNDM.Setting.dndm.angelfaithMoodCap>
+  <DNDM.Setting.dndm.angelfaithMoodCap.Desc>No single precept thought costs more mood than this through the stone; a thought that was already worse stays as it was (0 = no limit).</DNDM.Setting.dndm.angelfaithMoodCap.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk1>Mk. I: ritual quality minus</DNDM.Setting.dndm.angelfaithRitualMk1>
+  <DNDM.Setting.dndm.angelfaithRitualMk1.Desc>Points of quality every ritual on the stone's map loses at the end (never below the ritual's minimum); the ritual window shows it.</DNDM.Setting.dndm.angelfaithRitualMk1.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk2>Mk. II: ritual quality minus</DNDM.Setting.dndm.angelfaithRitualMk2>
+  <DNDM.Setting.dndm.angelfaithRitualMk2.Desc>Points of quality every ritual on the stone's map loses at the end (never below the ritual's minimum); the ritual window shows it.</DNDM.Setting.dndm.angelfaithRitualMk2.Desc>
+  <DNDM.Setting.dndm.angelfaithRitualMk3>Mk. III: ritual quality minus</DNDM.Setting.dndm.angelfaithRitualMk3>
+  <DNDM.Setting.dndm.angelfaithRitualMk3.Desc>Points of quality every ritual on the stone's map loses at the end (never below the ritual's minimum); the ritual window shows it.</DNDM.Setting.dndm.angelfaithRitualMk3.Desc>
+  <DNDM.Setting.dndm.angelgenesOnMutation>Angel's Mutation Chamber</DNDM.Setting.dndm.angelgenesOnMutation>
+  <DNDM.Setting.dndm.angelgenesOnMutation.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgenesOnMutation.Desc>
+  <DNDM.Setting.dndm.angelgenesOnSmog>Angel's Smog Stack</DNDM.Setting.dndm.angelgenesOnSmog>
+  <DNDM.Setting.dndm.angelgenesOnSmog.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgenesOnSmog.Desc>
+  <DNDM.Setting.dndm.angelgenesOnLeech>Angel's Bandwidth Leech</DNDM.Setting.dndm.angelgenesOnLeech>
+  <DNDM.Setting.dndm.angelgenesOnLeech.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgenesOnLeech.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1>Bad genes per use, Mk. I</DNDM.Setting.dndm.angelgenesMutationGenes1>
+  <DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>How many random bad genes one use of a Mk. I chamber writes into the picked pawn (fewer if they already have the rest).</DNDM.Setting.dndm.angelgenesMutationGenes1.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2>Bad genes per use, Mk. II</DNDM.Setting.dndm.angelgenesMutationGenes2>
+  <DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>How many random bad genes one use of a Mk. II chamber writes into the picked pawn (fewer if they already have the rest).</DNDM.Setting.dndm.angelgenesMutationGenes2.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3>Bad genes per use, Mk. III</DNDM.Setting.dndm.angelgenesMutationGenes3>
+  <DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>How many random bad genes one use of a Mk. III chamber writes into the picked pawn (fewer if they already have the rest).</DNDM.Setting.dndm.angelgenesMutationGenes3.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes>Also bad genes of other mods</DNDM.Setting.dndm.angelgenesMutationModGenes>
+  <DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>On (default): every gene with a metabolism bonus counts as a flaw, also those of other mods; off: only official genes.</DNDM.Setting.dndm.angelgenesMutationModGenes.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners>Prisoners and slaves can be picked</DNDM.Setting.dndm.angelgenesMutationPrisoners>
+  <DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>On (default): the chamber also improves prisoners and slaves of the colony.</DNDM.Setting.dndm.angelgenesMutationPrisoners.Desc>
+  <DNDM.Setting.dndm.angelgenesMutationMood>Mood memory "angelically improved"</DNDM.Setting.dndm.angelgenesMutationMood>
+  <DNDM.Setting.dndm.angelgenesMutationMood.Desc>On (default): the improved pawn feels it for 5 days (-4 / -8 / -15 mood by the chamber's tier).</DNDM.Setting.dndm.angelgenesMutationMood.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>Polluted cells a day, Mk. I</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>Cells a Mk. I stack pollutes per day, nearest first (default 3).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay1.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>Polluted cells a day, Mk. II</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>Cells a Mk. II stack pollutes per day, nearest first (default 8).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay2.Desc>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>Polluted cells a day, Mk. III</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3>
+  <DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>Cells a Mk. III stack pollutes per day, nearest first (default 20).</DNDM.Setting.dndm.angelgenesSmogCellsPerDay3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1>Bandwidth taken, Mk. I</DNDM.Setting.dndm.angelgenesLeechBandwidth1>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>Mech bandwidth every mechanitor of yours on the map loses to a Mk. I leech (default 2).</DNDM.Setting.dndm.angelgenesLeechBandwidth1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2>Bandwidth taken, Mk. II</DNDM.Setting.dndm.angelgenesLeechBandwidth2>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>Mech bandwidth every mechanitor of yours on the map loses to a Mk. II leech (default 5).</DNDM.Setting.dndm.angelgenesLeechBandwidth2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3>Bandwidth taken, Mk. III</DNDM.Setting.dndm.angelgenesLeechBandwidth3>
+  <DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>Mech bandwidth every mechanitor of yours on the map loses to a Mk. III leech (default 10).</DNDM.Setting.dndm.angelgenesLeechBandwidth3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1>Mech work speed, Mk. I</DNDM.Setting.dndm.angelgenesLeechWorkFactor1>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>Global work speed of your mechs on a map with a Mk. I leech (default 80 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor1.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2>Mech work speed, Mk. II</DNDM.Setting.dndm.angelgenesLeechWorkFactor2>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>Global work speed of your mechs on a map with a Mk. II leech (default 60 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor2.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3>Mech work speed, Mk. III</DNDM.Setting.dndm.angelgenesLeechWorkFactor3>
+  <DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>Global work speed of your mechs on a map with a Mk. III leech (default 40 %).</DNDM.Setting.dndm.angelgenesLeechWorkFactor3.Desc>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed>Only spare bandwidth</DNDM.Setting.dndm.angelgenesLeechKeepUsed>
+  <DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>On (default): the leech never takes bandwidth that controlled mechs use, so nobody loses a mech to it; off: it takes everything, and mechs without bandwidth lose their overseer.</DNDM.Setting.dndm.angelgenesLeechKeepUsed.Desc>
+  <DNDM.Setting.dndm.angelgravshipOnSnag>Angel's Gravity Snag</DNDM.Setting.dndm.angelgravshipOnSnag>
+  <DNDM.Setting.dndm.angelgravshipOnSnag.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelgravshipOnSnag.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1>Mk. I: engine cooldown x</DNDM.Setting.dndm.angelgravshipCooldownMk1>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>After a launch from the snag's map the grav engine needs this many times as long before it can launch again.</DNDM.Setting.dndm.angelgravshipCooldownMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2>Mk. II: engine cooldown x</DNDM.Setting.dndm.angelgravshipCooldownMk2>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>After a launch from the snag's map the grav engine needs this many times as long before it can launch again.</DNDM.Setting.dndm.angelgravshipCooldownMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3>Mk. III: engine cooldown x</DNDM.Setting.dndm.angelgravshipCooldownMk3>
+  <DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>After a launch from the snag's map the grav engine needs this many times as long before it can launch again.</DNDM.Setting.dndm.angelgravshipCooldownMk3.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1>Mk. I: fuel per flight x</DNDM.Setting.dndm.angelgravshipFuelMk1>
+  <DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>A flight from the snag's map burns this many times the fuel; range and cost in the destination picker follow.</DNDM.Setting.dndm.angelgravshipFuelMk1.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2>Mk. II: fuel per flight x</DNDM.Setting.dndm.angelgravshipFuelMk2>
+  <DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>A flight from the snag's map burns this many times the fuel; range and cost in the destination picker follow.</DNDM.Setting.dndm.angelgravshipFuelMk2.Desc>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3>Mk. III: fuel per flight x</DNDM.Setting.dndm.angelgravshipFuelMk3>
+  <DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>A flight from the snag's map burns this many times the fuel; range and cost in the destination picker follow.</DNDM.Setting.dndm.angelgravshipFuelMk3.Desc>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor>Angel's Feather Floor</DNDM.Setting.dndm.angelhomeOnFeatherFloor>
+  <DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnFeatherFloor.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTurret>Angel's Righteous Turret</DNDM.Setting.dndm.angelhomeOnTurret>
+  <DNDM.Setting.dndm.angelhomeOnTurret.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnTurret.Desc>
+  <DNDM.Setting.dndm.angelhomeOnMercy>Angel's Mercy Beacon</DNDM.Setting.dndm.angelhomeOnMercy>
+  <DNDM.Setting.dndm.angelhomeOnMercy.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnMercy.Desc>
+  <DNDM.Setting.dndm.angelhomeOnTithe>Angel's Tithe Box</DNDM.Setting.dndm.angelhomeOnTithe>
+  <DNDM.Setting.dndm.angelhomeOnTithe.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnTithe.Desc>
+  <DNDM.Setting.dndm.angelhomeOnVanity>Angel's Vanity Mirror</DNDM.Setting.dndm.angelhomeOnVanity>
+  <DNDM.Setting.dndm.angelhomeOnVanity.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelhomeOnVanity.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI>Walking speed Mk. I</DNDM.Setting.dndm.angelhomeFeatherSpeedI>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>How fast your colonists walk on Feather Floor Mk. I, as a share of their normal speed (default 0.6 / 0.4 / 0.2). Everyone else walks normally.</DNDM.Setting.dndm.angelhomeFeatherSpeedI.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII>Walking speed Mk. II</DNDM.Setting.dndm.angelhomeFeatherSpeedII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>How fast your colonists walk on Feather Floor Mk. II, as a share of their normal speed (default 0.6 / 0.4 / 0.2). Everyone else walks normally.</DNDM.Setting.dndm.angelhomeFeatherSpeedII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII>Walking speed Mk. III</DNDM.Setting.dndm.angelhomeFeatherSpeedIII>
+  <DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>How fast your colonists walk on Feather Floor Mk. III, as a share of their normal speed (default 0.6 / 0.4 / 0.2). Everyone else walks normally.</DNDM.Setting.dndm.angelhomeFeatherSpeedIII.Desc>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals>Also slow colony animals</DNDM.Setting.dndm.angelhomeFeatherAnimals>
+  <DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>Your own animals wade through the feathers too; wild animals and everybody else do not.</DNDM.Setting.dndm.angelhomeFeatherAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI>Range Mk. I (cells)</DNDM.Setting.dndm.angelhomeTurretRangeI>
+  <DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>Shooting range of the Righteous Turret Mk. I (default 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII>Range Mk. II (cells)</DNDM.Setting.dndm.angelhomeTurretRangeII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>Shooting range of the Righteous Turret Mk. II (default 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII>Range Mk. III (cells)</DNDM.Setting.dndm.angelhomeTurretRangeIII>
+  <DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>Shooting range of the Righteous Turret Mk. III (default 20 / 26 / 32).</DNDM.Setting.dndm.angelhomeTurretRangeIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI>Burst cooldown Mk. I (s)</DNDM.Setting.dndm.angelhomeTurretCooldownI>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>Seconds between bursts of the Righteous Turret Mk. I (default 2 / 1.6 / 1.2).</DNDM.Setting.dndm.angelhomeTurretCooldownI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII>Burst cooldown Mk. II (s)</DNDM.Setting.dndm.angelhomeTurretCooldownII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>Seconds between bursts of the Righteous Turret Mk. II (default 2 / 1.6 / 1.2).</DNDM.Setting.dndm.angelhomeTurretCooldownII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII>Burst cooldown Mk. III (s)</DNDM.Setting.dndm.angelhomeTurretCooldownIII>
+  <DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>Seconds between bursts of the Righteous Turret Mk. III (default 2 / 1.6 / 1.2).</DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI>Corrective damage Mk. I</DNDM.Setting.dndm.angelhomeTurretBruiseI>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII>Corrective damage Mk. II</DNDM.Setting.dndm.angelhomeTurretBruiseII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII>Corrective damage Mk. III</DNDM.Setting.dndm.angelhomeTurretBruiseIII>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets>Real bullets</DNDM.Setting.dndm.angelhomeTurretRealBullets>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Off (default): corrective shots only stun and bruise and can never kill. On: ordinary bullets with the damage below. Your colonists will not thank you.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealI>Bullet damage Mk. I</DNDM.Setting.dndm.angelhomeTurretRealI>
+  <DNDM.Setting.dndm.angelhomeTurretRealI.Desc>Damage of one real bullet of the Mk. I turret (default 10 / 20 / 40); only with "Real bullets".</DNDM.Setting.dndm.angelhomeTurretRealI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealII>Bullet damage Mk. II</DNDM.Setting.dndm.angelhomeTurretRealII>
+  <DNDM.Setting.dndm.angelhomeTurretRealII.Desc>Damage of one real bullet of the Mk. II turret (default 10 / 20 / 40); only with "Real bullets".</DNDM.Setting.dndm.angelhomeTurretRealII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII>Bullet damage Mk. III</DNDM.Setting.dndm.angelhomeTurretRealIII>
+  <DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>Damage of one real bullet of the Mk. III turret (default 10 / 20 / 40); only with "Real bullets".</DNDM.Setting.dndm.angelhomeTurretRealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretDowned>Also shoot the downed</DNDM.Setting.dndm.angelhomeTurretDowned>
+  <DNDM.Setting.dndm.angelhomeTurretDowned.Desc>With real bullets the turret keeps shooting colonists who are already down. Off (default): downed pawns are left alone.</DNDM.Setting.dndm.angelhomeTurretDowned.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals>Also shoot colony animals</DNDM.Setting.dndm.angelhomeTurretAnimals>
+  <DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>Your own animals count as targets too. Wild animals and everybody else never do.</DNDM.Setting.dndm.angelhomeTurretAnimals.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealI>Healing Mk. I (HP an hour)</DNDM.Setting.dndm.angelhomeMercyHealI>
+  <DNDM.Setting.dndm.angelhomeMercyHealI.Desc>Wound hit points a hostile pawn in range heals per hour near the Mercy Beacon Mk. I (default 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealII>Healing Mk. II (HP an hour)</DNDM.Setting.dndm.angelhomeMercyHealII>
+  <DNDM.Setting.dndm.angelhomeMercyHealII.Desc>Wound hit points a hostile pawn in range heals per hour near the Mercy Beacon Mk. II (default 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII>Healing Mk. III (HP an hour)</DNDM.Setting.dndm.angelhomeMercyHealIII>
+  <DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>Wound hit points a hostile pawn in range heals per hour near the Mercy Beacon Mk. III (default 10 / 30 / 100).</DNDM.Setting.dndm.angelhomeMercyHealIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeMercyRadiusI>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>Cells around the Mercy Beacon Mk. I in which hostile pawns heal (default 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeMercyRadiusII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>Cells around the Mercy Beacon Mk. II in which hostile pawns heal (default 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeMercyRadiusIII>
+  <DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>Cells around the Mercy Beacon Mk. III in which hostile pawns heal (default 10 / 16 / 24).</DNDM.Setting.dndm.angelhomeMercyRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelhomeMercyRevive>Mk. III stands the downed back up</DNDM.Setting.dndm.angelhomeMercyRevive>
+  <DNDM.Setting.dndm.angelhomeMercyRevive.Desc>A downed hostile pawn near a Mercy Beacon Mk. III heals ten times faster, until it can stand again.</DNDM.Setting.dndm.angelhomeMercyRevive.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentI>Share Mk. I</DNDM.Setting.dndm.angelhomeTithePercentI>
+  <DNDM.Setting.dndm.angelhomeTithePercentI.Desc>Share of the silver on the map that vanishes every midnight with a Tithe Box Mk. I (default 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentI.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentII>Share Mk. II</DNDM.Setting.dndm.angelhomeTithePercentII>
+  <DNDM.Setting.dndm.angelhomeTithePercentII.Desc>Share of the silver on the map that vanishes every midnight with a Tithe Box Mk. II (default 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentII.Desc>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII>Share Mk. III</DNDM.Setting.dndm.angelhomeTithePercentIII>
+  <DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>Share of the silver on the map that vanishes every midnight with a Tithe Box Mk. III (default 5 % / 15 % / 40 %).</DNDM.Setting.dndm.angelhomeTithePercentIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheKeep>Always keep</DNDM.Setting.dndm.angelhomeTitheKeep>
+  <DNDM.Setting.dndm.angelhomeTitheKeep.Desc>The tithe never takes the last share of what was there (default 10 %).</DNDM.Setting.dndm.angelhomeTitheKeep.Desc>
+  <DNDM.Setting.dndm.angelhomeTitheGold>Also tithe gold</DNDM.Setting.dndm.angelhomeTitheGold>
+  <DNDM.Setting.dndm.angelhomeTitheGold.Desc>Gold on the map gets the same share taken. Off (default): silver only.</DNDM.Setting.dndm.angelhomeTitheGold.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI>Radius Mk. I</DNDM.Setting.dndm.angelhomeVanityRadiusI>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>Cells around the Vanity Mirror Mk. I in which beauty counts backwards (default 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusI.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII>Radius Mk. II</DNDM.Setting.dndm.angelhomeVanityRadiusII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>Cells around the Vanity Mirror Mk. II in which beauty counts backwards (default 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusII.Desc>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII>Radius Mk. III</DNDM.Setting.dndm.angelhomeVanityRadiusIII>
+  <DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>Cells around the Vanity Mirror Mk. III in which beauty counts backwards (default 6 / 10 / 16).</DNDM.Setting.dndm.angelhomeVanityRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindOnSermon>Angel's Sermon Speaker</DNDM.Setting.dndm.angelmindOnSermon>
+  <DNDM.Setting.dndm.angelmindOnSermon.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelmindOnSermon.Desc>
+  <DNDM.Setting.dndm.angelmindOnDimwit>Angel's Dimwit Field</DNDM.Setting.dndm.angelmindOnDimwit>
+  <DNDM.Setting.dndm.angelmindOnDimwit.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelmindOnDimwit.Desc>
+  <DNDM.Setting.dndm.angelmindOnInsomnia>Angel's Insomnia Chime</DNDM.Setting.dndm.angelmindOnInsomnia>
+  <DNDM.Setting.dndm.angelmindOnInsomnia.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelmindOnInsomnia.Desc>
+  <DNDM.Setting.dndm.angelmindOnGlutton>Angel's Glutton Bell</DNDM.Setting.dndm.angelmindOnGlutton>
+  <DNDM.Setting.dndm.angelmindOnGlutton.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelmindOnGlutton.Desc>
+  <DNDM.Setting.dndm.angelmindOnBreakingPoint>Angel's Breaking Point Shrine</DNDM.Setting.dndm.angelmindOnBreakingPoint>
+  <DNDM.Setting.dndm.angelmindOnBreakingPoint.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelmindOnBreakingPoint.Desc>
+  <DNDM.Setting.dndm.angelmindOnGossip>Angel's Gossip Bench</DNDM.Setting.dndm.angelmindOnGossip>
+  <DNDM.Setting.dndm.angelmindOnGossip.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelmindOnGossip.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusI>Reach Mk. I (cells)</DNDM.Setting.dndm.angelmindSermonRadiusI>
+  <DNDM.Setting.dndm.angelmindSermonRadiusI.Desc>Cells around the Sermon Speaker Mk. I that it reaches (0 = the whole map). Default 10.</DNDM.Setting.dndm.angelmindSermonRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusII>Reach Mk. II (cells)</DNDM.Setting.dndm.angelmindSermonRadiusII>
+  <DNDM.Setting.dndm.angelmindSermonRadiusII.Desc>Cells around the Sermon Speaker Mk. II that it reaches (0 = the whole map). Default 16.</DNDM.Setting.dndm.angelmindSermonRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonRadiusIII>Reach Mk. III (cells)</DNDM.Setting.dndm.angelmindSermonRadiusIII>
+  <DNDM.Setting.dndm.angelmindSermonRadiusIII.Desc>Cells around the Sermon Speaker Mk. III that it reaches (0 = the whole map). Default the whole map.</DNDM.Setting.dndm.angelmindSermonRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodI>Mood penalty Mk. I</DNDM.Setting.dndm.angelmindSermonMoodI>
+  <DNDM.Setting.dndm.angelmindSermonMoodI.Desc>Mood points everyone in reach loses to the endless sermon at Mk. I (default 6).</DNDM.Setting.dndm.angelmindSermonMoodI.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodII>Mood penalty Mk. II</DNDM.Setting.dndm.angelmindSermonMoodII>
+  <DNDM.Setting.dndm.angelmindSermonMoodII.Desc>Mood points everyone in reach loses to the endless sermon at Mk. II (default 15).</DNDM.Setting.dndm.angelmindSermonMoodII.Desc>
+  <DNDM.Setting.dndm.angelmindSermonMoodIII>Mood penalty Mk. III</DNDM.Setting.dndm.angelmindSermonMoodIII>
+  <DNDM.Setting.dndm.angelmindSermonMoodIII.Desc>Mood points everyone in reach loses to the endless sermon at Mk. III (default 40).</DNDM.Setting.dndm.angelmindSermonMoodIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusI>Reach Mk. I (cells)</DNDM.Setting.dndm.angelmindDimwitRadiusI>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusI.Desc>Cells around the Dimwit Field Mk. I that it reaches (0 = the whole map). Default 8.</DNDM.Setting.dndm.angelmindDimwitRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusII>Reach Mk. II (cells)</DNDM.Setting.dndm.angelmindDimwitRadiusII>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusII.Desc>Cells around the Dimwit Field Mk. II that it reaches (0 = the whole map). Default 14.</DNDM.Setting.dndm.angelmindDimwitRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusIII>Reach Mk. III (cells)</DNDM.Setting.dndm.angelmindDimwitRadiusIII>
+  <DNDM.Setting.dndm.angelmindDimwitRadiusIII.Desc>Cells around the Dimwit Field Mk. III that it reaches (0 = the whole map). Default the whole map.</DNDM.Setting.dndm.angelmindDimwitRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnI>Learning speed Mk. I</DNDM.Setting.dndm.angelmindDimwitLearnI>
+  <DNDM.Setting.dndm.angelmindDimwitLearnI.Desc>Factor on the learning speed (skill experience) of everyone in reach at Mk. I (default 0.5).</DNDM.Setting.dndm.angelmindDimwitLearnI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnII>Learning speed Mk. II</DNDM.Setting.dndm.angelmindDimwitLearnII>
+  <DNDM.Setting.dndm.angelmindDimwitLearnII.Desc>Factor on the learning speed (skill experience) of everyone in reach at Mk. II (default 0.25).</DNDM.Setting.dndm.angelmindDimwitLearnII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitLearnIII>Learning speed Mk. III</DNDM.Setting.dndm.angelmindDimwitLearnIII>
+  <DNDM.Setting.dndm.angelmindDimwitLearnIII.Desc>Factor on the learning speed (skill experience) of everyone in reach at Mk. III (default 0.1).</DNDM.Setting.dndm.angelmindDimwitLearnIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscI>Consciousness lost Mk. I</DNDM.Setting.dndm.angelmindDimwitConscI>
+  <DNDM.Setting.dndm.angelmindDimwitConscI.Desc>Consciousness taken away from everyone in reach at Mk. I, in percentage points (default 5 %).</DNDM.Setting.dndm.angelmindDimwitConscI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscII>Consciousness lost Mk. II</DNDM.Setting.dndm.angelmindDimwitConscII>
+  <DNDM.Setting.dndm.angelmindDimwitConscII.Desc>Consciousness taken away from everyone in reach at Mk. II, in percentage points (default 15 %).</DNDM.Setting.dndm.angelmindDimwitConscII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitConscIII>Consciousness lost Mk. III</DNDM.Setting.dndm.angelmindDimwitConscIII>
+  <DNDM.Setting.dndm.angelmindDimwitConscIII.Desc>Consciousness taken away from everyone in reach at Mk. III, in percentage points (default 30 %).</DNDM.Setting.dndm.angelmindDimwitConscIII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecay>Skills also fade faster</DNDM.Setting.dndm.angelmindDimwitDecay>
+  <DNDM.Setting.dndm.angelmindDimwitDecay.Desc>Off (default): the field only slows learning. On: the vanilla skill decay (from skill level 10 up) also runs several times faster for everyone in reach.</DNDM.Setting.dndm.angelmindDimwitDecay.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorI>Skill decay factor Mk. I</DNDM.Setting.dndm.angelmindDimwitDecayFactorI>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorI.Desc>How many times faster skills fade at Mk. I when "Skills also fade faster" is on (default x2).</DNDM.Setting.dndm.angelmindDimwitDecayFactorI.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorII>Skill decay factor Mk. II</DNDM.Setting.dndm.angelmindDimwitDecayFactorII>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorII.Desc>How many times faster skills fade at Mk. II when "Skills also fade faster" is on (default x5).</DNDM.Setting.dndm.angelmindDimwitDecayFactorII.Desc>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorIII>Skill decay factor Mk. III</DNDM.Setting.dndm.angelmindDimwitDecayFactorIII>
+  <DNDM.Setting.dndm.angelmindDimwitDecayFactorIII.Desc>How many times faster skills fade at Mk. III when "Skills also fade faster" is on (default x10).</DNDM.Setting.dndm.angelmindDimwitDecayFactorIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusI>Reach Mk. I (cells)</DNDM.Setting.dndm.angelmindInsomniaRadiusI>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusI.Desc>Cells around the Insomnia Chime Mk. I that it reaches (0 = the whole map). Default 10.</DNDM.Setting.dndm.angelmindInsomniaRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusII>Reach Mk. II (cells)</DNDM.Setting.dndm.angelmindInsomniaRadiusII>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusII.Desc>Cells around the Insomnia Chime Mk. II that it reaches (0 = the whole map). Default 16.</DNDM.Setting.dndm.angelmindInsomniaRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusIII>Reach Mk. III (cells)</DNDM.Setting.dndm.angelmindInsomniaRadiusIII>
+  <DNDM.Setting.dndm.angelmindInsomniaRadiusIII.Desc>Cells around the Insomnia Chime Mk. III that it reaches (0 = the whole map). Default the whole map.</DNDM.Setting.dndm.angelmindInsomniaRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestI>Tiredness factor Mk. I</DNDM.Setting.dndm.angelmindInsomniaRestI>
+  <DNDM.Setting.dndm.angelmindInsomniaRestI.Desc>How many times faster everyone in reach gets tired while awake at Mk. I (default x1.5).</DNDM.Setting.dndm.angelmindInsomniaRestI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestII>Tiredness factor Mk. II</DNDM.Setting.dndm.angelmindInsomniaRestII>
+  <DNDM.Setting.dndm.angelmindInsomniaRestII.Desc>How many times faster everyone in reach gets tired while awake at Mk. II (default x2.5).</DNDM.Setting.dndm.angelmindInsomniaRestII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaRestIII>Tiredness factor Mk. III</DNDM.Setting.dndm.angelmindInsomniaRestIII>
+  <DNDM.Setting.dndm.angelmindInsomniaRestIII.Desc>How many times faster everyone in reach gets tired while awake at Mk. III (default x4).</DNDM.Setting.dndm.angelmindInsomniaRestIII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeI>Wakes sleepers about every ... hours, Mk. I</DNDM.Setting.dndm.angelmindInsomniaWakeI>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeI.Desc>On average one wake-up per this many hours of sleep for everyone sleeping in reach at Mk. I (0 = never; default 0).</DNDM.Setting.dndm.angelmindInsomniaWakeI.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeII>Wakes sleepers about every ... hours, Mk. II</DNDM.Setting.dndm.angelmindInsomniaWakeII>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeII.Desc>On average one wake-up per this many hours of sleep for everyone sleeping in reach at Mk. II (0 = never; default 12).</DNDM.Setting.dndm.angelmindInsomniaWakeII.Desc>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeIII>Wakes sleepers about every ... hours, Mk. III</DNDM.Setting.dndm.angelmindInsomniaWakeIII>
+  <DNDM.Setting.dndm.angelmindInsomniaWakeIII.Desc>On average one wake-up per this many hours of sleep for everyone sleeping in reach at Mk. III (0 = never; default 4).</DNDM.Setting.dndm.angelmindInsomniaWakeIII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusI>Reach Mk. I (cells)</DNDM.Setting.dndm.angelmindGluttonRadiusI>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusI.Desc>Cells around the Glutton Bell Mk. I that it reaches (0 = the whole map). Default 10.</DNDM.Setting.dndm.angelmindGluttonRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusII>Reach Mk. II (cells)</DNDM.Setting.dndm.angelmindGluttonRadiusII>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusII.Desc>Cells around the Glutton Bell Mk. II that it reaches (0 = the whole map). Default 16.</DNDM.Setting.dndm.angelmindGluttonRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusIII>Reach Mk. III (cells)</DNDM.Setting.dndm.angelmindGluttonRadiusIII>
+  <DNDM.Setting.dndm.angelmindGluttonRadiusIII.Desc>Cells around the Glutton Bell Mk. III that it reaches (0 = the whole map). Default the whole map.</DNDM.Setting.dndm.angelmindGluttonRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateI>Hunger factor Mk. I</DNDM.Setting.dndm.angelmindGluttonRateI>
+  <DNDM.Setting.dndm.angelmindGluttonRateI.Desc>How many times faster everyone in reach gets hungry at Mk. I (default x1.5).</DNDM.Setting.dndm.angelmindGluttonRateI.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateII>Hunger factor Mk. II</DNDM.Setting.dndm.angelmindGluttonRateII>
+  <DNDM.Setting.dndm.angelmindGluttonRateII.Desc>How many times faster everyone in reach gets hungry at Mk. II (default x2.5).</DNDM.Setting.dndm.angelmindGluttonRateII.Desc>
+  <DNDM.Setting.dndm.angelmindGluttonRateIII>Hunger factor Mk. III</DNDM.Setting.dndm.angelmindGluttonRateIII>
+  <DNDM.Setting.dndm.angelmindGluttonRateIII.Desc>How many times faster everyone in reach gets hungry at Mk. III (default x4).</DNDM.Setting.dndm.angelmindGluttonRateIII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusI>Reach Mk. I (cells)</DNDM.Setting.dndm.angelmindBreakRadiusI>
+  <DNDM.Setting.dndm.angelmindBreakRadiusI.Desc>Cells around the Breaking Point Shrine Mk. I that it reaches (0 = the whole map). Default 8.</DNDM.Setting.dndm.angelmindBreakRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusII>Reach Mk. II (cells)</DNDM.Setting.dndm.angelmindBreakRadiusII>
+  <DNDM.Setting.dndm.angelmindBreakRadiusII.Desc>Cells around the Breaking Point Shrine Mk. II that it reaches (0 = the whole map). Default 14.</DNDM.Setting.dndm.angelmindBreakRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakRadiusIII>Reach Mk. III (cells)</DNDM.Setting.dndm.angelmindBreakRadiusIII>
+  <DNDM.Setting.dndm.angelmindBreakRadiusIII.Desc>Cells around the Breaking Point Shrine Mk. III that it reaches (0 = the whole map). Default the whole map.</DNDM.Setting.dndm.angelmindBreakRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetI>Break threshold raised Mk. I</DNDM.Setting.dndm.angelmindBreakOffsetI>
+  <DNDM.Setting.dndm.angelmindBreakOffsetI.Desc>How far the mental break threshold rises for everyone in reach at Mk. I, in mood points of 100 (default 5 %). The game itself caps the threshold at 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetI.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetII>Break threshold raised Mk. II</DNDM.Setting.dndm.angelmindBreakOffsetII>
+  <DNDM.Setting.dndm.angelmindBreakOffsetII.Desc>How far the mental break threshold rises for everyone in reach at Mk. II, in mood points of 100 (default 12 %). The game itself caps the threshold at 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetII.Desc>
+  <DNDM.Setting.dndm.angelmindBreakOffsetIII>Break threshold raised Mk. III</DNDM.Setting.dndm.angelmindBreakOffsetIII>
+  <DNDM.Setting.dndm.angelmindBreakOffsetIII.Desc>How far the mental break threshold rises for everyone in reach at Mk. III, in mood points of 100 (default 25 %). The game itself caps the threshold at 50 %.</DNDM.Setting.dndm.angelmindBreakOffsetIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusI>Reach Mk. I (cells)</DNDM.Setting.dndm.angelmindGossipRadiusI>
+  <DNDM.Setting.dndm.angelmindGossipRadiusI.Desc>Cells around the Gossip Bench Mk. I that it reaches (0 = the whole map). Default 8.</DNDM.Setting.dndm.angelmindGossipRadiusI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusII>Reach Mk. II (cells)</DNDM.Setting.dndm.angelmindGossipRadiusII>
+  <DNDM.Setting.dndm.angelmindGossipRadiusII.Desc>Cells around the Gossip Bench Mk. II that it reaches (0 = the whole map). Default 12.</DNDM.Setting.dndm.angelmindGossipRadiusII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipRadiusIII>Reach Mk. III (cells)</DNDM.Setting.dndm.angelmindGossipRadiusIII>
+  <DNDM.Setting.dndm.angelmindGossipRadiusIII.Desc>Cells around the Gossip Bench Mk. III that it reaches (0 = the whole map). Default 18.</DNDM.Setting.dndm.angelmindGossipRadiusIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursI>Insult about every ... hours, Mk. I</DNDM.Setting.dndm.angelmindGossipHoursI>
+  <DNDM.Setting.dndm.angelmindGossipHoursI.Desc>On average one colonist in reach insults a neighbour per this many hours at Mk. I (default 8).</DNDM.Setting.dndm.angelmindGossipHoursI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursII>Insult about every ... hours, Mk. II</DNDM.Setting.dndm.angelmindGossipHoursII>
+  <DNDM.Setting.dndm.angelmindGossipHoursII.Desc>On average one colonist in reach insults a neighbour per this many hours at Mk. II (default 4).</DNDM.Setting.dndm.angelmindGossipHoursII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipHoursIII>Insult about every ... hours, Mk. III</DNDM.Setting.dndm.angelmindGossipHoursIII>
+  <DNDM.Setting.dndm.angelmindGossipHoursIII.Desc>On average one colonist in reach insults a neighbour per this many hours at Mk. III (default 2).</DNDM.Setting.dndm.angelmindGossipHoursIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightI>Social fight chance factor Mk. I</DNDM.Setting.dndm.angelmindGossipFightI>
+  <DNDM.Setting.dndm.angelmindGossipFightI.Desc>Factor on the chance that an insult turns into a social fight for everyone in reach at Mk. I (default x3).</DNDM.Setting.dndm.angelmindGossipFightI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightII>Social fight chance factor Mk. II</DNDM.Setting.dndm.angelmindGossipFightII>
+  <DNDM.Setting.dndm.angelmindGossipFightII.Desc>Factor on the chance that an insult turns into a social fight for everyone in reach at Mk. II (default x10).</DNDM.Setting.dndm.angelmindGossipFightII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipFightIII>Social fight chance factor Mk. III</DNDM.Setting.dndm.angelmindGossipFightIII>
+  <DNDM.Setting.dndm.angelmindGossipFightIII.Desc>Factor on the chance that an insult turns into a social fight for everyone in reach at Mk. III (default x30).</DNDM.Setting.dndm.angelmindGossipFightIII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionI>Opinion lost by gossip Mk. I</DNDM.Setting.dndm.angelmindGossipOpinionI>
+  <DNDM.Setting.dndm.angelmindGossipOpinionI.Desc>Opinion of the gossiper that the listener loses at Mk. I (default 5).</DNDM.Setting.dndm.angelmindGossipOpinionI.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionII>Opinion lost by gossip Mk. II</DNDM.Setting.dndm.angelmindGossipOpinionII>
+  <DNDM.Setting.dndm.angelmindGossipOpinionII.Desc>Opinion of the gossiper that the listener loses at Mk. II (default 10).</DNDM.Setting.dndm.angelmindGossipOpinionII.Desc>
+  <DNDM.Setting.dndm.angelmindGossipOpinionIII>Opinion lost by gossip Mk. III</DNDM.Setting.dndm.angelmindGossipOpinionIII>
+  <DNDM.Setting.dndm.angelmindGossipOpinionIII.Desc>Opinion of the gossiper that the listener loses at Mk. III (default 20).</DNDM.Setting.dndm.angelmindGossipOpinionIII.Desc>
+  <DNDM.Setting.dndm.angelskyOnWeatherAltar>Angel's Weather Altar</DNDM.Setting.dndm.angelskyOnWeatherAltar>
+  <DNDM.Setting.dndm.angelskyOnWeatherAltar.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelskyOnWeatherAltar.Desc>
+  <DNDM.Setting.dndm.angelskyOnStormBell>Angel's Storm Bell</DNDM.Setting.dndm.angelskyOnStormBell>
+  <DNDM.Setting.dndm.angelskyOnStormBell.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelskyOnStormBell.Desc>
+  <DNDM.Setting.dndm.angelskyOnThermalSeal>Angel's Thermal Seal</DNDM.Setting.dndm.angelskyOnThermalSeal>
+  <DNDM.Setting.dndm.angelskyOnThermalSeal.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelskyOnThermalSeal.Desc>
+  <DNDM.Setting.dndm.angelskyOnLightningRod>Angel's Lightning Rod</DNDM.Setting.dndm.angelskyOnLightningRod>
+  <DNDM.Setting.dndm.angelskyOnLightningRod.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.angelskyOnLightningRod.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsI>Conditions at once Mk. I</DNDM.Setting.dndm.angelskyAltarSlotsI>
+  <DNDM.Setting.dndm.angelskyAltarSlotsI.Desc>How many map conditions the Weather Altar Mk. I keeps going at the same time (default 1).</DNDM.Setting.dndm.angelskyAltarSlotsI.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsII>Conditions at once Mk. II</DNDM.Setting.dndm.angelskyAltarSlotsII>
+  <DNDM.Setting.dndm.angelskyAltarSlotsII.Desc>How many map conditions the Weather Altar Mk. II keeps going at the same time (default 2).</DNDM.Setting.dndm.angelskyAltarSlotsII.Desc>
+  <DNDM.Setting.dndm.angelskyAltarSlotsIII>Conditions at once Mk. III</DNDM.Setting.dndm.angelskyAltarSlotsIII>
+  <DNDM.Setting.dndm.angelskyAltarSlotsIII.Desc>How many map conditions the Weather Altar Mk. III keeps going at the same time (default 3).</DNDM.Setting.dndm.angelskyAltarSlotsIII.Desc>
+  <DNDM.Setting.dndm.angelskyAltarFlashstormHome>Flashstorms gather over the altar</DNDM.Setting.dndm.angelskyAltarFlashstormHome>
+  <DNDM.Setting.dndm.angelskyAltarFlashstormHome.Desc>A kept flashstorm is centred on the Weather Altar instead of a random spot; off: wherever the sky likes.</DNDM.Setting.dndm.angelskyAltarFlashstormHome.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningI>Lightning factor Mk. I</DNDM.Setting.dndm.angelskyBellLightningI>
+  <DNDM.Setting.dndm.angelskyBellLightningI.Desc>During storms, lightning strikes near your buildings this many times as often as the storm alone would (1 = no extra strikes; default 1).</DNDM.Setting.dndm.angelskyBellLightningI.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningII>Lightning factor Mk. II</DNDM.Setting.dndm.angelskyBellLightningII>
+  <DNDM.Setting.dndm.angelskyBellLightningII.Desc>During storms, lightning strikes near your buildings this many times as often as the storm alone would (1 = no extra strikes; default 2).</DNDM.Setting.dndm.angelskyBellLightningII.Desc>
+  <DNDM.Setting.dndm.angelskyBellLightningIII>Lightning factor Mk. III</DNDM.Setting.dndm.angelskyBellLightningIII>
+  <DNDM.Setting.dndm.angelskyBellLightningIII.Desc>During storms, lightning strikes near your buildings this many times as often as the storm alone would (1 = no extra strikes; default 5).</DNDM.Setting.dndm.angelskyBellLightningIII.Desc>
+  <DNDM.Setting.dndm.angelskyBellRadius>Lightning distance (cells)</DNDM.Setting.dndm.angelskyBellRadius>
+  <DNDM.Setting.dndm.angelskyBellRadius.Desc>The extra strikes land within this many cells of one of your buildings.</DNDM.Setting.dndm.angelskyBellRadius.Desc>
+  <DNDM.Setting.dndm.angelskySealColdI>Colder by Mk. I (°C)</DNDM.Setting.dndm.angelskySealColdI>
+  <DNDM.Setting.dndm.angelskySealColdI.Desc>A cold Thermal Seal Mk. I lowers the map's outdoor temperature by this much (default 10 °C).</DNDM.Setting.dndm.angelskySealColdI.Desc>
+  <DNDM.Setting.dndm.angelskySealColdII>Colder by Mk. II (°C)</DNDM.Setting.dndm.angelskySealColdII>
+  <DNDM.Setting.dndm.angelskySealColdII.Desc>A cold Thermal Seal Mk. II lowers the map's outdoor temperature by this much (default 25 °C).</DNDM.Setting.dndm.angelskySealColdII.Desc>
+  <DNDM.Setting.dndm.angelskySealColdIII>Colder by Mk. III (°C)</DNDM.Setting.dndm.angelskySealColdIII>
+  <DNDM.Setting.dndm.angelskySealColdIII.Desc>A cold Thermal Seal Mk. III lowers the map's outdoor temperature by this much (default 50 °C).</DNDM.Setting.dndm.angelskySealColdIII.Desc>
+  <DNDM.Setting.dndm.angelskySealHotI>Hotter by Mk. I (°C)</DNDM.Setting.dndm.angelskySealHotI>
+  <DNDM.Setting.dndm.angelskySealHotI.Desc>A hot Thermal Seal Mk. I raises the map's outdoor temperature by this much (default 10 °C).</DNDM.Setting.dndm.angelskySealHotI.Desc>
+  <DNDM.Setting.dndm.angelskySealHotII>Hotter by Mk. II (°C)</DNDM.Setting.dndm.angelskySealHotII>
+  <DNDM.Setting.dndm.angelskySealHotII.Desc>A hot Thermal Seal Mk. II raises the map's outdoor temperature by this much (default 20 °C).</DNDM.Setting.dndm.angelskySealHotII.Desc>
+  <DNDM.Setting.dndm.angelskySealHotIII>Hotter by Mk. III (°C)</DNDM.Setting.dndm.angelskySealHotIII>
+  <DNDM.Setting.dndm.angelskySealHotIII.Desc>A hot Thermal Seal Mk. III raises the map's outdoor temperature by this much (default 40 °C).</DNDM.Setting.dndm.angelskySealHotIII.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursI>Hours between strikes Mk. I</DNDM.Setting.dndm.angelskyRodHoursI>
+  <DNDM.Setting.dndm.angelskyRodHoursI.Desc>During rain and storms the Lightning Rod Mk. I sends a strike to your home area this often (default 2 h).</DNDM.Setting.dndm.angelskyRodHoursI.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursII>Hours between strikes Mk. II</DNDM.Setting.dndm.angelskyRodHoursII>
+  <DNDM.Setting.dndm.angelskyRodHoursII.Desc>During rain and storms the Lightning Rod Mk. II sends a strike to your home area this often (default 1 h).</DNDM.Setting.dndm.angelskyRodHoursII.Desc>
+  <DNDM.Setting.dndm.angelskyRodHoursIII>Hours between strikes Mk. III</DNDM.Setting.dndm.angelskyRodHoursIII>
+  <DNDM.Setting.dndm.angelskyRodHoursIII.Desc>During rain and storms the Lightning Rod Mk. III sends a strike to your home area this often (default 0.25 h).</DNDM.Setting.dndm.angelskyRodHoursIII.Desc>
+  <DNDM.Setting.dndm.angelskyRodSpareTier>Spares pawns up to Mk.</DNDM.Setting.dndm.angelskyRodSpareTier>
+  <DNDM.Setting.dndm.angelskyRodSpareTier.Desc>Rods up to this Mk. never strike a cell with someone within 4 cells (0 = none spare anyone, 3 = all do; default 1).</DNDM.Setting.dndm.angelskyRodSpareTier.Desc>
   <DNDM.Setting.dndm.angelthreatsOnHerald>Angel's Herald</DNDM.Setting.dndm.angelthreatsOnHerald>
   <DNDM.Setting.dndm.angelthreatsOnHerald.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelthreatsOnHerald.Desc>
   <DNDM.Setting.dndm.angelthreatsOnChoir>Angel's Choir</DNDM.Setting.dndm.angelthreatsOnChoir>
@@ -767,23 +1307,159 @@
   <DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>The first extra threat comes this many days after the Trumpet was built (default 1).</DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>
   <DNDM.Setting.dndm.angelthreatsTrumpetBigChance>Chance of a big threat</DNDM.Setting.dndm.angelthreatsTrumpetBigChance>
   <DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>Chance that a fanfare is a big threat (raid, siege, mech cluster ...) instead of a small one; respects "big threats" of the difficulty (default 40 %).</DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure>Angel's Void Lure</DNDM.Setting.dndm.angelunknownOnVoidLure>
+  <DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelunknownOnVoidLure.Desc>
+  <DNDM.Setting.dndm.angelunknownOnBreach>Angel's Containment Breach</DNDM.Setting.dndm.angelunknownOnBreach>
+  <DNDM.Setting.dndm.angelunknownOnBreach.Desc>Shown in the architect menu; off hides it (built ones keep working).</DNDM.Setting.dndm.angelunknownOnBreach.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays1>Days between calls, Mk. I</DNDM.Setting.dndm.angelunknownLureDays1>
+  <DNDM.Setting.dndm.angelunknownLureDays1.Desc>A Mk. I lure calls one Anomaly threat this often (default every 6 days).</DNDM.Setting.dndm.angelunknownLureDays1.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays2>Days between calls, Mk. II</DNDM.Setting.dndm.angelunknownLureDays2>
+  <DNDM.Setting.dndm.angelunknownLureDays2.Desc>A Mk. II lure calls one Anomaly threat this often (default every 3 days).</DNDM.Setting.dndm.angelunknownLureDays2.Desc>
+  <DNDM.Setting.dndm.angelunknownLureDays3>Days between calls, Mk. III</DNDM.Setting.dndm.angelunknownLureDays3>
+  <DNDM.Setting.dndm.angelunknownLureDays3.Desc>A Mk. III lure calls one Anomaly threat this often (default every 1 days).</DNDM.Setting.dndm.angelunknownLureDays3.Desc>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>Ignore the monolith level</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith>
+  <DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>Off (default): only threats the monolith level allows answer (a sleeping monolith sends shamblers and cultists); on: any Anomaly threat, from day one.</DNDM.Setting.dndm.angelunknownLureIgnoreMonolith.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1>Containment strength, Mk. I</DNDM.Setting.dndm.angelunknownBreachStrength1>
+  <DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>Holding platforms on a map with a Mk. I breach keep this share of their containment strength (default 70 %).</DNDM.Setting.dndm.angelunknownBreachStrength1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2>Containment strength, Mk. II</DNDM.Setting.dndm.angelunknownBreachStrength2>
+  <DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>Holding platforms on a map with a Mk. II breach keep this share of their containment strength (default 50 %).</DNDM.Setting.dndm.angelunknownBreachStrength2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3>Containment strength, Mk. III</DNDM.Setting.dndm.angelunknownBreachStrength3>
+  <DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>Holding platforms on a map with a Mk. III breach keep this share of their containment strength (default 25 %).</DNDM.Setting.dndm.angelunknownBreachStrength3.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1>Escape attempts, Mk. I</DNDM.Setting.dndm.angelunknownBreachEscape1>
+  <DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>Held entities on a map with a Mk. I breach try to escape this many times as often (default x2).</DNDM.Setting.dndm.angelunknownBreachEscape1.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2>Escape attempts, Mk. II</DNDM.Setting.dndm.angelunknownBreachEscape2>
+  <DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>Held entities on a map with a Mk. II breach try to escape this many times as often (default x4).</DNDM.Setting.dndm.angelunknownBreachEscape2.Desc>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3>Escape attempts, Mk. III</DNDM.Setting.dndm.angelunknownBreachEscape3>
+  <DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>Held entities on a map with a Mk. III breach try to escape this many times as often (default x8).</DNDM.Setting.dndm.angelunknownBreachEscape3.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor1>Mk. I: psycaster experience x</DNDM.Setting.dndm.angelvpeXpFactor1>
+  <DNDM.Setting.dndm.angelvpeXpFactor1.Desc>How much of the psycaster experience your colonists gain is left while a Psychic Censor Mk. I works on the map (default 0.5). The strongest censor counts.</DNDM.Setting.dndm.angelvpeXpFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor2>Mk. II: psycaster experience x</DNDM.Setting.dndm.angelvpeXpFactor2>
+  <DNDM.Setting.dndm.angelvpeXpFactor2.Desc>How much of the psycaster experience your colonists gain is left while a Psychic Censor Mk. II works on the map (default 0.25). The strongest censor counts.</DNDM.Setting.dndm.angelvpeXpFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeXpFactor3>Mk. III: psycaster experience x</DNDM.Setting.dndm.angelvpeXpFactor3>
+  <DNDM.Setting.dndm.angelvpeXpFactor3.Desc>How much of the psycaster experience your colonists gain is left while a Psychic Censor Mk. III works on the map (default 0.1). The strongest censor counts.</DNDM.Setting.dndm.angelvpeXpFactor3.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1>Mk. I: neural heat per psycast x</DNDM.Setting.dndm.angelvpeHeatFactor1>
+  <DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. I works on the map (default 1.5).</DNDM.Setting.dndm.angelvpeHeatFactor1.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2>Mk. II: neural heat per psycast x</DNDM.Setting.dndm.angelvpeHeatFactor2>
+  <DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. II works on the map (default 2).</DNDM.Setting.dndm.angelvpeHeatFactor2.Desc>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3>Mk. III: neural heat per psycast x</DNDM.Setting.dndm.angelvpeHeatFactor3>
+  <DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>How many times more neural heat every psycast of your colonists produces while a Psychic Censor Mk. III works on the map (default 3).</DNDM.Setting.dndm.angelvpeHeatFactor3.Desc>
+  <DNDM.Setting.dndm.fortuneOnFortuneAltar>Devil's Fortune Altar</DNDM.Setting.dndm.fortuneOnFortuneAltar>
+  <DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.fortuneOnFortuneAltar.Desc>
+  <DNDM.Setting.dndm.fortuneOnSkyAltar>Devil's Sky Altar</DNDM.Setting.dndm.fortuneOnSkyAltar>
+  <DNDM.Setting.dndm.fortuneOnSkyAltar.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.fortuneOnSkyAltar.Desc>
+  <DNDM.Setting.dndm.fortuneOnPeacePipe>Devil's Peace Pipe</DNDM.Setting.dndm.fortuneOnPeacePipe>
+  <DNDM.Setting.dndm.fortuneOnPeacePipe.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working unless switched-off areas also stop).</DNDM.Setting.dndm.fortuneOnPeacePipe.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownI>Cooldown Mk. I (days)</DNDM.Setting.dndm.fortuneAltarCooldownI>
+  <DNDM.Setting.dndm.fortuneAltarCooldownI.Desc>Days the Fortune Altar Mk. I needs between two events (0 = none; default 3).</DNDM.Setting.dndm.fortuneAltarCooldownI.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownII>Cooldown Mk. II (days)</DNDM.Setting.dndm.fortuneAltarCooldownII>
+  <DNDM.Setting.dndm.fortuneAltarCooldownII.Desc>Days the Fortune Altar Mk. II needs between two events (0 = none; default 1).</DNDM.Setting.dndm.fortuneAltarCooldownII.Desc>
+  <DNDM.Setting.dndm.fortuneAltarCooldownIII>Cooldown Mk. III (days)</DNDM.Setting.dndm.fortuneAltarCooldownIII>
+  <DNDM.Setting.dndm.fortuneAltarCooldownIII.Desc>Days the Fortune Altar Mk. III needs between two events (0 = none; default 0).</DNDM.Setting.dndm.fortuneAltarCooldownIII.Desc>
+  <DNDM.Setting.dndm.fortuneAltarQuests>Also offers new quests</DNDM.Setting.dndm.fortuneAltarQuests>
+  <DNDM.Setting.dndm.fortuneAltarQuests.Desc>The list also holds the incidents that hand out quests (refugees, beggars, pilgrims and the like); off: only events that happen at once.</DNDM.Setting.dndm.fortuneAltarQuests.Desc>
+  <DNDM.Setting.dndm.fortuneSkyEndFromTier>Ends harmful conditions from Mk.</DNDM.Setting.dndm.fortuneSkyEndFromTier>
+  <DNDM.Setting.dndm.fortuneSkyEndFromTier.Desc>From this Mk. on the Sky Altar ends harmful conditions on its map every few hours (4 = never; default 2).</DNDM.Setting.dndm.fortuneSkyEndFromTier.Desc>
+  <DNDM.Setting.dndm.fortuneSkyBlockFromTier>Turns new ones away from Mk.</DNDM.Setting.dndm.fortuneSkyBlockFromTier>
+  <DNDM.Setting.dndm.fortuneSkyBlockFromTier.Desc>From this Mk. on a harmful condition is turned away the moment it starts (4 = never; default 3).</DNDM.Setting.dndm.fortuneSkyBlockFromTier.Desc>
+  <DNDM.Setting.dndm.fortuneSkyWorld>Also world-wide conditions</DNDM.Setting.dndm.fortuneSkyWorld>
+  <DNDM.Setting.dndm.fortuneSkyWorld.Desc>Eclipses and solar flares hang over the whole world; on: the altar ends or turns them away too when they reach its map (for every map, the Devil does not do half measures).</DNDM.Setting.dndm.fortuneSkyWorld.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorI>Threat points Mk. I</DNDM.Setting.dndm.fortunePipeFactorI>
+  <DNDM.Setting.dndm.fortunePipeFactorI.Desc>Every threat on a map with a Peace Pipe Mk. I comes with this share of its points (default x0.5).</DNDM.Setting.dndm.fortunePipeFactorI.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorII>Threat points Mk. II</DNDM.Setting.dndm.fortunePipeFactorII>
+  <DNDM.Setting.dndm.fortunePipeFactorII.Desc>Every threat on a map with a Peace Pipe Mk. II comes with this share of its points (default x0.25).</DNDM.Setting.dndm.fortunePipeFactorII.Desc>
+  <DNDM.Setting.dndm.fortunePipeFactorIII>Threat points Mk. III</DNDM.Setting.dndm.fortunePipeFactorIII>
+  <DNDM.Setting.dndm.fortunePipeFactorIII.Desc>Every threat on a map with a Peace Pipe Mk. III comes with this share of its points (default x0.1).</DNDM.Setting.dndm.fortunePipeFactorIII.Desc>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed>Work speed</DNDM.Setting.dndm.worldrulesWorkSpeed>
+  <DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>How fast your colonists and slaves work at everything (the global work speed stat). 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesWorkSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed>Research speed</DNDM.Setting.dndm.worldrulesResearchSpeed>
+  <DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>How fast your colonists research. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesResearchSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed>Learning speed</DNDM.Setting.dndm.worldrulesLearningSpeed>
+  <DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>How fast your colonists gain skill experience (the global learning factor). 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesLearningSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMiningYield>Mining yield</DNDM.Setting.dndm.worldrulesMiningYield>
+  <DNDM.Setting.dndm.worldrulesMiningYield.Desc>How much ore your colonists get out of the rock. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesMiningYield.Desc>
+  <DNDM.Setting.dndm.worldrulesHarvestYield>Plant harvest yield</DNDM.Setting.dndm.worldrulesHarvestYield>
+  <DNDM.Setting.dndm.worldrulesHarvestYield.Desc>How much your colonists get from every harvest. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesHarvestYield.Desc>
+  <DNDM.Setting.dndm.worldrulesButcheryYield>Butchery yield</DNDM.Setting.dndm.worldrulesButcheryYield>
+  <DNDM.Setting.dndm.worldrulesButcheryYield.Desc>How much meat and material your colonists get from butchering (flesh and mechanoids). 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesButcheryYield.Desc>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed>Construction speed</DNDM.Setting.dndm.worldrulesBuildSpeed>
+  <DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>How fast your colonists build and deconstruct. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesBuildSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed>Move speed</DNDM.Setting.dndm.worldrulesMoveSpeed>
+  <DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>How fast your colonists walk. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesMoveSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageColonists>Damage taken by colonists</DNDM.Setting.dndm.worldrulesDamageColonists>
+  <DNDM.Setting.dndm.worldrulesDamageColonists.Desc>How much damage your colonists take from every hit. Below 1 they are tougher, above 1 more fragile.</DNDM.Setting.dndm.worldrulesDamageColonists.Desc>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies>Damage taken by enemies</DNDM.Setting.dndm.worldrulesDamageEnemies>
+  <DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>How much damage hostile pawns take from every hit (raiders, manhunters, mechanoids). Above 1 they fall faster, below 1 they stay up.</DNDM.Setting.dndm.worldrulesDamageEnemies.Desc>
+  <DNDM.Setting.dndm.worldrulesHealSpeed>Healing speed</DNDM.Setting.dndm.worldrulesHealSpeed>
+  <DNDM.Setting.dndm.worldrulesHealSpeed.Desc>How fast your colonists' wounds heal on their own. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesHealSpeed.Desc>
+  <DNDM.Setting.dndm.worldrulesImmunityGain>Immunity gain</DNDM.Setting.dndm.worldrulesImmunityGain>
+  <DNDM.Setting.dndm.worldrulesImmunityGain.Desc>How fast your colonists build up immunity against diseases. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesImmunityGain.Desc>
+  <DNDM.Setting.dndm.worldrulesPainTolerance>Pain tolerance</DNDM.Setting.dndm.worldrulesPainTolerance>
+  <DNDM.Setting.dndm.worldrulesPainTolerance.Desc>How much pain your colonists can take before they go down (the pain shock threshold). Below 1 they fold earlier.</DNDM.Setting.dndm.worldrulesPainTolerance.Desc>
+  <DNDM.Setting.dndm.worldrulesHungerRate>Hunger rate</DNDM.Setting.dndm.worldrulesHungerRate>
+  <DNDM.Setting.dndm.worldrulesHungerRate.Desc>How fast your colonists get hungry. Above 1 they eat more, below 1 less.</DNDM.Setting.dndm.worldrulesHungerRate.Desc>
+  <DNDM.Setting.dndm.worldrulesRestFallRate>Tiredness rate</DNDM.Setting.dndm.worldrulesRestFallRate>
+  <DNDM.Setting.dndm.worldrulesRestFallRate.Desc>How fast your colonists get tired. Above 1 they need more sleep, below 1 less.</DNDM.Setting.dndm.worldrulesRestFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate>Boredom rate</DNDM.Setting.dndm.worldrulesJoyFallRate>
+  <DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>How fast your colonists' recreation runs out. Above 1 they need more fun, below 1 less.</DNDM.Setting.dndm.worldrulesJoyFallRate.Desc>
+  <DNDM.Setting.dndm.worldrulesMoodOffset>Mood offset</DNDM.Setting.dndm.worldrulesMoodOffset>
+  <DNDM.Setting.dndm.worldrulesMoodOffset.Desc>A flat mood bonus (or malus) for every colonist, shown as one thought called "World rules". 10 means +10 mood points, 0 does nothing.</DNDM.Setting.dndm.worldrulesMoodOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesBreakOffset>Mental break threshold offset</DNDM.Setting.dndm.worldrulesBreakOffset>
+  <DNDM.Setting.dndm.worldrulesBreakOffset.Desc>Added to the mood at which a colonist breaks down (0.05 = 5 mood points). Negative: they hold out longer; positive: they snap earlier. 0 does nothing.</DNDM.Setting.dndm.worldrulesBreakOffset.Desc>
+  <DNDM.Setting.dndm.worldrulesThreatPoints>Threat points</DNDM.Setting.dndm.worldrulesThreatPoints>
+  <DNDM.Setting.dndm.worldrulesThreatPoints.Desc>Multiplies the points of every raid and other threat on every map. Above 1 bigger raids, below 1 smaller ones; the Angel's Herald and the Devil's Peace Pipe multiply on top.</DNDM.Setting.dndm.worldrulesThreatPoints.Desc>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth>Plant growth speed</DNDM.Setting.dndm.worldrulesPlantGrowth>
+  <DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>How fast every plant grows, wild and sown. 1 = vanilla, above 1 more, below 1 less.</DNDM.Setting.dndm.worldrulesPlantGrowth.Desc>
+  <DNDM.Setting.dndm.worldrulesBuyPrice>Buy price</DNDM.Setting.dndm.worldrulesBuyPrice>
+  <DNDM.Setting.dndm.worldrulesBuyPrice.Desc>What traders charge you (silver itself never changes). Below 1 cheaper, above 1 dearer.</DNDM.Setting.dndm.worldrulesBuyPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesSellPrice>Sell price</DNDM.Setting.dndm.worldrulesSellPrice>
+  <DNDM.Setting.dndm.worldrulesSellPrice.Desc>What traders pay you (silver itself never changes). Above 1 you earn more, below 1 less.</DNDM.Setting.dndm.worldrulesSellPrice.Desc>
+  <DNDM.Setting.dndm.worldrulesFoodRot>Food rot speed</DNDM.Setting.dndm.worldrulesFoodRot>
+  <DNDM.Setting.dndm.worldrulesFoodRot.Desc>How fast meals, raw food and eggs spoil (corpses are not affected). Above 1 they rot sooner, below 1 later.</DNDM.Setting.dndm.worldrulesFoodRot.Desc>
   <DNDM.SettingCat.AndroidBay>Android Bay</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsBandwidthLeech>Angel's Bandwidth Leech</DNDM.SettingCat.AngelsBandwidthLeech>
+  <DNDM.SettingCat.AngelsBreakingPointShrine>Angel's Breaking Point Shrine</DNDM.SettingCat.AngelsBreakingPointShrine>
   <DNDM.SettingCat.AngelsChoir>Angel's Choir</DNDM.SettingCat.AngelsChoir>
+  <DNDM.SettingCat.AngelsContainmentBreach>Angel's Containment Breach</DNDM.SettingCat.AngelsContainmentBreach>
+  <DNDM.SettingCat.AngelsDimwitField>Angel's Dimwit Field</DNDM.SettingCat.AngelsDimwitField>
   <DNDM.SettingCat.AngelsDoomAltar>Angel's Doom Altar</DNDM.SettingCat.AngelsDoomAltar>
+  <DNDM.SettingCat.AngelsEtiquetteBoard>Angel's Etiquette Board</DNDM.SettingCat.AngelsEtiquetteBoard>
+  <DNDM.SettingCat.AngelsGluttonBell>Angel's Glutton Bell</DNDM.SettingCat.AngelsGluttonBell>
+  <DNDM.SettingCat.AngelsGossipBench>Angel's Gossip Bench</DNDM.SettingCat.AngelsGossipBench>
+  <DNDM.SettingCat.AngelsGravitySnag>Angel's Gravity Snag</DNDM.SettingCat.AngelsGravitySnag>
   <DNDM.SettingCat.AngelsHerald>Angel's Herald</DNDM.SettingCat.AngelsHerald>
+  <DNDM.SettingCat.AngelsHeresyPulpit>Angel's Heresy Pulpit</DNDM.SettingCat.AngelsHeresyPulpit>
+  <DNDM.SettingCat.AngelsInsomniaChime>Angel's Insomnia Chime</DNDM.SettingCat.AngelsInsomniaChime>
+  <DNDM.SettingCat.AngelsLeakyPipe>Angel's Leaky Pipe</DNDM.SettingCat.AngelsLeakyPipe>
+  <DNDM.SettingCat.AngelsMutationChamber>Angel's Mutation Chamber</DNDM.SettingCat.AngelsMutationChamber>
+  <DNDM.SettingCat.AngelsPsychicCensor>Angel's Psychic Censor</DNDM.SettingCat.AngelsPsychicCensor>
+  <DNDM.SettingCat.AngelsPsychicStatic>Angel's Psychic Static</DNDM.SettingCat.AngelsPsychicStatic>
+  <DNDM.SettingCat.AngelsQuartermaster>Angel's Quartermaster</DNDM.SettingCat.AngelsQuartermaster>
+  <DNDM.SettingCat.AngelsSchismStone>Angel's Schism Stone</DNDM.SettingCat.AngelsSchismStone>
+  <DNDM.SettingCat.AngelsSermonSpeaker>Angel's Sermon Speaker</DNDM.SettingCat.AngelsSermonSpeaker>
+  <DNDM.SettingCat.AngelsSmogStack>Angel's Smog Stack</DNDM.SettingCat.AngelsSmogStack>
   <DNDM.SettingCat.AngelsSummoningCircle>Angel's Summoning Circle</DNDM.SettingCat.AngelsSummoningCircle>
   <DNDM.SettingCat.AngelsTrumpet>Angel's Trumpet</DNDM.SettingCat.AngelsTrumpet>
+  <DNDM.SettingCat.AngelsVoidLure>Angel's Void Lure</DNDM.SettingCat.AngelsVoidLure>
+  <DNDM.SettingCat.Angelsbuildingssky>Angel's buildings: sky</DNDM.SettingCat.Angelsbuildingssky>
   <DNDM.SettingCat.Angelsthreatsbuildings>Angel's threats: buildings</DNDM.SettingCat.Angelsthreatsbuildings>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>
   <DNDM.SettingCat.Beds>Beds</DNDM.SettingCat.Beds>
   <DNDM.SettingCat.Behaviour>Behaviour</DNDM.SettingCat.Behaviour>
+  <DNDM.SettingCat.BlightLamp>Blight Lamp</DNDM.SettingCat.BlightLamp>
+  <DNDM.SettingCat.Bodybuildings>Body buildings</DNDM.SettingCat.Bodybuildings>
   <DNDM.SettingCat.Buildings>Buildings</DNDM.SettingCat.Buildings>
+  <DNDM.SettingCat.ClumsyTotem>Clumsy Totem</DNDM.SettingCat.ClumsyTotem>
   <DNDM.SettingCat.Colourandschedule>Colour and schedule</DNDM.SettingCat.Colourandschedule>
   <DNDM.SettingCat.Cover>Cover</DNDM.SettingCat.Cover>
+  <DNDM.SettingCat.Decaybuildings>Decay buildings</DNDM.SettingCat.Decaybuildings>
+  <DNDM.SettingCat.Devilsbuildingsfortune>Devil's buildings: fortune</DNDM.SettingCat.Devilsbuildingsfortune>
+  <DNDM.SettingCat.FeatherFloor>Feather Floor</DNDM.SettingCat.FeatherFloor>
   <DNDM.SettingCat.FertileFloor>Fertile Floor</DNDM.SettingCat.FertileFloor>
   <DNDM.SettingCat.Flight>Flight</DNDM.SettingCat.Flight>
+  <DNDM.SettingCat.FortuneAltar>Fortune Altar</DNDM.SettingCat.FortuneAltar>
+  <DNDM.SettingCat.FragilityField>Fragility Field</DNDM.SettingCat.FragilityField>
   <DNDM.SettingCat.GeneBank>Gene Bank</DNDM.SettingCat.GeneBank>
   <DNDM.SettingCat.GenePrinter>Gene Printer</DNDM.SettingCat.GenePrinter>
   <DNDM.SettingCat.Generators>Generators</DNDM.SettingCat.Generators>
@@ -797,8 +1473,10 @@
   <DNDM.SettingCat.InstantDoor>Instant Door</DNDM.SettingCat.InstantDoor>
   <DNDM.SettingCat.Lifesupport>Life support</DNDM.SettingCat.Lifesupport>
   <DNDM.SettingCat.Light>Light</DNDM.SettingCat.Light>
+  <DNDM.SettingCat.LightningRod>Lightning Rod</DNDM.SettingCat.LightningRod>
   <DNDM.SettingCat.Limits>Limits</DNDM.SettingCat.Limits>
   <DNDM.SettingCat.Mechs>Mechs</DNDM.SettingCat.Mechs>
+  <DNDM.SettingCat.MercyBeacon>Mercy Beacon</DNDM.SettingCat.MercyBeacon>
   <DNDM.SettingCat.MoodAura>Mood Aura</DNDM.SettingCat.MoodAura>
   <DNDM.SettingCat.MotorPool>Motor Pool</DNDM.SettingCat.MotorPool>
   <DNDM.SettingCat.MudFloor>Mud Floor</DNDM.SettingCat.MudFloor>
@@ -808,6 +1486,8 @@
   <DNDM.SettingCat.Numbers>Numbers</DNDM.SettingCat.Numbers>
   <DNDM.SettingCat.Oilrig>Oil rig</DNDM.SettingCat.Oilrig>
   <DNDM.SettingCat.Pages>Pages</DNDM.SettingCat.Pages>
+  <DNDM.SettingCat.PeacePipe>Peace Pipe</DNDM.SettingCat.PeacePipe>
+  <DNDM.SettingCat.PlagueCenser>Plague Censer</DNDM.SettingCat.PlagueCenser>
   <DNDM.SettingCat.PlasteelTile>Plasteel Tile</DNDM.SettingCat.PlasteelTile>
   <DNDM.SettingCat.PrisonFloor>Prison Floor</DNDM.SettingCat.PrisonFloor>
   <DNDM.SettingCat.PsycasterShrine>Psycaster Shrine</DNDM.SettingCat.PsycasterShrine>
@@ -818,26 +1498,50 @@
   <DNDM.SettingCat.RealityBreakingFloor>Reality-Breaking Floor</DNDM.SettingCat.RealityBreakingFloor>
   <DNDM.SettingCat.Recipes>Recipes</DNDM.SettingCat.Recipes>
   <DNDM.SettingCat.ResearchBank>Research Bank</DNDM.SettingCat.ResearchBank>
+  <DNDM.SettingCat.RighteousTurret>Righteous Turret</DNDM.SettingCat.RighteousTurret>
   <DNDM.SettingCat.RobotStation>Robot Station</DNDM.SettingCat.RobotStation>
   <DNDM.SettingCat.Roomfurniture>Room furniture</DNDM.SettingCat.Roomfurniture>
   <DNDM.SettingCat.Rules>Rules</DNDM.SettingCat.Rules>
+  <DNDM.SettingCat.RustHalo>Rust Halo</DNDM.SettingCat.RustHalo>
+  <DNDM.SettingCat.SkyAltar>Sky Altar</DNDM.SettingCat.SkyAltar>
+  <DNDM.SettingCat.SparkFont>Spark Font</DNDM.SettingCat.SparkFont>
   <DNDM.SettingCat.Spiketraps>Spike traps</DNDM.SettingCat.Spiketraps>
+  <DNDM.SettingCat.StormBell>Storm Bell</DNDM.SettingCat.StormBell>
   <DNDM.SettingCat.Strength>Strength</DNDM.SettingCat.Strength>
+  <DNDM.SettingCat.StubbingStones>Stubbing Stones</DNDM.SettingCat.StubbingStones>
   <DNDM.SettingCat.Switchedoffareas>Switched-off areas</DNDM.SettingCat.Switchedoffareas>
   <DNDM.SettingCat.Tap>Tap</DNDM.SettingCat.Tap>
   <DNDM.SettingCat.TargettemperaturesC>Target temperatures (°C)</DNDM.SettingCat.TargettemperaturesC>
+  <DNDM.SettingCat.ThermalSeal>Thermal Seal</DNDM.SettingCat.ThermalSeal>
   <DNDM.SettingCat.Tierstrength>Tier strength</DNDM.SettingCat.Tierstrength>
+  <DNDM.SettingCat.TitheBox>Tithe Box</DNDM.SettingCat.TitheBox>
   <DNDM.SettingCat.Turrets>Turrets</DNDM.SettingCat.Turrets>
+  <DNDM.SettingCat.VanityMirror>Vanity Mirror</DNDM.SettingCat.VanityMirror>
   <DNDM.SettingCat.WaterTower>Water Tower</DNDM.SettingCat.WaterTower>
   <DNDM.SettingCat.Wealthandtexts>Wealth and texts</DNDM.SettingCat.Wealthandtexts>
+  <DNDM.SettingCat.WeatherAltar>Weather Altar</DNDM.SettingCat.WeatherAltar>
+  <DNDM.SettingCat.WildnessWhistle>Wildness Whistle</DNDM.SettingCat.WildnessWhistle>
   <DNDM.SettingCat.Window>Window</DNDM.SettingCat.Window>
   <DNDM.SettingCat.Workandpower>Work and power</DNDM.SettingCat.Workandpower>
+  <DNDM.SettingCat.Worldrulesbodyandhealth>World rules: body and health</DNDM.SettingCat.Worldrulesbodyandhealth>
+  <DNDM.SettingCat.Worldrulesmind>World rules: mind</DNDM.SettingCat.Worldrulesmind>
+  <DNDM.SettingCat.Worldrulesneeds>World rules: needs</DNDM.SettingCat.Worldrulesneeds>
+  <DNDM.SettingCat.Worldrulesworkandoutput>World rules: work and output</DNDM.SettingCat.Worldrulesworkandoutput>
+  <DNDM.SettingCat.Worldrulesworldandtrade>World rules: world and trade</DNDM.SettingCat.Worldrulesworldandtrade>
   <DNDM.Preset.subtle>Subtle</DNDM.Preset.subtle>
   <DNDM.Preset.subtle.Desc>Mk. I / II / III at x1.5 / x3 / x10: still cheating, but you can look people in the eye.</DNDM.Preset.subtle.Desc>
   <DNDM.Preset.generous>Generous</DNDM.Preset.generous>
   <DNDM.Preset.generous.Desc>Mk. I / II / III at x3 / x10 / x100: the default.</DNDM.Preset.generous.Desc>
   <DNDM.Preset.absurd>Absurd</DNDM.Preset.absurd>
   <DNDM.Preset.absurd.Desc>Mk. I / II / III at x10 / x100 / x1000: physics files a complaint.</DNDM.Preset.absurd.Desc>
+  <DNDM.Preset.worldeasier>World rules: easier</DNDM.Preset.worldeasier>
+  <DNDM.Preset.worldeasier.Desc>Everything a colony gets runs about 1.5 times better, everything that bites about a third less (only the world rule values; the switch itself stays as it is).</DNDM.Preset.worldeasier.Desc>
+  <DNDM.Preset.worldintended>World rules: as intended</DNDM.Preset.worldintended>
+  <DNDM.Preset.worldintended.Desc>Every world rule back to 1 (offsets to 0): the game as it ships.</DNDM.Preset.worldintended.Desc>
+  <DNDM.Preset.worldharder>World rules: harder</DNDM.Preset.worldharder>
+  <DNDM.Preset.worldharder.Desc>Everything a colony gets runs about a third worse, everything that bites about 1.5 times more.</DNDM.Preset.worldharder.Desc>
+  <DNDM.Preset.worldbrutal>World rules: brutal</DNDM.Preset.worldbrutal>
+  <DNDM.Preset.worldbrutal.Desc>Half the output, double the damage, double the hunger, 2.5 times the raids. The Angels call it a pleasant afternoon.</DNDM.Preset.worldbrutal.Desc>
   <DNDM.Compat.HearthHarbor.What>Adds the Hospitality area: Devil's Concierge, ATM, Croupier and Critic.</DNDM.Compat.HearthHarbor.What>
   <DNDM.Compat.VanillaExpandedFramework.What>Adds the Devil's Tap (every VE pipe network) and the War Totem.</DNDM.Compat.VanillaExpandedFramework.What>
   <DNDM.Compat.MiscRobots.What>Adds the Devil's Robot Station (Misc. Robots++ bots included).</DNDM.Compat.MiscRobots.What>
