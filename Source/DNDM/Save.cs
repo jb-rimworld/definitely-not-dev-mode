@@ -118,8 +118,10 @@ namespace DNDM
 
         static void RemoveAreaSteps(string id, List<string> report)
         {
+            RemoveBotStations(d => AreaOf(d) == id, report);
             KitRemoval.RemoveThings(d => AreaOf(d) == id, report);
             RemovePawns(d => AreaOf(d) == id, report);
+            DevilsBots.ForgetDestroyedBots();
             RemoveFloors(d => AreaOf(d) == id, "floors", report);
             KitRemoval.RemoveHediffs(d => AreaOf(d) == id, report);
             if (ModsConfig.BiotechActive)
@@ -150,8 +152,10 @@ namespace DNDM
                 try { report.AddRange(k.PrepareRemoval(m.SectionId)); }
                 catch (Exception e) { report.Add(m.Id + ": " + e.Message); }
             }
+            RemoveBotStations(d => Ours(d), report);
             KitRemoval.RemoveThings(d => Ours(d), report);
             RemovePawns(d => Ours(d), report);
+            DevilsBots.ForgetDestroyedBots();
             RemoveFloors(d => Ours(d), "DNDM", report);
             KitRemoval.RemoveHediffs(d => Ours(d), report);
             if (ModsConfig.BiotechActive) { KitRemoval.RemoveGenes(d => Ours(d), report); RemoveFromGeneSets(d => Ours(d), report); }
@@ -178,6 +182,18 @@ namespace DNDM
                 return ships.Sum(g => g.Things.Count(t => t != null && !t.Spawned && Ours(t.def)));
             }
             catch { return 0; }
+        }
+
+        /// <summary>
+        /// Devil's bot stations (Misc. Robots) before the generic sweep: each takes its bot along. The sweep would otherwise meet a bot
+        /// before its station, and the station's own Destroy then destroys the bot a second time (red error, removal run 29.11.2026).
+        /// </summary>
+        internal static void RemoveBotStations(Func<Def, bool> which, List<string> report)
+        {
+            int n;
+            try { n = DevilsBots.RemoveStationsFirst(which); }
+            catch (Exception e) { report.Add("bot stations: " + e.Message); return; }
+            if (n > 0) report.Add(n + " Devil's bot stations removed (with their bots)");
         }
 
         /// <summary>

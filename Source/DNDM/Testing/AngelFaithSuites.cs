@@ -108,6 +108,17 @@ namespace DNDM.Testing
                     return (float)a[2];
                 }
             }
+            // the vanilla quality of the same tick with the stone switched off: vanilla's own part moves with the colony's wealth
+            // expectations (ExtremelyLow +50 %, VeryLow +30 % ...), and the map wealth is recounted every 5,000 ticks, so after earlier
+            // suites a recount during this one shifts it (full run 29.11.2026: 0.50 -> 0.30). Recounted here, compared in the same tick.
+            float QVanilla(Thing stoneNow)
+            {
+                map.wealthWatcher.ForceRecount();
+                var fl = stoneNow?.TryGetComp<CompFlickable>();
+                if (fl == null) return Q();
+                fl.SwitchIsOn = false;
+                try { return Q(); } finally { fl.SwitchIsOn = true; }
+            }
             float q0 = float.NaN;
             if (ritual != null)
             {
@@ -171,10 +182,12 @@ namespace DNDM.Testing
             }
             if (ritual != null)
             {
+                float qv = QVanilla(stone);
+                if (Mathf.Abs(qv - q0) > 0.001f) t.Note("vanilla quality moved from " + q0.ToString("0.00") + " to " + qv.ToString("0.00") + " (wealth expectations " + ExpectationsUtility.CurrentExpectationFor(map)?.defName + "); compared against the vanilla value of this tick");
                 float q1 = Q();
                 float min = ((RitualOutcomeEffectWorker_FromQuality)ritual.outcomeEffect).def.minQuality;
-                bool ok = Mathf.Abs(q1 - Mathf.Max(min, q0 - 0.10f)) < 0.001f;
-                t.Check(ok, "ritual quality " + q0.ToString("0.00") + " → " + q1.ToString("0.00") + " (-10 points, min " + min + ")");
+                bool ok = Mathf.Abs(q1 - Mathf.Max(min, qv - 0.10f)) < 0.001f;
+                t.Check(ok, "ritual quality " + qv.ToString("0.00") + " → " + q1.ToString("0.00") + " (-10 points, min " + min + ")");
                 var w = (RitualOutcomeEffectWorker_FromQuality)ritual.outcomeEffect;
                 var dlg = (Dialog_BeginRitual)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(Dialog_BeginRitual));
                 var list = new List<QualityFactor>();
@@ -186,12 +199,13 @@ namespace DNDM.Testing
             }
             var stone3 = KitTiers.Swap(stone, KitTiers.SiblingAt(stone.def, 3)); made.Remove(stone); Keep(stone3);
             if (th != null) t.Check(Mathf.Abs(th.MoodOffset() - Mathf.Min(v0, Mathf.Max(v0 * 10f, -30f))) < 0.01f, "Mk. III: x10 with cap 30 (" + th.MoodOffset().ToString("0.##") + ")");
-            if (ritual != null) { float q3 = Q(); float mn = ((RitualOutcomeEffectWorker_FromQuality)ritual.outcomeEffect).def.minQuality; t.Check(Mathf.Abs(q3 - Mathf.Max(mn, q0 - 0.5f)) < 0.001f, "Mk. III ritual quality " + q0.ToString("0.00") + " → " + q3.ToString("0.00") + " (-50 points, min " + mn + ")"); }
+            if (ritual != null) { float qv3 = QVanilla(stone3); float q3 = Q(); float mn = ((RitualOutcomeEffectWorker_FromQuality)ritual.outcomeEffect).def.minQuality; t.Check(Mathf.Abs(q3 - Mathf.Max(mn, qv3 - 0.5f)) < 0.001f, "Mk. III ritual quality " + qv3.ToString("0.00") + " → " + q3.ToString("0.00") + " (-50 points, min " + mn + ")"); }
             stone3.TryGetComp<CompFlickable>().SwitchIsOn = false;
             t.Check(m.SchismOn(map) == 0 && (th == null || Mathf.Abs(th.MoodOffset() - v0) < 0.001f), "switched off: mood back to vanilla");
             stone3.TryGetComp<CompFlickable>().SwitchIsOn = true;
+            float qGone = ritual != null ? QVanilla(stone3) : 0f;   // recounted now: removing the stone in this tick changes no expectation
             Gone(stone3);
-            t.Check(m.SchismOn(map) == 0 && (th == null || Mathf.Abs(th.MoodOffset() - v0) < 0.001f) && (ritual == null || Mathf.Abs(Q() - q0) < 0.001f), "stone gone: mood and ritual quality back to vanilla");
+            t.Check(m.SchismOn(map) == 0 && (th == null || Mathf.Abs(th.MoodOffset() - v0) < 0.001f) && (ritual == null || Mathf.Abs(Q() - qGone) < 0.001f), "stone gone: mood and ritual quality back to vanilla" + (ritual != null ? " (" + Q().ToString("0.00") + ", vanilla " + qGone.ToString("0.00") + ")" : ""));
             preacher?.Destroy();
         }
     }

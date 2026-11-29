@@ -107,11 +107,18 @@ namespace DNDM.Testing
         static string Diag(Pawn p, Thing beacon) => "dead " + p.Dead + " spawned " + p.Spawned + " downed " + p.Downed + " hostile " + p.HostileTo(Faction.OfPlayer) + " prisoner " + p.IsPrisoner + " dist "
             + (p.Spawned ? (p.Position - beacon.Position).LengthHorizontal.ToString("0.0") : "-") + " beaconSpawned " + beacon.Spawned + " works " + DNDMAreas.DefWorks(beacon.def)
             + " injuries " + string.Join(",", p.health.hediffSet.hediffs.OfType<Hediff_Injury>().Select(h => h.def.defName + "@" + h.Part?.def.defName + "=" + h.Severity.ToString("0.0") + (h.IsPermanent() ? "P" : "")))
+            + " other " + string.Join(",", p.health.hediffSet.hediffs.Where(h => !(h is Hediff_Injury)).Select(h => h.def.defName + (h.Part != null ? "@" + h.Part.def.defName : "") + "=" + h.Severity.ToString("0.##")))
+            + " pain " + p.health.hediffSet.PainTotal.ToString("0.##") + " moving " + p.health.capacities.GetLevel(PawnCapacityDefOf.Moving).ToString("0.##")
             + " tick " + Find.TickManager.TicksGame + " bucket " + (Math.Abs(beacon.GetHashCode()) % 250);
 
-        /// <summary>Crush (does not bleed) on every leg: the pawn is downed and stays where it is.</summary>
+        /// <summary>
+        /// Crush (does not bleed) on every leg: the pawn is downed and stays where it is. The generated pawn's own hediffs go first: an old
+        /// scar or a prosthesis on a leg made the crush destroy that leg (full run 29.11.2026: one leg left, a fresh stump in pain shock
+        /// that no wound healing can stand back up), so what follows depends only on the two crushes.
+        /// </summary>
         static void CrushLegs(Pawn p, float share)
         {
+            p.health.RemoveAllHediffs();
             foreach (var part in p.RaceProps.body.GetPartsWithTag(BodyPartTagDefOf.MovingLimbCore))
             {
                 var h = HediffMaker.MakeHediff(HediffDef.Named("Crush"), p, part);

@@ -52,6 +52,9 @@ namespace DNDM.Testing
             var p = Colonist(map, cell);
             made.Add(p);
             p.jobs.StopAll();
+            // drafted, the patient stays where the test put it: undrafted, a sick colonist walks to any bed an earlier suite left on the
+            // map (full run 29.11.2026: two station passes, then out of range with the modded condition half drained)
+            if (p.drafter != null) p.drafter.Drafted = true;
             foreach (var h0 in p.health.hediffSet.hediffs.ToList()) if (h0.def.isBad && !(h0 is Hediff_MissingPart)) p.health.RemoveHediff(h0);
             var dict = new Dictionary<string, Hediff>();
             hs = dict;
@@ -176,7 +179,8 @@ namespace DNDM.Testing
                         yield return 1100;   // passes at 250-tick phases: four or five of them
                         t.Check(!Has(p, hs["worms"]) && !Has(p, hs["muscle"]), "station: parasites are gone (" + Left(p, hs) + ")");
                         t.Check(!Has(p, hs["plague"]), "station: the plague is gone");
-                        t.Check(!Has(p, hs["fracture"]), "station: the modded Acute condition is gone");
+                        t.Check(!Has(p, hs["fracture"]), "station: the modded Acute condition is gone" + (Has(p, hs["fracture"]) ? " (severity " + hs["fracture"].Severity.ToString("0.00")
+                            + ", patient " + (p.Spawned ? "at " + p.Position.DistanceTo(st.Position).ToString("0.0") + " cells, job " + p.CurJobDef?.defName : "not spawned, held by " + p.ParentHolder) + ")" : ""));
                         StayChecks(t, p, hs, "station");
                         Gone(p); made.Remove(p);
 

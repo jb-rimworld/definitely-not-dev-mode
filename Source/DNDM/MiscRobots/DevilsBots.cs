@@ -145,6 +145,62 @@ namespace DNDM
             notifySpawn.Invoke(station, null);
             return true;
         }
+
+        // ---------------- removal: stations before their bots ----------------
+        static bool lookedRobot;
+        static FieldInfo robotField;
+
+        static FieldInfo RobotField()
+        {
+            if (!lookedRobot)
+            {
+                lookedRobot = true;
+                var t = AccessTools.TypeByName(StationClass);
+                robotField = t == null ? null : AccessTools.Field(t, "robot");
+            }
+            return robotField;
+        }
+
+        /// <summary>
+        /// "Prepare for removal", before the generic sweep: Misc. Robots' station destroys its bot in its own Destroy without asking whether
+        /// the bot is already gone, so a sweep that meets the bot first and the station second logs "Tried to destroy already-destroyed
+        /// thing". Here the matching stations go first (each takes its bot along, Misc. Robots' own path; buildings on a map with the
+        /// deconstruction refund, as the sweep does), and every other station forgets a bot that is already destroyed. Returns the stations removed.
+        /// </summary>
+        public static int RemoveStationsFirst(Func<Def, bool> which, bool refund = true)
+        {
+            Ensure();
+            if (Stations.Count == 0 || Find.Maps == null) return 0;
+            var rf = RobotField();
+            int n = 0;
+            foreach (var map in Find.Maps)
+                foreach (var t in new List<Thing>(map.listerThings.AllThings))
+                {
+                    Thing st = t is MinifiedThing mt ? mt.InnerThing : t;
+                    if (st == null || st.Destroyed || rf == null || !rf.DeclaringType.IsInstanceOfType(st)) continue;
+                    if (rf.GetValue(st) is Thing bot && bot.Destroyed) rf.SetValue(st, null);
+                    if (!which(st.def)) continue;
+                    Thing whole = t;   // a packed station goes with its package
+                    if (refund && whole.def.category == ThingCategory.Building && whole.Spawned) whole.Destroy(DestroyMode.Deconstruct);
+                    else whole.Destroy(DestroyMode.Vanish);
+                    n++;
+                }
+            return n;
+        }
+
+        /// <summary>After the sweep: no station left anywhere points at a destroyed bot (its next Destroy would log the same red error).</summary>
+        public static void ForgetDestroyedBots()
+        {
+            Ensure();
+            var rf = Stations.Count == 0 || Find.Maps == null ? null : RobotField();
+            if (rf == null) return;
+            foreach (var map in Find.Maps)
+                foreach (var t in new List<Thing>(map.listerThings.AllThings))
+                {
+                    Thing st = t is MinifiedThing mt ? mt.InnerThing : t;
+                    if (st != null && !st.Destroyed && rf.DeclaringType.IsInstanceOfType(st) && rf.GetValue(st) is Thing bot && bot.Destroyed) rf.SetValue(st, null);
+                }
+        }
     }
 
     public class CompProperties_DNDMBotStation : CompProperties
