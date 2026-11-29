@@ -11,6 +11,7 @@ using JBFramework.Testing;
 using RimWorld;
 using UnityEngine;
 using Verse;
+using Verse.AI;
 using static DNDM.Testing.DNDMTestKit;
 using static DNDM.Testing.AreaKit;
 
@@ -19,7 +20,7 @@ namespace DNDM.Testing
     sealed class DevilsBotsSuite : OtherModSuite
     {
         public override string Name => "dndm.devilsbots";
-        public override int MaxTicks => 30000;
+        public override int MaxTicks => ShotDir != null ? 120000 : 30000;   // the pictures may move the clock to daylight
 
         static readonly string[] Kinds = { "Hauler", "Cleaner", "Builder", "Miner", "Farmer", "Cook", "Crafter", "Medic", "Scholar", "Omni" };
 
@@ -200,7 +201,108 @@ namespace DNDM.Testing
             Gone(st3);
             yield return 30;
             t.Check(h.Destroyed || !h.Spawned, "station gone: its bot goes with it");
+
+            // pictures for the Workshop page (only with JB_UI_SHOTS): every kind of Devil's bot in front of its station, Devil's mechs
+            if (ShotDir != null) foreach (var y in Pictures(t, map)) yield return y;
             t.CheckNoRedErrors(mark, "no red errors from the Devil's Bots");
+        }
+
+        static readonly (string kind, int tier)[] ShotBots =
+        {
+            ("Hauler", 3), ("Cleaner", 2), ("Builder", 3), ("Miner", 1), ("Farmer", 2), ("Cook", 3), ("Crafter", 1), ("Medic", 2), ("Scholar", 3), ("Omni", 3),
+        };
+
+        static void Quiet()
+        {
+            try { foreach (var l in Find.LetterStack.LettersListForReading.ToList()) Find.LetterStack.RemoveLetter(l); } catch { }
+            try { Messages.Clear(); } catch { }
+            foreach (var w in Find.WindowStack.Windows.ToList()) if (!(w is ImmediateWindow)) w.Close(false);
+            Find.Selector.ClearSelection();
+        }
+
+        /// <summary>The pawn stands still at <paramref name="cell"/>, facing south (a long wait job; drafted when it can be).</summary>
+        static void Pose(Pawn p, IntVec3 cell)
+        {
+            p.Position = cell; p.Notify_Teleported(); p.pather?.StopDead(); p.jobs.StopAll();
+            if (p.drafter != null && p.drafter.ShowDraftGizmo) p.drafter.Drafted = true;
+            var j = JobMaker.MakeJob(p.Drafted ? JobDefOf.Wait_Combat : JobDefOf.Wait);
+            j.expiryInterval = 100000;
+            p.jobs.StartJob(j, JobCondition.InterruptForced);
+            p.Rotation = Rot4.South;
+        }
+
+        IEnumerable<int> Pictures(TestContext t, Map map)
+        {
+            var tm = Find.TickManager;
+            var speed = tm.CurTimeSpeed;
+            if (!Field(map, 26, 12, out var r)) { t.Check(false, "a free 26x12 field for the pictures"); yield break; }
+            Clear(map, r);
+            Calm(t, map);
+            try { var wm = map.weatherManager; wm.curWeather = WeatherDefOf.Clear; wm.lastWeather = WeatherDefOf.Clear; } catch { }
+            int hour = GenLocalDate.HourOfDay(map);
+            if (hour < 9 || hour > 15) tm.DebugSetTicksGame(tm.TicksGame + ((36 - hour) % 24) * 2500);
+
+            // one station per kind in a row, mixed tiers (the tint shows the tier); each bot rolls out and is posed in front of it
+            var stations = new List<(Thing st, string bot)>();
+            for (int i = 0; i < ShotBots.Length; i++)
+            {
+                var (kind, tier) = ShotBots[i];
+                string mk = "Mk" + (tier == 1 ? "I" : tier == 2 ? "II" : "III");
+                stations.Add((Keep(Put(map, T("DNDM_BotStation_" + kind + "_" + mk), r.Min + new IntVec3(2 + i * 2, 0, 7))), "DNDM_Bot_" + kind + "_" + mk));
+            }
+            var bots = new Pawn[stations.Count];
+            for (int w = 0; w < 12 && bots.Any(b => b == null); w++)
+            {
+                yield return 100;
+                for (int i = 0; i < stations.Count; i++) if (bots[i] == null && stations[i].st != null) bots[i] = BotOf(map, stations[i].st, stations[i].bot, w);
+            }
+            t.Check(bots.All(b => b != null), "pictures: every station sent its bot out (" + bots.Count(b => b != null) + " of " + bots.Length + ")");
+
+            // Devil's mechs (Biotech): a gestator with a militor, a scyther and a lancer that have a Devil's Core
+            var mechs = new List<Pawn>();
+            var gm = GenesModule.Instance;
+            if (ModsConfig.BiotechActive && gm != null && gm.Available && DevilsCore.Def != null)
+            {
+                var gest = Keep(Spawn(map, gm.gestator, null, r.Min + new IntVec3(19, 0, 2), Rot4.South)) as Building_DNDMGestator;
+                foreach (var (race, tier) in new[] { ("Mech_Militor", 3), ("Mech_Scyther", 2), ("Mech_Lancer", 3) })
+                {
+                    var d = DefDatabase<ThingDef>.GetNamedSilentFail(race);
+                    var mech = d == null || gest == null ? null : Keep(gest.MakeCore(d, tier));
+                    if (mech != null) mechs.Add(mech);
+                }
+                t.Check(mechs.Count == 3, "pictures: three Devil's mechs with a core (" + mechs.Count + ")");
+            }
+            else t.Note("pictures: no Biotech in this run, no Devil's mechs in the picture");
+
+            tm.CurTimeSpeed = TimeSpeed.Normal;
+            try
+            {
+                using (t.ScreenHeight(1080))
+                {
+                    for (int i = 0; i < bots.Length; i++) if (bots[i] != null && bots[i].Spawned) Pose(bots[i], r.Min + new IntVec3(2 + i * 2, 0, 5));
+                    for (int i = 0; i < mechs.Count; i++) if (mechs[i].Spawned) Pose(mechs[i], r.Min + new IntVec3(4 + i * 4, 0, 2));
+                    var center = r.Min + new IntVec3(11, 0, 5);
+                    // the harness drops the first picture of a run, and the first frames after a camera jump draw no pawns: settle, then look
+                    for (int k = 0; k < 2; k++)
+                    {
+                        Quiet();
+                        Find.CameraDriver.SetRootPosAndSize(center.ToVector3Shifted(), 5.5f);
+                        foreach (var y in t.Frames(8)) yield return y;
+                        Find.CameraDriver.SetRootPosAndSize(center.ToVector3Shifted(), 5f);
+                        foreach (var y in t.Frames(30)) yield return y;
+                        t.Check(Shot(t, k == 0 ? "bots_warmup" : "bots_row"), "picture " + (k == 0 ? "(warm-up)" : "of the bots and mechs"));
+                    }
+                    Quiet();
+                    Find.CameraDriver.SetRootPosAndSize((r.Min + new IntVec3(8, 0, 4)).ToVector3Shifted(), 3.5f);
+                    foreach (var y in t.Frames(30)) yield return y;
+                    t.Check(Shot(t, "bots_close"), "close picture of the bots and mechs");
+                }
+            }
+            finally
+            {
+                foreach (var p in mechs) if (p.drafter != null && !p.Destroyed) p.drafter.Drafted = false;
+                tm.CurTimeSpeed = speed;
+            }
         }
     }
 }

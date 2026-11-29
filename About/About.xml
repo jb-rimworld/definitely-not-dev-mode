@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>2.1.0</modVersion>
+  <modVersion>2.2.0</modVersion>
   <url>https://github.com/jb-rimworld/definitely-not-dev-mode</url>
   <modDependencies>
     <li>
@@ -42,11 +42,11 @@
   </loadAfter>
   <description>Cheat buildings instead of the dev console: free walls and instant doors, healing beds, reactors without fuel, an item spawner (Devil's Creator), a pawn editor you stand on (Devil's Console), good events on demand. All in its own "Devil's" architect tab, mostly in Mk. I / II / III.
 
-New in 2.1, the Angel's tab: the game the way the developers surely meant it. Bigger raids, raids that bring more raids, map conditions that never end, a colder map, sad, dim and fragile colonists, floors that slow only your people, turrets that shoot only your colonists, plus areas for every DLC. World rules: global factors without any building, both ways.
+New in 2.2: the Devil's Armory (absurd weapons and armour from one item of anything), Devil's Bots for Misc. Robots, Devil's Mechs without mechanitor (Biotech), heaters that add up, healing that also cures parasites and modded conditions, rotatable buildings and calmer floors. Since 2.1, the Angel's tab makes it harder, the way the developers surely meant it: bigger raids, raids that bring more raids, endless map conditions, turrets that shoot only your colonists. World rules: global factors without any building, both ways.
 
 Settings: one switch per area, per save, with presets. A switched-off area leaves the architect menu.
 
-Needs Harmony and JB Framework 1.1. If JB Framework is missing, the game offers to install it. RimWorld 1.7 only. Traders never stock Devil's or Angel's things. Adding the mod mid-game is fine.
+Needs Harmony and JB Framework 1.2. If JB Framework is missing, the game offers to install it. RimWorld 1.7 only. Traders never stock Devil's or Angel's things. Adding the mod mid-game is fine.
 
 Removing it: Mod settings, "Remove the mod", "Prepare this save for removal (all areas)", then save. That save loads without the mod and without a red error.
 
