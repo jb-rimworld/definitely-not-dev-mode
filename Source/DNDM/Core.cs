@@ -218,7 +218,7 @@ namespace DNDM
             Name = "Definitely Not Dev Mode",
             ShortId = "DNDM",
             KeyPrefix = "DNDM",
-            Version = "2.0.0",
+            Version = "2.1.0",
             PerSave = true,
             WorkshopId = "3819605019",
             Url = "https://github.com/jb-rimworld/definitely-not-dev-mode",
