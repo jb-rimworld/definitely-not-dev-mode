@@ -22,8 +22,12 @@ AREAS = {
                                                        "ExtraConsumptionThisTick", "Consumption", "Production", "AvailableCapacity",
                                                        "RefillableAmount", "ThingConvertersMaxOutput", "resource", "name"]},
                 stats="1.7/Defs/StatDefs"),
-    "MiscRobots": dict(pkg="Haplo.Miscellaneous.Robots", ws="724602224",
-                       dll={"1.7/Assemblies/AIRobot.dll": ["AIRobot", "X2_AIRobot"]}, stats=None),
+    "MiscRobots": dict(pkg="Haplo.Miscellaneous.Robots", ws="724602224", tex="1.7/Textures",
+                       dll={"1.7/Assemblies/AIRobot.dll": ["AIRobot", "X2_AIRobot", "X2_ThingDef_AIRobot", "X2_Building_AIRobotRechargeStation",
+                                                            "X2_ThingDef_AIRobot_Building_RechargeStation", "robotSpawnedOnce", "Notify_SpawnBot",
+                                                            "spawnThingDef", "secondaryGraphicPath", "rechargeEfficiency", "robotWorkTypes",
+                                                            "robotSkills", "allowLearning", "level"]},
+                       defs={"1.7/Defs": ["Base_X2_AIRobot"]}, stats=None),
     # ---- wave 2 (24.11.2026): checked against the steamcmd copies in CACHE ----
     "DBH": dict(pkg="Dubwise.DubsBadHygiene", ws="836308268", root=CACHE, stats=None,
                 dll={"1.7/Assemblies/BadHygiene.dll": ["CompPipe", "PlumbingNet", "CompWaterStorage", "ContaminationLevel", "Treated",
@@ -92,6 +96,17 @@ game_stats = set()
 for f in GAME.glob("*/Defs/**/*.xml"):
     game_stats |= set(re.findall(r"<StatDef[^>]*>\s*<defName>([^<]+)", f.read_text(errors="ignore")))
 
+def tex_ok(area, info, tex):
+    """Our own texture, or (areas that reuse their mod's art, info["tex"]) one of the mod's 1.7 textures, single or multi."""
+    if (R / "Common/Textures" / (tex + ".png")).exists(): return True
+    if not info.get("tex"): return False
+    t = WS / info["ws"] / info["tex"]
+    if not t.exists():
+        notes.append(f"SKIP {area}: no local {t}")
+        return True
+    return (t / (tex + ".png")).exists() or (t / (tex + "_south.png")).exists()
+
+
 for area, info in AREAS.items():
     base = R / "Areas" / area
     if not base.exists():
@@ -125,8 +140,15 @@ for area, info in AREAS.items():
                 return v if v is not None or parent is None else parent.findtext(x)
             if val("tradeability") != "None": fail(f"{area}: {n} tradeability is not None")
             if d.find("costList") is not None or d.find("costStuffCount") is not None: fail(f"{area}: {n} has a cost")
+            # pawn races (2.2 Devil's Bots) draw through their PawnKindDef, checked below with the other mod's textures
+            if (d.get("Class") or "").endswith("X2_ThingDef_AIRobot"): continue
             tex = d.findtext("graphicData/texPath")
-            if not tex or not (R / "Common/Textures" / (tex + ".png")).exists(): fail(f"{area}: {n} texture {tex} missing")
+            if not tex or not tex_ok(area, info, tex): fail(f"{area}: {n} texture {tex} missing")
+    for (tag, n), d in defs.items():
+        if tag != "PawnKindDef": continue
+        for e in d.iter("bodyGraphicData"):
+            tex = e.findtext("texPath")
+            if not tex or not tex_ok(area, info, tex): fail(f"{area}: PawnKindDef {n} body texture {tex} missing")
     # stats used by the area's hediffs
     vef_stats = set()
     if info["stats"]:
@@ -160,7 +182,7 @@ for area, info in AREAS.items():
             continue
         blob = "\n".join(f.read_text(errors="ignore") for f in dd.rglob("*.xml"))
         for nm in names:
-            if f"<defName>{nm}</defName>" not in blob: fail(f"{area}: def {nm} not in {info['ws']}/{rel}")
+            if f"<defName>{nm}</defName>" not in blob and f'Name="{nm}"' not in blob: fail(f"{area}: def {nm} not in {info['ws']}/{rel}")
     notes.append(f'{area}: LoadFolders needs <li IfModActiveAll="juliusberger.jbframework,{info["pkg"]}">Areas/{area}</li> inside <v1.7>')
 
 if DECOMP.exists():

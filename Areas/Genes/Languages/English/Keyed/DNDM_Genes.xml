@@ -45,4 +45,11 @@
   <DNDM_Genes_BandInspect>Bandwidth for every mechanitor: +{0}</DNDM_Genes_BandInspect>
   <DNDM_Genes_RechargerRange>Charges colony mechs within {0} cells.</DNDM_Genes_RechargerRange>
   <DNDM_Genes_RechargerMap>Charges colony mechs on the whole map.</DNDM_Genes_RechargerMap>
+  <!-- 2.2 Devil's Mechs (family MechCore) -->
+  <DNDM_Genes_Desc_GestatorCore>Or pick a Devil's Core Mk. I to III instead of a mechanitor: the mech belongs to the colony with nobody controlling it, takes no bandwidth, can be drafted and ordered anywhere on the map, works, never needs charging and ignores bullets.</DNDM_Genes_Desc_GestatorCore>
+  <DNDM_Genes_CoreOption>Devil's Core Mk. {0} (no mechanitor)</DNDM_Genes_CoreOption>
+  <DNDM_Genes_PickCoreMech>Which mech gets a Devil's Core Mk. {0}?</DNDM_Genes_PickCoreMech>
+  <DNDM_Genes_CoreFighter>combat mech, no bandwidth</DNDM_Genes_CoreFighter>
+  <DNDM_Genes_CoreWorker>work mech, no bandwidth</DNDM_Genes_CoreWorker>
+  <DNDM_Genes_CoreMechMade>{0} rolls out with a Devil's Core Mk. {1}. Nobody controls it, and it does what it is told anyway.</DNDM_Genes_CoreMechMade>
 </LanguageData>

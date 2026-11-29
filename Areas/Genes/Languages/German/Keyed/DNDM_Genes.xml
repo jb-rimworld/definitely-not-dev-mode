@@ -43,4 +43,11 @@
   <DNDM_Genes_BandInspect>Bandbreite für jeden Mechanitor: +{0}</DNDM_Genes_BandInspect>
   <DNDM_Genes_RechargerRange>Lädt Kolonie-Mechs im Umkreis von {0} Feldern.</DNDM_Genes_RechargerRange>
   <DNDM_Genes_RechargerMap>Lädt Kolonie-Mechs auf der ganzen Karte.</DNDM_Genes_RechargerMap>
+  <!-- 2.2 Teufels-Mechs (Familie MechCore) -->
+  <DNDM_Genes_Desc_GestatorCore>Oder wähle statt eines Mechanitors einen Teufelskern Mk. I bis III: Der Mech gehört der Kolonie, ohne dass ihn jemand steuert, belegt keine Bandbreite, lässt sich überall auf der Karte einberufen und befehligen, arbeitet, muss nie laden und ignoriert Kugeln.</DNDM_Genes_Desc_GestatorCore>
+  <DNDM_Genes_CoreOption>Teufelskern Mk. {0} (ohne Mechanitor)</DNDM_Genes_CoreOption>
+  <DNDM_Genes_PickCoreMech>Welcher Mech bekommt einen Teufelskern Mk. {0}?</DNDM_Genes_PickCoreMech>
+  <DNDM_Genes_CoreFighter>Kampfmech, keine Bandbreite</DNDM_Genes_CoreFighter>
+  <DNDM_Genes_CoreWorker>Arbeitsmech, keine Bandbreite</DNDM_Genes_CoreWorker>
+  <DNDM_Genes_CoreMechMade>{0} rollt mit einem Teufelskern Mk. {1} heraus. Niemand steuert ihn, und er tut trotzdem, was man ihm sagt.</DNDM_Genes_CoreMechMade>
 </LanguageData>
