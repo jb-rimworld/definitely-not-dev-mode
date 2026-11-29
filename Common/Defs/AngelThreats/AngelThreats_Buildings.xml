@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Definitely Not Dev Mode 2.1, area AngelThreats (Angel's tab): Herald, Choir, Doom Altar, Summoning Circle, Trumpet, Mk. I-III each.
+       Behaviour: Source/DNDM/Angel/Threats (module, comps, Choir patch). Numbers in the descriptions are the defaults of the settings. -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelThreats_Herald</defName>
+    <label>Angel's Herald</label>
+    <description>Mk. I to III. Tells every raider in the region where you live. All threat points on the map x3 / x5 / x10.</description>
+    <iconSource>Placed</iconSource>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+      </li>
+    </modExtensions>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelThreats_Choir</defName>
+    <label>Angel's Choir</label>
+    <description>Mk. I to III. Nobody likes to raid alone: every enemy raid brings +1 / +2 / +4 more of the same kind.</description>
+    <iconSource>Placed</iconSource>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+      </li>
+    </modExtensions>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelThreats_DoomAltar</defName>
+    <label>Angel's Doom Altar</label>
+    <description>Mk. I to III. Pick any threat that can happen here right now and it comes at once, with x3 / x5 / x10 the points.</description>
+    <iconSource>Placed</iconSource>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+      </li>
+    </modExtensions>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelThreats_Summoning</defName>
+    <label>Angel's Summoning Circle</label>
+    <description>Mk. I to III. A manhunter pack every 4 / 2 / 1 days, 50 / 100 / 200 % of the threat points. Has an off switch.</description>
+    <iconSource>Placed</iconSource>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+      </li>
+    </modExtensions>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>DNDM_Group_AngelThreats_Trumpet</defName>
+    <label>Angel's Trumpet</label>
+    <description>Mk. I to III. One extra threat from the storyteller's own pool every 6 / 3 / 1 days. Has an off switch.</description>
+    <iconSource>Placed</iconSource>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+      </li>
+    </modExtensions>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef Name="DNDM_AngelThreatsBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>DNDM_Angels</designationCategory>
+    <tradeability>None</tradeability>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <canOverlapZones>false</canOverlapZones>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Herald_MkI</defName>
+    <label>Angel's Herald Mk. I</label>
+    <description>A marble herald who announces your colony, its wealth and its opening hours to everyone with a weapon. While it stands, every threat on this map comes with x3 its points (raids, manhunter packs, mech clusters, infestations; at most 20,000 points). Several heralds do not add up: the loudest one counts. Character building, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Herald</designatorDropdown>
+    <uiOrder>2101</uiOrder>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Herald_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.6, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Never</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMAngelThreat</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Herald_MkII</defName>
+    <label>Angel's Herald Mk. II</label>
+    <description>A marble herald who announces your colony, its wealth and its opening hours to everyone with a weapon. While it stands, every threat on this map comes with x5 its points (raids, manhunter packs, mech clusters, infestations; at most 20,000 points). Several heralds do not add up: the loudest one counts. Character building, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Herald</designatorDropdown>
+    <uiOrder>2102</uiOrder>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Herald_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.6, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Never</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMAngelThreat</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Herald_MkIII</defName>
+    <label>Angel's Herald Mk. III</label>
+    <description>A marble herald who announces your colony, its wealth and its opening hours to everyone with a weapon. While it stands, every threat on this map comes with x10 its points (raids, manhunter packs, mech clusters, infestations; at most 20,000 points). Several heralds do not add up: the loudest one counts. Character building, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Herald</designatorDropdown>
+    <uiOrder>2103</uiOrder>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Herald_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.6, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.35</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Never</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMAngelThreat</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Choir_MkI</defName>
+    <label>Angel's Choir Mk. I</label>
+    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 1 more raid of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
+    <uiOrder>2111</uiOrder>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Choir_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,1)</drawSize>
+      <shadowData>
+        <volume>(1.2, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Never</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMAngelThreat</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Choir_MkII</defName>
+    <label>Angel's Choir Mk. II</label>
+    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 2 more raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
+    <uiOrder>2112</uiOrder>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Choir_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,1)</drawSize>
+      <shadowData>
+        <volume>(1.2, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Never</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMAngelThreat</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Choir_MkIII</defName>
+    <label>Angel's Choir Mk. III</label>
+    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 4 more raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
+    <uiOrder>2113</uiOrder>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Choir_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,1)</drawSize>
+      <shadowData>
+        <volume>(1.2, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Never</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMAngelThreat</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_DoomAltar_MkI</defName>
+    <label>Angel's Doom Altar Mk. I</label>
+    <description>Pray for a threat and it shall be given. The altar lists every threat that can happen on this map right now (raids, manhunter packs, infestations, mech clusters, sieges and whatever the DLCs and your other mods bring) and calls the one you pick at once, with x3 the map's threat points (at most 20,000). Ready again after 3 days. Can also call a random one every 5 days by itself (off on every new altar). Answered prayers, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_DoomAltar</designatorDropdown>
+    <uiOrder>2121</uiOrder>
+    <size>(2,2)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/DoomAltar_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <shadowData>
+        <volume>(1.2, 0.5, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Rare</tickerType>
+    <costList>
+      <Steel>20</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMDoomAltar</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_DoomAltar_MkII</defName>
+    <label>Angel's Doom Altar Mk. II</label>
+    <description>Pray for a threat and it shall be given. The altar lists every threat that can happen on this map right now (raids, manhunter packs, infestations, mech clusters, sieges and whatever the DLCs and your other mods bring) and calls the one you pick at once, with x5 the map's threat points (at most 20,000). Ready again after 1 day. Can also call a random one every 5 days by itself (off on every new altar). Answered prayers, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_DoomAltar</designatorDropdown>
+    <uiOrder>2122</uiOrder>
+    <size>(2,2)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/DoomAltar_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <shadowData>
+        <volume>(1.2, 0.5, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Rare</tickerType>
+    <costList>
+      <Steel>20</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMDoomAltar</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_DoomAltar_MkIII</defName>
+    <label>Angel's Doom Altar Mk. III</label>
+    <description>Pray for a threat and it shall be given. The altar lists every threat that can happen on this map right now (raids, manhunter packs, infestations, mech clusters, sieges and whatever the DLCs and your other mods bring) and calls the one you pick at once, with x10 the map's threat points (at most 20,000). No cooldown at all. Can also call a random one every 5 days by itself (off on every new altar). Answered prayers, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_DoomAltar</designatorDropdown>
+    <uiOrder>2123</uiOrder>
+    <size>(2,2)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/DoomAltar_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <shadowData>
+        <volume>(1.2, 0.5, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Rare</tickerType>
+    <costList>
+      <Steel>20</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMDoomAltar</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Summoning_MkI</defName>
+    <label>Angel's Summoning Circle Mk. I</label>
+    <description>A ring of white stones that the local wildlife takes personally. Every 4 days a manhunter pack with 50 % of the map's threat points arrives at the edge of the map (mechanoids instead: settings). Has an off switch, for the faint of heart. Exercise, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Summoning</designatorDropdown>
+    <uiOrder>2131</uiOrder>
+    <size>(3,3)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Summoning_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <passability>Standable</passability>
+    <fillPercent>0.0</fillPercent>
+    <pathCost>0</pathCost>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <clearBuildingArea>false</clearBuildingArea>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMSummoning</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Summoning_MkII</defName>
+    <label>Angel's Summoning Circle Mk. II</label>
+    <description>A ring of white stones that the local wildlife takes personally. Every 2 days a manhunter pack with 100 % of the map's threat points arrives at the edge of the map (mechanoids instead: settings). Has an off switch, for the faint of heart. Exercise, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Summoning</designatorDropdown>
+    <uiOrder>2132</uiOrder>
+    <size>(3,3)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Summoning_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <passability>Standable</passability>
+    <fillPercent>0.0</fillPercent>
+    <pathCost>0</pathCost>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <clearBuildingArea>false</clearBuildingArea>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMSummoning</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Summoning_MkIII</defName>
+    <label>Angel's Summoning Circle Mk. III</label>
+    <description>A ring of white stones that the local wildlife takes personally. Every 1 day a manhunter pack with 200 % of the map's threat points arrives at the edge of the map (mechanoids instead: settings). Has an off switch, for the faint of heart. Exercise, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Summoning</designatorDropdown>
+    <uiOrder>2133</uiOrder>
+    <size>(3,3)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Summoning_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <passability>Standable</passability>
+    <fillPercent>0.0</fillPercent>
+    <pathCost>0</pathCost>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <clearBuildingArea>false</clearBuildingArea>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMSummoning</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Trumpet_MkI</defName>
+    <label>Angel's Trumpet Mk. I</label>
+    <description>A golden trumpet that the storyteller hears as a polite request. Every 6 days it calls one extra threat from the storyteller's own pool (big or small, as the storyteller would pick it; big ones only where your difficulty allows them), the first one a day after it was built. Has an off switch. Variety, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Trumpet</designatorDropdown>
+    <uiOrder>2141</uiOrder>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Trumpet_MkI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.6, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Rare</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMTrumpet</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Trumpet_MkII</defName>
+    <label>Angel's Trumpet Mk. II</label>
+    <description>A golden trumpet that the storyteller hears as a polite request. Every 3 days it calls one extra threat from the storyteller's own pool (big or small, as the storyteller would pick it; big ones only where your difficulty allows them), the first one a day after it was built. Has an off switch. Variety, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Trumpet</designatorDropdown>
+    <uiOrder>2142</uiOrder>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Trumpet_MkII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.6, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Rare</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMTrumpet</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelThreatsBase">
+    <defName>DNDM_AngelThreats_Trumpet_MkIII</defName>
+    <label>Angel's Trumpet Mk. III</label>
+    <description>A golden trumpet that the storyteller hears as a polite request. Every 1 day it calls one extra threat from the storyteller's own pool (big or small, as the storyteller would pick it; big ones only where your difficulty allows them), the first one a day after it was built. Has an off switch. Variety, as intended.</description>
+    <designatorDropdown>DNDM_Group_AngelThreats_Trumpet</designatorDropdown>
+    <uiOrder>2143</uiOrder>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Threats/Trumpet_MkIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(0.6, 0.5, 0.4)</volume>
+      </shadowData>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <pathCost>40</pathCost>
+    <tickerType>Rare</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="DNDM.CompProperties_DNDMAngelThreat">
+        <compClass>DNDM.CompDNDMTrumpet</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelThreats</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

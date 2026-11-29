@@ -703,7 +703,77 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroloss is removed.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Repair per pulse</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wound severity healed per android every 250 ticks.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnHerald>Angel's Herald</DNDM.Setting.dndm.angelthreatsOnHerald>
+  <DNDM.Setting.dndm.angelthreatsOnHerald.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelthreatsOnHerald.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnChoir>Angel's Choir</DNDM.Setting.dndm.angelthreatsOnChoir>
+  <DNDM.Setting.dndm.angelthreatsOnChoir.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelthreatsOnChoir.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnDoomAltar>Angel's Doom Altar</DNDM.Setting.dndm.angelthreatsOnDoomAltar>
+  <DNDM.Setting.dndm.angelthreatsOnDoomAltar.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelthreatsOnDoomAltar.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnSummoning>Angel's Summoning Circle</DNDM.Setting.dndm.angelthreatsOnSummoning>
+  <DNDM.Setting.dndm.angelthreatsOnSummoning.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelthreatsOnSummoning.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnTrumpet>Angel's Trumpet</DNDM.Setting.dndm.angelthreatsOnTrumpet>
+  <DNDM.Setting.dndm.angelthreatsOnTrumpet.Desc>Shown in the architect menu; off hides all three tiers (built ones keep working).</DNDM.Setting.dndm.angelthreatsOnTrumpet.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldOwn>Own factors instead of the Angel's factors</DNDM.Setting.dndm.angelthreatsHeraldOwn>
+  <DNDM.Setting.dndm.angelthreatsHeraldOwn.Desc>Off (default): the Herald multiplies threat points by the Angel's factor of its tier (General page, x3 / x5 / x10); on: by the three factors below.</DNDM.Setting.dndm.angelthreatsHeraldOwn.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkI>Herald Mk. I: threat points factor</DNDM.Setting.dndm.angelthreatsHeraldFactorMkI>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkI.Desc>All threat points on the map are multiplied by this while a Herald Mk. I stands (only with own factors on).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkII>Herald Mk. II: threat points factor</DNDM.Setting.dndm.angelthreatsHeraldFactorMkII>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkII.Desc>All threat points on the map are multiplied by this while a Herald Mk. II stands (only with own factors on).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>Herald Mk. III: threat points factor</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>All threat points on the map are multiplied by this while a Herald Mk. III stands (only with own factors on).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsMaxPoints>Most threat points the Angels allow</DNDM.Setting.dndm.angelthreatsMaxPoints>
+  <DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>Heralds, Doom Altars, Summoning Circles and the Choir never push one threat above this many points (vanilla's own points can still be higher); default 20,000.</DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkI>Choir Mk. I: extra raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkI>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>Every enemy raid on the map arrives with this many more raids of the same faction, each from its own side (default 1).</DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkII>Choir Mk. II: extra raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkII>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkII.Desc>Every enemy raid on the map arrives with this many more raids of the same faction, each from its own side (default 2).</DNDM.Setting.dndm.angelthreatsChoirExtraMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkIII>Choir Mk. III: extra raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkIII>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkIII.Desc>Every enemy raid on the map arrives with this many more raids of the same faction, each from its own side (default 4).</DNDM.Setting.dndm.angelthreatsChoirExtraMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirShare>Points of every extra raid</DNDM.Setting.dndm.angelthreatsChoirShare>
+  <DNDM.Setting.dndm.angelthreatsChoirShare.Desc>Share of the original raid's points every extra raid gets (100 % = just as strong).</DNDM.Setting.dndm.angelthreatsChoirShare.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirQuests>Quest raids bring company too</DNDM.Setting.dndm.angelthreatsChoirQuests>
+  <DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>Off (default): only raids of the storyteller and the Doom Altar are multiplied; on: quest raids as well.</DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirAllLetters>One letter per extra raid</DNDM.Setting.dndm.angelthreatsChoirAllLetters>
+  <DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>Off (default): the first raid's letter says how many more are coming; on: every extra raid sends its own letter.</DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>Doom Altar Mk. I: cooldown (days)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>Days until the altar can call the next threat (default 3).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>Doom Altar Mk. II: cooldown (days)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkII.Desc>Days until the altar can call the next threat (default 1).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII>Doom Altar Mk. III: cooldown (days)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII.Desc>Days until the altar can call the next threat (default 0).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomAutoDays>"By itself": days between threats</DNDM.Setting.dndm.angelthreatsDoomAutoDays>
+  <DNDM.Setting.dndm.angelthreatsDoomAutoDays.Desc>An altar switched to "by itself" (off on every new altar) calls a random threat every this many days (default 5).</DNDM.Setting.dndm.angelthreatsDoomAutoDays.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkI>Summoning Circle Mk. I: days between summonings</DNDM.Setting.dndm.angelthreatsSummonDaysMkI>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkI.Desc>Days between two summonings of a Circle Mk. I (default 4).</DNDM.Setting.dndm.angelthreatsSummonDaysMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkI>Summoning Circle Mk. I: strength</DNDM.Setting.dndm.angelthreatsSummonPointsMkI>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkI.Desc>Points of every summoning as a share of the map's threat points (default 50 %).</DNDM.Setting.dndm.angelthreatsSummonPointsMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkII>Summoning Circle Mk. II: days between summonings</DNDM.Setting.dndm.angelthreatsSummonDaysMkII>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkII.Desc>Days between two summonings of a Circle Mk. II (default 2).</DNDM.Setting.dndm.angelthreatsSummonDaysMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkII>Summoning Circle Mk. II: strength</DNDM.Setting.dndm.angelthreatsSummonPointsMkII>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkII.Desc>Points of every summoning as a share of the map's threat points (default 100 %).</DNDM.Setting.dndm.angelthreatsSummonPointsMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkIII>Summoning Circle Mk. III: days between summonings</DNDM.Setting.dndm.angelthreatsSummonDaysMkIII>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkIII.Desc>Days between two summonings of a Circle Mk. III (default 1).</DNDM.Setting.dndm.angelthreatsSummonDaysMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkIII>Summoning Circle Mk. III: strength</DNDM.Setting.dndm.angelthreatsSummonPointsMkIII>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkIII.Desc>Points of every summoning as a share of the map's threat points (default 200 %).</DNDM.Setting.dndm.angelthreatsSummonPointsMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonMechs>Summon mechanoids instead of animals</DNDM.Setting.dndm.angelthreatsSummonMechs>
+  <DNDM.Setting.dndm.angelthreatsSummonMechs.Desc>Off (default): a manhunter pack of the biome's animals; on: a mechanoid raid (animals again where there are no mechanoids).</DNDM.Setting.dndm.angelthreatsSummonMechs.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI>Trumpet Mk. I: days between fanfares</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI.Desc>Days between two extra threats of a Trumpet Mk. I (default 6).</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII>Trumpet Mk. II: days between fanfares</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII.Desc>Days between two extra threats of a Trumpet Mk. II (default 3).</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII>Trumpet Mk. III: days between fanfares</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII.Desc>Days between two extra threats of a Trumpet Mk. III (default 1).</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetFirstDays>First fanfare after (days)</DNDM.Setting.dndm.angelthreatsTrumpetFirstDays>
+  <DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>The first extra threat comes this many days after the Trumpet was built (default 1).</DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetBigChance>Chance of a big threat</DNDM.Setting.dndm.angelthreatsTrumpetBigChance>
+  <DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>Chance that a fanfare is a big threat (raid, siege, mech cluster ...) instead of a small one; respects "big threats" of the difficulty (default 40 %).</DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>
   <DNDM.SettingCat.AndroidBay>Android Bay</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsChoir>Angel's Choir</DNDM.SettingCat.AngelsChoir>
+  <DNDM.SettingCat.AngelsDoomAltar>Angel's Doom Altar</DNDM.SettingCat.AngelsDoomAltar>
+  <DNDM.SettingCat.AngelsHerald>Angel's Herald</DNDM.SettingCat.AngelsHerald>
+  <DNDM.SettingCat.AngelsSummoningCircle>Angel's Summoning Circle</DNDM.SettingCat.AngelsSummoningCircle>
+  <DNDM.SettingCat.AngelsTrumpet>Angel's Trumpet</DNDM.SettingCat.AngelsTrumpet>
+  <DNDM.SettingCat.Angelsthreatsbuildings>Angel's threats: buildings</DNDM.SettingCat.Angelsthreatsbuildings>
   <DNDM.SettingCat.Angelstierstrength>Angel's tier strength</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architect menu</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batteries</DNDM.SettingCat.Batteries>
