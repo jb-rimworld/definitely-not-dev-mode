@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 Angel's home: live texts (numbers come from the settings) -->
+  <DNDM_AngelHome_Who_Colonists>deine Kolonist:innen</DNDM_AngelHome_Who_Colonists>
+  <DNDM_AngelHome_Who_ColonistsAnimals>deine Kolonist:innen und deine Tiere</DNDM_AngelHome_Who_ColonistsAnimals>
+  <DNDM_AngelHome_Dmg_Corrective>{0} Prellungsschaden und eine Betäubung</DNDM_AngelHome_Dmg_Corrective>
+  <DNDM_AngelHome_Dmg_Real>{0} Kugelschaden</DNDM_AngelHome_Dmg_Real>
+  <DNDM_AngelHome_Silver_Only>des Silbers</DNDM_AngelHome_Silver_Only>
+  <DNDM_AngelHome_Silver_Gold>des Silbers und Golds</DNDM_AngelHome_Silver_Gold>
+  <DNDM_AngelHome_Revive_On> Kampfunfähige Feinde heilen zehnmal schneller, bis sie wieder stehen können. Jeder verdient eine zweite Chance, meist auf deine Kosten.</DNDM_AngelHome_Revive_On>
+  <DNDM_AngelHome_Inspect_TurretCorrective>Mahnmodus: betäubt und prellt, tötet nie.</DNDM_AngelHome_Inspect_TurretCorrective>
+  <DNDM_AngelHome_Inspect_TurretReal>Echte Kugeln. Die Kolonist:innen hat niemand gefragt.</DNDM_AngelHome_Inspect_TurretReal>
+  <DNDM_AngelHome_Inspect_Mercy>Heilt feindliche Pawns im Umkreis von {1} Feldern: {0} TP pro Stunde.</DNDM_AngelHome_Inspect_Mercy>
+  <DNDM_AngelHome_Inspect_Tithe>Um Mitternacht gehen {0} des Silbers auf der Karte an einen guten Zweck.</DNDM_AngelHome_Inspect_Tithe>
+  <DNDM_AngelHome_Inspect_Vanity>Schönheit im Umkreis von {0} Feldern zählt rückwärts.</DNDM_AngelHome_Inspect_Vanity>
+  <DNDM_AngelHome_TitheMessage>Die Engel haben {0} für einen guten Zweck eingesammelt.</DNDM_AngelHome_TitheMessage>
+  <DNDM_AngelHome_Desc_FeatherFloor1>Eine wolkenweiche Fliese, die sich für alle gut anfühlt, für die sie nicht gebaut wurde. Sie bremst nur {1} auf {0} ihres normalen Tempos; Fremde, Räuber und Wildtiere gleiten darüber wie über jeden anderen Boden. Charakterbildend, wie vorgesehen.</DNDM_AngelHome_Desc_FeatherFloor1>
+  <DNDM_AngelHome_Desc_FeatherFloor2>Tiefere Federn, mehr Charakter. Sie bremst nur {1} auf {0} ihres normalen Tempos, und alle anderen verstehen die Aufregung nicht.</DNDM_AngelHome_Desc_FeatherFloor2>
+  <DNDM_AngelHome_Desc_FeatherFloor3>Reine Daunen, knietief für genau ein Publikum. Sie bremst nur {1} auf {0} ihres normalen Tempos. Besucher loben den Komfort.</DNDM_AngelHome_Desc_FeatherFloor3>
+  <DNDM_AngelHome_Desc_Turret1>Ein kleines Marmorgeschütz mit festen Ansichten zur Körperhaltung. Es schießt nur auf {3}, nie auf jemand anderen, zu deren Bestem: {0} Felder, {1} pro Schuss, eine Salve alle {2} s. Kein Strom, keine Munition.</DNDM_AngelHome_Desc_Turret1>
+  <DNDM_AngelHome_Desc_Turret2>Ein breitschultriges Geschütz, das deine Stundenzettel gelesen hat. Es schießt nur auf {3}: {0} Felder, {1} pro Schuss, eine Salve alle {2} s. Räuber sind das Problem von jemand anderem.</DNDM_AngelHome_Desc_Turret2>
+  <DNDM_AngelHome_Desc_Turret3>Das Ende jeder Pausendiskussion. Es schießt nur auf {3}: {0} Felder, {1} pro Schuss, eine Salve alle {2} s. Zielt gut, hat noch nie eine Frist verpasst.</DNDM_AngelHome_Desc_Turret3>
+  <DNDM_AngelHome_Desc_Mercy1>Eine Laterne reinen Mitgefühls für Leute, die auf dich schießen. Feindliche Pawns im Umkreis von {1} Feldern heilen {0} TP pro Stunde. Sie hatten es nötig.</DNDM_AngelHome_Desc_Mercy1>
+  <DNDM_AngelHome_Desc_Mercy2>Eine hellere Laterne. Feindliche Pawns im Umkreis von {1} Feldern heilen {0} TP pro Stunde; ob du darauf vorbereitet bist, fragte niemand.</DNDM_AngelHome_Desc_Mercy2>
+  <DNDM_AngelHome_Desc_Mercy3>Ein Leuchtfeuer der Gnade, so gründlich, dass Überfälle für die Räuber erholsam werden. Feindliche Pawns im Umkreis von {1} Feldern heilen {0} TP pro Stunde.{2}</DNDM_AngelHome_Desc_Mercy3>
+  <DNDM_AngelHome_Desc_Tithe1>Ein bescheidener Opferstock. Jede Mitternacht verschwinden {0} {1} auf der Karte „für einen guten Zweck“. Mindestens {2} bleiben immer übrig. Quittungen gibt es nicht.</DNDM_AngelHome_Desc_Tithe1>
+  <DNDM_AngelHome_Desc_Tithe2>Eine größere Kiste mit einem größeren Zweck. Jede Mitternacht werden {0} {1} auf der Karte gespendet. Mindestens {2} bleiben immer übrig; die Engel sind keine Unmenschen.</DNDM_AngelHome_Desc_Tithe2>
+  <DNDM_AngelHome_Desc_Tithe3>Ein Zweck so gut, dass er jede Mitternacht {0} {1} auf der Karte nimmt. Mindestens {2} bleiben immer übrig, was die Engel für großzügig halten.</DNDM_AngelHome_Desc_Tithe3>
+  <DNDM_AngelHome_Desc_Vanity1>Ein vergoldeter Spiegel, der zeigt, wie du wirklich aussiehst. Im Umkreis von {0} Feldern zählt Schönheit rückwärts: Hässliches zählt als hübsch, Hübsches als hässlich. Stolz, triff Stimmung.</DNDM_AngelHome_Desc_Vanity1>
+  <DNDM_AngelHome_Desc_Vanity2>Ein höherer Spiegel mit weiterer Meinung. Im Umkreis von {0} Feldern zählt Schönheit rückwärts, was dein schönes Zimmer zur Zelle und deine Zelle zum schönen Zimmer macht.</DNDM_AngelHome_Desc_Vanity2>
+  <DNDM_AngelHome_Desc_Vanity3>Ein riesiger Spiegel, den die Engel sehr demütigend finden. Im Umkreis von {0} Feldern zählt Schönheit rückwärts. Jede Skulptur ist ein Geständnis.</DNDM_AngelHome_Desc_Vanity3>
+</LanguageData>

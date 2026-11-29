@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Angel's Righteous Turret: a vanilla gun turret that shoots ONLY the player's colonists (DNDM.Building_DNDMRighteousTurret overrides the target search).
+    Own gun and bullet defs; the bullet (DNDM.Projectile_DNDMRighteous) is never wild and by default only stuns and bruises. Range, burst cooldown and
+    real-bullet damage are rewritten live by AngelHomeModule.Apply(). No power, no ammo, no cost.
+  -->
+  <ThingDef Name="DNDM_AngelHome_TurretGunBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Item</altitudeLayer>
+    <tickerType>Never</tickerType>
+    <equipmentType>Primary</equipmentType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>false</rotatable>
+    <destroyOnDrop>true</destroyOnDrop>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <allowedArchonexusCount>0</allowedArchonexusCount>
+    <weaponTags>
+      <li>TurretGun</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>Ranged</li>
+    </weaponClasses>
+    <comps>
+      <li>
+        <compClass>CompEquippable</compClass>
+      </li>
+    </comps>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <AccuracyTouch>1</AccuracyTouch>
+      <AccuracyShort>1</AccuracyShort>
+      <AccuracyMedium>1</AccuracyMedium>
+      <AccuracyLong>1</AccuracyLong>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef Name="DNDM_AngelHome_TurretBulletBase" Abstract="True">
+    <category>Projectile</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <thingClass>DNDM.Projectile_DNDMRighteous</thingClass>
+    <label>righteous bullet</label>
+    <useHitPoints>False</useHitPoints>
+    <neverMultiSelect>True</neverMultiSelect>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef Name="DNDM_AngelHome_TurretBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>DNDM.Building_DNDMRighteousTurret</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>false</rotatable>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasTooltip>true</hasTooltip>
+    <tradeability>None</tradeability>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>DNDM.PlaceWorker_DNDMTurretRadius</li>
+    </placeWorkers>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretBulletBase">
+    <defName>DNDM_AngelHome_TurretBullet_MkI</defName>
+    <label>righteous bullet Mk. I</label>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Bullet_MkI</texPath>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <speed>70</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretGunBase">
+    <defName>DNDM_AngelHome_TurretGun_MkI</defName>
+    <label>righteous turret gun Mk. I</label>
+    <description>The part of the Angel's Righteous Turret Mk. I that does the scolding.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Turret_MkI_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>DNDM_AngelHome_TurretBullet_MkI</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>20</range>
+        <canGoWild>false</canGoWild>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <burstShotCount>2</burstShotCount>
+        <soundCast>GunShotA</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretBase">
+    <defName>DNDM_AngelHome_Turret_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Turret</designatorDropdown>
+    <label>Angel's Righteous Turret Mk. I</label>
+    <description>A small marble turret with firm views on posture. It shoots only your colonists and colony animals, never anyone else, for their own good: 20 tiles, 2 bruise damage and a stun per shot, a burst every 2 s. No power, no ammo.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Turret_MkI_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+      <shadowData>
+        <volume>(0.27,0.25,0.27)</volume>
+        <offset>(0,0,0)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/DNDM/Angel/Home/Turret_MkI_MenuIcon</uiIconPath>
+    <uiOrder>5110</uiOrder>
+    <fillPercent>0.45</fillPercent>
+    <specialDisplayRadius>20</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <WorkToBuild>150</WorkToBuild>
+      <Mass>8</Mass>
+      <Beauty>0</Beauty>
+      <ShootingAccuracyTurret>0.99</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>false</ai_combatDangerous>
+      <turretGunDef>DNDM_AngelHome_TurretGun_MkI</turretGunDef>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+      <turretBurstWarmupTime>0.3~0.6</turretBurstWarmupTime>
+      <turretTopDrawSize>1.8</turretTopDrawSize>
+    </building>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretBulletBase">
+    <defName>DNDM_AngelHome_TurretBullet_MkII</defName>
+    <label>righteous bullet Mk. II</label>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Bullet_MkII</texPath>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <speed>85</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretGunBase">
+    <defName>DNDM_AngelHome_TurretGun_MkII</defName>
+    <label>righteous turret gun Mk. II</label>
+    <description>The part of the Angel's Righteous Turret Mk. II that files the reports.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Turret_MkII_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>DNDM_AngelHome_TurretBullet_MkII</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>26</range>
+        <canGoWild>false</canGoWild>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_Autopistol</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretBase">
+    <defName>DNDM_AngelHome_Turret_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Turret</designatorDropdown>
+    <label>Angel's Righteous Turret Mk. II</label>
+    <description>A broad-shouldered turret that has read your timesheets. It shoots only your colonists and colony animals: 26 tiles, 4 bruise damage and a stun per shot, a burst every 1.6 s. Raiders are somebody else's problem.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Turret_MkII_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+      <shadowData>
+        <volume>(1.5,0.35,1.4)</volume>
+        <offset>(0,0,0)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/DNDM/Angel/Home/Turret_MkII_MenuIcon</uiIconPath>
+    <uiOrder>5111</uiOrder>
+    <size>(2,2)</size>
+    <fillPercent>0.45</fillPercent>
+    <specialDisplayRadius>26</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <WorkToBuild>250</WorkToBuild>
+      <Mass>40</Mass>
+      <Beauty>0</Beauty>
+      <ShootingAccuracyTurret>0.99</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>false</ai_combatDangerous>
+      <turretGunDef>DNDM_AngelHome_TurretGun_MkII</turretGunDef>
+      <turretBurstCooldownTime>1.6</turretBurstCooldownTime>
+      <turretBurstWarmupTime>0.3~0.6</turretBurstWarmupTime>
+      <turretTopDrawSize>2.6</turretTopDrawSize>
+    </building>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretBulletBase">
+    <defName>DNDM_AngelHome_TurretBullet_MkIII</defName>
+    <label>righteous bullet Mk. III</label>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Bullet_MkIII</texPath>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>40</damageAmountBase>
+      <speed>100</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretGunBase">
+    <defName>DNDM_AngelHome_TurretGun_MkIII</defName>
+    <label>righteous turret gun Mk. III</label>
+    <description>The part of the Angel's Righteous Turret Mk. III that has the last word.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Turret_MkIII_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>DNDM_AngelHome_TurretBullet_MkIII</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>32</range>
+        <canGoWild>false</canGoWild>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_Autocannon</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_TurretBase">
+    <defName>DNDM_AngelHome_Turret_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Turret</designatorDropdown>
+    <label>Angel's Righteous Turret Mk. III</label>
+    <description>The end of every discussion about breaks. It shoots only your colonists and colony animals: 32 tiles, 8 bruise damage and a stun per shot, a burst every 1.2 s. Aims well, has never missed a deadline.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Turret_MkIII_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+      <shadowData>
+        <volume>(1.5,0.35,1.4)</volume>
+        <offset>(0,0,0)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/DNDM/Angel/Home/Turret_MkIII_MenuIcon</uiIconPath>
+    <uiOrder>5112</uiOrder>
+    <size>(2,2)</size>
+    <fillPercent>0.45</fillPercent>
+    <specialDisplayRadius>32</specialDisplayRadius>
+    <statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <WorkToBuild>400</WorkToBuild>
+      <Mass>60</Mass>
+      <Beauty>0</Beauty>
+      <ShootingAccuracyTurret>0.99</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <ai_combatDangerous>false</ai_combatDangerous>
+      <turretGunDef>DNDM_AngelHome_TurretGun_MkIII</turretGunDef>
+      <turretBurstCooldownTime>1.2</turretBurstCooldownTime>
+      <turretBurstWarmupTime>0.3~0.6</turretBurstWarmupTime>
+      <turretTopDrawSize>2.8</turretTopDrawSize>
+    </building>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

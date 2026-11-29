@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 Angel's home: live texts (numbers come from the settings) -->
+  <DNDM_AngelHome_Who_Colonists>your colonists</DNDM_AngelHome_Who_Colonists>
+  <DNDM_AngelHome_Who_ColonistsAnimals>your colonists and colony animals</DNDM_AngelHome_Who_ColonistsAnimals>
+  <DNDM_AngelHome_Dmg_Corrective>{0} bruise damage and a stun</DNDM_AngelHome_Dmg_Corrective>
+  <DNDM_AngelHome_Dmg_Real>{0} bullet damage</DNDM_AngelHome_Dmg_Real>
+  <DNDM_AngelHome_Silver_Only>silver</DNDM_AngelHome_Silver_Only>
+  <DNDM_AngelHome_Silver_Gold>silver and gold</DNDM_AngelHome_Silver_Gold>
+  <DNDM_AngelHome_Revive_On> Downed enemies heal ten times faster until they can stand again. Everyone deserves a second chance, mostly at your expense.</DNDM_AngelHome_Revive_On>
+  <DNDM_AngelHome_Inspect_TurretCorrective>Corrective mode: stuns and bruises, cannot kill.</DNDM_AngelHome_Inspect_TurretCorrective>
+  <DNDM_AngelHome_Inspect_TurretReal>Real bullets. Nobody asked the colonists.</DNDM_AngelHome_Inspect_TurretReal>
+  <DNDM_AngelHome_Inspect_Mercy>Heals hostile pawns within {1} cells: {0} HP an hour.</DNDM_AngelHome_Inspect_Mercy>
+  <DNDM_AngelHome_Inspect_Tithe>At midnight {0} of the silver on the map goes to a good cause.</DNDM_AngelHome_Inspect_Tithe>
+  <DNDM_AngelHome_Inspect_Vanity>Beauty within {0} cells counts backwards.</DNDM_AngelHome_Inspect_Vanity>
+  <DNDM_AngelHome_TitheMessage>The Angels collected {0} for a good cause.</DNDM_AngelHome_TitheMessage>
+  <DNDM_AngelHome_Desc_FeatherFloor1>A cloud-soft tile that is lovely underfoot for everyone it was not built for. It slows only {1} to {0} of their normal speed; strangers, raiders and wildlife glide across it as if it were any floor. Character building, as intended.</DNDM_AngelHome_Desc_FeatherFloor1>
+  <DNDM_AngelHome_Desc_FeatherFloor2>Deeper feathers, more character. It slows only {1} to {0} of their normal speed, and everybody else cannot see what the fuss is about.</DNDM_AngelHome_Desc_FeatherFloor2>
+  <DNDM_AngelHome_Desc_FeatherFloor3>Pure down, knee-deep for exactly one audience. It slows only {1} to {0} of their normal speed. Visitors compliment the comfort.</DNDM_AngelHome_Desc_FeatherFloor3>
+  <DNDM_AngelHome_Desc_Turret1>A small marble turret with firm views on posture. It shoots only {3}, never anyone else, for their own good: {0} tiles, {1} per shot, a burst every {2} s. No power, no ammo.</DNDM_AngelHome_Desc_Turret1>
+  <DNDM_AngelHome_Desc_Turret2>A broad-shouldered turret that has read your timesheets. It shoots only {3}: {0} tiles, {1} per shot, a burst every {2} s. Raiders are somebody else's problem.</DNDM_AngelHome_Desc_Turret2>
+  <DNDM_AngelHome_Desc_Turret3>The end of every discussion about breaks. It shoots only {3}: {0} tiles, {1} per shot, a burst every {2} s. Aims well, has never missed a deadline.</DNDM_AngelHome_Desc_Turret3>
+  <DNDM_AngelHome_Desc_Mercy1>A lantern of pure compassion for people who are shooting at you. Hostile pawns within {1} cells heal {0} HP an hour. They needed it.</DNDM_AngelHome_Desc_Mercy1>
+  <DNDM_AngelHome_Desc_Mercy2>A brighter lantern. Hostile pawns within {1} cells heal {0} HP an hour; nobody asked whether you were ready for that.</DNDM_AngelHome_Desc_Mercy2>
+  <DNDM_AngelHome_Desc_Mercy3>A beacon of mercy so thorough it makes raids restful for the raiders. Hostile pawns within {1} cells heal {0} HP an hour.{2}</DNDM_AngelHome_Desc_Mercy3>
+  <DNDM_AngelHome_Desc_Tithe1>A modest offering box. Every midnight {0} of the {1} on the map vanishes "to a good cause". At least {2} always stays. Receipts are not available.</DNDM_AngelHome_Desc_Tithe1>
+  <DNDM_AngelHome_Desc_Tithe2>A bigger box with a bigger cause. Every midnight {0} of the {1} on the map is donated. At least {2} always stays; the Angels are not monsters.</DNDM_AngelHome_Desc_Tithe2>
+  <DNDM_AngelHome_Desc_Tithe3>A cause so good it takes {0} of the {1} on the map every midnight. At least {2} always stays, which the Angels consider generous.</DNDM_AngelHome_Desc_Tithe3>
+  <DNDM_AngelHome_Desc_Vanity1>A gilded mirror that shows you what you really look like. Within {0} cells beauty counts backwards: ugly things count as pretty and pretty things as ugly. Pride, meet mood.</DNDM_AngelHome_Desc_Vanity1>
+  <DNDM_AngelHome_Desc_Vanity2>A taller mirror with a wider opinion. Within {0} cells beauty counts backwards, which makes your nice room a cell and your cell a nice room.</DNDM_AngelHome_Desc_Vanity2>
+  <DNDM_AngelHome_Desc_Vanity3>An enormous mirror that the Angels find very humbling. Within {0} cells beauty counts backwards. Every sculpture is a confession.</DNDM_AngelHome_Desc_Vanity3>
+</LanguageData>

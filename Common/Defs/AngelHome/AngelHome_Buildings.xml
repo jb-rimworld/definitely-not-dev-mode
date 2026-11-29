@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Angel's Mercy Beacon, Tithe Box and Vanity Mirror: 1x1 buildings with one rare-tick comp each (DNDM.CompDNDMMercy / CompDNDMTithe /
+       CompDNDMVanity); every number comes from the settings. No power, no cost, indestructible by fire. -->
+  <ThingDef Name="DNDM_AngelHome_BuildingBase" ParentName="BuildingBase" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <tradeability>None</tradeability>
+    <tickerType>Rare</tickerType>
+    <uiIconScale>0.85</uiIconScale>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+      <Mass>10</Mass>
+    </statBases>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.5,1.5)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0.0, 0.0, -0.1)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0,0.75,1.0,0.5)</rect>
+      </damageData>
+    </graphicData>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Mercy_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Mercy</designatorDropdown>
+    <label>Angel's Mercy Beacon Mk. I</label>
+    <description>A lantern of pure compassion for people who are shooting at you. Hostile pawns within 10 cells heal 10 HP an hour. They needed it.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Mercy_MkI</texPath>
+    </graphicData>
+    <uiOrder>5210</uiOrder>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMMercy"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Mercy_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Mercy</designatorDropdown>
+    <label>Angel's Mercy Beacon Mk. II</label>
+    <description>A brighter lantern. Hostile pawns within 16 cells heal 30 HP an hour; nobody asked whether you were ready for that.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Mercy_MkII</texPath>
+    </graphicData>
+    <uiOrder>5211</uiOrder>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMMercy"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Mercy_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Mercy</designatorDropdown>
+    <label>Angel's Mercy Beacon Mk. III</label>
+    <description>A beacon of mercy so thorough it makes raids restful for the raiders. Hostile pawns within 24 cells heal 100 HP an hour. Downed enemies heal ten times faster until they can stand again. Everyone deserves a second chance, mostly at your expense.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Mercy_MkIII</texPath>
+    </graphicData>
+    <uiOrder>5212</uiOrder>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMMercy"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Tithe_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Tithe</designatorDropdown>
+    <label>Angel's Tithe Box Mk. I</label>
+    <description>A modest offering box. Every midnight 5 % of the silver on the map vanishes "to a good cause". At least 10 % always stays. Receipts are not available.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Tithe_MkI</texPath>
+    </graphicData>
+    <uiOrder>5310</uiOrder>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMTithe"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Tithe_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Tithe</designatorDropdown>
+    <label>Angel's Tithe Box Mk. II</label>
+    <description>A bigger box with a bigger cause. Every midnight 15 % of the silver on the map is donated. At least 10 % always stays; the Angels are not monsters.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Tithe_MkII</texPath>
+    </graphicData>
+    <uiOrder>5311</uiOrder>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMTithe"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Tithe_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Tithe</designatorDropdown>
+    <label>Angel's Tithe Box Mk. III</label>
+    <description>A cause so good it takes 40 % of the silver on the map every midnight. At least 10 % always stays, which the Angels consider generous.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Tithe_MkIII</texPath>
+    </graphicData>
+    <uiOrder>5312</uiOrder>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMTithe"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Vanity_MkI</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Vanity</designatorDropdown>
+    <label>Angel's Vanity Mirror Mk. I</label>
+    <description>A gilded mirror that shows you what you really look like. Within 6 cells beauty counts backwards: ugly things count as pretty and pretty things as ugly. Pride, meet mood.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Vanity_MkI</texPath>
+    </graphicData>
+    <uiOrder>5410</uiOrder>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMVanity"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Vanity_MkII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Vanity</designatorDropdown>
+    <label>Angel's Vanity Mirror Mk. II</label>
+    <description>A taller mirror with a wider opinion. Within 10 cells beauty counts backwards, which makes your nice room a cell and your cell a nice room.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Vanity_MkII</texPath>
+    </graphicData>
+    <uiOrder>5411</uiOrder>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMVanity"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DNDM_AngelHome_BuildingBase">
+    <defName>DNDM_AngelHome_Vanity_MkIII</defName>
+    <designatorDropdown>DNDM_Group_AngelHome_Vanity</designatorDropdown>
+    <label>Angel's Vanity Mirror Mk. III</label>
+    <description>An enormous mirror that the Angels find very humbling. Within 16 cells beauty counts backwards. Every sculpture is a confession.</description>
+    <graphicData>
+      <texPath>Things/DNDM/Angel/Home/Vanity_MkIII</texPath>
+    </graphicData>
+    <uiOrder>5412</uiOrder>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <comps>
+      <li Class="DNDM.CompProperties_DNDMVanity"/>
+    </comps>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

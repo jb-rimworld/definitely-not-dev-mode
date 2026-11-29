@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Angel's Feather Floor: slows only the player's colonists (and colony animals, setting). The effect is a postfix on the per-cell move cost
+       (DNDM.Patch_AngelHomeFeatherFloor); the speed per tier comes from the settings. Free, quick to build, on any walkable ground. -->
+  <TerrainDef Abstract="True" Name="DNDM_AngelHome_FloorBase" ParentName="FloorBase">
+    <terrainAffordanceNeeded>Walkable</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <pathCost>0</pathCost>
+    <isPaintable>false</isPaintable>
+    <designationCategory>DNDM_Angels</designationCategory>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_AngelHome_FloorBase">
+    <defName>DNDM_AngelHome_FeatherFloor_MkI</defName>
+    <label>Angel's Feather Floor Mk. I</label>
+    <description>A cloud-soft tile that is lovely underfoot for everyone it was not built for. It slows only your colonists and colony animals to 60 % of their normal speed; strangers, raiders and wildlife glide across it as if it were any floor. Character building, as intended.</description>
+    <texturePath>Things/DNDM/Angel/Home/FeatherFloor_MkI</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>330</renderPrecedence>
+    <designatorDropdown>DNDM_Group_AngelHome_FeatherFloor</designatorDropdown>
+    <uiOrder>5010</uiOrder>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>1</tier>
+      </li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_AngelHome_FloorBase">
+    <defName>DNDM_AngelHome_FeatherFloor_MkII</defName>
+    <label>Angel's Feather Floor Mk. II</label>
+    <description>Deeper feathers, more character. It slows only your colonists and colony animals to 40 % of their normal speed, and everybody else cannot see what the fuss is about.</description>
+    <texturePath>Things/DNDM/Angel/Home/FeatherFloor_MkII</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>331</renderPrecedence>
+    <designatorDropdown>DNDM_Group_AngelHome_FeatherFloor</designatorDropdown>
+    <uiOrder>5011</uiOrder>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>2</tier>
+      </li>
+    </modExtensions>
+  </TerrainDef>
+
+  <TerrainDef ParentName="DNDM_AngelHome_FloorBase">
+    <defName>DNDM_AngelHome_FeatherFloor_MkIII</defName>
+    <label>Angel's Feather Floor Mk. III</label>
+    <description>Pure down, knee-deep for exactly one audience. It slows only your colonists and colony animals to 20 % of their normal speed. Visitors compliment the comfort.</description>
+    <texturePath>Things/DNDM/Angel/Home/FeatherFloor_MkIII</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>332</renderPrecedence>
+    <designatorDropdown>DNDM_Group_AngelHome_FeatherFloor</designatorDropdown>
+    <uiOrder>5012</uiOrder>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+    </statBases>
+    <modExtensions>
+      <li Class="DNDM.DNDMDefExtension">
+        <category>AngelHome</category>
+        <tier>3</tier>
+      </li>
+    </modExtensions>
+  </TerrainDef>
+
+</Defs>
