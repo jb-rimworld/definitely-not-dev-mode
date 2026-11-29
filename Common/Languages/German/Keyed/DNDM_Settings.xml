@@ -703,7 +703,77 @@
   <DNDM.Setting.dndm.androidsCureNeutroloss.Desc>Neutroverlust wird entfernt.</DNDM.Setting.dndm.androidsCureNeutroloss.Desc>
   <DNDM.Setting.dndm.androidsHealPerPulse>Reparatur pro Impuls</DNDM.Setting.dndm.androidsHealPerPulse>
   <DNDM.Setting.dndm.androidsHealPerPulse.Desc>Wundschwere, die pro Android alle 250 Ticks heilt.</DNDM.Setting.dndm.androidsHealPerPulse.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnHerald>Engels-Herold</DNDM.Setting.dndm.angelthreatsOnHerald>
+  <DNDM.Setting.dndm.angelthreatsOnHerald.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelthreatsOnHerald.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnChoir>Engels-Chor</DNDM.Setting.dndm.angelthreatsOnChoir>
+  <DNDM.Setting.dndm.angelthreatsOnChoir.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelthreatsOnChoir.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnDoomAltar>Engels-Verhängnisaltar</DNDM.Setting.dndm.angelthreatsOnDoomAltar>
+  <DNDM.Setting.dndm.angelthreatsOnDoomAltar.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelthreatsOnDoomAltar.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnSummoning>Engels-Beschwörungskreis</DNDM.Setting.dndm.angelthreatsOnSummoning>
+  <DNDM.Setting.dndm.angelthreatsOnSummoning.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelthreatsOnSummoning.Desc>
+  <DNDM.Setting.dndm.angelthreatsOnTrumpet>Engels-Posaune</DNDM.Setting.dndm.angelthreatsOnTrumpet>
+  <DNDM.Setting.dndm.angelthreatsOnTrumpet.Desc>Im Architektenmenü sichtbar; aus blendet alle drei Stufen aus (gebaute arbeiten weiter).</DNDM.Setting.dndm.angelthreatsOnTrumpet.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldOwn>Eigene Faktoren statt der Engels-Faktoren</DNDM.Setting.dndm.angelthreatsHeraldOwn>
+  <DNDM.Setting.dndm.angelthreatsHeraldOwn.Desc>Aus (Standard): Der Herold multipliziert die Bedrohungspunkte mit dem Engels-Faktor seiner Stufe (Seite Allgemein, x3 / x5 / x10); an: mit den drei Faktoren unten.</DNDM.Setting.dndm.angelthreatsHeraldOwn.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkI>Herold Mk. I: Faktor Bedrohungspunkte</DNDM.Setting.dndm.angelthreatsHeraldFactorMkI>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkI.Desc>Alle Bedrohungspunkte der Karte werden damit multipliziert, solange ein Herold Mk. I steht (nur mit eigenen Faktoren).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkII>Herold Mk. II: Faktor Bedrohungspunkte</DNDM.Setting.dndm.angelthreatsHeraldFactorMkII>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkII.Desc>Alle Bedrohungspunkte der Karte werden damit multipliziert, solange ein Herold Mk. II steht (nur mit eigenen Faktoren).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>Herold Mk. III: Faktor Bedrohungspunkte</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>
+  <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>Alle Bedrohungspunkte der Karte werden damit multipliziert, solange ein Herold Mk. III steht (nur mit eigenen Faktoren).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsMaxPoints>Höchstens so viele Bedrohungspunkte</DNDM.Setting.dndm.angelthreatsMaxPoints>
+  <DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>Herolde, Verhängnisaltäre, Beschwörungskreise und der Chor treiben eine Bedrohung nie über so viele Punkte (die eigenen Punkte von Vanilla können trotzdem höher sein); Standard 20.000.</DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkI>Chor Mk. I: zusätzliche Raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkI>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>Jeder feindliche Raid auf der Karte kommt mit so vielen weiteren Raids derselben Fraktion, jeder von einer eigenen Seite (Standard 1).</DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkII>Chor Mk. II: zusätzliche Raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkII>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkII.Desc>Jeder feindliche Raid auf der Karte kommt mit so vielen weiteren Raids derselben Fraktion, jeder von einer eigenen Seite (Standard 2).</DNDM.Setting.dndm.angelthreatsChoirExtraMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkIII>Chor Mk. III: zusätzliche Raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkIII>
+  <DNDM.Setting.dndm.angelthreatsChoirExtraMkIII.Desc>Jeder feindliche Raid auf der Karte kommt mit so vielen weiteren Raids derselben Fraktion, jeder von einer eigenen Seite (Standard 4).</DNDM.Setting.dndm.angelthreatsChoirExtraMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirShare>Punkte jedes zusätzlichen Raids</DNDM.Setting.dndm.angelthreatsChoirShare>
+  <DNDM.Setting.dndm.angelthreatsChoirShare.Desc>Anteil an den Punkten des ursprünglichen Raids, den jeder zusätzliche Raid bekommt (100 % = genauso stark).</DNDM.Setting.dndm.angelthreatsChoirShare.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirQuests>Auch Quest-Raids bringen Begleitung</DNDM.Setting.dndm.angelthreatsChoirQuests>
+  <DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>Aus (Standard): Nur Raids des Erzählers und des Verhängnisaltars werden vervielfacht; an: auch Quest-Raids.</DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirAllLetters>Ein Brief pro zusätzlichem Raid</DNDM.Setting.dndm.angelthreatsChoirAllLetters>
+  <DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>Aus (Standard): Der Brief des ersten Raids sagt, wie viele noch kommen; an: Jeder zusätzliche Raid schickt einen eigenen Brief.</DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>Verhängnisaltar Mk. I: Abklingzeit (Tage)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>Tage, bis der Altar die nächste Bedrohung rufen kann (Standard 3).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>Verhängnisaltar Mk. II: Abklingzeit (Tage)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkII>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkII.Desc>Tage, bis der Altar die nächste Bedrohung rufen kann (Standard 1).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII>Verhängnisaltar Mk. III: Abklingzeit (Tage)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII>
+  <DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII.Desc>Tage, bis der Altar die nächste Bedrohung rufen kann (Standard 0).</DNDM.Setting.dndm.angelthreatsDoomCooldownMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsDoomAutoDays>„Von selbst“: Tage zwischen Bedrohungen</DNDM.Setting.dndm.angelthreatsDoomAutoDays>
+  <DNDM.Setting.dndm.angelthreatsDoomAutoDays.Desc>Ein Altar auf „von selbst“ (bei jedem neuen Altar aus) ruft alle so viele Tage eine zufällige Bedrohung (Standard 5).</DNDM.Setting.dndm.angelthreatsDoomAutoDays.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkI>Beschwörungskreis Mk. I: Tage zwischen Beschwörungen</DNDM.Setting.dndm.angelthreatsSummonDaysMkI>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkI.Desc>Tage zwischen zwei Beschwörungen eines Kreises Mk. I (Standard 4).</DNDM.Setting.dndm.angelthreatsSummonDaysMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkI>Beschwörungskreis Mk. I: Stärke</DNDM.Setting.dndm.angelthreatsSummonPointsMkI>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkI.Desc>Punkte jeder Beschwörung als Anteil der Bedrohungspunkte der Karte (Standard 50 %).</DNDM.Setting.dndm.angelthreatsSummonPointsMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkII>Beschwörungskreis Mk. II: Tage zwischen Beschwörungen</DNDM.Setting.dndm.angelthreatsSummonDaysMkII>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkII.Desc>Tage zwischen zwei Beschwörungen eines Kreises Mk. II (Standard 2).</DNDM.Setting.dndm.angelthreatsSummonDaysMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkII>Beschwörungskreis Mk. II: Stärke</DNDM.Setting.dndm.angelthreatsSummonPointsMkII>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkII.Desc>Punkte jeder Beschwörung als Anteil der Bedrohungspunkte der Karte (Standard 100 %).</DNDM.Setting.dndm.angelthreatsSummonPointsMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkIII>Beschwörungskreis Mk. III: Tage zwischen Beschwörungen</DNDM.Setting.dndm.angelthreatsSummonDaysMkIII>
+  <DNDM.Setting.dndm.angelthreatsSummonDaysMkIII.Desc>Tage zwischen zwei Beschwörungen eines Kreises Mk. III (Standard 1).</DNDM.Setting.dndm.angelthreatsSummonDaysMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkIII>Beschwörungskreis Mk. III: Stärke</DNDM.Setting.dndm.angelthreatsSummonPointsMkIII>
+  <DNDM.Setting.dndm.angelthreatsSummonPointsMkIII.Desc>Punkte jeder Beschwörung als Anteil der Bedrohungspunkte der Karte (Standard 200 %).</DNDM.Setting.dndm.angelthreatsSummonPointsMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsSummonMechs>Mechanoiden statt Tiere beschwören</DNDM.Setting.dndm.angelthreatsSummonMechs>
+  <DNDM.Setting.dndm.angelthreatsSummonMechs.Desc>Aus (Standard): ein Rudel wild gewordener Tiere des Bioms; an: ein Mechanoiden-Raid (wieder Tiere, wo es keine Mechanoiden gibt).</DNDM.Setting.dndm.angelthreatsSummonMechs.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI>Posaune Mk. I: Tage zwischen Fanfaren</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI.Desc>Tage zwischen zwei zusätzlichen Bedrohungen einer Posaune Mk. I (Standard 6).</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkI.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII>Posaune Mk. II: Tage zwischen Fanfaren</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII.Desc>Tage zwischen zwei zusätzlichen Bedrohungen einer Posaune Mk. II (Standard 3).</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkII.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII>Posaune Mk. III: Tage zwischen Fanfaren</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII>
+  <DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII.Desc>Tage zwischen zwei zusätzlichen Bedrohungen einer Posaune Mk. III (Standard 1).</DNDM.Setting.dndm.angelthreatsTrumpetDaysMkIII.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetFirstDays>Erste Fanfare nach (Tagen)</DNDM.Setting.dndm.angelthreatsTrumpetFirstDays>
+  <DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>Die erste zusätzliche Bedrohung kommt so viele Tage nach dem Bau der Posaune (Standard 1).</DNDM.Setting.dndm.angelthreatsTrumpetFirstDays.Desc>
+  <DNDM.Setting.dndm.angelthreatsTrumpetBigChance>Chance auf eine große Bedrohung</DNDM.Setting.dndm.angelthreatsTrumpetBigChance>
+  <DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>Chance, dass eine Fanfare eine große statt einer kleinen Bedrohung ist (Raid, Belagerung, Mech-Cluster ...); beachtet „große Bedrohungen“ der Schwierigkeit (Standard 40 %).</DNDM.Setting.dndm.angelthreatsTrumpetBigChance.Desc>
   <DNDM.SettingCat.AndroidBay>Androidenbucht</DNDM.SettingCat.AndroidBay>
+  <DNDM.SettingCat.AngelsChoir>Engels-Chor</DNDM.SettingCat.AngelsChoir>
+  <DNDM.SettingCat.AngelsDoomAltar>Engels-Verhängnisaltar</DNDM.SettingCat.AngelsDoomAltar>
+  <DNDM.SettingCat.AngelsHerald>Engels-Herold</DNDM.SettingCat.AngelsHerald>
+  <DNDM.SettingCat.AngelsSummoningCircle>Engels-Beschwörungskreis</DNDM.SettingCat.AngelsSummoningCircle>
+  <DNDM.SettingCat.AngelsTrumpet>Engels-Posaune</DNDM.SettingCat.AngelsTrumpet>
+  <DNDM.SettingCat.Angelsthreatsbuildings>Engels-Bedrohungen: Gebäude</DNDM.SettingCat.Angelsthreatsbuildings>
   <DNDM.SettingCat.Angelstierstrength>Engels-Stufenstärke</DNDM.SettingCat.Angelstierstrength>
   <DNDM.SettingCat.Architectmenu>Architektenmenü</DNDM.SettingCat.Architectmenu>
   <DNDM.SettingCat.Batteries>Batterien</DNDM.SettingCat.Batteries>

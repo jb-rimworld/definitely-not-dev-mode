@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 area AngelThreats: Herald, Choir, Doom Altar, Summoning Circle, Trumpet -->
+  <DNDM_AngelThreats_SwitchedOff>Switched off. The Angels are disappointed, but patient.</DNDM_AngelThreats_SwitchedOff>
+  <DNDM_AngelThreats_HeraldInspect>This herald multiplies threat points x{0}; on this map they are now x{1} in all (at most {2} points).</DNDM_AngelThreats_HeraldInspect>
+  <DNDM_AngelThreats_ChoirInspect>Every enemy raid here brings {0} more, each with {1} % of its points.</DNDM_AngelThreats_ChoirInspect>
+  <DNDM_AngelThreats_ChoirLetter>The Angel's Choir sings, and {0} more raids of the same faction answer from other sides of the map. Togetherness, as intended.</DNDM_AngelThreats_ChoirLetter>
+  <DNDM_AngelThreats_DoomCall>Call a threat</DNDM_AngelThreats_DoomCall>
+  <DNDM_AngelThreats_DoomCallDesc>Pick any threat that can happen on this map right now. It comes at once, with x{0} the map's threat points.</DNDM_AngelThreats_DoomCallDesc>
+  <DNDM_AngelThreats_DoomCooling>Ready again in {0}.</DNDM_AngelThreats_DoomCooling>
+  <DNDM_AngelThreats_DoomReady>Ready. Pray responsibly.</DNDM_AngelThreats_DoomReady>
+  <DNDM_AngelThreats_DoomInspect>Calls threats with x{0} the map's threat points.</DNDM_AngelThreats_DoomInspect>
+  <DNDM_AngelThreats_DoomAuto>By itself</DNDM_AngelThreats_DoomAuto>
+  <DNDM_AngelThreats_DoomAutoDesc>On: the altar calls a random threat every {0} days without being asked. For colonies that keep forgetting to pray.</DNDM_AngelThreats_DoomAutoDesc>
+  <DNDM_AngelThreats_DoomAutoInspect>Calls the next one by itself in {0}.</DNDM_AngelThreats_DoomAutoInspect>
+  <DNDM_AngelThreats_DoomNone>Nothing can happen here right now. The Angels are as surprised as you are.</DNDM_AngelThreats_DoomNone>
+  <DNDM_AngelThreats_DoomFailed>{0} could not happen here after all. The altar will keep that in mind.</DNDM_AngelThreats_DoomFailed>
+  <DNDM_AngelThreats_DoomLetter>Called on purpose at the {0}. You asked for this.</DNDM_AngelThreats_DoomLetter>
+  <DNDM_AngelThreats_Points>{0} points</DNDM_AngelThreats_Points>
+  <DNDM_AngelThreats_SummonInspect>Next summoning in {0}: {2} with {1} % of the threat points.</DNDM_AngelThreats_SummonInspect>
+  <DNDM_AngelThreats_SummonLetter>Summoned by the {0}. They were in the neighbourhood anyway.</DNDM_AngelThreats_SummonLetter>
+  <DNDM_AngelThreats_Animals>a manhunter pack</DNDM_AngelThreats_Animals>
+  <DNDM_AngelThreats_Mechs>mechanoids</DNDM_AngelThreats_Mechs>
+  <DNDM_AngelThreats_TrumpetInspect>Next fanfare in {0}.</DNDM_AngelThreats_TrumpetInspect>
+  <DNDM_AngelThreats_TrumpetLetter>The {0} sounded. The storyteller took it as a request.</DNDM_AngelThreats_TrumpetLetter>
+</LanguageData>

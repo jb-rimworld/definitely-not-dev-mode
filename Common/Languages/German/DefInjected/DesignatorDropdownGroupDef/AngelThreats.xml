@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DNDM_Group_AngelThreats_Herald.label>Engels-Herold</DNDM_Group_AngelThreats_Herald.label>
+  <DNDM_Group_AngelThreats_Herald.description>Mk. I bis III. Verrät jedem Plünderer der Gegend, wo ihr wohnt. Alle Bedrohungspunkte der Karte x3 / x5 / x10.</DNDM_Group_AngelThreats_Herald.description>
+  <DNDM_Group_AngelThreats_Choir.label>Engels-Chor</DNDM_Group_AngelThreats_Choir.label>
+  <DNDM_Group_AngelThreats_Choir.description>Mk. I bis III. Niemand plündert gern allein: Jeder feindliche Raid bringt +1 / +2 / +4 weitere derselben Art mit.</DNDM_Group_AngelThreats_Choir.description>
+  <DNDM_Group_AngelThreats_DoomAltar.label>Engels-Verhängnisaltar</DNDM_Group_AngelThreats_DoomAltar.label>
+  <DNDM_Group_AngelThreats_DoomAltar.description>Mk. I bis III. Wähle jede Bedrohung, die hier gerade passieren kann, und sie kommt sofort, mit x3 / x5 / x10 der Punkte.</DNDM_Group_AngelThreats_DoomAltar.description>
+  <DNDM_Group_AngelThreats_Summoning.label>Engels-Beschwörungskreis</DNDM_Group_AngelThreats_Summoning.label>
+  <DNDM_Group_AngelThreats_Summoning.description>Mk. I bis III. Alle 4 / 2 / 1 Tage ein wild gewordenes Rudel mit 50 / 100 / 200 % der Bedrohungspunkte. Hat einen Ausschalter.</DNDM_Group_AngelThreats_Summoning.description>
+  <DNDM_Group_AngelThreats_Trumpet.label>Engels-Posaune</DNDM_Group_AngelThreats_Trumpet.label>
+  <DNDM_Group_AngelThreats_Trumpet.description>Mk. I bis III. Alle 6 / 3 / 1 Tage eine zusätzliche Bedrohung aus dem Vorrat des Erzählers. Hat einen Ausschalter.</DNDM_Group_AngelThreats_Trumpet.description>
+</LanguageData>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 2.1 Bereich AngelThreats: Herold, Chor, Verhängnisaltar, Beschwörungskreis, Posaune -->
+  <DNDM_AngelThreats_SwitchedOff>Ausgeschaltet. Die Engel sind enttäuscht, aber geduldig.</DNDM_AngelThreats_SwitchedOff>
+  <DNDM_AngelThreats_HeraldInspect>Dieser Herold vervielfacht die Bedrohungspunkte x{0}; auf dieser Karte sind sie jetzt insgesamt x{1} (höchstens {2} Punkte).</DNDM_AngelThreats_HeraldInspect>
+  <DNDM_AngelThreats_ChoirInspect>Jeder feindliche Raid hier bringt {0} weitere mit, jeder mit {1} % seiner Punkte.</DNDM_AngelThreats_ChoirInspect>
+  <DNDM_AngelThreats_ChoirLetter>Der Engels-Chor singt, und {0} weitere Raids derselben Fraktion antworten von anderen Seiten der Karte. Gemeinschaft, wie vorgesehen.</DNDM_AngelThreats_ChoirLetter>
+  <DNDM_AngelThreats_DoomCall>Bedrohung rufen</DNDM_AngelThreats_DoomCall>
+  <DNDM_AngelThreats_DoomCallDesc>Wähle eine Bedrohung, die auf dieser Karte gerade passieren kann. Sie kommt sofort, mit x{0} der Bedrohungspunkte der Karte.</DNDM_AngelThreats_DoomCallDesc>
+  <DNDM_AngelThreats_DoomCooling>Wieder bereit in {0}.</DNDM_AngelThreats_DoomCooling>
+  <DNDM_AngelThreats_DoomReady>Bereit. Bitte verantwortungsvoll beten.</DNDM_AngelThreats_DoomReady>
+  <DNDM_AngelThreats_DoomInspect>Ruft Bedrohungen mit x{0} der Bedrohungspunkte der Karte.</DNDM_AngelThreats_DoomInspect>
+  <DNDM_AngelThreats_DoomAuto>Von selbst</DNDM_AngelThreats_DoomAuto>
+  <DNDM_AngelThreats_DoomAutoDesc>An: Der Altar ruft alle {0} Tage ungefragt eine zufällige Bedrohung. Für Kolonien, die immer das Beten vergessen.</DNDM_AngelThreats_DoomAutoDesc>
+  <DNDM_AngelThreats_DoomAutoInspect>Ruft die nächste von selbst in {0}.</DNDM_AngelThreats_DoomAutoInspect>
+  <DNDM_AngelThreats_DoomNone>Hier kann gerade nichts passieren. Die Engel sind genauso überrascht wie du.</DNDM_AngelThreats_DoomNone>
+  <DNDM_AngelThreats_DoomFailed>{0} konnte hier doch nicht passieren. Der Altar merkt sich das.</DNDM_AngelThreats_DoomFailed>
+  <DNDM_AngelThreats_DoomLetter>Mit Absicht gerufen am {0}. Du hast es so gewollt.</DNDM_AngelThreats_DoomLetter>
+  <DNDM_AngelThreats_Points>{0} Punkte</DNDM_AngelThreats_Points>
+  <DNDM_AngelThreats_SummonInspect>Nächste Beschwörung in {0}: {2} mit {1} % der Bedrohungspunkte.</DNDM_AngelThreats_SummonInspect>
+  <DNDM_AngelThreats_SummonLetter>Beschworen vom {0}. Sie waren ohnehin gerade in der Nähe.</DNDM_AngelThreats_SummonLetter>
+  <DNDM_AngelThreats_Animals>ein wild gewordenes Rudel</DNDM_AngelThreats_Animals>
+  <DNDM_AngelThreats_Mechs>Mechanoiden</DNDM_AngelThreats_Mechs>
+  <DNDM_AngelThreats_TrumpetInspect>Nächste Fanfare in {0}.</DNDM_AngelThreats_TrumpetInspect>
+  <DNDM_AngelThreats_TrumpetLetter>Die {0} hat geblasen. Der Erzähler hat es als Bitte verstanden.</DNDM_AngelThreats_TrumpetLetter>
+</LanguageData>
