@@ -562,10 +562,13 @@ namespace DNDM.Testing
             var center = r.Min + new IntVec3(8, 0, 7);
             foreach (var rot in new[] { Rot4.South, Rot4.East, Rot4.North })
             {
-                foreach (var p in pawns) { p.Rotation = rot; p.Drawer.renderer.SetAllGraphicsDirty(); }
+                foreach (var p in pawns) p.Rotation = rot;
                 Quiet();
-                Look(center, 5f);   // camera size 5 on the 1080 px screen = about 64 px per cell, the normal play zoom
+                // the first frames after new pawn graphics (and a camera jump) draw no pawns on the offscreen screen: settle, then look
+                Look(center, 5.5f);
                 foreach (var y in t.Frames(8)) yield return y;
+                Look(center, 5f);   // camera size 5 on the 1080 px screen = about 64 px per cell, the normal play zoom
+                foreach (var y in t.Frames(30)) yield return y;
                 t.Check(Shot(t, "armory_pawns_" + RotName(rot)), "picture: colonists facing " + RotName(rot) + " at about 64 px per cell");
             }
             // aiming east at a target cell (the stance makes the game draw the weapon at the aim angle)
