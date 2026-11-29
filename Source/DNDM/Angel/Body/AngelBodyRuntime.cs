@@ -107,6 +107,9 @@ namespace DNDM
     {
         /// <summary>How many toes were stubbed since the game started (tests, diagnosis).</summary>
         public static int Stubbed;
+        /// <summary>Stubs of one pawn only (tests: other colonists may cross the stones meanwhile).</summary>
+        public static Pawn Watch;
+        public static int WatchStubbed;
         static BodyPartDef foot, toe;
         static bool resolved;
 
@@ -153,6 +156,7 @@ namespace DNDM
             dinfo.SetIgnoreArmor(true);   // a stub is a stub, boots or not: the numbers in the text are the numbers that hit
             p.TakeDamage(dinfo);
             Stubbed++;
+            if (p == Watch) WatchStubbed++;
             MoteMaker.ThrowText(p.DrawPos, p.Map, "DNDM_AngelBody_Stub".Translate().Resolve(), new Color(1f, 0.55f, 0.45f), 2f);
             return true;
         }

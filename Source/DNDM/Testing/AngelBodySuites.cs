@@ -274,10 +274,10 @@ namespace DNDM.Testing
             S(g, "dndm.angelbodyStubChanceI", 1f);
             var walker = Still(map, line[0]);
             var w = new Wait();
-            int stubs0 = AngelStubs.Stubbed;
+            AngelStubs.Watch = walker; AngelStubs.WatchStubbed = 0;
             foreach (var y in Walk(walker, line, w)) yield return y;
             float hurt = InjurySum(walker);
-            int stubs = AngelStubs.Stubbed - stubs0;
+            int stubs = AngelStubs.WatchStubbed; AngelStubs.Watch = null;
             var parts = string.Join(", ", Fresh(walker).Select(h => h.Part?.def.defName + " " + h.Severity.ToString("0.0")));
             t.Check(walker.Position.DistanceTo(line[line.Count - 1]) < 2f, "the colonist walked the 14 stones (" + w.Ticks + " ticks)");
             t.Check(stubs >= 10 && stubs <= 17 && hurt > 1f, "he stubbed his feet " + stubs + " times on 14 steps (Mk. I, chance 100 % set for the test); " + hurt.ToString("0.0") + " hit points of bruise are left after the walk, the rest healed: " + parts);

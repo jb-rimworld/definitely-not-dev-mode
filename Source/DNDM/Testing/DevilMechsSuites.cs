@@ -157,7 +157,9 @@ namespace DNDM.Testing
             g.Set("dndm.genesMechAllWork", true); Apply();
             t.Check(!mil.WorkTypeIsDisabled(WorkTypeDefOf.Hauling), "and on again");
             g.Set("dndm.genesMechInvincible", false); Apply();
-            mil.TakeDamage(new DamageInfo(DamageDefOf.Cut, 4f));
+            var cut = new DamageInfo(DamageDefOf.Cut, 6f);
+            cut.SetIgnoreArmor(true);   // a militor's armour deflects a light cut now and then: the test is about the core, not luck
+            mil.TakeDamage(cut);
             int wm = Wounds(mil);
             t.Check(wm > 0, "invincibility off: a cut wounds it");
             g.Set("dndm.genesMechInvincible", true); Apply();

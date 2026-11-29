@@ -403,7 +403,7 @@ namespace DNDM.Testing
                 t.Check(hits.Count == 0, "the save names no def of the Armory (" + hits.Count + " hits" + (hits.Count > 0 ? ": " + string.Join(" || ", ctx) : "") + ")");
                 try { File.Delete(path); } catch { }
             }
-            map.zoneManager.DeregisterZone(zone);
+            zone.Delete(); // Delete, not DeregisterZone: that leaves the cells in the zone and slot group grids (later spawns there log "clearing group grid")
             yield return 1;
         }
     }
