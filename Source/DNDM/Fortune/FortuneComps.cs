@@ -201,6 +201,9 @@ namespace DNDM
 
         protected override void Idle() { DNDMConditionKeeper.Release(parent.Map, parent); status = DNDMConditionKeeper.Result.None; }
 
+        protected override IList<int> SavedIds => keptIds;
+        protected override IEnumerable<string> WantedKeys => good.NullOrEmpty() ? Enumerable.Empty<string>() : new[] { good };
+
         protected override void Gone(Map map, DestroyMode mode) => DNDMConditionKeeper.Release(map, parent, null, mode != DestroyMode.WillReplace);
 
         /// <summary>Whether this altar may end or turn away <paramref name="c"/>.</summary>
@@ -209,7 +212,23 @@ namespace DNDM
             if (c?.def == null || !DNDMSkyLore.Harmful(c.def) || c.def.defName == "Planetkiller") return false;
             if (c.quest != null || c.conditionCauser != null || c.psychicRitualDef != null) return false;
             if (DNDMConditionKeeper.Owned(c)) return false;
+            if (KeptByAngelAltar(c)) return false;
             return !spared.Contains(c.def.defName);
+        }
+
+        /// <summary>Belt and braces next to the keeper's adoption at load: a condition a Weather Altar of this map saved as its own.</summary>
+        bool KeptByAngelAltar(GameCondition c)
+        {
+            var sky = AngelSkyModule.Instance;
+            if (sky == null || !parent.Spawned) return false;
+            foreach (var d in sky.Defs(AngelSkyModule.Fam.WeatherAltar))
+            {
+                if (d == null) continue;
+                var list = parent.Map.listerThings.ThingsOfDef(d);
+                for (int i = 0; i < list.Count; i++)
+                    if (list[i].TryGetComp<CompDNDMWeatherAltar>() is CompDNDMWeatherAltar w && w.SavedKeeps(c.uniqueID)) return true;
+            }
+            return false;
         }
 
         void EndHarmful(Map map)
@@ -300,7 +319,7 @@ namespace DNDM
         public void SetGood(string key)
         {
             good = key ?? "";
-            if (parent.Spawned) Pulse();
+            if (Works) Pulse();   // a switched-off altar starts nothing
         }
 
         public override string CompInspectStringExtra()
@@ -335,6 +354,7 @@ namespace DNDM
         {
             if (!(other is CompDNDMSkyAltar o)) return;
             good = o.good; clear = o.clear; spared = new List<string>(o.spared); keptIds = new List<int>(o.keptIds);
+            AdoptSaved();   // the swap spawned this building before copying: take the old one's aurora over at once
         }
     }
 

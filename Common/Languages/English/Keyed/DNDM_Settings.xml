@@ -856,11 +856,11 @@
   <DNDM.Setting.dndm.angeldecayRustRadiusIII>Reach Mk. III (0 = whole map)</DNDM.Setting.dndm.angeldecayRustRadiusIII>
   <DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>Cells around the Rust Halo Mk. III whose things rust; 0 reaches the whole map.</DNDM.Setting.dndm.angeldecayRustRadiusIII.Desc>
   <DNDM.Setting.dndm.angeldecayRustDeteriorationI>Deterioration x Mk. I</DNDM.Setting.dndm.angeldecayRustDeteriorationI>
-  <DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>Items in range of the Rust Halo Mk. I deteriorate this many times as fast, also indoors under a roof (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>Items in range of the Rust Halo Mk. I deteriorate this many times as fast, also indoors under a roof; things on a shelf keep its protection (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationI.Desc>
   <DNDM.Setting.dndm.angeldecayRustDeteriorationII>Deterioration x Mk. II</DNDM.Setting.dndm.angeldecayRustDeteriorationII>
-  <DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>Items in range of the Rust Halo Mk. II deteriorate this many times as fast, also indoors under a roof (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>Items in range of the Rust Halo Mk. II deteriorate this many times as fast, also indoors under a roof; things on a shelf keep its protection (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationII.Desc>
   <DNDM.Setting.dndm.angeldecayRustDeteriorationIII>Deterioration x Mk. III</DNDM.Setting.dndm.angeldecayRustDeteriorationIII>
-  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>Items in range of the Rust Halo Mk. III deteriorate this many times as fast, also indoors under a roof (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>
+  <DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>Items in range of the Rust Halo Mk. III deteriorate this many times as fast, also indoors under a roof; things on a shelf keep its protection (default 3 / 10 / 30).</DNDM.Setting.dndm.angeldecayRustDeteriorationIII.Desc>
   <DNDM.Setting.dndm.angeldecayRustRotI>Food rot x Mk. I</DNDM.Setting.dndm.angeldecayRustRotI>
   <DNDM.Setting.dndm.angeldecayRustRotI.Desc>Food and corpses in range of the Rust Halo Mk. I rot this many times as fast (default 2 / 5 / 10).</DNDM.Setting.dndm.angeldecayRustRotI.Desc>
   <DNDM.Setting.dndm.angeldecayRustRotII>Food rot x Mk. II</DNDM.Setting.dndm.angeldecayRustRotII>
@@ -1036,13 +1036,13 @@
   <DNDM.Setting.dndm.angelhomeTurretCooldownIII>Burst cooldown Mk. III (s)</DNDM.Setting.dndm.angelhomeTurretCooldownIII>
   <DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>Seconds between bursts of the Righteous Turret Mk. III (default 2 / 1.6 / 1.2).</DNDM.Setting.dndm.angelhomeTurretCooldownIII.Desc>
   <DNDM.Setting.dndm.angelhomeTurretBruiseI>Corrective damage Mk. I</DNDM.Setting.dndm.angelhomeTurretBruiseI>
-  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. The stun always lands; the bruise is only dealt while the pawn is above 60 % health and below 40 % pain. Other buildings that raise incoming damage (Angel's Fragility Field) make the bruise bigger.</DNDM.Setting.dndm.angelhomeTurretBruiseI.Desc>
   <DNDM.Setting.dndm.angelhomeTurretBruiseII>Corrective damage Mk. II</DNDM.Setting.dndm.angelhomeTurretBruiseII>
-  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. The stun always lands; the bruise is only dealt while the pawn is above 60 % health and below 40 % pain. Other buildings that raise incoming damage (Angel's Fragility Field) make the bruise bigger.</DNDM.Setting.dndm.angelhomeTurretBruiseII.Desc>
   <DNDM.Setting.dndm.angelhomeTurretBruiseIII>Corrective damage Mk. III</DNDM.Setting.dndm.angelhomeTurretBruiseIII>
-  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. It never hits a pawn below 60 % health or above 40 % pain.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>Bruise damage per hit in corrective mode (default 2 / 4 / 8); the stun lasts half as many half-seconds. The stun always lands; the bruise is only dealt while the pawn is above 60 % health and below 40 % pain. Other buildings that raise incoming damage (Angel's Fragility Field) make the bruise bigger.</DNDM.Setting.dndm.angelhomeTurretBruiseIII.Desc>
   <DNDM.Setting.dndm.angelhomeTurretRealBullets>Real bullets</DNDM.Setting.dndm.angelhomeTurretRealBullets>
-  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Off (default): corrective shots only stun and bruise and can never kill. On: ordinary bullets with the damage below. Your colonists will not thank you.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
+  <DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>Off (default): corrective shots only stun and bruise, and only healthy pawns get bruised, so the turret alone does not down or kill anybody. On: ordinary bullets with the damage below. Your colonists will not thank you.</DNDM.Setting.dndm.angelhomeTurretRealBullets.Desc>
   <DNDM.Setting.dndm.angelhomeTurretRealI>Bullet damage Mk. I</DNDM.Setting.dndm.angelhomeTurretRealI>
   <DNDM.Setting.dndm.angelhomeTurretRealI.Desc>Damage of one real bullet of the Mk. I turret (default 10 / 20 / 40); only with "Real bullets".</DNDM.Setting.dndm.angelhomeTurretRealI.Desc>
   <DNDM.Setting.dndm.angelhomeTurretRealII>Bullet damage Mk. II</DNDM.Setting.dndm.angelhomeTurretRealII>
@@ -1262,7 +1262,7 @@
   <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>Herald Mk. III: threat points factor</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII>
   <DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>All threat points on the map are multiplied by this while a Herald Mk. III stands (only with own factors on).</DNDM.Setting.dndm.angelthreatsHeraldFactorMkIII.Desc>
   <DNDM.Setting.dndm.angelthreatsMaxPoints>Most threat points the Angels allow</DNDM.Setting.dndm.angelthreatsMaxPoints>
-  <DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>Heralds, Doom Altars, Summoning Circles and the Choir never push one threat above this many points (vanilla's own points can still be higher); default 20,000.</DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>
+  <DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>Heralds, Doom Altars, Summoning Circles and the Choir never push one threat above this many points (vanilla's own points can still be higher), and the Choir's extra raids of one raid share this many between them. Factors stack below the cap: a Doom Altar's or Summoning Circle's points start from the map's points, which already carry a Herald's factor. Default 20,000.</DNDM.Setting.dndm.angelthreatsMaxPoints.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirExtraMkI>Choir Mk. I: extra raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkI>
   <DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>Every enemy raid on the map arrives with this many more raids of the same faction, each from its own side (default 1).</DNDM.Setting.dndm.angelthreatsChoirExtraMkI.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirExtraMkII>Choir Mk. II: extra raids</DNDM.Setting.dndm.angelthreatsChoirExtraMkII>
@@ -1272,7 +1272,9 @@
   <DNDM.Setting.dndm.angelthreatsChoirShare>Points of every extra raid</DNDM.Setting.dndm.angelthreatsChoirShare>
   <DNDM.Setting.dndm.angelthreatsChoirShare.Desc>Share of the original raid's points every extra raid gets (100 % = just as strong).</DNDM.Setting.dndm.angelthreatsChoirShare.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirQuests>Quest raids bring company too</DNDM.Setting.dndm.angelthreatsChoirQuests>
-  <DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>Off (default): only raids of the storyteller and the Doom Altar are multiplied; on: quest raids as well.</DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>Off (default): only raids of the storyteller and the Doom Altar are multiplied (the Summoning Circle and the Trumpet have their own switch below); on: quest raids as well.</DNDM.Setting.dndm.angelthreatsChoirQuests.Desc>
+  <DNDM.Setting.dndm.angelthreatsChoirOwnThreats>Summoning Circle and Trumpet raids bring company too</DNDM.Setting.dndm.angelthreatsChoirOwnThreats>
+  <DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>Off (default): raids called by the Summoning Circle and the Trumpet come alone, with exactly the points those buildings promise; on: the Choir multiplies them as well. The Doom Altar's raids always get company.</DNDM.Setting.dndm.angelthreatsChoirOwnThreats.Desc>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters>One letter per extra raid</DNDM.Setting.dndm.angelthreatsChoirAllLetters>
   <DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>Off (default): the first raid's letter says how many more are coming; on: every extra raid sends its own letter.</DNDM.Setting.dndm.angelthreatsChoirAllLetters.Desc>
   <DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>Doom Altar Mk. I: cooldown (days)</DNDM.Setting.dndm.angelthreatsDoomCooldownMkI>

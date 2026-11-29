@@ -172,13 +172,28 @@ namespace DNDM
         static readonly Dictionary<string, List<CompDNDMAngelSource>> all = new Dictionary<string, List<CompDNDMAngelSource>>();
         static readonly List<CompDNDMAngelSource> none = new List<CompDNDMAngelSource>();
 
+        // the things of a game that was left are never despawned: forget them when the next game starts (or the maps are dropped)
+        static AngelSources() { DNDMAngel.GameReset += Clear; }
+
+        /// <summary>Forgets every registered source (a new game or a load; tests).</summary>
+        public static void Clear() => all.Clear();
+
+        /// <summary>The source still stands on a map of the running game.</summary>
+        static bool Live(CompDNDMAngelSource c)
+        {
+            var t = c?.parent;
+            if (t == null || t.Destroyed || !t.Spawned) return false;
+            var m = t.Map;
+            return m != null && Find.Maps.Contains(m);
+        }
+
         internal static void Add(CompDNDMAngelSource c)
         {
             string f = c?.Props?.family;
             if (f == null) return;
             if (!all.TryGetValue(f, out var list)) all[f] = list = new List<CompDNDMAngelSource>();
             // sources of an earlier game or a removed map must not pile up
-            list.RemoveAll(x => x == c || x.parent == null || x.parent.Destroyed || !x.parent.Spawned || x.parent.Map == null || !Find.Maps.Contains(x.parent.Map));
+            list.RemoveAll(x => x == c || !Live(x));
             list.Add(c);
         }
 
@@ -201,7 +216,7 @@ namespace DNDM
             for (int i = 0; i < l.Count; i++)
             {
                 var c = l[i];
-                if (c.parent.Map != map) continue;
+                if (!Live(c) || c.parent.Map != map) continue;
                 int t = c.Tier;
                 if (t <= best || !c.Working || !c.Reaches(cell)) continue;
                 best = t;
@@ -217,7 +232,7 @@ namespace DNDM
             for (int i = 0; i < l.Count; i++)
             {
                 var c = l[i];
-                if (c.parent.Map != map) continue;
+                if (!Live(c) || c.parent.Map != map) continue;
                 if (c.Tier > best && c.Working) best = c.Tier;
             }
             return best;
@@ -231,7 +246,7 @@ namespace DNDM
             for (int i = 0; i < l.Count; i++)
             {
                 var c = l[i];
-                if (c.Tier > best && c.parent.Spawned && c.Working) best = c.Tier;
+                if (c.Tier > best && Live(c) && c.Working) best = c.Tier;
             }
             return best;
         }

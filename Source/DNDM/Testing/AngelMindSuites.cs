@@ -183,6 +183,30 @@ namespace DNDM.Testing
             Clean(near, M.DimwitHediff);
             skill.Level = 5;
 
+            // ---------- the strongest building gone: hediff and thought drop to what still reaches the colonist
+            // (review 2.1: a weaker building's pulses kept the old stage up for as long as it stood)
+            {
+                var mm = Mem(near); if (mm != null) near.needs.mood.thoughts.memories.RemoveMemory(mm);
+                var weakD = Keep(Put(map, D(AngelMindModule.Fam.Dimwit, 1), bc));
+                var strongD = Keep(Put(map, D(AngelMindModule.Fam.Dimwit, 3), bc + new IntVec3(1, 0, 0)));
+                var weakS = Keep(Put(map, D(AngelMindModule.Fam.Sermon, 1), bc + new IntVec3(0, 0, 1)));
+                var strongS = Keep(Put(map, D(AngelMindModule.Fam.Sermon, 3), bc + new IntVec3(1, 0, 1)));
+                yield return 520;   // two natural pulse rounds of all four
+                var hd = near.health.hediffSet.GetFirstHediffOfDef(M.DimwitHediff);
+                t.Check(hd != null && hd.CurStageIndex == 2 && Mem(near)?.CurStageIndex == 2, "Mk. I and Mk. III ticking on their own: Dimwit stage " + hd?.CurStageIndex + ", Sermon stage " + Mem(near)?.CurStageIndex + " (the strongest, 2)");
+                Gone(strongD); Gone(strongS);
+                yield return 520;
+                hd = near.health.hediffSet.GetFirstHediffOfDef(M.DimwitHediff);
+                near.health.capacities.Notify_CapacityLevelsDirty();
+                float clAfter = near.health.capacities.GetLevel(PawnCapacityDefOf.Consciousness);
+                t.Check(hd != null && hd.CurStageIndex == 0 && Near(baseConsc - clAfter, consc[0], 0.02f),
+                    "Mk. III gone, Mk. I still in reach: the Dimwit hediff drops to stage 0 (" + hd?.CurStageIndex + ", severity " + hd?.Severity.ToString("0.0") + ", consciousness -" + (baseConsc - clAfter).ToString("0.00") + ")");
+                t.Check(Mem(near) != null && Mem(near).CurStageIndex == 0, "and the sermon to Mk. I's stage 0 (" + Mem(near)?.CurStageIndex + ", " + Mem(near)?.MoodOffset().ToString("0.0") + ")");
+                Gone(weakD); Gone(weakS);
+                Clean(near, M.DimwitHediff);
+                mm = Mem(near); if (mm != null) near.needs.mood.thoughts.memories.RemoveMemory(mm);
+            }
+
             // ---------- Insomnia
             var rest = near.needs.rest;
             float Drop() { rest.CurLevel = 0.8f; float a = rest.CurLevel; rest.NeedInterval(); return a - rest.CurLevel; }

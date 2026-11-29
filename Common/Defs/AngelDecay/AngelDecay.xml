@@ -46,7 +46,7 @@
     <defName>DNDM_AngelDecay_Rust_MkI</defName>
     <designatorDropdown>DNDM_Group_AngelDecay_Rust</designatorDropdown>
     <label>Angel's Rust Halo Mk. I</label>
-    <description>Items within 10 tiles deteriorate x3 (indoors too), buildings there lose 1.5 HP a day and food rots x2 faster. Patina is just rust with a good publicist.</description>
+    <description>Items within 10 tiles deteriorate x3 (indoors too, shelves still protect), buildings there lose 1.5 HP a day and food rots x2 faster. Patina is just rust with a good publicist.</description>
     <graphicData>
       <texPath>Things/DNDM/Angel/Decay/Rust_MkI</texPath>
     </graphicData>
@@ -75,7 +75,7 @@
     <defName>DNDM_AngelDecay_Rust_MkII</defName>
     <designatorDropdown>DNDM_Group_AngelDecay_Rust</designatorDropdown>
     <label>Angel's Rust Halo Mk. II</label>
-    <description>Items within 16 tiles deteriorate x10 (indoors too), buildings there lose 5 HP a day and food rots x5 faster. Patina is just rust with a good publicist.</description>
+    <description>Items within 16 tiles deteriorate x10 (indoors too, shelves still protect), buildings there lose 5 HP a day and food rots x5 faster. Patina is just rust with a good publicist.</description>
     <graphicData>
       <texPath>Things/DNDM/Angel/Decay/Rust_MkII</texPath>
     </graphicData>
@@ -104,7 +104,7 @@
     <defName>DNDM_AngelDecay_Rust_MkIII</defName>
     <designatorDropdown>DNDM_Group_AngelDecay_Rust</designatorDropdown>
     <label>Angel's Rust Halo Mk. III</label>
-    <description>Items within 24 tiles deteriorate x30 (indoors too), buildings there lose 15 HP a day and food rots x10 faster. Patina is just rust with a good publicist.</description>
+    <description>Items within 24 tiles deteriorate x30 (indoors too, shelves still protect), buildings there lose 15 HP a day and food rots x10 faster. Patina is just rust with a good publicist.</description>
     <graphicData>
       <texPath>Things/DNDM/Angel/Decay/Rust_MkIII</texPath>
     </graphicData>

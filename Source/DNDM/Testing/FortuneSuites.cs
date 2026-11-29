@@ -132,7 +132,16 @@ namespace DNDM.Testing
             var snap = map.gameConditionManager.GetActiveCondition(GameConditionDefOf.ColdSnap);
             SkyTestKit.Tick(sk2);
             t.Check(snap != null && SkyTestKit.Active(map, snap), "an Angel's Weather Altar's cold snap is not ended (the player built both)");
+            // after a load the keeper knows nothing until the altar takes its conditions back (review 2.1: the Sky Altar could pulse first)
+            DNDMConditionKeeper.Reset();
+            t.Check(snap != null && !DNDMConditionKeeper.Owned(snap), "keeper reset, as after a load: for the moment the cold snap belongs to nobody");
+            SkyTestKit.Tick(sk2);
+            t.Check(snap != null && SkyTestKit.Active(map, snap), "the Sky Altar Mk. II pulsing first still leaves the Weather Altar's saved cold snap alone");
+            wa.TryGetComp<CompDNDMWeatherAltar>().PostSpawnSetup(true);   // what spawning after a load calls
+            t.Check(snap != null && DNDMConditionKeeper.Owned(snap) && map.gameConditionManager.ActiveConditions.Count(c => c.def == GameConditionDefOf.ColdSnap) == 1,
+                "spawning after the load, the altar takes the very same cold snap back");
             Gone(wa);
+            t.Check(snap != null && !SkyTestKit.Active(map, snap), "removing the altar right after the load ends it at once (the keeper knows it again)");
             Gone(sk2);
 
             var sk3 = Keep(Put(map, F("SkyAltar", 3), r.Min + new IntVec3(10, 0, 4)));

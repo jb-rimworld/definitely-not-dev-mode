@@ -29,6 +29,16 @@ namespace DNDM
             Scribe_Values.Look(ref lastDay, "titheLastDay", -1);
         }
 
+        /// <summary>The local day of the last tithe (tests).</summary>
+        public int LastDay => lastDay;
+
+        public override void PostSpawnSetup(bool respawningAfterLoad)
+        {
+            base.PostSpawnSetup(respawningAfterLoad);
+            // a new box waits for the next midnight: one built during the midnight hour does not take its share at once
+            if (!respawningAfterLoad && lastDay == -1 && parent.Map != null) lastDay = DayKey(parent.Map);
+        }
+
         /// <summary>A number that changes once per local day on this map.</summary>
         public static int DayKey(Map map) => GenLocalDate.Year(map) * 1000 + GenLocalDate.DayOfYear(map);
 
@@ -104,7 +114,7 @@ namespace DNDM
         {
             var m = AngelHomeModule.Instance;
             if (m == null) return null;
-            string s = AngelHomeModule.Fmt("DNDM_AngelHome_Inspect_Tithe", DNDMText.Dec(AngelHomeModule.At(m.tithePercent, Tier) * 100f, "0.#") + " %");
+            string s = AngelHomeModule.Fmt(m.titheGold ? "DNDM_AngelHome_Inspect_TitheGold" : "DNDM_AngelHome_Inspect_Tithe", DNDMText.Dec(AngelHomeModule.At(m.tithePercent, Tier) * 100f, "0.#") + " %");
             if (!DNDMAreas.DefWorks(parent.def)) s += " (" + "DNDM_AngelAreaOffStopped".Translate() + ")";
             return s;
         }

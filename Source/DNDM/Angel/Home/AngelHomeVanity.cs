@@ -26,12 +26,25 @@ namespace DNDM
 
         public static bool Any => snapshot.Length > 0;
 
+        // mirrors of a game that was left are never despawned: forget them when the next game starts (or the maps are dropped)
+        static AngelHomeVanity() { DNDMAngel.GameReset += Clear; }
+
+        /// <summary>Forgets every mirror (a new game or a load; tests).</summary>
+        public static void Clear()
+        {
+            all.Clear();
+            snapshot = new Mirror[0];
+        }
+
+        static bool Live(Thing t) => t != null && !t.Destroyed && t.Spawned && t.Map != null && Find.Maps.Contains(t.Map);
+
         /// <summary>One line per mirror (tests, diagnosis).</summary>
         public static string Describe() => string.Join("; ", snapshot.Select(m => m.thing + " tier " + m.tier + " active " + m.active + " works " + DNDMAreas.DefWorks(m.thing.def) + " spawned " + m.thing.Spawned));
 
         internal static Mirror Add(Thing t)
         {
             var m = new Mirror { thing = t, tier = Mathf.Max(1, AngelHomeModule.TierOf(t.def)), active = true };
+            all.RemoveAll(x => x.thing == t || !Live(x.thing));   // nothing of an earlier game or a removed map piles up
             all.Add(m);
             snapshot = all.ToArray();
             return m;
@@ -53,7 +66,7 @@ namespace DNDM
             for (int i = 0; i < list.Length; i++)
             {
                 Mirror m = list[i];
-                if (!m.active || m.thing.MapHeld != map) continue;
+                if (!m.active || m.thing.Destroyed || !m.thing.Spawned || m.thing.Map != map) continue;
                 float r = AngelHomeModule.At(mod.vanityRadius, m.tier);
                 if ((c - m.thing.Position).LengthHorizontalSquared <= r * r) return true;
             }

@@ -22,6 +22,9 @@ namespace DNDM
 
         const int Ttl = 60;
 
+        // map ids repeat between games (usually 0) and a new game's ticks start low again: forget the old game's tiers
+        static AngelModSources() { DNDMAngel.GameReset += Reset; }
+
         /// <summary>The highest working tier (1..3) of "DNDM_&lt;area&gt;_&lt;family&gt;_MkI/II/III" on the map, 0 = none.</summary>
         public static int TierOn(Map map, string area, string family)
         {

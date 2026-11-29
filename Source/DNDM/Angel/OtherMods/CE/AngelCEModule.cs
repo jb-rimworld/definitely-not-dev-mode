@@ -70,13 +70,38 @@ namespace DNDM
         }
     }
 
-    /// <summary>The Quartermaster's audit: once per local day and map, at midnight.</summary>
+    /// <summary>
+    /// The Quartermaster's audit: once per local day and map, at midnight. The audited day is saved on every Quartermaster of the map
+    /// (a vanilla int in its comp node), so a load inside the midnight hour does not audit the same day twice; the per-session table
+    /// only covers maps whose quartermasters were all rebuilt, and it is forgotten when another game starts (map ids repeat).
+    /// </summary>
     public static class DNDMQuartermaster
     {
         static readonly Dictionary<int, int> lastDay = new Dictionary<int, int>();
 
-        /// <summary>Tests: forget which days were audited.</summary>
-        internal static void ResetForTests() => lastDay.Clear();
+        static DNDMQuartermaster() { DNDMAngel.GameReset += Forget; }
+
+        /// <summary>A new game or a load: the map ids of the old game mean nothing any more.</summary>
+        public static void Forget() => lastDay.Clear();
+
+        /// <summary>Tests: forget which days were audited (also the days saved on the quartermasters).</summary>
+        internal static void ResetForTests()
+        {
+            lastDay.Clear();
+            foreach (var map in Find.Maps)
+                foreach (var q in Quartermasters(map)) q.auditedDay = -1;
+        }
+
+        static IEnumerable<CompDNDMQuartermaster> Quartermasters(Map map)
+        {
+            foreach (var d in DNDMAngel.Tiers("AngelCE", "Quartermaster"))
+            {
+                if (d == null) continue;
+                var list = map.listerThings.ThingsOfDef(d);
+                for (int i = 0; i < list.Count; i++)
+                    if (list[i].TryGetComp<CompDNDMQuartermaster>() is CompDNDMQuartermaster q) yield return q;
+            }
+        }
 
         /// <summary>
         /// Called every 250 ticks by each Quartermaster. At local hour 0 of a day that was not audited yet it takes the strongest working
@@ -89,9 +114,12 @@ namespace DNDM
             if (m == null || map == null || hour != 0) return -1;
             int day = GenLocalDate.Year(map) * 1000 + GenLocalDate.DayOfYear(map);
             if (lastDay.TryGetValue(map.uniqueID, out int d) && d == day) return -1;
+            var qms = Quartermasters(map).ToList();
+            if (qms.Any(q => q.auditedDay == day)) { lastDay[map.uniqueID] = day; return -1; }   // audited before the last load
             int tier = AngelModSources.TierOn(map, "AngelCE", "Quartermaster");
             if (tier <= 0) return -1;
             lastDay[map.uniqueID] = day;
+            foreach (var q in qms) q.auditedDay = day;
             return Audit(map, AngelModSources.At(m.auditShare, tier), source);
         }
 
@@ -127,6 +155,15 @@ namespace DNDM
     /// <summary>The Quartermaster building: the shared source comp plus the daily audit.</summary>
     public class CompDNDMQuartermaster : CompDNDMAngelModSource
     {
+        /// <summary>The local day (year x 1000 + day of year) of the last audit on this map; saved, so a load does not audit twice.</summary>
+        public int auditedDay = -1;
+
+        public override void PostExposeData()
+        {
+            base.PostExposeData();
+            Scribe_Values.Look(ref auditedDay, "dndmAuditedDay", -1);
+        }
+
         public override void CompTickRare()
         {
             base.CompTickRare();

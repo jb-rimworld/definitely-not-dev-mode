@@ -437,11 +437,29 @@ namespace DNDM.Testing
             t.Check(Math.Abs((b4 - a4) - (int)Math.Floor(b4 * 0.5)) <= 1, "the 'always keep' share holds: took " + (b4 - a4) + " of " + b4 + " (at most half)");
             g.Set("dndm.angelhomeTithePercentIII", 0.4f); g.Set("dndm.angelhomeTitheKeep", 0.1f); Apply();
 
+            // a box built during the midnight hour waits for the next midnight (review 2.1: it used to take its share at once)
+            int jumpTotal = 0;
+            int h0 = GenLocalDate.HourInteger(map);
+            int toMidnight = ((24 - h0) % 24) * 2500;
+            if (toMidnight > 0) { Find.TickManager.DebugSetTicksGame(Find.TickManager.TicksGame + toMidnight); jumpTotal += toMidnight; jumped(jumpTotal); }
+            var fresh = Keep(Put(map, Th("Tithe", 3), cell + new IntVec3(-3, 0, -3)));
+            var fc = fresh.TryGetComp<CompDNDMTithe>();
+            int s0 = Count(map, ThingDefOf.Silver);
+            fc?.CompTickRare();
+            t.Check(GenLocalDate.HourInteger(map) == 0 && fc != null && fc.LastDay == CompDNDMTithe.DayKey(map) && Count(map, ThingDefOf.Silver) == s0,
+                "a Mk. III box built at " + GenLocalDate.HourInteger(map) + ":xx takes nothing until the next midnight (" + s0 + " → " + Count(map, ThingDefOf.Silver) + ")");
+            g.Set("dndm.angelhomeTitheGold", true); Apply();
+            string goldLine = fresh.GetInspectString();
+            string goldWant = AngelHomeModule.Fmt("DNDM_AngelHome_Inspect_TitheGold", DNDMText.Dec(AngelHomeModule.At(m.tithePercent, 3) * 100f, "0.#") + " %");
+            t.Check(goldLine.Contains(goldWant), "with 'also tithe gold' the inspect line names the gold too: " + goldLine.Replace("\n", " / "));
+            g.Set("dndm.angelhomeTitheGold", false); Apply();
+            Gone(fresh); made.Remove(fresh);
+
             // at midnight, by itself, once a day: jump the clock to the evening, then let the hours pass
             var box = Keep(Put(map, Th("Tithe", 1), cell + new IntVec3(0, 0, -3)));
             int hour = GenLocalDate.HourInteger(map);
             int jump = ((23 - hour + 24) % 24) * 2500;
-            if (jump > 0) { Find.TickManager.DebugSetTicksGame(Find.TickManager.TicksGame + jump); jumped(jump); }
+            if (jump > 0) { Find.TickManager.DebugSetTicksGame(Find.TickManager.TicksGame + jump); jumpTotal += jump; jumped(jumpTotal); }
             yield return 30;
             int before = Count(map, ThingDefOf.Silver);
             var wait = new Wait();
@@ -506,6 +524,15 @@ namespace DNDM.Testing
             t.Check(Mathf.Abs(BeautyUtility.CellBeauty(mid, map) + m0) < 0.001f, "Mk. III reaches 16 cells: the cell 12 away flips (" + m0 + " to " + BeautyUtility.CellBeauty(mid, map) + ")");
             Gone(mk3); made.Remove(mk3);
             t.Check(!AngelHomeVanity.Any, "no mirror is left in the cache");
+            // a game that is left keeps its things spawned: the reset at the next game start drops its mirrors
+            var stale = Keep(Put(map, Th("Vanity", 1), inner.Min));
+            yield return 5;
+            t.Check(AngelHomeVanity.Any && BeautyUtility.CellBeauty(probe, map) < 0f, "a mirror again: the cell counts backwards");
+            DNDMAngel.ResetGameStatics();
+            t.Check(!AngelHomeVanity.Any && Mathf.Abs(BeautyUtility.CellBeauty(probe, map) - b0) < 0.001f,
+                "the game reset (new game / load) forgets every mirror: nothing of an old game inverts the new one's beauty (" + BeautyUtility.CellBeauty(probe, map) + ")");
+            Gone(stale); made.Remove(stale);
+            t.Check(!AngelHomeVanity.Any, "and removing it afterwards leaves nothing behind");
             foreach (var c in r) Paint(map, c, TerrainDefOf.Concrete);
         }
     }

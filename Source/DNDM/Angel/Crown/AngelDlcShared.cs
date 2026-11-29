@@ -19,6 +19,9 @@ namespace DNDM
         static readonly List<AngelFamilyTier> all = new List<AngelFamilyTier>();
         public const int Interval = 250;
 
+        // the maps of a game that was left must not stay in the caches (a new game's ticks start low again)
+        static AngelFamilyTier() { DNDMAngel.GameReset += ResetAll; }
+
         readonly string area, family;
         ThingDef[] defs;
         readonly Dictionary<Map, int> tier = new Dictionary<Map, int>();

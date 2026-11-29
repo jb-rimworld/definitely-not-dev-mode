@@ -123,24 +123,27 @@ namespace DNDM
             buf.Clear();
         }
 
-        /// <summary>Adds or refreshes the hediff. One refreshed less than one pulse ago (by a stronger building) is only raised, never lowered.</summary>
+        /// <summary>Adds or refreshes the hediff: the strongest building of the current pulse round wins (see <see cref="DNDMPulseMax"/>).</summary>
         public static Hediff Give(Pawn p, HediffDef def, float sev) => CompDNDMHediffAura.Give(p, def, sev);
 
-        /// <summary>Adds or renews a mood memory at stage tier - 1 (strongest wins within one pulse).</summary>
+        /// <summary>Adds or renews a mood memory at stage tier - 1 (strongest wins within one pulse round, see <see cref="DNDMPulseMax"/>).</summary>
         public static void Remember(Pawn p, ThoughtDef def, int tier)
         {
             var mem = p.needs?.mood?.thoughts?.memories;
             if (mem == null) return;
             Thought_Memory th = mem.GetFirstMemoryOfDef(def);
+            bool gained = false;
             if (th == null)
             {
                 mem.TryGainMemory(def);
                 th = mem.GetFirstMemoryOfDef(def);
                 if (th == null) return;   // the pawn cannot have this thought (trait, ideo): fine
+                gained = true;
             }
             int stage = Mathf.Clamp(tier - 1, 0, def.stages.Count - 1);
-            bool fresh = th.age < 260;
-            if (!fresh || stage > th.CurStageIndex) th.SetForcedStage(stage);
+            // the strongest building of the current pulse round wins; a stronger one that is gone stops counting after one round
+            int want = Mathf.Clamp(Mathf.RoundToInt(DNDMPulseMax.Merge(th, stage, gained ? float.MinValue : th.CurStageIndex)), 0, def.stages.Count - 1);
+            if (want != th.CurStageIndex) th.SetForcedStage(want);
             th.Renew();
         }
     }
@@ -320,6 +323,31 @@ namespace DNDM
     /// <summary>Small helpers every Angel's area needs.</summary>
     public static class DNDMAngel
     {
+        /// <summary>
+        /// A game is left or another one starts (new colony, load, back to the main menu). RimWorld does not despawn the things of the
+        /// old game, so PostDeSpawn never runs for them: every static registry or per-map cache of the Angel's and Fortune areas
+        /// subscribes here (usually in its static constructor) and forgets everything. Fired by <see cref="ResetGameStatics"/>, which
+        /// runs at the start of Game.InitNewGame / Game.LoadGame (Game.ClearCaches, before any thing of the new game spawns) and when
+        /// the maps of a game are thrown away (MemoryUtility.ClearAllMapsAndWorld).
+        /// </summary>
+        public static event Action GameReset;
+
+        /// <summary>Number of resets since the start (tests, diagnosis).</summary>
+        public static int Resets { get; private set; }
+
+        /// <summary>Fires <see cref="GameReset"/>; every subscriber is fenced on its own.</summary>
+        public static void ResetGameStatics()
+        {
+            Resets++;
+            var h = GameReset;
+            if (h == null) return;
+            foreach (Action a in h.GetInvocationList())
+            {
+                try { a(); }
+                catch (Exception e) { OtherMods.Once("angelreset " + a.Method?.DeclaringType?.Name, "Angel's reset of " + a.Method?.DeclaringType?.Name + " failed: " + e.Message); }
+            }
+        }
+
         /// <summary>The Angel's factor of a tier (settings; default x3 / x5 / x10).</summary>
         public static float Tier(int tier) => DNDMMod.Settings?.AngelTier(tier) ?? 1f;
 
@@ -363,5 +391,19 @@ namespace DNDM
             for (int i = 0; i < 3; i++) r[i] = DefDatabase<ThingDef>.GetNamedSilentFail("DNDM_" + area + "_" + family + "_Mk" + roman[i]);
             return r;
         }
+    }
+
+    /// <summary>A new game or a load starts (both call Game.ClearCaches first, before anything spawns): stale statics go.</summary>
+    [HarmonyPatch(typeof(Game), nameof(Game.ClearCaches))]
+    static class Patch_DNDMAngelResetOnNewGame
+    {
+        static void Postfix() => DNDMAngel.ResetGameStatics();
+    }
+
+    /// <summary>The maps of a game are thrown away (back to the main menu, before a load): the registries let go of them at once.</summary>
+    [HarmonyPatch(typeof(Verse.Profile.MemoryUtility), nameof(Verse.Profile.MemoryUtility.ClearAllMapsAndWorld))]
+    static class Patch_DNDMAngelResetOnClearMaps
+    {
+        static void Prefix() => DNDMAngel.ResetGameStatics();
     }
 }

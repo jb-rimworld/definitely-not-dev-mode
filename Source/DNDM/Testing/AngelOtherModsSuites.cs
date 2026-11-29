@@ -279,6 +279,9 @@ namespace DNDM.Testing
                 int p1 = DNDMQuartermaster.Pulse(map, 0, qm);
                 t.Check(p1 >= 0, "at midnight the audit runs (" + p1 + " taken)");
                 t.Check(DNDMQuartermaster.Pulse(map, 0, qm) == -1, "a second pulse in the same night does nothing");
+                DNDMQuartermaster.Forget();   // what a load (or another game) does to the per-session table
+                t.Check(DNDMQuartermaster.Pulse(map, 0, qm) == -1 && qm.TryGetComp<CompDNDMQuartermaster>()?.auditedDay >= 0,
+                    "a load in the same night: the day saved on the quartermaster stops a second audit");
                 // settings: Mk. II share
                 DNDMQuartermaster.ResetForTests();
                 g.Set("dndm.angelceAuditShare2", 0.5f); Apply();

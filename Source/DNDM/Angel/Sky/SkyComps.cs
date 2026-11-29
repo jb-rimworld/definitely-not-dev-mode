@@ -35,6 +35,23 @@ namespace DNDM
         {
             base.PostSpawnSetup(respawningAfterLoad);
             DNDMSkyMaps.Dirty(parent.Map);
+            // after a load the keeper knows nothing: take the saved conditions back before any building of the map pulses, so the
+            // Devil's Sky Altar leaves them alone and switching off / removing this building ends them from the first tick
+            try { AdoptSaved(); }
+            catch (Exception e) { OtherMods.Once("skyadopt " + parent.def.defName, parent.def.defName + " could not take its conditions back: " + e.Message); }
+        }
+
+        /// <summary>The uniqueIDs of the conditions this building kept (saved with it); null when it keeps none.</summary>
+        protected virtual IList<int> SavedIds => null;
+        /// <summary>The keys this building wants kept now (its picks).</summary>
+        protected virtual IEnumerable<string> WantedKeys => Enumerable.Empty<string>();
+
+        /// <summary>Hands the saved condition ids to the keeper (load, tier change). Returns how many were taken back.</summary>
+        public int AdoptSaved()
+        {
+            var ids = SavedIds;
+            if (!parent.Spawned || ids == null || ids.Count == 0) return 0;
+            return DNDMConditionKeeper.Adopt(parent.Map, parent, WantedKeys, ids);
         }
 
         public override void PostDeSpawn(Map map, DestroyMode mode = DestroyMode.Vanish)
@@ -112,8 +129,14 @@ namespace DNDM
             while (picks.Count <= slot) picks.Add("");
             picks[slot] = key ?? "";
             picksMade = true;
-            if (parent.Spawned) { Pulse(); }
+            if (Works) Pulse();   // a switched-off altar starts nothing; it takes the pick up when it works again
         }
+
+        protected override IList<int> SavedIds => keptIds;
+        protected override IEnumerable<string> WantedKeys => ActiveKeys();
+
+        /// <summary>True when this altar saved the condition of that uniqueID as one it keeps.</summary>
+        public bool SavedKeeps(int conditionId) => keptIds != null && keptIds.Contains(conditionId);
 
         IEnumerable<string> ActiveKeys()
         {
@@ -239,6 +262,7 @@ namespace DNDM
             picks = new List<string>(o.picks);
             keptIds = new List<int>(o.keptIds);
             picksMade = true;
+            AdoptSaved();   // the swap spawned this building before copying: take the old one's conditions over at once
         }
     }
 
@@ -256,7 +280,9 @@ namespace DNDM
         public void SetWeather(WeatherDef w)
         {
             weather = w?.defName;
-            if (parent.Spawned) { DNDMSkyMaps.Dirty(parent.Map); Pulse(); }
+            if (!parent.Spawned) return;
+            DNDMSkyMaps.Dirty(parent.Map);
+            if (Works) Pulse();   // a switched-off bell forces nothing
         }
 
         protected override void Pulse()

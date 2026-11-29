@@ -59,7 +59,10 @@ namespace DNDM
         }
     }
 
-    /// <summary>The deterioration rate of things in range of a Rust Halo: at least the plain rate (so indoors too), times the factor.</summary>
+    /// <summary>
+    /// The deterioration rate of things in range of a Rust Halo: at least the plain rate (so indoors too), times the factor. Things a
+    /// building protects (a shelf: SteadyEnvironmentEffects.ProtectedByEdifice) keep vanilla's protection: their own rate times the factor.
+    /// </summary>
     public sealed class StatPart_DNDMRust : StatPart
     {
         public override void TransformValue(StatRequest req, ref float val)
@@ -73,7 +76,8 @@ namespace DNDM
             if (tier == 0) return;
             float plain = t.def.GetStatValueAbstract(StatDefOf.DeteriorationRate);
             if (plain <= 0f) return;
-            val = Mathf.Max(val, plain) * m.RustDeterioration(tier);
+            if (SteadyEnvironmentEffects.ProtectedByEdifice(t.Position, t.Map)) val *= m.RustDeterioration(tier);   // shelves still protect
+            else val = Mathf.Max(val, plain) * m.RustDeterioration(tier);
         }
 
         public override string ExplanationPart(StatRequest req)

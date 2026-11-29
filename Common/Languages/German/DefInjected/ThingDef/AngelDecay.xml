@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <DNDM_AngelDecay_Rust_MkI.label>Engels-Rostnimbus Mk. I</DNDM_AngelDecay_Rust_MkI.label>
-  <DNDM_AngelDecay_Rust_MkI.description>Gegenstände im Umkreis von 10 Feldern verfallen x3 schneller (auch drinnen), Gebäude dort verlieren 1,5 TP pro Tag und Essen verdirbt x2 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkI.description>
+  <DNDM_AngelDecay_Rust_MkI.description>Gegenstände im Umkreis von 10 Feldern verfallen x3 schneller (auch drinnen, Regale schützen weiter), Gebäude dort verlieren 1,5 TP pro Tag und Essen verdirbt x2 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkI.description>
   <DNDM_AngelDecay_Rust_MkII.label>Engels-Rostnimbus Mk. II</DNDM_AngelDecay_Rust_MkII.label>
-  <DNDM_AngelDecay_Rust_MkII.description>Gegenstände im Umkreis von 16 Feldern verfallen x10 schneller (auch drinnen), Gebäude dort verlieren 5 TP pro Tag und Essen verdirbt x5 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkII.description>
+  <DNDM_AngelDecay_Rust_MkII.description>Gegenstände im Umkreis von 16 Feldern verfallen x10 schneller (auch drinnen, Regale schützen weiter), Gebäude dort verlieren 5 TP pro Tag und Essen verdirbt x5 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkII.description>
   <DNDM_AngelDecay_Rust_MkIII.label>Engels-Rostnimbus Mk. III</DNDM_AngelDecay_Rust_MkIII.label>
-  <DNDM_AngelDecay_Rust_MkIII.description>Gegenstände im Umkreis von 24 Feldern verfallen x30 schneller (auch drinnen), Gebäude dort verlieren 15 TP pro Tag und Essen verdirbt x10 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkIII.description>
+  <DNDM_AngelDecay_Rust_MkIII.description>Gegenstände im Umkreis von 24 Feldern verfallen x30 schneller (auch drinnen, Regale schützen weiter), Gebäude dort verlieren 15 TP pro Tag und Essen verdirbt x10 schneller. Patina ist nur Rost mit gutem Management.</DNDM_AngelDecay_Rust_MkIII.description>
   <DNDM_AngelDecay_Blight_MkI.label>Engels-Mehltaulampe Mk. I</DNDM_AngelDecay_Blight_MkI.label>
   <DNDM_AngelDecay_Blight_MkI.description>Pflanzen im Umkreis von 10 Feldern wachsen mit x0,6 Tempo, und alle 3 Tage bekommt eine deiner Nutzpflanzen Mehltau. Photosynthese, aber charakterbildend.</DNDM_AngelDecay_Blight_MkI.description>
   <DNDM_AngelDecay_Blight_MkII.label>Engels-Mehltaulampe Mk. II</DNDM_AngelDecay_Blight_MkII.label>

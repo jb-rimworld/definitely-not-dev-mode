@@ -8,10 +8,11 @@
   <DNDM_AngelHome_Silver_Only>des Silbers</DNDM_AngelHome_Silver_Only>
   <DNDM_AngelHome_Silver_Gold>des Silbers und Golds</DNDM_AngelHome_Silver_Gold>
   <DNDM_AngelHome_Revive_On> Kampfunfähige Feinde heilen zehnmal schneller, bis sie wieder stehen können. Jeder verdient eine zweite Chance, meist auf deine Kosten.</DNDM_AngelHome_Revive_On>
-  <DNDM_AngelHome_Inspect_TurretCorrective>Mahnmodus: betäubt und prellt, tötet nie.</DNDM_AngelHome_Inspect_TurretCorrective>
+  <DNDM_AngelHome_Inspect_TurretCorrective>Mahnmodus: betäubt immer, prellt nur Gesunde (über 60 % Gesundheit, unter 40 % Schmerz). Nicht zum Töten gedacht.</DNDM_AngelHome_Inspect_TurretCorrective>
   <DNDM_AngelHome_Inspect_TurretReal>Echte Kugeln. Die Kolonist:innen hat niemand gefragt.</DNDM_AngelHome_Inspect_TurretReal>
   <DNDM_AngelHome_Inspect_Mercy>Heilt feindliche Pawns im Umkreis von {1} Feldern: {0} TP pro Stunde.</DNDM_AngelHome_Inspect_Mercy>
   <DNDM_AngelHome_Inspect_Tithe>Um Mitternacht gehen {0} des Silbers auf der Karte an einen guten Zweck.</DNDM_AngelHome_Inspect_Tithe>
+  <DNDM_AngelHome_Inspect_TitheGold>Um Mitternacht gehen {0} des Silbers und des Goldes auf der Karte an einen guten Zweck.</DNDM_AngelHome_Inspect_TitheGold>
   <DNDM_AngelHome_Inspect_Vanity>Schönheit im Umkreis von {0} Feldern zählt rückwärts.</DNDM_AngelHome_Inspect_Vanity>
   <DNDM_AngelHome_TitheMessage>Die Engel haben {0} für einen guten Zweck eingesammelt.</DNDM_AngelHome_TitheMessage>
   <DNDM_AngelHome_Desc_FeatherFloor1>Eine wolkenweiche Fliese, die sich für alle gut anfühlt, für die sie nicht gebaut wurde. Sie bremst nur {1} auf {0} ihres normalen Tempos; Fremde, Räuber und Wildtiere gleiten darüber wie über jeden anderen Boden. Charakterbildend, wie vorgesehen.</DNDM_AngelHome_Desc_FeatherFloor1>

@@ -23,8 +23,8 @@ for i in range(3):
          "Reichweite Mk. %s (0 = ganze Karte)" % R[i], "Felder um den Rostnimbus Mk. %s, in denen Dinge rosten; 0 reicht über die ganze Karte." % R[i], "step=1")
 for i in range(3):
     nrow("F", "rustDeterioration[%d]" % i, "dndm.angeldecayRustDeterioration" + R[i], (1, 200), "Deterioration x Mk. %s" % R[i],
-         "Items in range of the Rust Halo Mk. %s deteriorate this many times as fast, also indoors under a roof (default 3 / 10 / 30)." % R[i],
-         "Verfall x Mk. %s" % R[i], "Gegenstände in Reichweite des Rostnimbus Mk. %s verfallen so viel mal schneller, auch drinnen unter einem Dach (Standard 3 / 10 / 30)." % R[i], "step=1")
+         "Items in range of the Rust Halo Mk. %s deteriorate this many times as fast, also indoors under a roof; things on a shelf keep its protection (default 3 / 10 / 30)." % R[i],
+         "Verfall x Mk. %s" % R[i], "Gegenstände in Reichweite des Rostnimbus Mk. %s verfallen so viel mal schneller, auch drinnen unter einem Dach; Dinge im Regal behalten dessen Schutz (Standard 3 / 10 / 30)." % R[i], "step=1")
 for i in range(3):
     nrow("F", "rustRot[%d]" % i, "dndm.angeldecayRustRot" + R[i], (1, 100), "Food rot x Mk. %s" % R[i],
          "Food and corpses in range of the Rust Halo Mk. %s rot this many times as fast (default 2 / 5 / 10)." % R[i],

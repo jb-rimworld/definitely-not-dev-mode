@@ -203,6 +203,33 @@ namespace DNDM.Testing
                 g.Set(K + "ChoirQuests", false); Apply();
                 yield return 1;
 
+                // the Summoning Circle's and the Trumpet's raids come alone (review 2.1), the Doom Altar's keep the Choir
+                s = new Snap(map);
+                ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f), choirJoins: false);
+                t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 1, "a raid fired the way the Summoning Circle and the Trumpet fire comes alone (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
+                s.Clean();
+                g.Set(K + "ChoirOwnThreats", true); Apply();
+                s = new Snap(map);
+                ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f), choirJoins: false);
+                t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 3, "with \"Summoning Circle and Trumpet raids bring company too\" it gets company (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
+                s.Clean();
+                g.Set(K + "ChoirOwnThreats", false); Apply();
+                yield return 1;
+                s = new Snap(map);
+                ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f));
+                t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 3, "a raid fired the way the Doom Altar fires keeps the Choir (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
+                s.Clean();
+                yield return 1;
+                // the extras of one raid share the points cap
+                g.Set(K + "MaxPoints", 600f); Apply();
+                s = new Snap(map);
+                ok = IncidentDefOf.RaidEnemy.Worker.TryExecute(RaidParms(map, foe, 500f));
+                t.Check(ok && Patch_AngelChoir.LastExtras == 2 && Mathf.Abs(Patch_AngelChoir.LastExtraPoints - 300f) < 0.5f,
+                    "cap 600: the two extras of a 500-point raid get 300 points each (" + Patch_AngelChoir.LastExtraPoints.ToString("0") + ")");
+                s.Clean();
+                g.Set(K + "MaxPoints", 20000f); Apply();
+                yield return 1;
+
                 Gone(ch);
                 s = new Snap(map);
                 IncidentDefOf.RaidEnemy.Worker.TryExecute(RaidParms(map, foe, 500f));
@@ -282,12 +309,16 @@ namespace DNDM.Testing
                 if (Faction.OfMechanoids != null)
                 {
                     g.Set(K + "SummonMechs", true); Apply();
+                    var choir = Keep(Put(map, D("Choir", 3), r.Min + new IntVec3(3, 0, 8)));   // the Choir must leave the circle's raid alone
                     s = new Snap(map);
                     cs.nextTick = Find.TickManager.TicksGame;
                     yield return 260;
                     var mechs = s.NewHostiles().Where(p => p.Faction == Faction.OfMechanoids).ToList();
                     t.Check(mechs.Count > 0, "with mechanoids on: " + mechs.Count + " mechanoids (" + string.Join(", ", mechs.Select(p => p.def.label).Distinct()) + ")");
+                    int mechLords = s.NewLords().Count(l => l.faction == Faction.OfMechanoids);
+                    t.Check(mechLords == 1, "a Choir Mk. III on the map: the summoned mechanoids still come as one raid (" + mechLords + " lords)");
                     s.Clean();
+                    Gone(choir);
                     g.Set(K + "SummonMechs", false); Apply();
                 }
                 else t.Note("no mechanoid faction in this game: mechanoid summoning not checked");
