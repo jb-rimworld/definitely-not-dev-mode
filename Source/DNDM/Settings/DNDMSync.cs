@@ -104,7 +104,7 @@ namespace DNDM
                     if (key == "dndm.useDevilsTab" || key == "dndm.alsoInVanillaTabs") dirtyTabs = true;
                     else if (b.Owner == typeof(WealthModule)) dirty.Add(DNDMRegistry.Get<WealthModule>());
                     else if (key.StartsWith("dndm.tierFactor")) dirtyAll = true;
-                    else if (key == "dndm.offStopsStanding") dirtyTabs = true;   // lights re-check at the flush
+                    else if (key == "dndm.offStopsStanding") dirtyAll = true;    // every area whose standing things stop or start again re-applies (stages, bot stats, lights)
                     // showFlavor is read live
                 }
                 else if (OwnerOf(b.Owner) is DNDMModule m) dirty.Add(m);

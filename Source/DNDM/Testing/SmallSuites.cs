@@ -64,15 +64,18 @@ namespace DNDM.Testing
 
         static IncidentParms Pack(Map map, float pts) => new IncidentParms { target = map, points = pts, forced = true };
 
-        /// <summary>Fires the manhunter pack up to four times until one arrives (the animal kind and the entry cell are random).</summary>
-        static bool Fire(Func<IncidentParms> parms, out IncidentParms used)
+        /// <summary>Fires an incident the way the storyteller does (Storyteller.TryFire: its own threats and the incident queue).</summary>
+        internal static bool Story(IncidentDef d, IncidentParms p) => Find.Storyteller.TryFire(new FiringIncident(d, null, p));
+
+        /// <summary>Fires the manhunter pack through the storyteller up to four times until one arrives (the animal kind and the entry cell are random).</summary>
+        static bool Fire(Func<IncidentParms> parms, out IncidentParms used, bool direct = false)
         {
             used = null;
             for (int i = 0; i < 4; i++)
             {
                 Patch_AngelChoir.LastExtras = 0;
                 used = parms();
-                if (IncidentDefOf.ManhunterPack.Worker.TryExecute(used)) return true;
+                if (direct ? IncidentDefOf.ManhunterPack.Worker.TryExecute(used) : Story(IncidentDefOf.ManhunterPack, used)) return true;
             }
             return false;
         }
@@ -138,6 +141,11 @@ namespace DNDM.Testing
                 t.Check(ok && Patch_AngelChoir.LastExtras == 1 && Patch_AngelChoir.LastCategory == AngelThreatCat.Manhunter,
                     "Choir Mk. I: one manhunter pack + 1 extra pack (extras " + Patch_AngelChoir.LastExtras + ", " + animals + " manhunting animals)");
                 t.Check(animals >= 2, "two packs of animals really spawned (" + animals + ")");
+                s.Clean();
+                // a pack somebody calls with points of their own (a ritual, an ability, another mod's direct call) comes alone
+                s = new Snap(map);
+                ok = Fire(() => Pack(map, 600f), out used, direct: true);
+                t.Check(ok && Patch_AngelChoir.LastExtras == 0, "a pack not fired by the storyteller (direct call, own points) comes alone (extras " + Patch_AngelChoir.LastExtras + ")");
                 t.Check(ch.GetInspectString().IndexOf(m.CatList(m.choirCat), StringComparison.OrdinalIgnoreCase) >= 0,
                     "inspect names the categories (\"" + ch.GetInspectString().Replace("\n", " | ") + "\")");
                 s.Clean();
@@ -186,7 +194,7 @@ namespace DNDM.Testing
                 Patch_AngelChoir.LastExtras = 0;
                 bool ok = false;
                 for (int i = 0; i < 3 && !ok; i++)
-                    ok = IncidentDefOf.Infestation.Worker.TryExecute(new IncidentParms { target = map, points = 500f, forced = true });
+                    ok = Story(IncidentDefOf.Infestation, new IncidentParms { target = map, points = 500f, forced = true });
                 t.Check(!ok || Patch_AngelChoir.LastExtras == 0, "infestation (default off): no extra copy (fired " + ok + ", extras " + Patch_AngelChoir.LastExtras + ")");
                 s.Clean();
                 g.Set(K + "ChoirCatInfestation", true); Apply();
@@ -195,10 +203,21 @@ namespace DNDM.Testing
                 for (int i = 0; i < 4 && !ok; i++)
                 {
                     Patch_AngelChoir.LastExtras = 0;
-                    ok = IncidentDefOf.Infestation.Worker.TryExecute(new IncidentParms { target = map, points = 500f, forced = true });
+                    ok = Story(IncidentDefOf.Infestation, new IncidentParms { target = map, points = 500f, forced = true });
                 }
                 if (ok) t.Check(Patch_AngelChoir.LastExtras == 1 && Patch_AngelChoir.LastCategory == AngelThreatCat.Infestation, "infestation switched on: one extra copy (" + Patch_AngelChoir.LastExtras + ")");
                 else t.Note("no infestation could be placed on this test map; the infestation copy was not checked");
+                s.Clean();
+                // the colonist's Infestation ability and the insect jelly ritual call the worker themselves, with their own points: no copies
+                s = new Snap(map);
+                bool okDirect = false;
+                for (int i = 0; i < 4 && !okDirect; i++)
+                {
+                    Patch_AngelChoir.LastExtras = 0;
+                    okDirect = IncidentDefOf.Infestation.Worker.TryExecute(new IncidentParms { target = map, points = 210f, forced = false });
+                }
+                if (okDirect) t.Check(Patch_AngelChoir.LastExtras == 0, "an infestation called directly (ability, jelly ritual: own points) gets no extra copy (" + Patch_AngelChoir.LastExtras + ")");
+                else t.Note("no direct infestation could be placed on this test map");
                 s.Clean();
                 g.Set(K + "ChoirCatInfestation", false); Apply();
                 Gone(ch);
@@ -214,14 +233,15 @@ namespace DNDM.Testing
                 // default: the Herald counts for manhunters: nothing is taken out
                 Patch_AngelHeraldCategories.LastBefore = Patch_AngelHeraldCategories.LastAfter = 0f;
                 var parms = Pack(map, p1);
-                IncidentDefOf.ManhunterPack.Worker.TryExecute(parms);
+                Story(IncidentDefOf.ManhunterPack, parms);
                 t.Check(Mathf.Abs(parms.points - p1) < 0.01f && Patch_AngelHeraldCategories.LastBefore == 0f, "Herald counts for manhunters (default): the pack keeps its x3 points (" + parms.points.ToString("0.#") + ")");
                 var s = new Snap(map);
                 s.Clean();
 
                 g.Set(K + "HeraldCatManhunter", false); Apply();
                 parms = Pack(map, p1);
-                IncidentDefOf.ManhunterPack.Worker.TryExecute(parms);
+                bool firedStory = Story(IncidentDefOf.ManhunterPack, parms);
+                t.Check(firedStory, "the storyteller could fire the pack");
                 t.Check(Mathf.Abs(parms.points - p0) < 0.5f, "Herald off for manhunters: the pack's points come back to the unboosted " + p0.ToString("0.#") + " (" + parms.points.ToString("0.#") + ")");
                 t.Check(Mathf.Abs(Patch_AngelHeraldCategories.LastBefore - p1) < 0.5f && Mathf.Abs(Patch_AngelHeraldCategories.LastAfter - p0) < 0.5f, "the patch saw " + Patch_AngelHeraldCategories.LastBefore.ToString("0.#") + " and wrote " + Patch_AngelHeraldCategories.LastAfter.ToString("0.#"));
                 s.Clean();
@@ -230,10 +250,17 @@ namespace DNDM.Testing
                 if (foe != null)
                 {
                     var rp = new IncidentParms { target = map, faction = foe, points = p1, forced = true, raidStrategy = RaidStrategyDefOf.ImmediateAttack, raidArrivalMode = PawnsArrivalModeDefOf.EdgeWalkIn };
-                    IncidentDefOf.RaidEnemy.Worker.TryExecute(rp);
+                    Story(IncidentDefOf.RaidEnemy, rp);
                     t.Check(Mathf.Abs(rp.points - p1) < 0.5f, "a raid keeps the Herald's x3 when only manhunters are switched off (" + rp.points.ToString("0.#") + ")");
                     new Snap(map).Clean();
                 }
+                // fixed points of a ritual, an ability or another mod's direct call never carried the Herald's factor: left alone
+                Patch_AngelHeraldCategories.LastBefore = 0f;
+                parms = new IncidentParms { target = map, points = 320f, forced = false };
+                IncidentDefOf.ManhunterPack.Worker.TryExecute(parms);
+                t.Check(Mathf.Abs(parms.points - 320f) < 0.01f && Patch_AngelHeraldCategories.LastBefore == 0f,
+                    "a direct call with its own 320 points keeps them, the Herald correction does not divide them (" + parms.points.ToString("0.#") + ")");
+                s.Clean();
                 // what the Angel's own buildings fire is left alone
                 bool fired = false;
                 for (int i = 0; i < 4 && !fired; i++) { parms = Pack(map, p1); fired = AngelThreatsFire.Fire(IncidentDefOf.ManhunterPack, parms); }
@@ -261,6 +288,9 @@ namespace DNDM.Testing
             steel.stackCount = 10;
             return GenRecipe.MakeRecipeProducts(r, w, new List<Thing> { steel }, steel, null).ToList();
         }
+
+        static int selectGizmosMade;
+        static void CountSelectGizmo() => selectGizmosMade++;
 
         static void Trash(IEnumerable<Thing> l) { foreach (var x in l) try { if (x != null && !x.Destroyed) x.Destroy(); } catch (Exception) { } }
 
@@ -392,8 +422,19 @@ namespace DNDM.Testing
             t.Check(cmd != null, "a \"Stored items\" command is there (" + cmd?.Label + ")");
             Find.Selector.ClearSelection();
             Find.Selector.Select(shelf, playSound: false, forceDesignatorDeselect: false);
-            var sel = shelf.GetGizmos().OfType<Command_SelectStorage>().ToList();
+            // count every select gizmo that is made, also the ones vanilla's base class would make and throw away
+            var harmony = new Harmony("dndm.test.shelfgizmos");
+            var made0 = AccessTools.Method(typeof(ContainingSelectionUtility), nameof(ContainingSelectionUtility.CreateSelectStorageGizmo));
+            harmony.Patch(made0, postfix: new HarmonyMethod(typeof(ProdOutputSuite), nameof(CountSelectGizmo)));
+            selectGizmosMade = 0;
+            List<Command_SelectStorage> sel;
+            int heldThings = shelf.slotGroup.HeldThingsCount;
+            try { sel = shelf.GetGizmos().OfType<Command_SelectStorage>().ToList(); }
+            finally { harmony.Unpatch(made0, HarmonyPatchType.Postfix, harmony.Id); }
             t.Check(sel.Count > 0 && sel.Count <= 12 && sel.Any(c => c.Label.Length > 0), "per-kind select buttons, at most 12 (" + sel.Count + ")");
+            // vanilla's loop has built its first one when the enumeration stops there: at most one more than the per-kind ones
+            t.Check(selectGizmosMade <= sel.Count + 1 && heldThings > 12, "only those are made: " + selectGizmosMade + " select gizmos for " + heldThings + " stored things and " + sel.Count + " shown (vanilla's one-per-thing ones are not built)");
+            t.Check(ReferenceEquals(shelf.Kinds(), shelf.Kinds()), "the grouping is cached between frames");
             Find.Selector.ClearSelection();
             (cmd as Command_Action)?.action();
             var win = Find.WindowStack.WindowOfType<Dialog_DNDMShelfContents>();
@@ -406,6 +447,7 @@ namespace DNDM.Testing
             GenPlace.TryPlaceThing(extra, cell, map, ThingPlaceMode.Near);
             yield return 1;
             t.Check(shelf.GetInspectString() != before || kinds.Any(k => k.def == ThingDefOf.Steel), "a new stack shows up in the summary");
+            t.Check(shelf.Kinds().Any(k => k.def == ThingDefOf.Steel), "and in the (re-built) grouping of the gizmos");
         }
     }
 
@@ -566,6 +608,32 @@ namespace DNDM.Testing
             Gone(cool);
             ths.Pass();
             t.Check(Mathf.Abs(roomA.Temperature - Tgt(hell1)) < 0.05f, "one device: exactly its target (" + roomA.Temperature.ToString("0.0") + ")");
+
+            // 10. strict off: a heat-only device set below neutral still heats a colder room to its target (as without stacking), and never cools
+            Gone(hell1);
+            g.Set("dndm.temperatureStrict", false); g.Set("dndm.temperatureCampfire", 18f); g.Set("dndm.temperatureCooler1", 25f); Apply();
+            var camp18 = Dev("DNDM_Campfire", 0, 4);
+            roomA = RoomAt(map, cellA);
+            t.Check(Mathf.Abs(Tgt(camp18) - 18f) < 0.01f, "the campfire's target is 18 (below the neutral 21)");
+            roomA.Temperature = 5f; ths.Pass();
+            t.Check(Mathf.Abs(roomA.Temperature - 18f) < 0.05f, "heat only, target 18 in a 5 °C room: heated to " + roomA.Temperature.ToString("0.0") + " (want 18)");
+            roomA.Temperature = 30f; ths.Pass();
+            t.Check(Mathf.Abs(roomA.Temperature - 30f) < 0.05f, "and a 30 °C room is left alone (" + roomA.Temperature.ToString("0.0") + ")");
+            // two heat-only devices: the higher target holds even when the sum is lower (21 + (18 - 21) + 2 = 20 < 23)
+            g.Set("dndm.temperatureHellfire", 23f); Apply();
+            var hell23 = Dev("DNDM_Hellfire", 1, 4);
+            roomA = RoomAt(map, cellA);
+            roomA.Temperature = 5f; ths.Pass();
+            t.Check(Mathf.Abs(roomA.Temperature - 23f) < 0.05f, "campfire 18 + Hellfire 23 (heat only): at least the higher target, " + roomA.Temperature.ToString("0.0") + " (want 23)");
+            Gone(hell23); Gone(camp18);
+            // a cool-only device set above neutral still cools a hotter room down to its target, and never heats
+            var cool25 = Dev("DNDM_CoolerMkI", 3, 4);
+            roomA = RoomAt(map, cellA);
+            roomA.Temperature = 40f; ths.Pass();
+            t.Check(Mathf.Abs(roomA.Temperature - 25f) < 0.05f, "cool only, target 25 in a 40 °C room: cooled to " + roomA.Temperature.ToString("0.0") + " (want 25)");
+            roomA.Temperature = 10f; ths.Pass();
+            t.Check(Mathf.Abs(roomA.Temperature - 10f) < 0.05f, "and a 10 °C room is left alone (" + roomA.Temperature.ToString("0.0") + ")");
+            Gone(cool25);
             roomA.Temperature = 21f; roomB.Temperature = 21f;
             yield return 1;
         }

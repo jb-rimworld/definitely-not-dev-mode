@@ -166,7 +166,7 @@
   <DNDM.Setting.dndm.floorsHealScars>Also heal permanent scars</DNDM.Setting.dndm.floorsHealScars>
   <DNDM.Setting.dndm.floorsHealScars.Desc>The Healing Floor also removes scars and other permanent wounds.</DNDM.Setting.dndm.floorsHealScars.Desc>
   <DNDM.Setting.dndm.floorsHealIllness>Also fight illnesses</DNDM.Setting.dndm.floorsHealIllness>
-  <DNDM.Setting.dndm.floorsHealIllness.Desc>Lowers the severity of acute illnesses (flu, plague, malaria and friends) and blood loss; chronic conditions are left alone.</DNDM.Setting.dndm.floorsHealIllness.Desc>
+  <DNDM.Setting.dndm.floorsHealIllness.Desc>Lowers the severity of acute illnesses (flu, plague, malaria and friends); chronic conditions are left alone. Blood loss is stopped either way: the floor is not that heartless.</DNDM.Setting.dndm.floorsHealIllness.Desc>
   <DNDM.Setting.dndm.floorsHealParasites>Also evict parasites</DNDM.Setting.dndm.floorsHealParasites>
   <DNDM.Setting.dndm.floorsHealParasites.Desc>Gut worms, muscle parasites and their modded cousins leave the pawn now and then while it stands on the floor (needs 'Also fight illnesses').</DNDM.Setting.dndm.floorsHealParasites.Desc>
   <DNDM.Setting.dndm.floorsHealModded>Also fight modded conditions</DNDM.Setting.dndm.floorsHealModded>
@@ -1414,9 +1414,9 @@
   <DNDM.Setting.dndm.armoryArmorScale>Armour scale</DNDM.Setting.dndm.armoryArmorScale>
   <DNDM.Setting.dndm.armoryArmorScale.Desc>Multiplies the Devil's share of armour ratings and shield energy (default 1).</DNDM.Setting.dndm.armoryArmorScale.Desc>
   <DNDM.Setting.dndm.armoryNeverMiss>Guns never miss</DNDM.Setting.dndm.armoryNeverMiss>
-  <DNDM.Setting.dndm.armoryNeverMiss.Desc>Every bullet and rocket of a Devil's gun goes where it was aimed: no wild shots, no cover in the way. Off: plain vanilla luck.</DNDM.Setting.dndm.armoryNeverMiss.Desc>
+  <DNDM.Setting.dndm.armoryNeverMiss.Desc>Every bullet and rocket a Devil's gun fires in your people's hands goes where it was aimed: no wild shots, no walls or cover in the way, no lucky escape for the downed. Whoever stands in the line of fire can still catch it unless "No friendly fire" is on. A raider who picks one up shoots with plain vanilla luck. Off: plain vanilla luck for everyone.</DNDM.Setting.dndm.armoryNeverMiss.Desc>
   <DNDM.Setting.dndm.armoryNoFriendlyFire>No friendly fire</DNDM.Setting.dndm.armoryNoFriendlyFire>
-  <DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>Bullets fly through your own people and allies, rockets spare them in the blast. Off: the people in the way are the people in the way.</DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>
+  <DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>Bullets of your people's Devil's guns fly through your own people and allies (with "Guns never miss" through everyone but the target), rockets spare them in the blast. Raiders get no such manners. Off: the people in the way are the people in the way.</DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>
   <DNDM.Setting.dndm.armoryMinCooldown>Shortest gun cooldown (s)</DNDM.Setting.dndm.armoryMinCooldown>
   <DNDM.Setting.dndm.armoryMinCooldown.Desc>No Devil's gun waits less than this between bursts, however absurd the numbers get (default 0.25; keeps the game fast).</DNDM.Setting.dndm.armoryMinCooldown.Desc>
   <DNDM.Setting.dndm.armoryLauncherRadiusMax>Largest rocket blast (cells)</DNDM.Setting.dndm.armoryLauncherRadiusMax>

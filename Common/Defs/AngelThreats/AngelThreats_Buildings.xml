@@ -18,7 +18,7 @@
   <DesignatorDropdownGroupDef>
     <defName>DNDM_Group_AngelThreats_Choir</defName>
     <label>Angel's Choir</label>
-    <description>Mk. I to III. Nobody likes to raid alone: every enemy raid brings +1 / +2 / +4 more of the same kind.</description>
+    <description>Mk. I to III. Nobody likes to raid alone: every enemy raid and manhunter pack the storyteller sends brings +1 / +2 / +4 more of the same kind (packs at most 2; the settings choose the threats).</description>
     <iconSource>Placed</iconSource>
     <modExtensions>
       <li Class="DNDM.DNDMDefExtension">
@@ -213,7 +213,7 @@
     <rotatable>true</rotatable>
     <defaultPlacingRot>South</defaultPlacingRot>
     <label>Angel's Choir Mk. I</label>
-    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 1 more raid of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
+    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid and manhunter pack the storyteller sends to this map arrives with 1 more of the same kind, raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). The settings choose which threats bring company; quest raids are left alone unless they say otherwise. Togetherness, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
     <uiOrder>2111</uiOrder>
     <size>(2,1)</size>
@@ -258,7 +258,7 @@
     <rotatable>true</rotatable>
     <defaultPlacingRot>South</defaultPlacingRot>
     <label>Angel's Choir Mk. II</label>
-    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 2 more raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
+    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid and manhunter pack the storyteller sends to this map arrives with 2 more of the same kind, raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). The settings choose which threats bring company; quest raids are left alone unless they say otherwise. Togetherness, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
     <uiOrder>2112</uiOrder>
     <size>(2,1)</size>
@@ -303,7 +303,7 @@
     <rotatable>true</rotatable>
     <defaultPlacingRot>South</defaultPlacingRot>
     <label>Angel's Choir Mk. III</label>
-    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid on this map arrives with 4 more raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). Quest raids are left alone unless the settings say otherwise. Togetherness, as intended.</description>
+    <description>Three marble choristers who sing so beautifully that nobody comes alone. Every enemy raid and manhunter pack the storyteller sends to this map arrives with 4 more of the same kind (a manhunter pack brings at most 2), raids of the same faction, strategy and arrival mode, each from its own side and just as strong (100 % of the points). The settings choose which threats bring company; quest raids are left alone unless they say otherwise. Togetherness, as intended.</description>
     <designatorDropdown>DNDM_Group_AngelThreats_Choir</designatorDropdown>
     <uiOrder>2113</uiOrder>
     <size>(2,1)</size>

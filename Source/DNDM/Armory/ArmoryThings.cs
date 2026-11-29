@@ -7,32 +7,58 @@ using Verse;
 
 namespace DNDM
 {
-    /// <summary>Shared rules of the Armory's projectiles (settings "Guns never miss" and "No friendly fire", only while the area works).</summary>
+    /// <summary>
+    /// Shared rules of the Armory's projectiles (settings "Guns never miss" and "No friendly fire", only while the area works). Both are
+    /// the player's privilege: a raider who picks up a Devil's gun shoots it with vanilla luck and vanilla manners.
+    /// </summary>
     internal static class ArmoryShots
     {
         static ArmoryModule M => ArmoryModule.Instance;
         public static bool NeverMiss => M != null && M.neverMiss && M.Works;
         public static bool NoFriendlyFire => M != null && M.noFriendlyFire && M.Works;
 
+        /// <summary>The shooter is the player's (a colonist, a colony mech, a slave): only then do the Armory's rules apply.</summary>
+        public static bool Ours(Thing launcher) => launcher?.Faction != null && launcher.Faction.IsPlayer;
+
         /// <summary>
-        /// Never miss: a launch that vanilla decided to be a wild shot or a hit on cover goes onto the intended target, and only the
-        /// target can be hit on the way (no intercepts by walls, cover or bystanders). No friendly fire: vanilla's own flag too.
+        /// Never miss: a launch that vanilla decided to be a wild shot or a hit on cover goes onto the intended target, and walls and
+        /// cover can no longer catch it. Bystanders in the line of fire still can, unless "No friendly fire" is on as well (then only the
+        /// target can be hit). No friendly fire: vanilla's own flag too.
         /// </summary>
-        public static void Adjust(ref LocalTargetInfo usedTarget, LocalTargetInfo intendedTarget, ref ProjectileHitFlags hitFlags, ref bool preventFriendlyFire, ref ThingDef targetCoverDef)
+        public static void Adjust(Thing launcher, ref LocalTargetInfo usedTarget, LocalTargetInfo intendedTarget, ref ProjectileHitFlags hitFlags, ref bool preventFriendlyFire, ref ThingDef targetCoverDef)
         {
+            if (!Ours(launcher)) return;
             if (NeverMiss && intendedTarget.IsValid && (!intendedTarget.HasThing || intendedTarget.Thing.Spawned))
             {
                 usedTarget = intendedTarget;
-                hitFlags = ProjectileHitFlags.IntendedTarget;
+                hitFlags = NoFriendlyFire ? ProjectileHitFlags.IntendedTarget : ProjectileHitFlags.IntendedTarget | ProjectileHitFlags.NonTargetPawns;
                 targetCoverDef = null;
             }
             if (NoFriendlyFire) preventFriendlyFire = true;
         }
 
+        /// <summary>
+        /// Never miss at the end of the flight: vanilla's ImpactSomething still lets half the long shots at a pawn that is not standing
+        /// (downed, crawling, lying) land on the ground, and a target sharing its cell with a full-fill thing falls into the random hit
+        /// list. A shot of ours aimed at a thing that is still there hits it. False: let vanilla decide.
+        /// </summary>
+        public static bool HitsIntended(Projectile p, out Thing target)
+        {
+            target = null;
+            if (!NeverMiss || !Ours(p.Launcher)) return false;
+            var it = p.intendedTarget;
+            if (!it.HasThing || p.usedTarget.Thing != it.Thing) return false;
+            Thing th = it.Thing;
+            if (th.Destroyed || !th.Spawned || th.Map != p.Map) return false;
+            if (th is Pawn pawn && pawn.Dead) return false;
+            target = th;
+            return true;
+        }
+
         /// <summary>A hit the shooter did not aim at, on someone friendly to the shooter's faction (own, allied, neutral, hosted guests).</summary>
         public static bool SpareHit(Thing launcher, LocalTargetInfo intended, Thing hit)
         {
-            if (hit == null || !NoFriendlyFire) return false;
+            if (hit == null || !NoFriendlyFire || !Ours(launcher)) return false;
             if (intended.HasThing && intended.Thing == hit) return false;   // aimed at on purpose (also a neutral the player attacks)
             return DefenseUtil.IsFriendly(launcher?.Faction, hit);
         }
@@ -47,8 +73,14 @@ namespace DNDM
         public override void Launch(Thing launcher, Vector3 origin, LocalTargetInfo usedTarget, LocalTargetInfo intendedTarget,
             ProjectileHitFlags hitFlags, bool preventFriendlyFire = false, Thing equipment = null, ThingDef targetCoverDef = null)
         {
-            ArmoryShots.Adjust(ref usedTarget, intendedTarget, ref hitFlags, ref preventFriendlyFire, ref targetCoverDef);
+            ArmoryShots.Adjust(launcher, ref usedTarget, intendedTarget, ref hitFlags, ref preventFriendlyFire, ref targetCoverDef);
             base.Launch(launcher, origin, usedTarget, intendedTarget, hitFlags, preventFriendlyFire, equipment, targetCoverDef);
+        }
+
+        protected override void ImpactSomething()
+        {
+            if (!def.projectile.flyOverhead && ArmoryShots.HitsIntended(this, out var target)) { Impact(target); return; }
+            base.ImpactSomething();
         }
 
         protected override void Impact(Thing hitThing, bool blockedByShield = false)
@@ -69,8 +101,14 @@ namespace DNDM
         public override void Launch(Thing launcher, Vector3 origin, LocalTargetInfo usedTarget, LocalTargetInfo intendedTarget,
             ProjectileHitFlags hitFlags, bool preventFriendlyFire = false, Thing equipment = null, ThingDef targetCoverDef = null)
         {
-            ArmoryShots.Adjust(ref usedTarget, intendedTarget, ref hitFlags, ref preventFriendlyFire, ref targetCoverDef);
+            ArmoryShots.Adjust(launcher, ref usedTarget, intendedTarget, ref hitFlags, ref preventFriendlyFire, ref targetCoverDef);
             base.Launch(launcher, origin, usedTarget, intendedTarget, hitFlags, preventFriendlyFire, equipment, targetCoverDef);
+        }
+
+        protected override void ImpactSomething()
+        {
+            if (!def.projectile.flyOverhead && ArmoryShots.HitsIntended(this, out var target)) { Impact(target); return; }
+            base.ImpactSomething();
         }
 
         protected override void Impact(Thing hitThing, bool blockedByShield = false)
@@ -83,7 +121,7 @@ namespace DNDM
         protected override void Explode()
         {
             Map map = Map;
-            if (map == null || !ArmoryShots.NoFriendlyFire) { base.Explode(); return; }
+            if (map == null || !ArmoryShots.NoFriendlyFire || !ArmoryShots.Ours(launcher)) { base.Explode(); return; }
             IntVec3 position = Position;
             float radius = def.projectile.explosionRadius;
             ignored.Clear();

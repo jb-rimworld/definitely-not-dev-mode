@@ -236,9 +236,14 @@ namespace DNDM
                     if (!DNDMHeal.WoundOk(injury, m.healScars)) continue;
                     injury.Heal(amount);
                 }
+                else if (h.def == HediffDefOf.BloodLoss)
+                {
+                    // blood loss is the floor's own business, as in 2.1: drained whether "Also fight illnesses" is on or not
+                    if (KitHealth.IsCurable(h, KitHealMask.Acute)) DNDMHeal.Step(h, amount * BloodLossFactor, 0f);
+                }
                 else if (mask != KitHealMask.None && KitHealth.IsCurable(h, mask))
                 {
-                    DNDMHeal.Step(h, h.def == HediffDefOf.BloodLoss ? amount * BloodLossFactor : drain, chance);
+                    DNDMHeal.Step(h, drain, chance);
                 }
             }
         }

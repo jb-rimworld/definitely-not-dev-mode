@@ -4,6 +4,7 @@ using System.Linq;
 using System.Reflection;
 using RimWorld;
 using Verse;
+using Verse.AI;
 
 namespace DNDM
 {
@@ -33,45 +34,80 @@ namespace DNDM
             report?.Add("DNDM_Armory_Removal".Translate(n).Resolve());
         }
 
-        /// <summary>Pawns busy with an Armory bill or the Armory's work giver stop (a saved job names its work giver and bill).</summary>
+        /// <summary>
+        /// Pawns busy with an Armory bill or the Armory's work giver stop, and queued jobs of that kind go (a saved job names its work
+        /// giver and bill; the queue is saved as well).
+        /// </summary>
         static int Jobs()
         {
             int n = 0;
             var m = ArmoryModule.Instance;
+            bool OursJob(Job j) => j != null && ((j.workGiverDef != null && j.workGiverDef.defName.StartsWith("DNDM_Armory"))
+                                                 || (j.bill?.recipe != null && m.IsRecipe(j.bill.recipe))
+                                                 || (j.RecipeDef != null && m.IsRecipe(j.RecipeDef)));
             foreach (var map in Find.Maps)
                 foreach (var p in map.mapPawns.AllPawnsSpawned.ToList())
                 {
-                    var j = p.CurJob;
-                    if (j == null || p.jobs == null) continue;
-                    bool ours = (j.workGiverDef != null && j.workGiverDef.defName.StartsWith("DNDM_Armory"))
-                                || (j.bill?.recipe != null && m.IsRecipe(j.bill.recipe))
-                                || (j.RecipeDef != null && m.IsRecipe(j.RecipeDef));
-                    if (!ours) continue;
+                    if (p.jobs == null) continue;
+                    var q = p.jobs.jobQueue;
+                    if (q != null)
+                    {
+                        int before = q.Count;
+                        q.RemoveAll(p, OursJob);
+                        n += before - q.Count;
+                    }
+                    if (!OursJob(p.CurJob)) continue;
                     p.jobs.StopAll();
                     n++;
                 }
             return n;
         }
 
-        /// <summary>Every thing filter a save keeps that can name an item: outfits, storage (zones, buildings, groups), bills.</summary>
+        /// <summary>A thing and, for a packed building, the building inside (its storage settings and bills are saved with it).</summary>
+        static IEnumerable<Thing> WithInner(Thing t)
+        {
+            if (t == null) yield break;
+            yield return t;
+            if (t is MinifiedThing mt && mt.InnerThing != null) yield return mt.InnerThing;
+        }
+
+        static void FiltersOf(Thing t, HashSet<ThingFilter> filters)
+        {
+            foreach (var x in WithInner(t))
+            {
+                if (x is IStoreSettingsParent sp && sp.GetStoreSettings()?.filter != null) filters.Add(sp.GetStoreSettings().filter);
+                if (x is ThingWithComps tw)
+                    foreach (var c in tw.AllComps) if (c is IStoreSettingsParent cp && cp.GetStoreSettings()?.filter != null) filters.Add(cp.GetStoreSettings().filter);
+                if (x is IBillGiver bg && bg.BillStack != null)
+                    foreach (var b in bg.BillStack.Bills) if (b?.ingredientFilter != null) filters.Add(b.ingredientFilter);
+            }
+        }
+
+        /// <summary>
+        /// Every thing filter a save keeps that can name an item: outfits, storage (zones, buildings, groups, packed buildings on the
+        /// ground, in shelves, in containers, in caravans), bills (of benches, packed benches and pawns).
+        /// </summary>
         static int Filters()
         {
             var filters = new HashSet<ThingFilter>();
             foreach (var p in Current.Game.outfitDatabase?.AllOutfits ?? new List<ApparelPolicy>()) if (p?.filter != null) filters.Add(p.filter);
+            var held = new List<Thing>();
             foreach (var map in Find.Maps)
             {
                 foreach (var z in map.zoneManager.AllZones) if (z is IStoreSettingsParent sp && sp.GetStoreSettings()?.filter != null) filters.Add(sp.GetStoreSettings().filter);
                 foreach (var g in map.storageGroups?.StorageGroupsForReading ?? new List<StorageGroup>()) if (g.GetStoreSettings()?.filter != null) filters.Add(g.GetStoreSettings().filter);
-                foreach (var t in map.listerThings.AllThings)
-                {
-                    if (t is IStoreSettingsParent sp && sp.GetStoreSettings()?.filter != null) filters.Add(sp.GetStoreSettings().filter);
-                    if (t is ThingWithComps tw)
-                        foreach (var c in tw.AllComps) if (c is IStoreSettingsParent cp && cp.GetStoreSettings()?.filter != null) filters.Add(cp.GetStoreSettings().filter);
-                    if (t is IBillGiver bg && bg.BillStack != null)
-                        foreach (var b in bg.BillStack.Bills) if (b?.ingredientFilter != null) filters.Add(b.ingredientFilter);
-                }
+                foreach (var t in map.listerThings.AllThings) FiltersOf(t, filters);
+                held.Clear();
+                ThingOwnerUtility.GetAllThingsRecursively(map, held, true);   // also what shelves, containers and pawns hold
+                foreach (var t in held) FiltersOf(t, filters);
                 foreach (var p in map.mapPawns.AllPawns)
                     if (p.BillStack != null) foreach (var b in p.BillStack.Bills) if (b?.ingredientFilter != null) filters.Add(b.ingredientFilter);
+            }
+            foreach (var c in Find.WorldObjects.Caravans)
+            {
+                held.Clear();
+                ThingOwnerUtility.GetAllThingsRecursively(c, held, true);
+                foreach (var t in held) FiltersOf(t, filters);
             }
             // the gear, and the benches too: stockpile filters list every minifiable building (BuildingsProduction)
             var defs = DefDatabase<ThingDef>.AllDefsListForReading.Where(Ours).ToList();
@@ -130,15 +166,28 @@ namespace DNDM
             return false;
         }
 
-        /// <summary>Battle log entries that name a Devil's weapon or projectile (weaponDef, projectileDef, ownerDef ...) are dropped.</summary>
+        /// <summary>
+        /// Battle log entries that name a Devil's weapon or projectile (weaponDef, projectileDef, ownerDef ...) are dropped through
+        /// BattleLog.RemoveEntry, which also resets the log's cache of active entries (otherwise a wound would still save its link to
+        /// the dropped entry, and that reference would not resolve). Wounds that point at a dropped entry forget it.
+        /// </summary>
         static int BattleLog()
         {
-            int n = 0;
             var log = Find.BattleLog;
             if (log == null) return 0;
+            var drop = new HashSet<LogEntry>();
             foreach (var battle in log.Battles)
-                n += battle.Entries.RemoveAll(NamesOurs);
-            return n;
+                foreach (var e in battle.Entries) if (NamesOurs(e)) drop.Add(e);
+            if (drop.Count == 0) return 0;
+            foreach (var e in drop) log.RemoveEntry(e);
+            foreach (var p in Pawns())
+            {
+                var hs = p.health?.hediffSet?.hediffs;
+                if (hs == null) continue;
+                foreach (var h in hs)
+                    if (h?.combatLogEntry?.Target is LogEntry target && drop.Contains(target)) h.combatLogEntry = null;
+            }
+            return drop.Count;
         }
 
         /// <summary>Tales: a pawn's remembered weapon/apparel is forgotten; a tale about the gear itself is dropped.</summary>

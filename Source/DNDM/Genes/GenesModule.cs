@@ -18,7 +18,7 @@ namespace DNDM
     /// closes the one code path that hands player-made custom xenotypes to factionless NPCs.
     /// No settings UI here (the shared settings kit draws the fields below); every field has a Scribe line.
     /// </summary>
-    public sealed class GenesModule : DNDMModule
+    public sealed class GenesModule : DNDMModule, IDNDMRestorable
     {
         public static GenesModule Instance;
 
@@ -154,6 +154,17 @@ namespace DNDM
             StatDefOf.GeneticComplexityIncrease?.Worker?.TryClearCache();
             DevilsCore.Reset();
             UpdateTexts();
+        }
+
+        /// <summary>
+        /// The area stopped (off with "switched-off areas also stop what stands"): no Apply runs then, so the Devil's Cores would keep the
+        /// stage they cached (invincible, energy-free, fast) while the patches already treat the mechs as uncontrolled. The cores rebuild
+        /// their stage (empty while the family does not work) and the mechs their allowed work types.
+        /// </summary>
+        public void RestoreVanilla()
+        {
+            Instance = this;
+            DevilsCore.Reset();
         }
 
         void Clamp()

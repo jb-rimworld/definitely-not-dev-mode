@@ -219,6 +219,21 @@ namespace DNDM.Testing
                         StayChecks(t, q, hq, "floor (switches off)");
                         Gone(q); made.Remove(q);
                         g.Set("dndm.floorsHealParasites", true); g.Set("dndm.floorsHealModded", true); Apply();
+
+                        // "Also fight illnesses" off: the floor still stops blood loss (as in 2.1), the illnesses stay
+                        g.Set("dndm.floorsHealIllness", false); Apply();
+                        var b = Patient(map, cell, out var hb, pack);
+                        var blood = HediffMaker.MakeHediff(HediffDefOf.BloodLoss, b);
+                        blood.Severity = 0.6f;
+                        b.health.AddHediff(blood);
+                        blood = b.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.BloodLoss);
+                        float b0 = blood?.Severity ?? 0f;
+                        hp.Invoke(null, new object[] { b, 5f, fl });
+                        var after = b.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.BloodLoss);
+                        t.Check(blood != null && (after == null || after.Severity < b0 - 0.2f), "floor, illnesses off: blood loss still drains (" + b0.ToString("0.##") + " -> " + (after?.Severity.ToString("0.##") ?? "gone") + ")");
+                        t.Check(Has(b, hb["plague"]) && Has(b, hb["worms"]), "and the plague and the worms stay (" + Left(b, hb) + ")");
+                        Gone(b); made.Remove(b);
+                        g.Set("dndm.floorsHealIllness", true); Apply();
                     }
                 }
             }

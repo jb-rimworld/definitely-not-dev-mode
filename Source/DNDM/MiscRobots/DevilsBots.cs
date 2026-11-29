@@ -48,10 +48,14 @@ namespace DNDM
 
         static FieldInfo skillsField, levelField;
 
-        /// <summary>Writes the settings onto every Devil's bot def (invincible, battery, speeds, carry, skill level).</summary>
+        /// <summary>
+        /// Writes the settings onto every Devil's bot def (invincible, battery, speeds, carry, skill level). While the family does not work
+        /// (switched off with "switched-off areas also stop what stands") the bots are plain robots instead (<see cref="Plain"/>).
+        /// </summary>
         public static void Apply(MiscRobotsModule m)
         {
             Ensure();
+            if (!DNDMAreas.Works("MiscRobots/Bots")) { Plain(); return; }
             foreach (var d in Bots)
             {
                 int t = Mathf.Clamp(d.GetModExtension<DNDMDefExtension>()?.tier ?? 1, 1, 3) - 1;
@@ -62,6 +66,33 @@ namespace DNDM
                 d.SetStatBaseValue(StatDefOf.CarryingCapacity, m.botCarry[t]);
                 SetSkills(d, m.botSkill[t]);
             }
+            ClearStatCaches();
+        }
+
+        /// <summary>
+        /// A stopped Devil's bot is an ordinary robot: the stats of Misc. Robots' own hauler (AIRobot_Hauler; without it the stats'
+        /// defaults), damage and battery drain as usual. Skill levels stay (they are rolled once, when a bot is made).
+        /// </summary>
+        public static void Plain()
+        {
+            Ensure();
+            var refBot = DefDatabase<ThingDef>.GetNamedSilentFail("AIRobot_Hauler");
+            float Of(StatDef s) => refBot != null ? refBot.GetStatValueAbstract(s) : s.defaultBaseValue;
+            float dmg = Of(StatDefOf.IncomingDamageFactor), rest = Of(StatDefOf.RestFallRateFactor), work = Of(StatDefOf.WorkSpeedGlobal),
+                  move = Of(StatDefOf.MoveSpeed), carry = Of(StatDefOf.CarryingCapacity);
+            foreach (var d in Bots)
+            {
+                d.SetStatBaseValue(StatDefOf.IncomingDamageFactor, dmg);
+                d.SetStatBaseValue(StatDefOf.RestFallRateFactor, rest);
+                d.SetStatBaseValue(StatDefOf.WorkSpeedGlobal, work);
+                d.SetStatBaseValue(StatDefOf.MoveSpeed, move);
+                d.SetStatBaseValue(StatDefOf.CarryingCapacity, carry);
+            }
+            ClearStatCaches();
+        }
+
+        static void ClearStatCaches()
+        {
             StatDefOf.IncomingDamageFactor.Worker?.TryClearCache();
             StatDefOf.RestFallRateFactor.Worker?.TryClearCache();
             StatDefOf.WorkSpeedGlobal.Worker?.TryClearCache();

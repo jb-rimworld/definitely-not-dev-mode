@@ -55,7 +55,8 @@ namespace DNDM
                 if (cat == null || !m.ChoirCounts(cat.Value)) return;
                 int tier = AngelThreatsCache.Best(map, AngelThreatsModule.Fam.Choir);
                 if (tier <= 0) return;
-                if (!m.choirQuests && (parms.quest != null || !parms.questTag.NullOrEmpty())) return;
+                bool quest = parms.quest != null || !parms.questTag.NullOrEmpty();
+                if (quest ? !m.choirQuests : !AngelStorytellerFiring.Active) return;   // not the storyteller's: a ritual, an ability, another mod's own call
                 if (!m.choirOwnThreats && AngelThreatsFire.OwnFiring) return;   // Summoning Circle and Trumpet: their own points, no company
                 int n = m.ChoirExtra(tier, cat.Value);
                 if (n <= 0) return;
@@ -129,8 +130,10 @@ namespace DNDM
     /// <summary>
     /// Herald per category (2.2): the Herald's factor sits in the map's threat points, which every storyteller threat reads. For the kinds of
     /// threat switched off in the settings the factor is taken out again just before the incident runs (points / the Herald's factor).
-    /// Approximate on purpose: a cap that clipped the points earlier, or quest points the storyteller did not make, are not reconstructed
-    /// (quest incidents and the Angel's own buildings' firings are left alone). Runs before the Choir's prefix, so the extras share the same points.
+    /// Only for incidents the storyteller fires (<see cref="AngelStorytellerFiring"/>): their points come from the map's threat points. Fixed
+    /// points of a ritual (the insect jelly tunnels), a psycast or ability, another mod's own call never carried the factor and are left alone,
+    /// as are quest incidents and the Angel's own buildings' firings. Approximate on purpose: a cap that clipped the points earlier is not
+    /// reconstructed. Runs before the Choir's prefix, so the extras share the same points.
     /// </summary>
     [HarmonyPatch(typeof(IncidentWorker), nameof(IncidentWorker.TryExecute))]
     static class Patch_AngelHeraldCategories
@@ -138,7 +141,7 @@ namespace DNDM
         [HarmonyPriority(Priority.First)]
         static void Prefix(IncidentWorker __instance, IncidentParms parms)
         {
-            if (parms == null || parms.points <= 0f || !(parms.target is Map map) || AngelThreatsFire.AnyFiring) return;
+            if (parms == null || parms.points <= 0f || !(parms.target is Map map) || AngelThreatsFire.AnyFiring || !AngelStorytellerFiring.Active) return;
             var m = AngelThreatsModule.Instance;
             if (m == null || !m.Available) return;
             var cat = AngelThreatsFire.CategoryOf(__instance?.def);
@@ -157,5 +160,27 @@ namespace DNDM
 
         /// <summary>Points before and after the last category correction (tests).</summary>
         public static float LastBefore, LastAfter;
+    }
+
+    /// <summary>
+    /// True while Storyteller.TryFire runs: the storyteller's own threats, the incident queue (storyteller triggers, delayed incidents)
+    /// and the Angel's buildings, which fire through it too. Vanilla's other callers of IncidentWorker.TryExecute (rituals, abilities,
+    /// site raids, other mods) pass their own points; the Herald correction and the Choir leave those alone. A counter (re-entrant) on the
+    /// main thread, no allocation.
+    /// </summary>
+    [HarmonyPatch(typeof(Storyteller), nameof(Storyteller.TryFire))]
+    static class AngelStorytellerFiring
+    {
+        static int depth;
+        public static bool Active => depth > 0;
+
+        [HarmonyPriority(Priority.First)]
+        static void Prefix(out bool __state) { depth++; __state = true; }
+
+        static Exception Finalizer(Exception __exception, bool __state)
+        {
+            if (__state && depth > 0) depth--;
+            return __exception;
+        }
     }
 }

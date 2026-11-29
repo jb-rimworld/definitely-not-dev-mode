@@ -106,7 +106,7 @@ namespace DNDM.Testing
         /// </summary>
         static bool Raid(Func<IncidentParms> parms)
         {
-            for (int i = 0; i < 4; i++) if (IncidentDefOf.RaidEnemy.Worker.TryExecute(parms())) return true;
+            for (int i = 0; i < 4; i++) if (AngelCatsSuite.Story(IncidentDefOf.RaidEnemy, parms())) return true;
             return false;
         }
 
@@ -178,7 +178,7 @@ namespace DNDM.Testing
             {
                 var ch = Keep(Put(map, D("Choir", 2), r.Min + new IntVec3(1, 0, 4)));
                 var s = new Snap(map);
-                bool ok = IncidentDefOf.RaidEnemy.Worker.TryExecute(RaidParms(map, foe, 500f));
+                bool ok = AngelCatsSuite.Story(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f));
                 var lords = s.NewLords().Where(l => l.faction == foe).ToList();
                 var letters = s.NewLetters();
                 string line = KeyStart("DNDM_AngelThreats_ChoirLetter");
@@ -193,16 +193,15 @@ namespace DNDM.Testing
 
                 g.Set(K + "ChoirAllLetters", true); Apply();
                 s = new Snap(map);
-                ok = IncidentDefOf.RaidEnemy.Worker.TryExecute(RaidParms(map, foe, 500f));
+                ok = AngelCatsSuite.Story(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f));
                 t.Check(ok && s.NewLetters().Count == 3 && s.NewLords().Count(l => l.faction == foe) == 3, "every raid its own letter: " + s.NewLetters().Count + " letters");
                 s.Clean();
                 g.Set(K + "ChoirAllLetters", false); Apply();
                 yield return 1;
 
                 s = new Snap(map);
-                var qp = RaidParms(map, foe, 500f); qp.questTag = "dndm_test";
-                IncidentDefOf.RaidEnemy.Worker.TryExecute(qp);
-                t.Check(s.NewLords().Count(l => l.faction == foe) == 1, "a quest raid comes alone (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
+                ok = Raid(() => { var q = RaidParms(map, foe, 500f); q.questTag = "dndm_test"; return q; });
+                t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 1, "a quest raid comes alone (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
                 s.Clean();
                 g.Set(K + "ChoirQuests", true); Apply();
                 s = new Snap(map);
@@ -214,18 +213,19 @@ namespace DNDM.Testing
 
                 // the Summoning Circle's and the Trumpet's raids come alone (review 2.1), the Doom Altar's keep the Choir
                 s = new Snap(map);
-                ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f), choirJoins: false);
+                ok = false; for (int i = 0; i < 4 && !ok; i++) ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f), choirJoins: false);
                 t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 1, "a raid fired the way the Summoning Circle and the Trumpet fire comes alone (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
                 s.Clean();
                 g.Set(K + "ChoirOwnThreats", true); Apply();
                 s = new Snap(map);
-                ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f), choirJoins: false);
+                ok = false; for (int i = 0; i < 4 && !ok; i++) ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f), choirJoins: false);
                 t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 3, "with \"Summoning Circle and Trumpet raids bring company too\" it gets company (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
                 s.Clean();
                 g.Set(K + "ChoirOwnThreats", false); Apply();
                 yield return 1;
                 s = new Snap(map);
-                ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f));
+                ok = false;
+                for (int i = 0; i < 4 && !ok; i++) ok = AngelThreatsFire.Fire(IncidentDefOf.RaidEnemy, RaidParms(map, foe, 500f));   // a try that finds no group spawns nothing
                 t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 3, "a raid fired the way the Doom Altar fires keeps the Choir (" + s.NewLords().Count(l => l.faction == foe) + " lords)");
                 s.Clean();
                 yield return 1;
@@ -242,8 +242,8 @@ namespace DNDM.Testing
 
                 Gone(ch);
                 s = new Snap(map);
-                IncidentDefOf.RaidEnemy.Worker.TryExecute(RaidParms(map, foe, 500f));
-                t.Check(s.NewLords().Count(l => l.faction == foe) == 1, "Choir gone: a raid comes alone");
+                ok = Raid(() => RaidParms(map, foe, 500f));
+                t.Check(ok && s.NewLords().Count(l => l.faction == foe) == 1, "Choir gone: a raid comes alone");
                 s.Clean();
                 yield return 1;
             }

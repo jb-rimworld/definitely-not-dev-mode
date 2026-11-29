@@ -145,21 +145,24 @@ namespace DNDM
 
         /// <summary>
         /// Stacking pass (2.2): adds what this device contributes (its target minus the neutral temperature) to its room, and to the rooms
-        /// behind its doors with "reach". Allocation free (the accumulator is the map's).
+        /// behind its doors with "reach". A device that only heats (or only cools, strict mode off) also guarantees its own target as a
+        /// floor (a ceiling): a campfire set to 18 still warms a 5 °C room to 18, as without stacking, although it adds nothing above the
+        /// neutral temperature. Allocation free (the accumulator is the map's).
         /// </summary>
         public void Contribute(Thermostats acc)
         {
             Room room;
             if (GetStatus(out room) != Status.Ok) return;
-            float delta = Target - TempRuntime.neutral;
+            float target = Target;
+            float delta = target - TempRuntime.neutral;
             ThermostatMode mode = TempRuntime.strict ? ThermostatMode.Both : Props.mode;
-            if (mode == ThermostatMode.HeatOnly && delta <= 0f) return;
-            if (mode == ThermostatMode.CoolOnly && delta >= 0f) return;
-            acc.Add(room, delta, mode);
+            // a one-sided device whose target lies on the other side of neutral adds nothing, it only holds its bound
+            bool adds = !(mode == ThermostatMode.HeatOnly && delta <= 0f) && !(mode == ThermostatMode.CoolOnly && delta >= 0f);
+            acc.Add(room, adds ? delta : 0f, adds, target, mode);
             if (TempRuntime.reach > 0)
             {
                 CollectNeighbours(room);
-                for (int n = 0; n < scratch.Count; n++) acc.Add(scratch[n], delta, mode);
+                for (int n = 0; n < scratch.Count; n++) acc.Add(scratch[n], adds ? delta : 0f, adds, target, mode);
                 scratch.Clear();
             }
         }
@@ -282,19 +285,23 @@ namespace DNDM
     {
         readonly List<CompDNDMThermostat> comps = new List<CompDNDMThermostat>();
 
-        struct Acc { public float sum; public int n; public bool allHeat, allCool; }
+        /// <summary>
+        /// What the devices of one room add up to: the sum of the deltas of the devices that add (<c>adding</c> of them), all devices
+        /// (<c>n</c>), and for one-sided devices the highest heat-only target (<c>floor</c>) and the lowest cool-only target (<c>ceiling</c>).
+        /// </summary>
+        struct Acc { public float sum; public int n, adding; public bool allHeat, allCool; public float floor, ceiling; }
         readonly Dictionary<Room, Acc> acc = new Dictionary<Room, Acc>();
         readonly Dictionary<Room, (float total, int n)> totals = new Dictionary<Room, (float, int)>();
 
-        /// <summary>One device's contribution to a room (stacking pass).</summary>
-        public void Add(Room room, float delta, ThermostatMode mode)
+        /// <summary>One device's contribution to a room (stacking pass): its delta when it <paramref name="adds"/>, and its target as a bound when one-sided.</summary>
+        public void Add(Room room, float delta, bool adds, float target, ThermostatMode mode)
         {
             if (room == null || room.Dereferenced || room.UsesOutdoorTemperature) return;
-            if (!acc.TryGetValue(room, out var a)) a = new Acc { allHeat = true, allCool = true };
-            a.sum += delta;
+            if (!acc.TryGetValue(room, out var a)) a = new Acc { allHeat = true, allCool = true, floor = float.NegativeInfinity, ceiling = float.PositiveInfinity };
+            if (adds) { a.sum += delta; a.adding++; }
             a.n++;
-            if (mode != ThermostatMode.HeatOnly) a.allHeat = false;
-            if (mode != ThermostatMode.CoolOnly) a.allCool = false;
+            if (mode == ThermostatMode.HeatOnly) a.floor = Mathf.Max(a.floor, target); else a.allHeat = false;
+            if (mode == ThermostatMode.CoolOnly) a.ceiling = Mathf.Min(a.ceiling, target); else a.allCool = false;
             acc[room] = a;
         }
 
@@ -343,7 +350,9 @@ namespace DNDM
         /// <summary>
         /// Stacking pass: every working device adds (target - neutral) to its room; the room is set to neutral + the sum, within -273.15 and
         /// the highest room temperature. One device = exactly its target, as before. Devices that only heat (or only cool, strict mode off)
-        /// never pull a room the other way.
+        /// never pull a room the other way, and each holds at least (at most) its own target: in a room of heaters only the room gets
+        /// max(sum, highest target), of coolers only min(sum, lowest target); a heater and a cooler whose targets lie on the wrong side of
+        /// neutral keep the room between their targets.
         /// </summary>
         void StackPass()
         {
@@ -360,13 +369,27 @@ namespace DNDM
                 Room r = kv.Key;
                 if (r.Dereferenced || r.UsesOutdoorTemperature) continue;
                 Acc a = kv.Value;
-                float want = Mathf.Clamp(neutral + a.sum, TempRuntime.MinTemp, TempRuntime.MaxRoom);
+                float cur = r.Temperature;
+                float want;
+                if (a.adding == 0)
+                {
+                    // only one-sided devices on the wrong side of neutral: they hold their bounds and push nothing else
+                    want = Mathf.Clamp(cur, a.floor, a.ceiling);
+                    if (a.floor > a.ceiling) want = a.ceiling;
+                }
+                else
+                {
+                    want = neutral + a.sum;
+                    if (a.allHeat) want = Mathf.Max(want, a.floor);
+                    if (a.allCool) want = Mathf.Min(want, a.ceiling);
+                }
+                want = Mathf.Clamp(want, TempRuntime.MinTemp, TempRuntime.MaxRoom);
                 totals[r] = (want, a.n);
                 if (!TempRuntime.strict)
                 {
-                    float cur = r.Temperature;
                     if (a.allHeat && cur >= want) continue;
                     if (a.allCool && cur <= want) continue;
+                    if (a.adding == 0 && Mathf.Approximately(cur, want)) continue;
                 }
                 r.Temperature = want;
             }

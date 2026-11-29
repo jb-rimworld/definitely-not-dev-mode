@@ -205,6 +205,24 @@ namespace DNDM
         }
     }
 
+    /// <summary>
+    /// The draft button (Pawn_DraftController.GetGizmos) and the mech tab's draft column ask MechanitorUtility.CanDraftMech, which
+    /// rejects every colony mech without an overseer (an empty reason): the button would show, greyed out. A Devil's mech without
+    /// overseer may be drafted unless it sleeps in low-energy shutdown (vanilla's own reason is kept then).
+    /// </summary>
+    [HarmonyPatch(typeof(MechanitorUtility), nameof(MechanitorUtility.CanDraftMech))]
+    public static class Patch_DNDMMechs_CanDraft
+    {
+        static bool Prepare() => ModsConfig.BiotechActive;
+
+        static void Postfix(Pawn mech, ref AcceptanceReport __result)
+        {
+            if (__result.Accepted || mech == null || !mech.IsColonyMech || !DevilsCore.Free(mech)) return;
+            if (mech.needs?.energy != null && mech.needs.energy.IsLowEnergySelfShutdown) return;
+            __result = AcceptanceReport.WasAccepted;
+        }
+    }
+
     /// <summary>Orders reach a Devil's mech without overseer anywhere on its map.</summary>
     [HarmonyPatch(typeof(MechanitorUtility), nameof(MechanitorUtility.InMechanitorCommandRange))]
     public static class Patch_DNDMMechs_CommandRange

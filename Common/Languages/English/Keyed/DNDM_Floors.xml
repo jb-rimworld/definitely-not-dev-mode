@@ -36,7 +36,7 @@
   <DNDM_Floors_Desc_Fertile3>Soil that left reality behind. Fertility {0}%, so please sow and stand back.</DNDM_Floors_Desc_Fertile3>
 
   <DNDM_Floors_PrisonHealsYes>Wounds heal on the side, because dead recruits are bad recruits.</DNDM_Floors_PrisonHealsYes>
-  <DNDM_Floors_Desc_Prison1>Bright orange tiles. Prisoners walk {0}x slower here and lose {1} resistance, {2} will and {3} % certainty per day.{4} Just good old-fashioned hospitality.</DNDM_Floors_Desc_Prison1>
-  <DNDM_Floors_Desc_Prison2>Brighter orange tiles. Prisoners walk {0}x slower here and lose {1} resistance, {2} will and {3} % certainty per day.{4} The warden calls it 'rehabilitation'.</DNDM_Floors_Desc_Prison2>
-  <DNDM_Floors_Desc_Prison3>Blinding orange tiles. Prisoners walk {0}x slower here and lose {1} resistance, {2} will and {3} % certainty per day.{4} Ethics committee pending.</DNDM_Floors_Desc_Prison3>
+  <DNDM_Floors_Desc_Prison1>Worn clay tiles. Prisoners walk {0}x slower here and lose {1} resistance, {2} will and {3} % certainty per day.{4} Just good old-fashioned hospitality.</DNDM_Floors_Desc_Prison1>
+  <DNDM_Floors_Desc_Prison2>Rust-brown tiles. Prisoners walk {0}x slower here and lose {1} resistance, {2} will and {3} % certainty per day.{4} The warden calls it 'rehabilitation'.</DNDM_Floors_Desc_Prison2>
+  <DNDM_Floors_Desc_Prison3>Dark rust tiles, the colour of old regrets. Prisoners walk {0}x slower here and lose {1} resistance, {2} will and {3} % certainty per day.{4} Ethics committee pending.</DNDM_Floors_Desc_Prison3>
 </LanguageData>

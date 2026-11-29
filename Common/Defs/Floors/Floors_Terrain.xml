@@ -396,7 +396,7 @@
   <TerrainDef ParentName="DNDM_FloorBase">
     <defName>DNDM_Floor_PrisonI</defName>
     <label>Devil's Prison Floor Mk. I</label>
-    <description>Bright orange tiles. Prisoners shuffle, soften up and heal. Just good old-fashioned hospitality.</description>
+    <description>Worn clay tiles. Prisoners shuffle, soften up and heal. Just good old-fashioned hospitality.</description>
     <texturePath>Terrain/DNDM/DevilPrisonTile</texturePath>
     <uiIconPath>Things/DNDM/Floors/PrisonFloor_MkI_MenuIcon</uiIconPath>
     <color>(148,122,102)</color>
@@ -419,7 +419,7 @@
   <TerrainDef ParentName="DNDM_FloorBase">
     <defName>DNDM_Floor_PrisonII</defName>
     <label>Devil's Prison Floor Mk. II</label>
-    <description>Brighter orange tiles. Prisoners shuffle slower and soften faster. The warden calls it 'rehabilitation'.</description>
+    <description>Rust-brown tiles. Prisoners shuffle slower and soften faster. The warden calls it 'rehabilitation'.</description>
     <texturePath>Terrain/DNDM/DevilPrisonTile</texturePath>
     <uiIconPath>Things/DNDM/Floors/PrisonFloor_MkII_MenuIcon</uiIconPath>
     <color>(156,116,92)</color>
@@ -442,7 +442,7 @@
   <TerrainDef ParentName="DNDM_FloorBase">
     <defName>DNDM_Floor_PrisonIII</defName>
     <label>Devil's Prison Floor Mk. III</label>
-    <description>Blinding orange tiles. Prisoners barely move and their convictions melt away. Ethics committee pending.</description>
+    <description>Dark rust tiles, the colour of old regrets. Prisoners barely move and their convictions melt away. Ethics committee pending.</description>
     <texturePath>Terrain/DNDM/DevilPrisonTile</texturePath>
     <uiIconPath>Things/DNDM/Floors/PrisonFloor_MkIII_MenuIcon</uiIconPath>
     <color>(164,110,80)</color>

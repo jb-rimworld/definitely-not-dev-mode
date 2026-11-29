@@ -16,7 +16,7 @@ namespace DNDM
     /// Family Bots (2.2, switch <see cref="botsOn"/>): the Devil's Bots, 10 kinds x Mk. I/II/III with a free station each
     /// (<see cref="DevilsBots"/>).
     /// </summary>
-    public sealed class MiscRobotsModule : DNDMModule
+    public sealed class MiscRobotsModule : DNDMModule, IDNDMRestorable
     {
         public const string PackageId = "Haplo.Miscellaneous.Robots";
         public const string RobotClass = "AIRobot.X2_AIRobot";
@@ -69,6 +69,13 @@ namespace DNDM
                 botSkill[i] = Mathf.Clamp(botSkill[i], 0, 20);
             }
             DevilsBots.Apply(this);
+        }
+
+        /// <summary>The area stopped (off with "also stop what stands"): the Devil's bots become plain robots (<see cref="DevilsBots.Plain"/>).</summary>
+        public void RestoreVanilla()
+        {
+            Instance = this;
+            DevilsBots.Plain();
         }
 
         public override string SubAreaOf(Def d) => DevilsBots.IsBotDef(d) ? "Bots" : null;

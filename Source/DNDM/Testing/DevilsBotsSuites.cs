@@ -3,6 +3,7 @@
 //   JBFramework/tools/jbmod DefinitelyNotDevMode test dndm.devilsbots <label> haplo.miscellaneous.robots
 // Places real stations, lets them send their bots out by themselves, then checks the real effects: speeds, skills, no damage,
 // no battery drain, a hauling job done, the Omni bot's work givers, the setting switch for damage.
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
@@ -166,16 +167,34 @@ namespace DNDM.Testing
             g.Set("dndm.miscRobotsBotMoveSpeedIII", 30f); Apply();
             t.Check(h.GetStatValue(StatDefOf.MoveSpeed) > mv + 4f, "Mk. III move speed setting 30: " + h.GetStatValue(StatDefOf.MoveSpeed).ToString("0.#"));
             g.Set("dndm.miscRobotsBotInvincible", false); Apply();
-            h.TakeDamage(new DamageInfo(DamageDefOf.Cut, 3f));
-            t.Check(h.health.hediffSet.hediffs.Any(x => x is Hediff_Injury), "invincibility off: a cut wounds the bot");
+            var cut = new DamageInfo(DamageDefOf.Cut, 3f);
+            cut.SetIgnoreArmor(true);   // the bot's armour deflects a light cut now and then: the test is about the setting, not luck
+            float dmgFactor = h.GetStatValue(StatDefOf.IncomingDamageFactor);
+            h.TakeDamage(cut);
+            t.Check(dmgFactor > 0.5f && h.health.hediffSet.hediffs.Any(x => x is Hediff_Injury), "invincibility off: a cut wounds the bot (damage x" + dmgFactor.ToString("0.##") + ")");
             g.Set("dndm.miscRobotsBotInvincible", true); Apply();
             int before = h.health.hediffSet.hediffs.Count(x => x is Hediff_Injury);
-            h.TakeDamage(new DamageInfo(DamageDefOf.Cut, 3f));
+            h.TakeDamage(cut);
             t.Check(h.health.hediffSet.hediffs.Count(x => x is Hediff_Injury) == before, "and back on: no new wound");
             g.Set("dndm.miscRobotsBotNoBattery", false); Apply();
             t.Check(h.GetStatValue(StatDefOf.RestFallRateFactor) > 0.5f, "battery setting off: the bot drains like any robot");
             g.Set("dndm.miscRobotsBotNoBattery", true); Apply();
             t.Check(h.GetStatValue(StatDefOf.RestFallRateFactor) < 0.001f, "and on again");
+
+            // switched off with "switched-off areas also stop what stands": the bots are plain robots, and Devil's again afterwards
+            foreach (var (what, off, on) in new (string, Action, Action)[]
+            {
+                ("the area", () => g.Section("miscrobots", false), () => g.Section("miscrobots", true)),
+                ("the Devil's Bots family", () => g.Set("dndm.miscRobotsBotsOn", false), () => g.Set("dndm.miscRobotsBotsOn", true)),
+            })
+            {
+                off(); g.Set("dndm.offStopsStanding", true); Apply();
+                float dmgOff = h.GetStatValue(StatDefOf.IncomingDamageFactor), mvOff = h.GetStatValue(StatDefOf.MoveSpeed), restOff = h.GetStatValue(StatDefOf.RestFallRateFactor);
+                t.Check(dmgOff > 0.5f && restOff > 0.5f && Mathf.Abs(mvOff - mrMove) < 0.6f,
+                        what + " off with \"also stop\": a plain robot (damage x" + dmgOff.ToString("0.##") + ", battery x" + restOff.ToString("0.##") + ", move " + mvOff.ToString("0.##") + ", Misc. Robots' hauler " + mrMove.ToString("0.##") + ")");
+                on(); g.Set("dndm.offStopsStanding", false); Apply();
+                t.Check(h.GetStatValue(StatDefOf.IncomingDamageFactor) < 0.001f && h.GetStatValue(StatDefOf.MoveSpeed) > mv, "on again: Devil's numbers again");
+            }
 
             // the station goes, its bot goes with it (Misc. Robots' own rule) ---------------------------------------------------
             Gone(st3);

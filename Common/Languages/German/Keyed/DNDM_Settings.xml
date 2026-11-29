@@ -166,7 +166,7 @@
   <DNDM.Setting.dndm.floorsHealScars>Auch dauerhafte Narben heilen</DNDM.Setting.dndm.floorsHealScars>
   <DNDM.Setting.dndm.floorsHealScars.Desc>Der Heilboden entfernt auch Narben und andere bleibende Verletzungen.</DNDM.Setting.dndm.floorsHealScars.Desc>
   <DNDM.Setting.dndm.floorsHealIllness>Auch Krankheiten bekämpfen</DNDM.Setting.dndm.floorsHealIllness>
-  <DNDM.Setting.dndm.floorsHealIllness.Desc>Senkt die Schwere akuter Krankheiten (Grippe, Pest, Malaria und Verwandte) und von Blutverlust; Chronisches bleibt unangetastet.</DNDM.Setting.dndm.floorsHealIllness.Desc>
+  <DNDM.Setting.dndm.floorsHealIllness.Desc>Senkt die Schwere akuter Krankheiten (Grippe, Pest, Malaria und Verwandte); Chronisches bleibt unangetastet. Blutverlust stillt der Boden so oder so: so herzlos ist er nicht.</DNDM.Setting.dndm.floorsHealIllness.Desc>
   <DNDM.Setting.dndm.floorsHealParasites>Auch Parasiten vertreiben</DNDM.Setting.dndm.floorsHealParasites>
   <DNDM.Setting.dndm.floorsHealParasites.Desc>Darmwürmer, Muskelparasiten und ihre Mod-Verwandten verlassen die Person hin und wieder, solange sie auf dem Boden steht (braucht 'Auch Krankheiten bekämpfen').</DNDM.Setting.dndm.floorsHealParasites.Desc>
   <DNDM.Setting.dndm.floorsHealModded>Auch Mod-Leiden bekämpfen</DNDM.Setting.dndm.floorsHealModded>
@@ -1414,9 +1414,9 @@
   <DNDM.Setting.dndm.armoryArmorScale>Rüstungs-Skala</DNDM.Setting.dndm.armoryArmorScale>
   <DNDM.Setting.dndm.armoryArmorScale.Desc>Multipliziert den Teufelsanteil an Rüstungswerten und Schildenergie (Standard 1).</DNDM.Setting.dndm.armoryArmorScale.Desc>
   <DNDM.Setting.dndm.armoryNeverMiss>Gewehre treffen immer</DNDM.Setting.dndm.armoryNeverMiss>
-  <DNDM.Setting.dndm.armoryNeverMiss.Desc>Jede Kugel und jede Rakete einer Teufels-Waffe landet, wo sie hin sollte: keine Fehlschüsse, keine Deckung im Weg. Aus: gewöhnliches Vanilla-Glück.</DNDM.Setting.dndm.armoryNeverMiss.Desc>
+  <DNDM.Setting.dndm.armoryNeverMiss.Desc>Jede Kugel und jede Rakete, die eine Teufels-Waffe in den Händen deiner Leute abfeuert, landet, wo sie hin sollte: keine Fehlschüsse, keine Mauer und keine Deckung im Weg, kein Glück für Liegende. Wer in der Schusslinie steht, kann sie trotzdem abbekommen, außer „Kein Eigenbeschuss“ ist an. Ein Plünderer, der eine aufhebt, schießt mit gewöhnlichem Vanilla-Glück. Aus: gewöhnliches Vanilla-Glück für alle.</DNDM.Setting.dndm.armoryNeverMiss.Desc>
   <DNDM.Setting.dndm.armoryNoFriendlyFire>Kein Eigenbeschuss</DNDM.Setting.dndm.armoryNoFriendlyFire>
-  <DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>Kugeln fliegen durch deine Leute und Verbündete hindurch, Raketen verschonen sie in der Explosion. Aus: Wer im Weg steht, steht im Weg.</DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>
+  <DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>Kugeln der Teufels-Waffen deiner Leute fliegen durch deine Leute und Verbündete hindurch (mit „Gewehre treffen immer“ durch alle außer dem Ziel), Raketen verschonen sie in der Explosion. Plünderer bekommen keine solchen Manieren. Aus: Wer im Weg steht, steht im Weg.</DNDM.Setting.dndm.armoryNoFriendlyFire.Desc>
   <DNDM.Setting.dndm.armoryMinCooldown>Kürzeste Schusspause (s)</DNDM.Setting.dndm.armoryMinCooldown>
   <DNDM.Setting.dndm.armoryMinCooldown.Desc>Keine Teufels-Waffe wartet weniger als das zwischen zwei Salven, wie absurd die Werte auch werden (Standard 0,25; hält das Spiel flüssig).</DNDM.Setting.dndm.armoryMinCooldown.Desc>
   <DNDM.Setting.dndm.armoryLauncherRadiusMax>Größte Raketenexplosion (Felder)</DNDM.Setting.dndm.armoryLauncherRadiusMax>

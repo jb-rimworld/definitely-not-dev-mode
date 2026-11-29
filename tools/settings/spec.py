@@ -203,8 +203,8 @@ b("healScars", "Floors_healScars", "Also heal permanent scars",
   "The Healing Floor also removes scars and other permanent wounds.",
   "Auch dauerhafte Narben heilen", "Der Heilboden entfernt auch Narben und andere bleibende Verletzungen.")
 b("healIllness", "Floors_healIllness", "Also fight illnesses",
-  "Lowers the severity of acute illnesses (flu, plague, malaria and friends) and blood loss; chronic conditions are left alone.",
-  "Auch Krankheiten bekämpfen", "Senkt die Schwere akuter Krankheiten (Grippe, Pest, Malaria und Verwandte) und von Blutverlust; Chronisches bleibt unangetastet.")
+  "Lowers the severity of acute illnesses (flu, plague, malaria and friends); chronic conditions are left alone. Blood loss is stopped either way: the floor is not that heartless.",
+  "Auch Krankheiten bekämpfen", "Senkt die Schwere akuter Krankheiten (Grippe, Pest, Malaria und Verwandte); Chronisches bleibt unangetastet. Blutverlust stillt der Boden so oder so: so herzlos ist er nicht.")
 nb("healParasites", "dndm.floorsHealParasites", "Also evict parasites",
    "Gut worms, muscle parasites and their modded cousins leave the pawn now and then while it stands on the floor (needs 'Also fight illnesses').",
    "Auch Parasiten vertreiben", "Darmwürmer, Muskelparasiten und ihre Mod-Verwandten verlassen die Person hin und wieder, solange sie auf dem Boden steht (braucht 'Auch Krankheiten bekämpfen').")

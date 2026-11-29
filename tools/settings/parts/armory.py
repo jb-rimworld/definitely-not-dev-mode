@@ -30,11 +30,11 @@ nrow("L", "armorScale", "dndm.armoryArmorScale", (0.1, 10), "Armour scale",
 
 group("Armory: aim and manners", "Waffenkammer: Zielen und Manieren")
 nb("neverMiss", "dndm.armoryNeverMiss", "Guns never miss",
-   "Every bullet and rocket of a Devil's gun goes where it was aimed: no wild shots, no cover in the way. Off: plain vanilla luck.",
-   "Gewehre treffen immer", "Jede Kugel und jede Rakete einer Teufels-Waffe landet, wo sie hin sollte: keine Fehlschüsse, keine Deckung im Weg. Aus: gewöhnliches Vanilla-Glück.")
+   "Every bullet and rocket a Devil's gun fires in your people's hands goes where it was aimed: no wild shots, no walls or cover in the way, no lucky escape for the downed. Whoever stands in the line of fire can still catch it unless \"No friendly fire\" is on. A raider who picks one up shoots with plain vanilla luck. Off: plain vanilla luck for everyone.",
+   "Gewehre treffen immer", "Jede Kugel und jede Rakete, die eine Teufels-Waffe in den Händen deiner Leute abfeuert, landet, wo sie hin sollte: keine Fehlschüsse, keine Mauer und keine Deckung im Weg, kein Glück für Liegende. Wer in der Schusslinie steht, kann sie trotzdem abbekommen, außer „Kein Eigenbeschuss“ ist an. Ein Plünderer, der eine aufhebt, schießt mit gewöhnlichem Vanilla-Glück. Aus: gewöhnliches Vanilla-Glück für alle.")
 nb("noFriendlyFire", "dndm.armoryNoFriendlyFire", "No friendly fire",
-   "Bullets fly through your own people and allies, rockets spare them in the blast. Off: the people in the way are the people in the way.",
-   "Kein Eigenbeschuss", "Kugeln fliegen durch deine Leute und Verbündete hindurch, Raketen verschonen sie in der Explosion. Aus: Wer im Weg steht, steht im Weg.")
+   "Bullets of your people's Devil's guns fly through your own people and allies (with \"Guns never miss\" through everyone but the target), rockets spare them in the blast. Raiders get no such manners. Off: the people in the way are the people in the way.",
+   "Kein Eigenbeschuss", "Kugeln der Teufels-Waffen deiner Leute fliegen durch deine Leute und Verbündete hindurch (mit „Gewehre treffen immer“ durch alle außer dem Ziel), Raketen verschonen sie in der Explosion. Plünderer bekommen keine solchen Manieren. Aus: Wer im Weg steht, steht im Weg.")
 nrow("F", "minCooldown", "dndm.armoryMinCooldown", (0.05, 5), "Shortest gun cooldown (s)",
      "No Devil's gun waits less than this between bursts, however absurd the numbers get (default 0.25; keeps the game fast).",
      "Kürzeste Schusspause (s)", "Keine Teufels-Waffe wartet weniger als das zwischen zwei Salven, wie absurd die Werte auch werden (Standard 0,25; hält das Spiel flüssig).",

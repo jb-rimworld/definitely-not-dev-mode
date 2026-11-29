@@ -53,6 +53,9 @@ namespace DNDM.Testing
 
         static int Wounds(Pawn p) => p.health.hediffSet.hediffs.Count(x => x is Hediff_Injury);
 
+        /// <summary>The real draft toggle of the pawn's gizmos (vanilla Pawn_DraftController builds it, bound to the draft hotkey).</summary>
+        internal static Command_Toggle DraftButton(Pawn p) => p.GetGizmos().OfType<Command_Toggle>().FirstOrDefault(c => c.hotKey == KeyBindingDefOf.Command_ColonistDraft);
+
         IEnumerable<int> Body(TestContext t, SettingsGuard g)
         {
             var m = GenesModule.Instance;
@@ -64,7 +67,8 @@ namespace DNDM.Testing
                     && Patched(typeof(Pawn_DraftController), nameof(Pawn_DraftController.ShowDraftGizmo), HarmonyLib.MethodType.Getter)
                     && Patched(typeof(MechanitorUtility), nameof(MechanitorUtility.InMechanitorCommandRange))
                     && Patched(typeof(Pawn), nameof(Pawn.GetDisabledWorkTypes))
-                    && Patched(typeof(ThinkNode_ConditionalWorkMode), "Satisfied"), "the five mech patches are in place");
+                    && Patched(typeof(ThinkNode_ConditionalWorkMode), "Satisfied")
+                    && Patched(typeof(MechanitorUtility), nameof(MechanitorUtility.CanDraftMech)), "the six mech patches are in place");
 
             if (!Field(map, 24, 16, out var r)) { t.Check(false, "a free field"); yield break; }
             Clear(map, r);
@@ -94,6 +98,11 @@ namespace DNDM.Testing
             t.Check(mil.GetOverseer() == null && mil.IsColonyMechPlayerControlled && !mil.IsColonyMechRequiringMechanitor() && mil.OverseerSubject.State == OverseerSubjectState.Overseen,
                     "no overseer, yet player-controlled and not uncontrolled");
             t.Check(mil.drafter != null && mil.drafter.ShowDraftGizmo, "the draft button is shown");
+            var draftCmd = DraftButton(mil);
+            t.Check(draftCmd != null && !draftCmd.Disabled && MechanitorUtility.CanDraftMech(mil).Accepted,
+                    "and it can be clicked (not greyed out: " + (draftCmd == null ? "no button" : draftCmd.Disabled ? "disabled, " + draftCmd.disabledReason : "enabled") + ")");
+            var col = DefDatabase<PawnColumnDef>.AllDefsListForReading.FirstOrDefault(c => c.workerClass == typeof(PawnColumnWorker_DraftMech));
+            t.Check(col == null || MechanitorUtility.CanDraftMech(mil), "the mech tab's draft column accepts it too");
             float baseMove = militorDef.GetStatValueAbstract(StatDefOf.MoveSpeed);
             t.Check(Mathf.Approximately(mil.GetStatValue(StatDefOf.IncomingDamageFactor), 0f) && Mathf.Approximately(mil.GetStatValue(StatDefOf.MechEnergyUsageFactor), 0f)
                     && mil.GetStatValue(StatDefOf.MoveSpeed) >= baseMove + 5f && mil.GetStatValue(StatDefOf.WorkSpeedGlobal) >= 7.9f * militorDef.GetStatValueAbstract(StatDefOf.WorkSpeedGlobal),
@@ -169,7 +178,20 @@ namespace DNDM.Testing
             t.Check(!mil.IsColonyMechPlayerControlled && mil.GetStatValue(StatDefOf.IncomingDamageFactor) > 0.5f, "family off with \"also stop\": the core does nothing (vanilla rules)");
             g.Set("dndm.offStopsStanding", false); Apply();
             t.Check(mil.IsColonyMechPlayerControlled, "family off alone: standing cores keep working");
+            // the global switch alone, the way the settings window delivers it (one key, no re-apply of everything by the test)
+            DNDMMod.K.Set("dndm.offStopsStanding", 1f); DNDMSync.Changed("dndm.offStopsStanding");
+            t.Check(mil.GetStatValue(StatDefOf.IncomingDamageFactor) > 0.5f && mil.GetStatValue(StatDefOf.WorkSpeedGlobal) < 7.9f * militorDef.GetStatValueAbstract(StatDefOf.WorkSpeedGlobal),
+                    "only \"also stop\" switched on afterwards: the cores drop their stage at once (damage x" + mil.GetStatValue(StatDefOf.IncomingDamageFactor).ToString("0.##") + ")");
+            DNDMMod.K.Set("dndm.offStopsStanding", 0f); DNDMSync.Changed("dndm.offStopsStanding");
+            t.Check(Mathf.Approximately(mil.GetStatValue(StatDefOf.IncomingDamageFactor), 0f), "and off again: invincible again");
             g.Set("dndm.genesOnMechCore", true); Apply();
+            // the whole Genes area off with "also stop": no Apply runs for it, the cores must still stop
+            g.Section("genes", false); g.Set("dndm.offStopsStanding", true); Apply();
+            t.Check(mil.GetStatValue(StatDefOf.IncomingDamageFactor) > 0.5f && mil.GetStatValue(StatDefOf.MoveSpeed) < baseMove + 1f && !mil.IsColonyMechPlayerControlled,
+                    "Genes area off with \"also stop\": the core's stage is gone (damage x" + mil.GetStatValue(StatDefOf.IncomingDamageFactor).ToString("0.##") + ", move " + mil.GetStatValue(StatDefOf.MoveSpeed).ToString("0.#") + ")");
+            t.Check(mil.WorkTypeIsDisabled(WorkTypeDefOf.Hauling), "and the militor's work types are its race's again (no hauling)");
+            g.Section("genes", true); g.Set("dndm.offStopsStanding", false); Apply();
+            t.Check(Mathf.Approximately(mil.GetStatValue(StatDefOf.IncomingDamageFactor), 0f) && !mil.WorkTypeIsDisabled(WorkTypeDefOf.Hauling), "area on again: the core works again");
 
             // a mechanitor's own mech with a core keeps its mechanitor's rules ---------------------------------------------------
             var mt = Keep(Colonist(map, r.CenterCell));

@@ -272,6 +272,48 @@ namespace DNDM.Testing
             t.Check(!b2.usedTarget.HasThing && b2.usedTarget.Cell == miss, "setting off: the wild shot stays wild");
             b2.Destroy();
 
+            // never miss and friendly fire are independent: with friendly fire allowed, people in the line of fire can still be hit
+            g.Set("dndm.armoryNeverMiss", true); g.Set("dndm.armoryNoFriendlyFire", false); Apply();
+            var b5 = (Projectile)GenSpawn.Spawn(m.Bullets[1], shooter.Position, map);
+            b5.Launch(shooter, shooter.DrawPos, new LocalTargetInfo(miss), new LocalTargetInfo(foe), ProjectileHitFlags.All, false, gun);
+            t.Check(b5.usedTarget.Thing == foe && (b5.HitFlags & ProjectileHitFlags.NonTargetPawns) != 0 && (b5.HitFlags & ProjectileHitFlags.NonTargetWorld) == 0,
+                "never miss with friendly fire allowed: onto the target, no wall or cover catches it, people in the way still can (" + b5.HitFlags + ")");
+            b5.Destroy();
+            g.Set("dndm.armoryNoFriendlyFire", true); Apply();
+
+            // never miss also against pawns that lie on the ground (vanilla drops half the long shots at them into the dirt)
+            int lyingHits = 0, lyingShots = 0;
+            for (int i = 0; i < 8; i++)
+            {
+                var lying = Keep(ArmoryKit.Fighter(map, r.Min + new IntVec3(13, 0, 2), enemy));
+                lying.equipment.DestroyAllEquipment();
+                var an = HediffMaker.MakeHediff(HediffDefOf.Anesthetic, lying); an.Severity = 1f;
+                lying.health.AddHediff(an);
+                if (!lying.Downed || lying.GetPosture() == PawnPosture.Standing) { Gone(lying); continue; }
+                int lh = ArmoryKit.Injuries(lying);
+                var shot = (Projectile)GenSpawn.Spawn(m.Bullets[0], shooter.Position, map);
+                shot.Launch(shooter, shooter.DrawPos, new LocalTargetInfo(lying), new LocalTargetInfo(lying), ProjectileHitFlags.All, false, null);
+                foreach (var y in wt.Until(() => shot.Destroyed, 300)) yield return y;
+                yield return 1;
+                lyingShots++;
+                if (ArmoryKit.Hurt(lying, lh)) lyingHits++;
+                Gone(lying);
+            }
+            t.Check(lyingShots >= 6 && lyingHits == lyingShots, "never miss: " + lyingHits + " of " + lyingShots + " shots from 11 cells hit a downed raider (vanilla: about half)");
+
+            // a raider who picks up a Devil's gun gets vanilla luck and vanilla manners
+            var raider = Keep(ArmoryKit.Fighter(map, r.Min + new IntVec3(6, 0, 9), enemy));
+            var wild = shooter.Position + new IntVec3(0, 0, -3);
+            var b4 = (Projectile)GenSpawn.Spawn(m.Bullets[1], raider.Position, map);
+            b4.Launch(raider, raider.DrawPos, new LocalTargetInfo(wild), new LocalTargetInfo(shooter), ProjectileHitFlags.All, false, null);
+            t.Check(!b4.usedTarget.HasThing && b4.usedTarget.Cell == wild && b4.HitFlags == ProjectileHitFlags.All,
+                "a raider's shot with a Devil's gun stays wild, nothing is turned onto the colonist (" + b4.HitFlags + ")");
+            b4.Destroy();
+            t.Check(!ArmoryShots.SpareHit(raider, new LocalTargetInfo(shooter), foe) && ArmoryShots.SpareHit(shooter, new LocalTargetInfo(foe), raider) == false
+                    && !ArmoryShots.Ours(raider) && ArmoryShots.Ours(shooter),
+                "and his bullets do not spare his own side (only the player's shots are friendly-safe)");
+            Gone(raider);
+
             // no friendly fire: a shot that lands on a colonist in the way does nothing (setting off: it hurts)
             var friend = Keep(ArmoryKit.Fighter(map, r.Min + new IntVec3(6, 0, 6), Faction.OfPlayer));
             friend.drafter.Drafted = true;
@@ -371,6 +413,20 @@ namespace DNDM.Testing
             victim.health.AddHediff(wound);
             var entry = new BattleLogEntry_RangedFire(holder, victim, rifle, m.Bullets[1], false);
             Find.BattleLog.Add(entry);
+            wound.combatLogEntry = new Verse.WeakReference<LogEntry>(entry);
+            t.Check(Find.BattleLog.IsEntryActive(entry), "the wound links to the log entry, and the log has cached it as active (as an earlier save does)");
+            // a packed shelf (its inner storage settings are saved with it) and a queued job of the Armory's work giver
+            var packedShelf = ThingMaker.MakeThing(ThingDefOf.Shelf, GenStuff.DefaultStuffFor(ThingDefOf.Shelf));
+            var innerSettings = (packedShelf as Building_Storage)?.GetStoreSettings();
+            innerSettings?.filter.SetAllow(rifle, true);
+            var packed = GenSpawn.Spawn(packedShelf.MakeMinified(), r.Min + new IntVec3(12, 0, 6), map);
+            t.Check(innerSettings != null && innerSettings.filter.Allows(rifle), "a packed shelf whose filter allows the Devil's rifle");
+            var giver = DefDatabase<WorkGiverDef>.AllDefsListForReading.FirstOrDefault(w => w.defName.StartsWith("DNDM_Armory"));
+            var queued = JobMaker.MakeJob(JobDefOf.DoBill, bench);
+            queued.workGiverDef = giver;
+            queued.bill = bench.BillStack.Bills.FirstOrDefault();
+            holder.jobs.jobQueue.EnqueueLast(queued);
+            t.Check(giver != null && holder.jobs.jobQueue.Contains(queued), "a queued Armory bill job (" + giver?.defName + ")");
             var outfit = Current.Game.outfitDatabase.AllOutfits.FirstOrDefault(o => o.filter.Allows(ArmoryKit.A("Shirt", 1)));
             t.Check(outfit != null, "an outfit policy that allows the Devil's shirt (" + outfit?.label + ")");
             t.Check(zone.settings.filter.Allows(rifle), "a stockpile that allows the Devil's rifle");
@@ -386,6 +442,9 @@ namespace DNDM.Testing
                 "stockpiles and outfit policies no longer name the gear");
             t.Check(wound.sourceDef == null && !victim.Dead, "the raider's wound forgot the weapon that made it (the wound stays)");
             t.Check(!Find.BattleLog.Battles.Any(b => b.Entries.Contains(entry)), "the battle log entry about the Devil's rifle is gone");
+            t.Check(!Find.BattleLog.IsEntryActive(entry) && wound.combatLogEntry == null, "the log no longer counts it as active and the wound forgot the link (no dangling reference in the save)");
+            t.Check(innerSettings == null || !m.ItemDefs.Any(d => innerSettings.filter.Allows(d)), "the packed shelf no longer names the gear");
+            t.Check(!holder.jobs.jobQueue.Contains(queued), "the queued Armory job is gone");
 
             // the real proof: a save written now names none of the Armory's defs
             foreach (var p in new Pawn[] { holder, victim }) Gone(p);
@@ -403,6 +462,7 @@ namespace DNDM.Testing
                 t.Check(hits.Count == 0, "the save names no def of the Armory (" + hits.Count + " hits" + (hits.Count > 0 ? ": " + string.Join(" || ", ctx) : "") + ")");
                 try { File.Delete(path); } catch { }
             }
+            if (!packed.Destroyed) packed.Destroy();
             zone.Delete(); // Delete, not DeregisterZone: that leaves the cells in the zone and slot group grids (later spawns there log "clearing group grid")
             yield return 1;
         }

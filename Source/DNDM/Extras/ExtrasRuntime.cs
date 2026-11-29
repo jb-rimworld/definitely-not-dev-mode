@@ -39,8 +39,28 @@ namespace DNDM
         public override void Notify_ReceivedThing(Thing newItem) { base.Notify_ReceivedThing(newItem); version++; }
         public override void Notify_LostThing(Thing newItem) { base.Notify_LostThing(newItem); version++; }
 
-        /// <summary>Everything stored here grouped by kind: packed buildings first, then single items, then stacks; each by count.</summary>
+        List<Kind> kinds;
+        int kindsThings = -1;
+        int kindsVersion = -1;
+
+        /// <summary>
+        /// Everything stored here grouped by kind: packed buildings first, then single items, then stacks; each by count. Cached until a
+        /// thing arrives or leaves (the same key as <see cref="Summary"/>): GetGizmos asks every frame while the shelf is selected. The list
+        /// is shared, callers only read it.
+        /// </summary>
         public List<Kind> Kinds()
+        {
+            int held = slotGroup?.HeldThingsCount ?? 0;
+            if (kinds == null || kindsVersion != version || kindsThings != held)
+            {
+                kinds = BuildKinds();
+                kindsVersion = version;
+                kindsThings = held;
+            }
+            return kinds;
+        }
+
+        List<Kind> BuildKinds()
         {
             var map = new Dictionary<(ThingDef, bool), Kind>();
             if (slotGroup == null) return new List<Kind>();
@@ -66,9 +86,14 @@ namespace DNDM
 
         public override IEnumerable<Gizmo> GetGizmos()
         {
+            // Building_Storage ends its gizmos with one "select stored thing" per held thing (each builds an inspect string): stop at the
+            // first of them, so the hundreds a big shelf holds are never made; they are replaced by one per kind below.
             foreach (Gizmo g in base.GetGizmos())
-                if (!(g is Command_SelectStorage)) yield return g;   // the one-per-thing gizmos are replaced below
-            if (!Spawned || slotGroup == null || !slotGroup.HeldThings.Any()) yield break;
+            {
+                if (g is Command_SelectStorage) break;
+                yield return g;
+            }
+            if (!Spawned || slotGroup == null || slotGroup.HeldThingsCount == 0) yield break;
             var kinds = Kinds();
             if (Find.Selector.NumSelected == 1)
             {
